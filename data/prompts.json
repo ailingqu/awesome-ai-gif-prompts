@@ -8898,6 +8898,136 @@
         "author": "useapi.net",
         "profile_url": "https://useapi.net"
       }
+    },
+    {
+      "id": "cranberry-wreath-door-bell",
+      "category": "holidays",
+      "title": "Wreath Bell on a Blue Door",
+      "title_zh": "蓝色木门上的花环铃铛",
+      "prompt": "A round wreath of pine branches and red cranberries hangs on a dark blue front door; a small brass bell tied beneath it swings and rings while tiny gold sparkles drift down past the wreath. Warm porch light, cozy storybook illustration.",
+      "tags": [
+        "christmas",
+        "wreath",
+        "greeting",
+        "winter"
+      ]
+    },
+    {
+      "id": "paper-turkey-feather-fan",
+      "category": "holidays",
+      "title": "Paper Craft Turkey Fanning Its Feathers",
+      "title_zh": "纸艺火鸡开屏",
+      "prompt": "A hand-cut paper craft turkey glued on kraft paper fans its tail of orange, yellow and red paper feathers open and closed, with the hand-lettered word \"GRATEFUL\" above it. Visible paper texture and soft shadows, cheerful Thanksgiving card style.",
+      "tags": [
+        "thanksgiving",
+        "paper-craft",
+        "turkey",
+        "card"
+      ]
+    },
+    {
+      "id": "croissant-flaky-pull-apart",
+      "category": "food",
+      "title": "Croissant Pulled Apart",
+      "title_zh": "掰开酥皮可颂",
+      "prompt": "Two hands slowly pull apart a golden butter croissant above a wooden board, flaky layers stretching open and small crumbs falling. Warm morning bakery light, close-up food photography.",
+      "tags": [
+        "croissant",
+        "bakery",
+        "close-up",
+        "breakfast"
+      ]
+    },
+    {
+      "id": "iced-coffee-cream-swirl",
+      "category": "food",
+      "title": "Cream Swirling into Iced Coffee",
+      "title_zh": "冰咖啡倒入奶油",
+      "prompt": "Fresh cream is poured into a tall glass of iced coffee, blooming into soft white clouds that swirl around the ice cubes. Side view on a light marble counter, bright natural light, clean cafe photography.",
+      "tags": [
+        "coffee",
+        "drink",
+        "pour",
+        "cafe"
+      ]
+    },
+    {
+      "id": "keyboard-keypress-wave",
+      "category": "product",
+      "title": "Mechanical Keyboard Key Wave",
+      "title_zh": "机械键盘按键波浪",
+      "prompt": "A compact mechanical keyboard with cream and sage green keycaps sits on a light oak desk; the keys press down one after another in a smooth wave from left to right as a soft white backlight follows. Top-down three-quarter studio product shot.",
+      "tags": [
+        "keyboard",
+        "tech",
+        "product-shot",
+        "desk"
+      ]
+    },
+    {
+      "id": "backpack-zipper-reveal",
+      "category": "product",
+      "title": "Backpack Zipper Opening",
+      "title_zh": "双肩包拉链拉开",
+      "prompt": "A forest green canvas backpack stands upright on a light grey studio floor; its front pocket zipper pull slides across and the pocket opens to reveal a bright orange lining. Clean e-commerce product photography, soft shadow.",
+      "tags": [
+        "backpack",
+        "fashion",
+        "product-shot",
+        "ecommerce"
+      ]
+    },
+    {
+      "id": "hedgehog-sunglasses-avatar",
+      "category": "avatars",
+      "title": "Hedgehog in Sunglasses Avatar",
+      "title_zh": "戴墨镜的刺猬头像",
+      "prompt": "Circular profile avatar of a round brown hedgehog wearing small heart-shaped pink sunglasses, lowering them with one paw and winking. Pastel peach background, soft 3D clay style, centered head and shoulders.",
+      "tags": [
+        "avatar",
+        "hedgehog",
+        "3d",
+        "cute"
+      ]
+    },
+    {
+      "id": "raccoon-hoodie-head-tilt",
+      "category": "avatars",
+      "title": "Raccoon in a Hoodie Head Tilt",
+      "title_zh": "穿卫衣的浣熊歪头",
+      "prompt": "Circular profile avatar of a raccoon in a mustard yellow hoodie, tilting its head curiously to one side and blinking twice. Flat vector illustration, teal background, centered head and shoulders.",
+      "tags": [
+        "avatar",
+        "raccoon",
+        "flat",
+        "hoodie"
+      ]
+    },
+    {
+      "id": "magnet-field-lines",
+      "category": "explainers",
+      "title": "Magnetic Field Lines Forming",
+      "title_zh": "磁感线形成过程",
+      "prompt": "Simple science diagram of a red and blue bar magnet on white paper: scattered iron filings slide into curved field lines from pole to pole, and four small compass needles around it turn to point along the lines. Labels \"N\" and \"S\" on the ends, clean textbook style.",
+      "tags": [
+        "physics",
+        "magnet",
+        "science",
+        "diagram"
+      ]
+    },
+    {
+      "id": "sloth-alarm-snooze",
+      "category": "stickers",
+      "title": "Sloth Hitting Snooze",
+      "title_zh": "树懒按掉闹钟",
+      "prompt": "A chubby cartoon sloth in pajamas lies in bed as a red alarm clock rings and shakes; the sloth slowly reaches out, taps the clock silent, and sinks back into the pillow with a happy sigh. Bold outlines, sticker style with white border.",
+      "tags": [
+        "sloth",
+        "morning",
+        "sticker",
+        "sleepy"
+      ]
     }
   ]
 }

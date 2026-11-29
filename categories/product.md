@@ -1,8 +1,36 @@
-# Product Showcase · 13 prompts
+# Product Showcase · 15 prompts
 
 [← README](../README.md)
 
-### 1. Frosted Perfume Light Sweep
+### 1. Backpack Zipper Opening
+
+<img src="../gifs/backpack-zipper-reveal.gif" alt="Backpack Zipper Opening" width="360">
+
+<sub>9 frames · 414×413 · 1.4s · gpt-image-2.6 · generated 2026-11-29</sub>
+
+**Prompt**
+
+```text
+A forest green canvas backpack stands upright on a light grey studio floor; its front pocket zipper pull slides across and the pocket opens to reveal a bright orange lining. Clean e-commerce product photography, soft shadow.
+```
+
+`backpack` `fashion` `product-shot` `ecommerce`
+
+### 2. Mechanical Keyboard Key Wave
+
+<img src="../gifs/keyboard-keypress-wave.gif" alt="Mechanical Keyboard Key Wave" width="360">
+
+<sub>16 frames · 309×309 · 1.8s · gpt-image-2.6 · generated 2026-11-29</sub>
+
+**Prompt**
+
+```text
+A compact mechanical keyboard with cream and sage green keycaps sits on a light oak desk; the keys press down one after another in a smooth wave from left to right as a soft white backlight follows. Top-down three-quarter studio product shot.
+```
+
+`keyboard` `tech` `product-shot` `desk`
+
+### 3. Frosted Perfume Light Sweep
 
 <img src="../gifs/frosted-perfume-light-band.gif" alt="Frosted Perfume Light Sweep" width="360">
 
@@ -18,7 +46,7 @@ A frosted glass perfume bottle on a round stone pedestal. The sequence: a soft b
 
 `perfume` `light-sweep` `product`
 
-### 2. NIGHT LAB Mug Steam Loop
+### 4. NIGHT LAB Mug Steam Loop
 
 <img src="../gifs/night-lab-mug-steam.gif" alt="NIGHT LAB Mug Steam Loop" width="360">
 
@@ -34,7 +62,7 @@ Seamless looping product animation. One ivory ceramic mug with a simple teal owl
 
 `mug` `steam` `product`
 
-### 3. Noise-Cancelling: Street Turns to White Studio
+### 5. Noise-Cancelling: Street Turns to White Studio
 
 <img src="../gifs/noise-cancelling-street-to-studio.gif" alt="Noise-Cancelling: Street Turns to White Studio" width="360">
 
@@ -50,7 +78,7 @@ Seamless looping product animation. One ivory ceramic mug with a simple teal owl
 
 `product` `headphones` `ad` `transformation`
 
-### 4. Sword in Stone 360 Turntable
+### 6. Sword in Stone 360 Turntable
 
 <img src="../gifs/sword-in-stone-360-turntable.gif" alt="Sword in Stone 360 Turntable" width="360">
 
@@ -66,7 +94,7 @@ create a gif of a "3d legendary sword in a stone game asset" spinning full 360 d
 
 `3d` `game-asset` `turntable` `sword`
 
-### 5. Futuristic Motorbike 360 Turntable
+### 7. Futuristic Motorbike 360 Turntable
 
 <img src="../gifs/futuristic-motorbike-360-turntable.gif" alt="Futuristic Motorbike 360 Turntable" width="360">
 
@@ -82,7 +110,7 @@ create a gif of a "AAA 3d futuristic motorbike game asset" spinning full 360 deg
 
 `3d` `game-asset` `turntable` `motorbike`
 
-### 6. 3D Dwarf Model 360 Turntable
+### 8. 3D Dwarf Model 360 Turntable
 
 <img src="../gifs/dwarf-axe-360-turntable.gif" alt="3D Dwarf Model 360 Turntable" width="360">
 
@@ -98,7 +126,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `3d` `game-asset` `turntable` `dwarf`
 
-### 7. Bathroom remodel banner with rising steam
+### 9. Bathroom remodel banner with rising steam
 
 <img src="../gifs/bath-remodel-steam-banner.gif" alt="Bathroom remodel banner with rising steam" width="360">
 
@@ -114,7 +142,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `banner` `ad` `japanese`
 
-### 8. Earbuds case lid opens and closes
+### 10. Earbuds case lid opens and closes
 
 <img src="../gifs/earbuds-case-lid-open-close.gif" alt="Earbuds case lid opens and closes" width="360">
 
@@ -130,7 +158,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `product` `tech` `ecommerce`
 
-### 9. Earbuds case with pulsing LED
+### 11. Earbuds case with pulsing LED
 
 <img src="../gifs/earbuds-case-led-pulse.gif" alt="Earbuds case with pulsing LED" width="360">
 
@@ -146,7 +174,7 @@ Locked macro studio product shot on a dark brushed-aluminum desk. A matte smoke-
 
 `product` `tech` `macro`
 
-### 10. Coffee bag hero shot with espresso steam
+### 12. Coffee bag hero shot with espresso steam
 
 <img src="../gifs/coffee-bag-espresso-steam.gif" alt="Coffee bag hero shot with espresso steam" width="360">
 
@@ -162,7 +190,7 @@ Locked tripod commercial product shot in soft morning studio light. A matte terr
 
 `product` `coffee` `steam`
 
-### 11. Water bottle rocking (product loop)
+### 13. Water bottle rocking (product loop)
 
 <img src="../gifs/water-bottle-rock-product.gif" alt="Water bottle rocking (product loop)" width="360">
 
@@ -178,7 +206,7 @@ Generate an actual animated GIF file, not a still picture, sprite sheet, video, 
 
 `product` `bottle` `api`
 
-### 12. Smartwatch screen wake-up
+### 14. Smartwatch screen wake-up
 
 <img src="../gifs/smartwatch-face-glow.gif" alt="Smartwatch screen wake-up" width="360">
 
@@ -192,7 +220,7 @@ A round matte black smartwatch with a sage green strap lies on a light stone sur
 
 `smartwatch` `wearable` `product shot`
 
-### 13. Sneaker on a turntable
+### 15. Sneaker on a turntable
 
 <img src="../gifs/sneaker-turntable-spin.gif" alt="Sneaker on a turntable" width="360">
 

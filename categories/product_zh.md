@@ -1,8 +1,36 @@
-# 电商与产品展示 · 13 条提示词
+# 电商与产品展示 · 15 条提示词
 
 [← README](../README_zh.md)
 
-### 1. 磨砂香水瓶光带扫过
+### 1. 双肩包拉链拉开
+
+<img src="../gifs/backpack-zipper-reveal.gif" alt="双肩包拉链拉开" width="360">
+
+<sub>9 帧 · 414×413 · 1.4s · gpt-image-2.6 · 生成于 2026-11-29</sub>
+
+**提示词**
+
+```text
+A forest green canvas backpack stands upright on a light grey studio floor; its front pocket zipper pull slides across and the pocket opens to reveal a bright orange lining. Clean e-commerce product photography, soft shadow.
+```
+
+`backpack` `fashion` `product-shot` `ecommerce`
+
+### 2. 机械键盘按键波浪
+
+<img src="../gifs/keyboard-keypress-wave.gif" alt="机械键盘按键波浪" width="360">
+
+<sub>16 帧 · 309×309 · 1.8s · gpt-image-2.6 · 生成于 2026-11-29</sub>
+
+**提示词**
+
+```text
+A compact mechanical keyboard with cream and sage green keycaps sits on a light oak desk; the keys press down one after another in a smooth wave from left to right as a soft white backlight follows. Top-down three-quarter studio product shot.
+```
+
+`keyboard` `tech` `product-shot` `desk`
+
+### 3. 磨砂香水瓶光带扫过
 
 <img src="../gifs/frosted-perfume-light-band.gif" alt="磨砂香水瓶光带扫过" width="360">
 
@@ -18,7 +46,7 @@ A frosted glass perfume bottle on a round stone pedestal. The sequence: a soft b
 
 `perfume` `light-sweep` `product`
 
-### 2. NIGHT LAB 马克杯热气循环
+### 4. NIGHT LAB 马克杯热气循环
 
 <img src="../gifs/night-lab-mug-steam.gif" alt="NIGHT LAB 马克杯热气循环" width="360">
 
@@ -34,7 +62,7 @@ Seamless looping product animation. One ivory ceramic mug with a simple teal owl
 
 `mug` `steam` `product`
 
-### 3. 降噪耳机：喧嚣街头瞬间变白棚
+### 5. 降噪耳机：喧嚣街头瞬间变白棚
 
 <img src="../gifs/noise-cancelling-street-to-studio.gif" alt="降噪耳机：喧嚣街头瞬间变白棚" width="360">
 
@@ -50,7 +78,7 @@ Seamless looping product animation. One ivory ceramic mug with a simple teal owl
 
 `product` `headphones` `ad` `transformation`
 
-### 4. 石中剑360度旋转
+### 6. 石中剑360度旋转
 
 <img src="../gifs/sword-in-stone-360-turntable.gif" alt="石中剑360度旋转" width="360">
 
@@ -66,7 +94,7 @@ create a gif of a "3d legendary sword in a stone game asset" spinning full 360 d
 
 `3d` `game-asset` `turntable` `sword`
 
-### 5. 未来摩托车360度展示
+### 7. 未来摩托车360度展示
 
 <img src="../gifs/futuristic-motorbike-360-turntable.gif" alt="未来摩托车360度展示" width="360">
 
@@ -82,7 +110,7 @@ create a gif of a "AAA 3d futuristic motorbike game asset" spinning full 360 deg
 
 `3d` `game-asset` `turntable` `motorbike`
 
-### 6. 3D矮人模型360度旋转
+### 8. 3D矮人模型360度旋转
 
 <img src="../gifs/dwarf-axe-360-turntable.gif" alt="3D矮人模型360度旋转" width="360">
 
@@ -98,7 +126,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `3d` `game-asset` `turntable` `dwarf`
 
-### 7. 浴室翻新广告横幅热气升腾
+### 9. 浴室翻新广告横幅热气升腾
 
 <img src="../gifs/bath-remodel-steam-banner.gif" alt="浴室翻新广告横幅热气升腾" width="360">
 
@@ -114,7 +142,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `banner` `ad` `japanese`
 
-### 8. 耳机充电盒开合展示
+### 10. 耳机充电盒开合展示
 
 <img src="../gifs/earbuds-case-lid-open-close.gif" alt="耳机充电盒开合展示" width="360">
 
@@ -130,7 +158,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `product` `tech` `ecommerce`
 
-### 9. 耳机充电盒指示灯呼吸
+### 11. 耳机充电盒指示灯呼吸
 
 <img src="../gifs/earbuds-case-led-pulse.gif" alt="耳机充电盒指示灯呼吸" width="360">
 
@@ -146,7 +174,7 @@ Locked macro studio product shot on a dark brushed-aluminum desk. A matte smoke-
 
 `product` `tech` `macro`
 
-### 10. 咖啡豆袋主图＋浓缩咖啡热气
+### 12. 咖啡豆袋主图＋浓缩咖啡热气
 
 <img src="../gifs/coffee-bag-espresso-steam.gif" alt="咖啡豆袋主图＋浓缩咖啡热气" width="360">
 
@@ -162,7 +190,7 @@ Locked tripod commercial product shot in soft morning studio light. A matte terr
 
 `product` `coffee` `steam`
 
-### 11. 左右摇摆的水杯产品动图
+### 13. 左右摇摆的水杯产品动图
 
 <img src="../gifs/water-bottle-rock-product.gif" alt="左右摇摆的水杯产品动图" width="360">
 
@@ -178,7 +206,7 @@ Generate an actual animated GIF file, not a still picture, sprite sheet, video, 
 
 `product` `bottle` `api`
 
-### 12. 智能手表亮屏
+### 14. 智能手表亮屏
 
 <img src="../gifs/smartwatch-face-glow.gif" alt="智能手表亮屏" width="360">
 
@@ -192,7 +220,7 @@ A round matte black smartwatch with a sage green strap lies on a light stone sur
 
 `smartwatch` `wearable` `product shot`
 
-### 13. 转台上旋转的运动鞋
+### 15. 转台上旋转的运动鞋
 
 <img src="../gifs/sneaker-turntable-spin.gif" alt="转台上旋转的运动鞋" width="360">
 

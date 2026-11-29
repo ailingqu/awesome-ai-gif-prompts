@@ -1,12 +1,12 @@
-# Awesome AI GIF Prompts · 645+ 个案例
+# Awesome AI GIF Prompts · 655+ 个案例
 
 [English](README.md) · **简体中文**
 
-![prompts](https://img.shields.io/badge/prompts-645-ff713a) ![model](https://img.shields.io/badge/model-GPT%20Image%202.6-8a63d2) ![updated](https://img.shields.io/badge/updated-2026--11--28-2ea44f) ![license](https://img.shields.io/badge/license-CC%20BY%204.0-2bb3a3) [![awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![prompts](https://img.shields.io/badge/prompts-655-ff713a) ![model](https://img.shields.io/badge/model-GPT%20Image%202.6-8a63d2) ![updated](https://img.shields.io/badge/updated-2026--11--29-2ea44f) ![license](https://img.shields.io/badge/license-CC%20BY%204.0-2bb3a3) [![awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 精选 **AI 直出 GIF 动图** 提示词合集：表情包、反应图、快闪、品牌动效、氛围循环、像素风。自有示例都是用所列提示词原样生成的，未做任何后期修改；社区精选标注了来源并署名作者。
 
-> 🔄 **每日更新**：几乎每天新增 10 条我们实测的提示词，外加 40+ 条标注来源的 X 与网络社区精选，最近更新：**2026-11-28**。点 ⭐ Star 或 👀 Watch 第一时间看到新案例。
+> 🔄 **每日更新**：几乎每天新增 10 条我们实测的提示词，外加 40+ 条标注来源的 X 与网络社区精选，最近更新：**2026-11-29**。点 ⭐ Star 或 👀 Watch 第一时间看到新案例。
 >
 > 🎞️ **在线试用：** 把任意提示词粘贴到 [ViNano AI GIF Generator](https://vinano.ai/gif-generator)，输入文字或上传照片即可得到循环 GIF（由 GPT Image 2.6 驱动）。
 
@@ -25,15 +25,15 @@
 ## 目录
 
 - [这些 GIF 是怎么生成的](#这些-gif-是怎么生成的)
-- [表情包与贴纸](#表情包与贴纸) · 236 条提示词
+- [表情包与贴纸](#表情包与贴纸) · 237 条提示词
 - [快闪与品牌动效](#快闪与品牌动效) · 94 条提示词
 - [氛围循环动画](#氛围循环动画) · 159 条提示词
 - [像素风与界面动效](#像素风与界面动效) · 103 条提示词
-- [科普讲解动图](#科普讲解动图) · 19 条提示词
-- [节日与祝福](#节日与祝福) · 5 条提示词
-- [电商与产品展示](#电商与产品展示) · 13 条提示词
-- [美食饮品](#美食饮品) · 9 条提示词
-- [动态头像](#动态头像) · 7 条提示词
+- [科普讲解动图](#科普讲解动图) · 20 条提示词
+- [节日与祝福](#节日与祝福) · 7 条提示词
+- [电商与产品展示](#电商与产品展示) · 15 条提示词
+- [美食饮品](#美食饮品) · 11 条提示词
+- [动态头像](#动态头像) · 9 条提示词
 - [自己动手生成](#自己动手生成)
 
 ## 这些 GIF 是怎么生成的
@@ -62,9 +62,23 @@ Animate it as a short, smooth, seamlessly looping GIF with clear motion between 
 
 ## 表情包与贴纸
 
-这里展示本分类最新的 12 条（共 236 条）。[查看全部 236 条 →](categories/stickers_zh.md)
+这里展示本分类最新的 12 条（共 237 条）。[查看全部 237 条 →](categories/stickers_zh.md)
 
-### 1. 疯狂敲键盘的猫
+### 1. 树懒按掉闹钟
+
+<img src="gifs/sloth-alarm-snooze.gif" alt="树懒按掉闹钟" width="360">
+
+<sub>9 帧 · 410×405 · 2.0s · gpt-image-2.6 · 生成于 2026-11-29</sub>
+
+**提示词**
+
+```text
+A chubby cartoon sloth in pajamas lies in bed as a red alarm clock rings and shakes; the sloth slowly reaches out, taps the clock silent, and sinks back into the pillow with a happy sigh. Bold outlines, sticker style with white border.
+```
+
+`sloth` `morning` `sticker` `sleepy`
+
+### 2. 疯狂敲键盘的猫
 
 <img src="gifs/cat-typing-keyboard-fast.gif" alt="疯狂敲键盘的猫" width="360">
 
@@ -80,7 +94,7 @@ Animate it as a short, smooth, seamlessly looping GIF with clear motion between 
 
 `cat` `keyboard` `work` `meme` `minimal-prompt`
 
-### 2. 穿花朵玩偶服跳舞的猫
+### 3. 穿花朵玩偶服跳舞的猫
 
 <img src="gifs/flower-costume-cat-dance.gif" alt="穿花朵玩偶服跳舞的猫" width="360">
 
@@ -96,7 +110,7 @@ Animate it as a short, smooth, seamlessly looping GIF with clear motion between 
 
 `cat` `dance` `costume` `minimal-prompt` `japanese`
 
-### 3. 西装白猫下班告辞（文字弹出）
+### 4. 西装白猫下班告辞（文字弹出）
 
 <img src="gifs/suit-cat-osakini-shitsurei.gif" alt="西装白猫下班告辞（文字弹出）" width="360">
 
@@ -112,7 +126,7 @@ GIFを作って。スーツを着た白い猫が、鞄を持って、会釈し�
 
 `cat` `office` `caption` `japanese-text` `greeting`
 
-### 4. 白猫“大成功”蓄力大跳
+### 5. 白猫“大成功”蓄力大跳
 
 <img src="gifs/white-cat-big-success-jump.gif" alt="白猫“大成功”蓄力大跳" width="360">
 
@@ -128,7 +142,7 @@ GIFを作って。白いふわふわの猫のキャラクターが「大成功�
 
 `cat` `celebration` `squash-and-stretch` `confetti` `japanese`
 
-### 5. 跳舞的猫（官方示例提示词）
+### 6. 跳舞的猫（官方示例提示词）
 
 <img src="gifs/openai-demo-cat-dancing.gif" alt="跳舞的猫（官方示例提示词）" width="360">
 
@@ -144,7 +158,7 @@ make a gif of a cat dancing
 
 `cat` `dance` `minimal-prompt`
 
-### 6. 上班族鸽子看股票暴跌哭泣
+### 7. 上班族鸽子看股票暴跌哭泣
 
 <img src="gifs/office-pigeon-stock-crash-cry.gif" alt="上班族鸽子看股票暴跌哭泣" width="360">
 
@@ -186,7 +200,7 @@ No captions, no words, no numbers, no logos, no watermark, no speech bubbles, no
 
 `pigeon` `stocks` `crying` `sprite-sheet`
 
-### 7. 锅盖头狗狗蹲马桶刷手机
+### 8. 锅盖头狗狗蹲马桶刷手机
 
 <img src="gifs/bowl-cut-dog-toilet-scroll.gif" alt="锅盖头狗狗蹲马桶刷手机" width="360">
 
@@ -202,7 +216,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A photorealis
 
 `dog` `phone` `sprite-sheet` `funny`
 
-### 8. 银背大猩猩背影扭胯舞
+### 9. 银背大猩猩背影扭胯舞
 
 <img src="gifs/silverback-gorilla-hip-dance.gif" alt="银背大猩猩背影扭胯舞" width="360">
 
@@ -218,7 +232,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A photorealis
 
 `gorilla` `dance` `sprite-sheet` `photoreal`
 
-### 9. 小机器人挥手说辛苦了
+### 10. 小机器人挥手说辛苦了
 
 <img src="gifs/robot-otsukaresama-wave.gif" alt="小机器人挥手说辛苦了" width="360">
 
@@ -236,7 +250,7 @@ GIFを作って。
 
 `robot` `wave` `work`
 
-### 10. 围青色围巾的剪纸狐狸招手
+### 11. 围青色围巾的剪纸狐狸招手
 
 <img src="gifs/paper-fox-teal-scarf-wave.gif" alt="围青色围巾的剪纸狐狸招手" width="360">
 
@@ -252,7 +266,7 @@ A cheerful paper-cut fox with a teal scarf sits on a grassy hill, waves one paw,
 
 `fox` `paper-cut` `wave`
 
-### 11. 打开电脑见 100 封未读又合上
+### 12. 打开电脑见 100 封未读又合上
 
 <img src="gifs/office-worker-100-unread-emails.gif" alt="打开电脑见 100 封未读又合上" width="360">
 
@@ -268,23 +282,7 @@ Create a funny animated GIF of a cartoon office worker opening their laptop, see
 
 `reaction` `office` `email` `meme`
 
-### 12. 黑白八字猫玩逗猫棒
-
-<img src="gifs/hachiware-cat-teaser-toy.gif" alt="黑白八字猫玩逗猫棒" width="360">
-
-<sub>9 帧 · 478×356 · 1.3s · GPT Image 2.6</sub>
-
-📌 **来源：** [@Arctanote on X](https://x.com/Arctanote/status/2119234479726473289)
-
-**提示词**
-
-```text
-次の内容で GIF を作成して: かわいいシンプルなアニメの白黒のノルゥェージャンのハチワレ猫が、ねこじゃらしで遊んでいる様子。
-```
-
-`cat` `anime` `cute` `japanese`
-
-**[查看本分类全部 236 条 →](categories/stickers_zh.md)**
+**[查看本分类全部 237 条 →](categories/stickers_zh.md)**
 
 ## 快闪与品牌动效
 
@@ -1000,9 +998,23 @@ Make an animated GIF of a pixel-art energy beam for a 2D side-view game, in a wi
 
 ## 科普讲解动图
 
-这里展示本分类最新的 12 条（共 19 条）。[查看全部 19 条 →](categories/explainers_zh.md)
+这里展示本分类最新的 12 条（共 20 条）。[查看全部 20 条 →](categories/explainers_zh.md)
 
-### 1. 潜水艇上浮与下沉原理动画
+### 1. 磁感线形成过程
+
+<img src="gifs/magnet-field-lines.gif" alt="磁感线形成过程" width="360">
+
+<sub>16 帧 · 309×309 · 1.9s · gpt-image-2.6 · 生成于 2026-11-29</sub>
+
+**提示词**
+
+```text
+Simple science diagram of a red and blue bar magnet on white paper: scattered iron filings slide into curved field lines from pole to pole, and four small compass needles around it turn to point along the lines. Labels "N" and "S" on the ends, clean textbook style.
+```
+
+`physics` `magnet` `science` `diagram`
+
+### 2. 潜水艇上浮与下沉原理动画
 
 <img src="gifs/submarine-dive-surface-explainer.gif" alt="潜水艇上浮与下沉原理动画" width="360">
 
@@ -1018,7 +1030,7 @@ Make an animated GIF of a pixel-art energy beam for a 2D side-view game, in a wi
 
 `science` `submarine` `buoyancy` `diagram` `chinese`
 
-### 2. 灯泡光晕明暗呼吸
+### 3. 灯泡光晕明暗呼吸
 
 <img src="gifs/light-bulb-halo-pulse.gif" alt="灯泡光晕明暗呼吸" width="360">
 
@@ -1034,7 +1046,7 @@ A single centered minimalist light bulb, its soft golden halo gently pulsing bri
 
 `explainer` `light-bulb` `minimal`
 
-### 3. 烧杯漩涡鲁米诺化学发光
+### 4. 烧杯漩涡鲁米诺化学发光
 
 <img src="gifs/luminol-beaker-vortex.gif" alt="烧杯漩涡鲁米诺化学发光" width="360">
 
@@ -1054,7 +1066,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `chemistry` `luminol` `experiment` `science`
 
-### 4. 大阪城建造过程
+### 5. 大阪城建造过程
 
 <img src="gifs/osaka-castle-construction.gif" alt="大阪城建造过程" width="360">
 
@@ -1070,7 +1082,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `castle` `construction` `history` `process`
 
-### 5. 水循环科普示意动图
+### 6. 水循环科普示意动图
 
 <img src="gifs/water-cycle-classroom-diagram.gif" alt="水循环科普示意动图" width="360">
 
@@ -1088,7 +1100,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `water-cycle` `education` `flat-design` `diagram` `chinese-labels`
 
-### 6. 纸质发票经 AI 识别入表（四格流程）
+### 7. 纸质发票经 AI 识别入表（四格流程）
 
 <img src="gifs/invoice-ai-scan-flow.gif" alt="纸质发票经 AI 识别入表（四格流程）" width="360">
 
@@ -1104,7 +1116,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `workflow` `business` `japanese`
 
-### 7. 土壤剖面里种子发芽
+### 8. 土壤剖面里种子发芽
 
 <img src="gifs/seed-sprout-soil-cutaway.gif" alt="土壤剖面里种子发芽" width="360">
 
@@ -1120,7 +1132,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `science` `plant` `education`
 
-### 8. 年度营收柱状图逐年增长
+### 9. 年度营收柱状图逐年增长
 
 <img src="gifs/revenue-bar-chart-grow.gif" alt="年度营收柱状图逐年增长" width="360">
 
@@ -1136,7 +1148,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `chart` `business` `data`
 
-### 9. 西西里防御开局动画
+### 10. 西西里防御开局动画
 
 <img src="gifs/sicilian-defense-chess.gif" alt="西西里防御开局动画" width="360">
 
@@ -1152,7 +1164,7 @@ A simple animation of the Sicilian Defense opening on a chess board, flat vector
 
 `chess` `opening` `diagram`
 
-### 10. 扬声器声波传播
+### 11. 扬声器声波传播
 
 <img src="gifs/sound-wave-speaker.gif" alt="扬声器声波传播" width="360">
 
@@ -1166,7 +1178,7 @@ Side view diagram of a loudspeaker whose cone pushes in and out, sending evenly 
 
 `sound` `physics` `waves`
 
-### 11. 叶片光合作用示意
+### 12. 叶片光合作用示意
 
 <img src="gifs/photosynthesis-leaf-flow.gif" alt="叶片光合作用示意" width="360">
 
@@ -1180,25 +1192,39 @@ Simple science diagram of a green leaf: yellow sun rays enter from the top, blue
 
 `photosynthesis` `biology` `diagram`
 
-### 12. 跷跷板杠杆平衡
+**[查看本分类全部 20 条 →](categories/explainers_zh.md)**
 
-<img src="gifs/seesaw-lever-balance.gif" alt="跷跷板杠杆平衡" width="360">
+## 节日与祝福
 
-<sub>16 帧 · 378×254 · 2.2s · gpt-image-2.6 · 生成于 2026-11-17</sub>
+### 1. 纸艺火鸡开屏
+
+<img src="gifs/paper-turkey-feather-fan.gif" alt="纸艺火鸡开屏" width="360">
+
+<sub>9 帧 · 414×412 · 1.6s · gpt-image-2.6 · 生成于 2026-11-29</sub>
 
 **提示词**
 
 ```text
-A simple wooden seesaw on a triangle pivot tips one way as a heavy block drops on one end, then a small block slides farther out on the other end until it balances level. Flat textbook illustration, white background, no text.
+A hand-cut paper craft turkey glued on kraft paper fans its tail of orange, yellow and red paper feathers open and closed, with the hand-lettered word "GRATEFUL" above it. Visible paper texture and soft shadows, cheerful Thanksgiving card style.
 ```
 
-`lever` `physics` `simple-machines`
+`thanksgiving` `paper-craft` `turkey` `card`
 
-**[查看本分类全部 19 条 →](categories/explainers_zh.md)**
+### 2. 蓝色木门上的花环铃铛
 
-## 节日与祝福
+<img src="gifs/cranberry-wreath-door-bell.gif" alt="蓝色木门上的花环铃铛" width="360">
 
-### 1. 复古圣诞舞者与卡通眼镜
+<sub>16 帧 · 298×309 · 2.2s · gpt-image-2.6 · 生成于 2026-11-29</sub>
+
+**提示词**
+
+```text
+A round wreath of pine branches and red cranberries hangs on a dark blue front door; a small brass bell tied beneath it swings and rings while tiny gold sparkles drift down past the wreath. Warm porch light, cozy storybook illustration.
+```
+
+`christmas` `wreath` `greeting` `winter`
+
+### 3. 复古圣诞舞者与卡通眼镜
 
 <img src="gifs/retro-christmas-dancer-cartoon-glasses.gif" alt="复古圣诞舞者与卡通眼镜" width="360">
 
@@ -1214,7 +1240,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `christmas` `dance` `retro` `90s` `portrait`
 
-### 2. 3D 礼物盒打开蹦出白色小鬼
+### 4. 3D 礼物盒打开蹦出白色小鬼
 
 <img src="gifs/clay-gift-box-ghost-pop.gif" alt="3D 礼物盒打开蹦出白色小鬼" width="360">
 
@@ -1230,7 +1256,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `gift` `surprise` `3d` `blender` `squash-and-stretch` `chinese`
 
-### 3. 羊毛毡风生日蛋糕与戴帽小猫
+### 5. 羊毛毡风生日蛋糕与戴帽小猫
 
 <img src="gifs/felt-birthday-cake-kitten.gif" alt="羊毛毡风生日蛋糕与戴帽小猫" width="360">
 
@@ -1246,7 +1272,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `birthday` `felt` `greeting`
 
-### 4. 冒热气的感恩节南瓜派
+### 6. 冒热气的感恩节南瓜派
 
 <img src="gifs/harvest-pie-steam.gif" alt="冒热气的感恩节南瓜派" width="360">
 
@@ -1260,7 +1286,7 @@ A whole pumpkin pie on a checkered cloth with three curls of steam rising and fa
 
 `thanksgiving` `pie` `thank you`
 
-### 5. 姜饼屋门口挥手的小姜饼人
+### 7. 姜饼屋门口挥手的小姜饼人
 
 <img src="gifs/gingerbread-door-wave.gif" alt="姜饼屋门口挥手的小姜饼人" width="360">
 
@@ -1276,9 +1302,37 @@ A tiny gingerbread figure with white icing buttons stands in the doorway of a ca
 
 ## 电商与产品展示
 
-这里展示本分类最新的 12 条（共 13 条）。[查看全部 13 条 →](categories/product_zh.md)
+这里展示本分类最新的 12 条（共 15 条）。[查看全部 15 条 →](categories/product_zh.md)
 
-### 1. 磨砂香水瓶光带扫过
+### 1. 双肩包拉链拉开
+
+<img src="gifs/backpack-zipper-reveal.gif" alt="双肩包拉链拉开" width="360">
+
+<sub>9 帧 · 414×413 · 1.4s · gpt-image-2.6 · 生成于 2026-11-29</sub>
+
+**提示词**
+
+```text
+A forest green canvas backpack stands upright on a light grey studio floor; its front pocket zipper pull slides across and the pocket opens to reveal a bright orange lining. Clean e-commerce product photography, soft shadow.
+```
+
+`backpack` `fashion` `product-shot` `ecommerce`
+
+### 2. 机械键盘按键波浪
+
+<img src="gifs/keyboard-keypress-wave.gif" alt="机械键盘按键波浪" width="360">
+
+<sub>16 帧 · 309×309 · 1.8s · gpt-image-2.6 · 生成于 2026-11-29</sub>
+
+**提示词**
+
+```text
+A compact mechanical keyboard with cream and sage green keycaps sits on a light oak desk; the keys press down one after another in a smooth wave from left to right as a soft white backlight follows. Top-down three-quarter studio product shot.
+```
+
+`keyboard` `tech` `product-shot` `desk`
+
+### 3. 磨砂香水瓶光带扫过
 
 <img src="gifs/frosted-perfume-light-band.gif" alt="磨砂香水瓶光带扫过" width="360">
 
@@ -1294,7 +1348,7 @@ A frosted glass perfume bottle on a round stone pedestal. The sequence: a soft b
 
 `perfume` `light-sweep` `product`
 
-### 2. NIGHT LAB 马克杯热气循环
+### 4. NIGHT LAB 马克杯热气循环
 
 <img src="gifs/night-lab-mug-steam.gif" alt="NIGHT LAB 马克杯热气循环" width="360">
 
@@ -1310,7 +1364,7 @@ Seamless looping product animation. One ivory ceramic mug with a simple teal owl
 
 `mug` `steam` `product`
 
-### 3. 降噪耳机：喧嚣街头瞬间变白棚
+### 5. 降噪耳机：喧嚣街头瞬间变白棚
 
 <img src="gifs/noise-cancelling-street-to-studio.gif" alt="降噪耳机：喧嚣街头瞬间变白棚" width="360">
 
@@ -1326,7 +1380,7 @@ Seamless looping product animation. One ivory ceramic mug with a simple teal owl
 
 `product` `headphones` `ad` `transformation`
 
-### 4. 石中剑360度旋转
+### 6. 石中剑360度旋转
 
 <img src="gifs/sword-in-stone-360-turntable.gif" alt="石中剑360度旋转" width="360">
 
@@ -1342,7 +1396,7 @@ create a gif of a "3d legendary sword in a stone game asset" spinning full 360 d
 
 `3d` `game-asset` `turntable` `sword`
 
-### 5. 未来摩托车360度展示
+### 7. 未来摩托车360度展示
 
 <img src="gifs/futuristic-motorbike-360-turntable.gif" alt="未来摩托车360度展示" width="360">
 
@@ -1358,7 +1412,7 @@ create a gif of a "AAA 3d futuristic motorbike game asset" spinning full 360 deg
 
 `3d` `game-asset` `turntable` `motorbike`
 
-### 6. 3D矮人模型360度旋转
+### 8. 3D矮人模型360度旋转
 
 <img src="gifs/dwarf-axe-360-turntable.gif" alt="3D矮人模型360度旋转" width="360">
 
@@ -1374,7 +1428,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `3d` `game-asset` `turntable` `dwarf`
 
-### 7. 浴室翻新广告横幅热气升腾
+### 9. 浴室翻新广告横幅热气升腾
 
 <img src="gifs/bath-remodel-steam-banner.gif" alt="浴室翻新广告横幅热气升腾" width="360">
 
@@ -1390,7 +1444,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `banner` `ad` `japanese`
 
-### 8. 耳机充电盒开合展示
+### 10. 耳机充电盒开合展示
 
 <img src="gifs/earbuds-case-lid-open-close.gif" alt="耳机充电盒开合展示" width="360">
 
@@ -1406,7 +1460,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `product` `tech` `ecommerce`
 
-### 9. 耳机充电盒指示灯呼吸
+### 11. 耳机充电盒指示灯呼吸
 
 <img src="gifs/earbuds-case-led-pulse.gif" alt="耳机充电盒指示灯呼吸" width="360">
 
@@ -1422,7 +1476,7 @@ Locked macro studio product shot on a dark brushed-aluminum desk. A matte smoke-
 
 `product` `tech` `macro`
 
-### 10. 咖啡豆袋主图＋浓缩咖啡热气
+### 12. 咖啡豆袋主图＋浓缩咖啡热气
 
 <img src="gifs/coffee-bag-espresso-steam.gif" alt="咖啡豆袋主图＋浓缩咖啡热气" width="360">
 
@@ -1438,41 +1492,39 @@ Locked tripod commercial product shot in soft morning studio light. A matte terr
 
 `product` `coffee` `steam`
 
-### 11. 左右摇摆的水杯产品动图
-
-<img src="gifs/water-bottle-rock-product.gif" alt="左右摇摆的水杯产品动图" width="360">
-
-<sub>10 帧 · 480×480 · 2.0s · gpt-image-2.6-gif</sub>
-
-📌 **来源：** [Curtis Pyke on Kingy AI](https://kingy.ai/blog/chatgpt-gifs-images-2-6-vs-2-5-hands-on-test/)
-
-**提示词**
-
-```text
-Generate an actual animated GIF file, not a still picture, sprite sheet, video, or Python-coded animation. Square 512 by 512 pixels, a seamless 2-second loop. A bright orange reusable water bottle with a charcoal screw cap and a small turquoise circular badge remains centered on a pale gray studio background. The bottle rocks gently left and right and returns to its starting pose; the camera and background stay fixed. The bottle reads exactly "KINGY LAB" and "750 mL" throughout. No other text or objects. Use ChatGPT's native GIF generation and provide the downloadable GIF. If native GIF generation is unavailable, state that limitation rather than simulating it with code.
-```
-
-`product` `bottle` `api`
-
-### 12. 智能手表亮屏
-
-<img src="gifs/smartwatch-face-glow.gif" alt="智能手表亮屏" width="360">
-
-<sub>12 帧 · 358×358 · 2.2s · gpt-image-2.6 · 生成于 2026-11-18</sub>
-
-**提示词**
-
-```text
-A round matte black smartwatch with a sage green strap lies on a light stone surface; its screen wakes up with a soft glow, the clock hands sweep into place, then the screen dims again. Minimal studio product shot, no text, no logos.
-```
-
-`smartwatch` `wearable` `product shot`
-
-**[查看本分类全部 13 条 →](categories/product_zh.md)**
+**[查看本分类全部 15 条 →](categories/product_zh.md)**
 
 ## 美食饮品
 
-### 1. 霓虹拉面摊前的墨镜黏土猫
+### 1. 冰咖啡倒入奶油
+
+<img src="gifs/iced-coffee-cream-swirl.gif" alt="冰咖啡倒入奶油" width="360">
+
+<sub>9 帧 · 414×414 · 1.6s · gpt-image-2.6 · 生成于 2026-11-29</sub>
+
+**提示词**
+
+```text
+Fresh cream is poured into a tall glass of iced coffee, blooming into soft white clouds that swirl around the ice cubes. Side view on a light marble counter, bright natural light, clean cafe photography.
+```
+
+`coffee` `drink` `pour` `cafe`
+
+### 2. 掰开酥皮可颂
+
+<img src="gifs/croissant-flaky-pull-apart.gif" alt="掰开酥皮可颂" width="360">
+
+<sub>9 帧 · 414×414 · 1.4s · gpt-image-2.6 · 生成于 2026-11-29</sub>
+
+**提示词**
+
+```text
+Two hands slowly pull apart a golden butter croissant above a wooden board, flaky layers stretching open and small crumbs falling. Warm morning bakery light, close-up food photography.
+```
+
+`croissant` `bakery` `close-up` `breakfast`
+
+### 3. 霓虹拉面摊前的墨镜黏土猫
 
 <img src="gifs/clay-cat-sunglasses-ramen.gif" alt="霓虹拉面摊前的墨镜黏土猫" width="360">
 
@@ -1488,7 +1540,7 @@ A round matte black smartwatch with a sage green strap lies on a light stone sur
 
 `cat` `ramen` `claymation`
 
-### 2. 窗边爱心拉花热气
+### 4. 窗边爱心拉花热气
 
 <img src="gifs/heart-latte-window-steam.gif" alt="窗边爱心拉花热气" width="360">
 
@@ -1504,7 +1556,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `coffee` `steam` `cafe`
 
-### 3. 黏土猫咪咖啡师喝一口
+### 5. 黏土猫咪咖啡师喝一口
 
 <img src="gifs/clay-cat-barista-sip.gif" alt="黏土猫咪咖啡师喝一口" width="360">
 
@@ -1520,7 +1572,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `cat` `coffee` `clay` `sprite-sheet`
 
-### 4. 夜晚窗边咖啡杯冒热气
+### 6. 夜晚窗边咖啡杯冒热气
 
 <img src="gifs/coffee-cup-steam-night-window.gif" alt="夜晚窗边咖啡杯冒热气" width="360">
 
@@ -1537,7 +1589,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `coffee` `steam` `night` `cozy`
 
-### 5. 意式浓缩热气微动图
+### 7. 意式浓缩热气微动图
 
 <img src="gifs/espresso-steam-cinemagraph.gif" alt="意式浓缩热气微动图" width="360">
 
@@ -1553,7 +1605,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `cinemagraph` `steam` `product`
 
-### 6. 手绘风热咖啡冒热气
+### 8. 手绘风热咖啡冒热气
 
 <img src="gifs/handdrawn-coffee-steam.gif" alt="手绘风热咖啡冒热气" width="360">
 
@@ -1569,7 +1621,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `hand-drawn` `cozy`
 
-### 7. 阳光咖啡馆里冒热气的拉花拿铁
+### 9. 阳光咖啡馆里冒热气的拉花拿铁
 
 <img src="gifs/latte-art-steam-cafe.gif" alt="阳光咖啡馆里冒热气的拉花拿铁" width="360">
 
@@ -1585,7 +1637,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `cafe` `steam`
 
-### 8. 披萨拉丝
+### 10. 披萨拉丝
 
 <img src="gifs/pizza-cheese-pull.gif" alt="披萨拉丝" width="360">
 
@@ -1599,7 +1651,7 @@ A hand lifts one slice of pepperoni pizza away from the whole pie, long strings 
 
 `pizza` `cheese` `food`
 
-### 9. 奶茶加珍珠
+### 11. 奶茶加珍珠
 
 <img src="gifs/boba-pearls-pour.gif" alt="奶茶加珍珠" width="360">
 
@@ -1615,7 +1667,35 @@ A clear cup of milk tea sits on a counter as a spoonful of dark tapioca pearls d
 
 ## 动态头像
 
-### 1. 提灯橘猫吉祥物打招呼
+### 1. 穿卫衣的浣熊歪头
+
+<img src="gifs/raccoon-hoodie-head-tilt.gif" alt="穿卫衣的浣熊歪头" width="360">
+
+<sub>9 帧 · 414×412 · 1.6s · gpt-image-2.6 · 生成于 2026-11-29</sub>
+
+**提示词**
+
+```text
+Circular profile avatar of a raccoon in a mustard yellow hoodie, tilting its head curiously to one side and blinking twice. Flat vector illustration, teal background, centered head and shoulders.
+```
+
+`avatar` `raccoon` `flat` `hoodie`
+
+### 2. 戴墨镜的刺猬头像
+
+<img src="gifs/hedgehog-sunglasses-avatar.gif" alt="戴墨镜的刺猬头像" width="360">
+
+<sub>9 帧 · 412×414 · 1.4s · gpt-image-2.6 · 生成于 2026-11-29</sub>
+
+**提示词**
+
+```text
+Circular profile avatar of a round brown hedgehog wearing small heart-shaped pink sunglasses, lowering them with one paw and winking. Pastel peach background, soft 3D clay style, centered head and shoulders.
+```
+
+`avatar` `hedgehog` `3d` `cute`
+
+### 3. 提灯橘猫吉祥物打招呼
 
 <img src="gifs/lantern-cat-mascot-hello.gif" alt="提灯橘猫吉祥物打招呼" width="360">
 
@@ -1631,7 +1711,7 @@ A cheerful round orange cat mascot with a tiny lantern, waving hello and blinkin
 
 `cat` `mascot` `lantern`
 
-### 2. 橙色狐狸品牌吉祥物打招呼
+### 4. 橙色狐狸品牌吉祥物打招呼
 
 <img src="gifs/fox-brand-mascot-hello.gif" alt="橙色狐狸品牌吉祥物打招呼" width="360">
 
@@ -1647,7 +1727,7 @@ A cute orange fox brand mascot waving hello and blinking, flat vector sticker st
 
 `fox` `mascot` `wave`
 
-### 3. 陶盆仙人掌吉祥物招手
+### 5. 陶盆仙人掌吉祥物招手
 
 <img src="gifs/terracotta-cactus-mascot-wave.gif" alt="陶盆仙人掌吉祥物招手" width="360">
 
@@ -1663,7 +1743,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A cheerful ca
 
 `cactus` `mascot` `wave`
 
-### 4. 青色猫头鹰挥翅
+### 6. 青色猫头鹰挥翅
 
 <img src="gifs/teal-owl-wing-wave.gif" alt="青色猫头鹰挥翅" width="360">
 
@@ -1679,7 +1759,7 @@ A seamless looping animation of one adorable rounded teal owl with amber eyes, c
 
 `owl` `mascot` `wave`
 
-### 5. 橙色小机器人挥手
+### 7. 橙色小机器人挥手
 
 <img src="gifs/orange-robot-tiny-wave.gif" alt="橙色小机器人挥手" width="360">
 
@@ -1695,7 +1775,7 @@ A friendly small orange robot waves one hand hello. Clean white background, fixe
 
 `robot` `wave` `3d` `mascot`
 
-### 6. 宇航员猫咪眨眼头像
+### 8. 宇航员猫咪眨眼头像
 
 <img src="gifs/astronaut-cat-blink.gif" alt="宇航员猫咪眨眼头像" width="360">
 
@@ -1709,7 +1789,7 @@ Circular profile avatar of a grey cat inside a round astronaut helmet, blinking 
 
 `avatar` `cat` `space`
 
-### 7. 戴耳机点头的狐狸头像
+### 9. 戴耳机点头的狐狸头像
 
 <img src="gifs/fox-headphones-nod.gif" alt="戴耳机点头的狐狸头像" width="360">
 

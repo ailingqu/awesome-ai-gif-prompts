@@ -1,8 +1,36 @@
-# Holidays & Greetings · 5 prompts
+# Holidays & Greetings · 7 prompts
 
 [← README](../README.md)
 
-### 1. Retro Christmas Dancer with Cartoon-Eye Glasses
+### 1. Paper Craft Turkey Fanning Its Feathers
+
+<img src="../gifs/paper-turkey-feather-fan.gif" alt="Paper Craft Turkey Fanning Its Feathers" width="360">
+
+<sub>9 frames · 414×412 · 1.6s · gpt-image-2.6 · generated 2026-11-29</sub>
+
+**Prompt**
+
+```text
+A hand-cut paper craft turkey glued on kraft paper fans its tail of orange, yellow and red paper feathers open and closed, with the hand-lettered word "GRATEFUL" above it. Visible paper texture and soft shadows, cheerful Thanksgiving card style.
+```
+
+`thanksgiving` `paper-craft` `turkey` `card`
+
+### 2. Wreath Bell on a Blue Door
+
+<img src="../gifs/cranberry-wreath-door-bell.gif" alt="Wreath Bell on a Blue Door" width="360">
+
+<sub>16 frames · 298×309 · 2.2s · gpt-image-2.6 · generated 2026-11-29</sub>
+
+**Prompt**
+
+```text
+A round wreath of pine branches and red cranberries hangs on a dark blue front door; a small brass bell tied beneath it swings and rings while tiny gold sparkles drift down past the wreath. Warm porch light, cozy storybook illustration.
+```
+
+`christmas` `wreath` `greeting` `winter`
+
+### 3. Retro Christmas Dancer with Cartoon-Eye Glasses
 
 <img src="../gifs/retro-christmas-dancer-cartoon-glasses.gif" alt="Retro Christmas Dancer with Cartoon-Eye Glasses" width="360">
 
@@ -18,7 +46,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `christmas` `dance` `retro` `90s` `portrait`
 
-### 2. Gift Box Pops Open with a Little Ghost
+### 4. Gift Box Pops Open with a Little Ghost
 
 <img src="../gifs/clay-gift-box-ghost-pop.gif" alt="Gift Box Pops Open with a Little Ghost" width="360">
 
@@ -34,7 +62,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `gift` `surprise` `3d` `blender` `squash-and-stretch` `chinese`
 
-### 3. Felt-style birthday cake with a party kitten
+### 5. Felt-style birthday cake with a party kitten
 
 <img src="../gifs/felt-birthday-cake-kitten.gif" alt="Felt-style birthday cake with a party kitten" width="360">
 
@@ -50,7 +78,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `birthday` `felt` `greeting`
 
-### 4. Thank-you pie with rising steam
+### 6. Thank-you pie with rising steam
 
 <img src="../gifs/harvest-pie-steam.gif" alt="Thank-you pie with rising steam" width="360">
 
@@ -64,7 +92,7 @@ A whole pumpkin pie on a checkered cloth with three curls of steam rising and fa
 
 `thanksgiving` `pie` `thank you`
 
-### 5. Gingerbread house waving
+### 7. Gingerbread house waving
 
 <img src="../gifs/gingerbread-door-wave.gif" alt="Gingerbread house waving" width="360">
 

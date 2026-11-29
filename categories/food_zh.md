@@ -1,8 +1,36 @@
-# 美食饮品 · 9 条提示词
+# 美食饮品 · 11 条提示词
 
 [← README](../README_zh.md)
 
-### 1. 霓虹拉面摊前的墨镜黏土猫
+### 1. 冰咖啡倒入奶油
+
+<img src="../gifs/iced-coffee-cream-swirl.gif" alt="冰咖啡倒入奶油" width="360">
+
+<sub>9 帧 · 414×414 · 1.6s · gpt-image-2.6 · 生成于 2026-11-29</sub>
+
+**提示词**
+
+```text
+Fresh cream is poured into a tall glass of iced coffee, blooming into soft white clouds that swirl around the ice cubes. Side view on a light marble counter, bright natural light, clean cafe photography.
+```
+
+`coffee` `drink` `pour` `cafe`
+
+### 2. 掰开酥皮可颂
+
+<img src="../gifs/croissant-flaky-pull-apart.gif" alt="掰开酥皮可颂" width="360">
+
+<sub>9 帧 · 414×414 · 1.4s · gpt-image-2.6 · 生成于 2026-11-29</sub>
+
+**提示词**
+
+```text
+Two hands slowly pull apart a golden butter croissant above a wooden board, flaky layers stretching open and small crumbs falling. Warm morning bakery light, close-up food photography.
+```
+
+`croissant` `bakery` `close-up` `breakfast`
+
+### 3. 霓虹拉面摊前的墨镜黏土猫
 
 <img src="../gifs/clay-cat-sunglasses-ramen.gif" alt="霓虹拉面摊前的墨镜黏土猫" width="360">
 
@@ -18,7 +46,7 @@
 
 `cat` `ramen` `claymation`
 
-### 2. 窗边爱心拉花热气
+### 4. 窗边爱心拉花热气
 
 <img src="../gifs/heart-latte-window-steam.gif" alt="窗边爱心拉花热气" width="360">
 
@@ -34,7 +62,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `coffee` `steam` `cafe`
 
-### 3. 黏土猫咪咖啡师喝一口
+### 5. 黏土猫咪咖啡师喝一口
 
 <img src="../gifs/clay-cat-barista-sip.gif" alt="黏土猫咪咖啡师喝一口" width="360">
 
@@ -50,7 +78,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `cat` `coffee` `clay` `sprite-sheet`
 
-### 4. 夜晚窗边咖啡杯冒热气
+### 6. 夜晚窗边咖啡杯冒热气
 
 <img src="../gifs/coffee-cup-steam-night-window.gif" alt="夜晚窗边咖啡杯冒热气" width="360">
 
@@ -67,7 +95,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `coffee` `steam` `night` `cozy`
 
-### 5. 意式浓缩热气微动图
+### 7. 意式浓缩热气微动图
 
 <img src="../gifs/espresso-steam-cinemagraph.gif" alt="意式浓缩热气微动图" width="360">
 
@@ -83,7 +111,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `cinemagraph` `steam` `product`
 
-### 6. 手绘风热咖啡冒热气
+### 8. 手绘风热咖啡冒热气
 
 <img src="../gifs/handdrawn-coffee-steam.gif" alt="手绘风热咖啡冒热气" width="360">
 
@@ -99,7 +127,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `hand-drawn` `cozy`
 
-### 7. 阳光咖啡馆里冒热气的拉花拿铁
+### 9. 阳光咖啡馆里冒热气的拉花拿铁
 
 <img src="../gifs/latte-art-steam-cafe.gif" alt="阳光咖啡馆里冒热气的拉花拿铁" width="360">
 
@@ -115,7 +143,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `cafe` `steam`
 
-### 8. 披萨拉丝
+### 10. 披萨拉丝
 
 <img src="../gifs/pizza-cheese-pull.gif" alt="披萨拉丝" width="360">
 
@@ -129,7 +157,7 @@ A hand lifts one slice of pepperoni pizza away from the whole pie, long strings 
 
 `pizza` `cheese` `food`
 
-### 9. 奶茶加珍珠
+### 11. 奶茶加珍珠
 
 <img src="../gifs/boba-pearls-pour.gif" alt="奶茶加珍珠" width="360">
 

@@ -6922,5 +6922,115 @@
     "generatedAt": "2026-11-28",
     "via": "source",
     "bytes": 582279
+  },
+  "cranberry-wreath-door-bell": {
+    "width": 298,
+    "height": 309,
+    "frames": 16,
+    "durationMs": 2240,
+    "bytes": 709866,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-29",
+    "seconds": 72,
+    "via": "vinano.ai"
+  },
+  "paper-turkey-feather-fan": {
+    "width": 414,
+    "height": 412,
+    "frames": 9,
+    "durationMs": 1620,
+    "bytes": 915085,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-29",
+    "seconds": 64,
+    "via": "vinano.ai"
+  },
+  "croissant-flaky-pull-apart": {
+    "width": 414,
+    "height": 414,
+    "frames": 9,
+    "durationMs": 1440,
+    "bytes": 807733,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-29",
+    "seconds": 56,
+    "via": "vinano.ai"
+  },
+  "iced-coffee-cream-swirl": {
+    "width": 414,
+    "height": 414,
+    "frames": 9,
+    "durationMs": 1620,
+    "bytes": 664952,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-29",
+    "seconds": 52,
+    "via": "vinano.ai"
+  },
+  "keyboard-keypress-wave": {
+    "width": 309,
+    "height": 309,
+    "frames": 16,
+    "durationMs": 1760,
+    "bytes": 873809,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-29",
+    "seconds": 53,
+    "via": "vinano.ai"
+  },
+  "backpack-zipper-reveal": {
+    "width": 414,
+    "height": 413,
+    "frames": 9,
+    "durationMs": 1440,
+    "bytes": 377638,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-29",
+    "seconds": 50,
+    "via": "vinano.ai"
+  },
+  "hedgehog-sunglasses-avatar": {
+    "width": 412,
+    "height": 414,
+    "frames": 9,
+    "durationMs": 1440,
+    "bytes": 721664,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-29",
+    "seconds": 93,
+    "via": "vinano.ai"
+  },
+  "raccoon-hoodie-head-tilt": {
+    "width": 414,
+    "height": 412,
+    "frames": 9,
+    "durationMs": 1620,
+    "bytes": 436332,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-29",
+    "seconds": 114,
+    "via": "vinano.ai"
+  },
+  "magnet-field-lines": {
+    "width": 309,
+    "height": 309,
+    "frames": 16,
+    "durationMs": 1920,
+    "bytes": 485703,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-29",
+    "seconds": 52,
+    "via": "vinano.ai"
+  },
+  "sloth-alarm-snooze": {
+    "width": 410,
+    "height": 405,
+    "frames": 9,
+    "durationMs": 1980,
+    "bytes": 530531,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-29",
+    "seconds": 120,
+    "via": "vinano.ai"
   }
 }
