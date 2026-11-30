@@ -9028,6 +9028,176 @@
         "sticker",
         "sleepy"
       ]
+    },
+    {
+      "id": "advent-calendar-door-pop",
+      "category": "holidays",
+      "title": "Advent Calendar Door Pop",
+      "title_zh": "圣诞倒数日历开门",
+      "prompt": "A cozy wooden advent calendar on a dark green wall; the small door numbered 1 swings open and a tiny felt star pops out, wobbles, and glows softly while snowflakes drift past. Warm craft style, soft lighting.",
+      "tags": [
+        "advent",
+        "christmas",
+        "december",
+        "calendar"
+      ]
+    },
+    {
+      "id": "snow-globe-penguin-shake",
+      "category": "holidays",
+      "title": "Penguin Snow Globe Swirl",
+      "title_zh": "雪花球里的小企鹅",
+      "prompt": "A glass snow globe on a wooden table holds a tiny penguin in a red scarf; snow swirls up around it and slowly settles as the penguin waves one flipper. Soft bokeh fairy lights in the background, cozy winter mood.",
+      "tags": [
+        "snow globe",
+        "penguin",
+        "winter",
+        "christmas"
+      ]
+    },
+    {
+      "id": "hanukkah-candles-light-up",
+      "category": "holidays",
+      "title": "Menorah Candles Lighting Up",
+      "title_zh": "光明节烛台依次点亮",
+      "prompt": "A simple brass menorah on a windowsill at night; its candles light up one after another from right to left, each flame flickering gently against a deep blue sky with soft falling snow. Flat illustration style, warm glow, no text.",
+      "tags": [
+        "hanukkah",
+        "menorah",
+        "candles",
+        "holiday"
+      ]
+    },
+    {
+      "id": "lipstick-twist-up-product",
+      "category": "product",
+      "title": "Lipstick Twist-Up Reveal",
+      "title_zh": "口红旋出展示",
+      "prompt": "A matte gold lipstick tube stands on a blush pink podium; the cap lifts away and the deep red bullet smoothly twists up, catching a soft highlight. Clean studio product shot, pastel background, fixed camera.",
+      "tags": [
+        "lipstick",
+        "cosmetics",
+        "product",
+        "beauty"
+      ]
+    },
+    {
+      "id": "smart-speaker-ring-pulse",
+      "category": "product",
+      "title": "Smart Speaker Light Ring",
+      "title_zh": "智能音箱光环呼吸",
+      "prompt": "A tall hexagonal smart speaker made of dark walnut wood with a brass top stands on a light oak shelf; a thin ring of warm amber light around its top pulses and travels in a circle as if listening, then fades back to a soft glow. Minimal Scandinavian interior, product photography, fixed camera.",
+      "tags": [
+        "smart speaker",
+        "tech",
+        "product",
+        "glow"
+      ]
+    },
+    {
+      "id": "hot-chocolate-marshmallow-melt",
+      "category": "food",
+      "title": "Marshmallows Melting in Cocoa",
+      "title_zh": "热可可里的棉花糖融化",
+      "prompt": "A ceramic mug of hot chocolate on a knitted placemat; three marshmallows bob on top and slowly sink and melt into the foam while a curl of steam rises. Close-up, warm cabin light, shallow depth of field.",
+      "tags": [
+        "hot chocolate",
+        "marshmallow",
+        "winter",
+        "drink"
+      ]
+    },
+    {
+      "id": "dumplings-steamer-lid-lift",
+      "category": "food",
+      "title": "Steamer Lid Lifting on Dumplings",
+      "title_zh": "掀开蒸笼看饺子",
+      "prompt": "A bamboo steamer on a dark wooden table; the lid lifts up and a big puff of steam rolls out, revealing six plump pleated dumplings glistening inside. Top-down angle, moody restaurant lighting.",
+      "tags": [
+        "dumplings",
+        "steam",
+        "asian food",
+        "food"
+      ]
+    },
+    {
+      "id": "axolotl-bubble-avatar",
+      "category": "avatars",
+      "title": "Axolotl Blowing Bubbles",
+      "title_zh": "吹泡泡的六角恐龙头像",
+      "prompt": "Round profile avatar of a pink axolotl with frilly gills, head and shoulders centered on a soft teal background; it blinks and blows one small bubble that floats up and pops. Cute 3D clay style, soft studio light.",
+      "tags": [
+        "axolotl",
+        "avatar",
+        "cute",
+        "bubbles"
+      ]
+    },
+    {
+      "id": "owl-reading-glasses-avatar",
+      "category": "avatars",
+      "title": "Owl Adjusting Reading Glasses",
+      "title_zh": "扶眼镜的猫头鹰头像",
+      "prompt": "Round profile avatar of a brown barn owl wearing tiny round reading glasses, centered on a warm mustard background; it pushes the glasses up with one wing tip and gives a slow wise blink. Flat vector style, clean shapes.",
+      "tags": [
+        "owl",
+        "avatar",
+        "glasses",
+        "smart"
+      ]
+    },
+    {
+      "id": "toast-pops-surprised",
+      "category": "stickers",
+      "title": "Surprised Toast Pop-Up",
+      "title_zh": "被弹出的吐司吓一跳",
+      "prompt": "A cheerful retro toaster on a white background; two slices of toast with cartoon faces pop up into the air, look shocked with wide eyes, then drop back down into the slots. Bold outlines, sticker style with white border.",
+      "tags": [
+        "toast",
+        "breakfast",
+        "sticker",
+        "funny"
+      ]
+    },
+    {
+      "id": "paper-plane-sky-loop",
+      "category": "loops",
+      "title": "Paper Plane Looping in the Sky",
+      "title_zh": "纸飞机在天空翻圈",
+      "prompt": "Create a looping GIF of a paper plane doing a slow loop in the sky. Use flat illustration style, smooth movement, and a seamless loop. Keep the background a plain light-blue sky with two small clouds and the subject consistent throughout.",
+      "tags": [
+        "paper plane",
+        "flat illustration",
+        "sky",
+        "loop"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/mokhames1987/status/2127033281463964104",
+        "author": "Mo Khames",
+        "handle": "mokhames1987",
+        "profile_url": "https://x.com/mokhames1987"
+      }
+    },
+    {
+      "id": "matte-black-mug-steam",
+      "category": "product",
+      "title": "Matte Black Mug with Rising Steam",
+      "title_zh": "哑光黑咖啡杯冒热气",
+      "prompt": "A matte black coffee mug on a wooden table, steam rising slowly.",
+      "tags": [
+        "mug",
+        "coffee",
+        "steam",
+        "product"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/mokhames1987/status/2127035059010163064",
+        "author": "Mo Khames",
+        "handle": "mokhames1987",
+        "profile_url": "https://x.com/mokhames1987"
+      }
     }
   ]
 }

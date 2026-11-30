@@ -1,8 +1,36 @@
-# 动态头像 · 9 条提示词
+# 动态头像 · 11 条提示词
 
 [← README](../README_zh.md)
 
-### 1. 穿卫衣的浣熊歪头
+### 1. 扶眼镜的猫头鹰头像
+
+<img src="../gifs/owl-reading-glasses-avatar.gif" alt="扶眼镜的猫头鹰头像" width="360">
+
+<sub>9 帧 · 412×413 · 1.6s · gpt-image-2.6 · 生成于 2026-11-30</sub>
+
+**提示词**
+
+```text
+Round profile avatar of a brown barn owl wearing tiny round reading glasses, centered on a warm mustard background; it pushes the glasses up with one wing tip and gives a slow wise blink. Flat vector style, clean shapes.
+```
+
+`owl` `avatar` `glasses` `smart`
+
+### 2. 吹泡泡的六角恐龙头像
+
+<img src="../gifs/axolotl-bubble-avatar.gif" alt="吹泡泡的六角恐龙头像" width="360">
+
+<sub>9 帧 · 414×411 · 1.4s · gpt-image-2.6 · 生成于 2026-11-30</sub>
+
+**提示词**
+
+```text
+Round profile avatar of a pink axolotl with frilly gills, head and shoulders centered on a soft teal background; it blinks and blows one small bubble that floats up and pops. Cute 3D clay style, soft studio light.
+```
+
+`axolotl` `avatar` `cute` `bubbles`
+
+### 3. 穿卫衣的浣熊歪头
 
 <img src="../gifs/raccoon-hoodie-head-tilt.gif" alt="穿卫衣的浣熊歪头" width="360">
 
@@ -16,7 +44,7 @@ Circular profile avatar of a raccoon in a mustard yellow hoodie, tilting its hea
 
 `avatar` `raccoon` `flat` `hoodie`
 
-### 2. 戴墨镜的刺猬头像
+### 4. 戴墨镜的刺猬头像
 
 <img src="../gifs/hedgehog-sunglasses-avatar.gif" alt="戴墨镜的刺猬头像" width="360">
 
@@ -30,7 +58,7 @@ Circular profile avatar of a round brown hedgehog wearing small heart-shaped pin
 
 `avatar` `hedgehog` `3d` `cute`
 
-### 3. 提灯橘猫吉祥物打招呼
+### 5. 提灯橘猫吉祥物打招呼
 
 <img src="../gifs/lantern-cat-mascot-hello.gif" alt="提灯橘猫吉祥物打招呼" width="360">
 
@@ -46,7 +74,7 @@ A cheerful round orange cat mascot with a tiny lantern, waving hello and blinkin
 
 `cat` `mascot` `lantern`
 
-### 4. 橙色狐狸品牌吉祥物打招呼
+### 6. 橙色狐狸品牌吉祥物打招呼
 
 <img src="../gifs/fox-brand-mascot-hello.gif" alt="橙色狐狸品牌吉祥物打招呼" width="360">
 
@@ -62,7 +90,7 @@ A cute orange fox brand mascot waving hello and blinking, flat vector sticker st
 
 `fox` `mascot` `wave`
 
-### 5. 陶盆仙人掌吉祥物招手
+### 7. 陶盆仙人掌吉祥物招手
 
 <img src="../gifs/terracotta-cactus-mascot-wave.gif" alt="陶盆仙人掌吉祥物招手" width="360">
 
@@ -78,7 +106,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A cheerful ca
 
 `cactus` `mascot` `wave`
 
-### 6. 青色猫头鹰挥翅
+### 8. 青色猫头鹰挥翅
 
 <img src="../gifs/teal-owl-wing-wave.gif" alt="青色猫头鹰挥翅" width="360">
 
@@ -94,7 +122,7 @@ A seamless looping animation of one adorable rounded teal owl with amber eyes, c
 
 `owl` `mascot` `wave`
 
-### 7. 橙色小机器人挥手
+### 9. 橙色小机器人挥手
 
 <img src="../gifs/orange-robot-tiny-wave.gif" alt="橙色小机器人挥手" width="360">
 
@@ -110,7 +138,7 @@ A friendly small orange robot waves one hand hello. Clean white background, fixe
 
 `robot` `wave` `3d` `mascot`
 
-### 8. 宇航员猫咪眨眼头像
+### 10. 宇航员猫咪眨眼头像
 
 <img src="../gifs/astronaut-cat-blink.gif" alt="宇航员猫咪眨眼头像" width="360">
 
@@ -124,7 +152,7 @@ Circular profile avatar of a grey cat inside a round astronaut helmet, blinking 
 
 `avatar` `cat` `space`
 
-### 9. 戴耳机点头的狐狸头像
+### 11. 戴耳机点头的狐狸头像
 
 <img src="../gifs/fox-headphones-nod.gif" alt="戴耳机点头的狐狸头像" width="360">
 

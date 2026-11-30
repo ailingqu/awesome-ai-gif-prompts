@@ -1,12 +1,12 @@
-# Awesome AI GIF Prompts · 655+ Cases
+# Awesome AI GIF Prompts · 667+ Cases
 
 **English** · [简体中文](README_zh.md)
 
-![prompts](https://img.shields.io/badge/prompts-655-ff713a) ![model](https://img.shields.io/badge/model-GPT%20Image%202.6-8a63d2) ![updated](https://img.shields.io/badge/updated-2026--11--29-2ea44f) ![license](https://img.shields.io/badge/license-CC%20BY%204.0-2bb3a3) [![awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![prompts](https://img.shields.io/badge/prompts-667-ff713a) ![model](https://img.shields.io/badge/model-GPT%20Image%202.6-8a63d2) ![updated](https://img.shields.io/badge/updated-2026--11--30-2ea44f) ![license](https://img.shields.io/badge/license-CC%20BY%204.0-2bb3a3) [![awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 A curated collection of prompts for making **animated GIFs directly with AI** — stickers, reactions, flash cuts, brand reels, ambient loops and pixel art. Our own examples were generated from the exact prompt shown, with no editing; community picks are marked with their source and credited to their creators.
 
-> 🔄 **Updated daily** — 10 new prompts tested by us plus up to 10 credited community picks from X and the web, almost every day. Last update: **2026-11-29**. ⭐ Star or 👀 watch the repo to get new cases.
+> 🔄 **Updated daily** — 10 new prompts tested by us plus up to 10 credited community picks from X and the web, almost every day. Last update: **2026-11-30**. ⭐ Star or 👀 watch the repo to get new cases.
 >
 > 🎞️ **Try these prompts online:** paste any prompt into the [ViNano AI GIF Generator](https://vinano.ai/gif-generator) — text or a photo in, looping GIF out, powered by GPT Image 2.6.
 
@@ -25,15 +25,15 @@ A curated collection of prompts for making **animated GIFs directly with AI** �
 ## Contents
 
 - [How these GIFs are made](#how-these-gifs-are-made)
-- [Stickers & Reactions](#stickers-reactions) · 237 prompts
+- [Stickers & Reactions](#stickers-reactions) · 238 prompts
 - [Flash Cuts & Brand Reels](#flash-cuts-brand-reels) · 94 prompts
-- [Ambient Loops](#ambient-loops) · 159 prompts
+- [Ambient Loops](#ambient-loops) · 160 prompts
 - [Pixel Art & UI Motion](#pixel-art-ui-motion) · 103 prompts
 - [Science & Explainers](#science-explainers) · 20 prompts
-- [Holidays & Greetings](#holidays-greetings) · 7 prompts
-- [Product Showcase](#product-showcase) · 15 prompts
-- [Food & Drinks](#food-drinks) · 11 prompts
-- [Animated Avatars](#animated-avatars) · 9 prompts
+- [Holidays & Greetings](#holidays-greetings) · 10 prompts
+- [Product Showcase](#product-showcase) · 18 prompts
+- [Food & Drinks](#food-drinks) · 13 prompts
+- [Animated Avatars](#animated-avatars) · 11 prompts
 - [Generate them yourself](#generate-them-yourself)
 
 ## How these GIFs are made
@@ -62,9 +62,23 @@ Animate it as a short, smooth, seamlessly looping GIF with clear motion between 
 
 ## Stickers & Reactions
 
-The 12 newest of 237 prompts in this category. [See all 237 →](categories/stickers.md)
+The 12 newest of 238 prompts in this category. [See all 238 →](categories/stickers.md)
 
-### 1. Sloth Hitting Snooze
+### 1. Surprised Toast Pop-Up
+
+<img src="gifs/toast-pops-surprised.gif" alt="Surprised Toast Pop-Up" width="360">
+
+<sub>16 frames · 307×307 · 1.8s · gpt-image-2.6 · generated 2026-11-30</sub>
+
+**Prompt**
+
+```text
+A cheerful retro toaster on a white background; two slices of toast with cartoon faces pop up into the air, look shocked with wide eyes, then drop back down into the slots. Bold outlines, sticker style with white border.
+```
+
+`toast` `breakfast` `sticker` `funny`
+
+### 2. Sloth Hitting Snooze
 
 <img src="gifs/sloth-alarm-snooze.gif" alt="Sloth Hitting Snooze" width="360">
 
@@ -78,7 +92,7 @@ A chubby cartoon sloth in pajamas lies in bed as a red alarm clock rings and sha
 
 `sloth` `morning` `sticker` `sleepy`
 
-### 2. Cat Typing at Furious Speed
+### 3. Cat Typing at Furious Speed
 
 <img src="gifs/cat-typing-keyboard-fast.gif" alt="Cat Typing at Furious Speed" width="360">
 
@@ -94,7 +108,7 @@ A chubby cartoon sloth in pajamas lies in bed as a red alarm clock rings and sha
 
 `cat` `keyboard` `work` `meme` `minimal-prompt`
 
-### 3. Dancing Cat in a Flower Costume
+### 4. Dancing Cat in a Flower Costume
 
 <img src="gifs/flower-costume-cat-dance.gif" alt="Dancing Cat in a Flower Costume" width="360">
 
@@ -110,7 +124,7 @@ A chubby cartoon sloth in pajamas lies in bed as a red alarm clock rings and sha
 
 `cat` `dance` `costume` `minimal-prompt` `japanese`
 
-### 4. Suit Cat Leaving Work with Pop-in Caption
+### 5. Suit Cat Leaving Work with Pop-in Caption
 
 <img src="gifs/suit-cat-osakini-shitsurei.gif" alt="Suit Cat Leaving Work with Pop-in Caption" width="360">
 
@@ -126,7 +140,7 @@ GIFを作って。スーツを着た白い猫が、鞄を持って、会釈し�
 
 `cat` `office` `caption` `japanese-text` `greeting`
 
-### 5. White Cat "Big Success" Jump
+### 6. White Cat "Big Success" Jump
 
 <img src="gifs/white-cat-big-success-jump.gif" alt="White Cat "Big Success" Jump" width="360">
 
@@ -142,7 +156,7 @@ GIFを作って。白いふわふわの猫のキャラクターが「大成功�
 
 `cat` `celebration` `squash-and-stretch` `confetti` `japanese`
 
-### 6. Cat Dancing (OpenAI Demo Prompt)
+### 7. Cat Dancing (OpenAI Demo Prompt)
 
 <img src="gifs/openai-demo-cat-dancing.gif" alt="Cat Dancing (OpenAI Demo Prompt)" width="360">
 
@@ -158,7 +172,7 @@ make a gif of a cat dancing
 
 `cat` `dance` `minimal-prompt`
 
-### 7. Office Pigeon Cries Over a Stock Crash
+### 8. Office Pigeon Cries Over a Stock Crash
 
 <img src="gifs/office-pigeon-stock-crash-cry.gif" alt="Office Pigeon Cries Over a Stock Crash" width="360">
 
@@ -200,7 +214,7 @@ No captions, no words, no numbers, no logos, no watermark, no speech bubbles, no
 
 `pigeon` `stocks` `crying` `sprite-sheet`
 
-### 8. Bowl-Cut Dog Scrolling on the Toilet
+### 9. Bowl-Cut Dog Scrolling on the Toilet
 
 <img src="gifs/bowl-cut-dog-toilet-scroll.gif" alt="Bowl-Cut Dog Scrolling on the Toilet" width="360">
 
@@ -216,7 +230,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A photorealis
 
 `dog` `phone` `sprite-sheet` `funny`
 
-### 9. Silverback Gorilla Hip-Shake Dance
+### 10. Silverback Gorilla Hip-Shake Dance
 
 <img src="gifs/silverback-gorilla-hip-dance.gif" alt="Silverback Gorilla Hip-Shake Dance" width="360">
 
@@ -232,7 +246,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A photorealis
 
 `gorilla` `dance` `sprite-sheet` `photoreal`
 
-### 10. Little Robot Says Good Work
+### 11. Little Robot Says Good Work
 
 <img src="gifs/robot-otsukaresama-wave.gif" alt="Little Robot Says Good Work" width="360">
 
@@ -250,7 +264,7 @@ GIFを作って。
 
 `robot` `wave` `work`
 
-### 11. Paper-cut Fox Wave
+### 12. Paper-cut Fox Wave
 
 <img src="gifs/paper-fox-teal-scarf-wave.gif" alt="Paper-cut Fox Wave" width="360">
 
@@ -266,23 +280,7 @@ A cheerful paper-cut fox with a teal scarf sits on a grassy hill, waves one paw,
 
 `fox` `paper-cut` `wave`
 
-### 12. 100 Unread Emails, Laptop Closed
-
-<img src="gifs/office-worker-100-unread-emails.gif" alt="100 Unread Emails, Laptop Closed" width="360">
-
-<sub>9 frames · 438×390 · 2.2s · GPT Image 2.6</sub>
-
-📌 **Source:** [@chatgptricks on X](https://x.com/chatgptricks/status/2118995179726340146)
-
-**Prompt**
-
-```text
-Create a funny animated GIF of a cartoon office worker opening their laptop, seeing 100 unread emails, and slowly closing it again. Exaggerated facial expressions. Seamless loop.
-```
-
-`reaction` `office` `email` `meme`
-
-**[See all 237 prompts in this category →](categories/stickers.md)**
+**[See all 238 prompts in this category →](categories/stickers.md)**
 
 ## Flash Cuts & Brand Reels
 
@@ -590,9 +588,25 @@ Kernels in a red and white striped bowl burst into fluffy popcorn one by one, so
 
 ## Ambient Loops
 
-The 12 newest of 159 prompts in this category. [See all 159 →](categories/loops.md)
+The 12 newest of 160 prompts in this category. [See all 160 →](categories/loops.md)
 
-### 1. Paper Boat Sailing Through a Sidewalk Puddle
+### 1. Paper Plane Looping in the Sky
+
+<img src="gifs/paper-plane-sky-loop.gif" alt="Paper Plane Looping in the Sky" width="360">
+
+<sub>9 frames · 438×388 · 1.6s · GPT Image 2.6</sub>
+
+📌 **Source:** [@mokhames1987 on X](https://x.com/mokhames1987/status/2127033281463964104)
+
+**Prompt**
+
+```text
+Create a looping GIF of a paper plane doing a slow loop in the sky. Use flat illustration style, smooth movement, and a seamless loop. Keep the background a plain light-blue sky with two small clouds and the subject consistent throughout.
+```
+
+`paper plane` `flat illustration` `sky` `loop`
+
+### 2. Paper Boat Sailing Through a Sidewalk Puddle
 
 <img src="gifs/paper-boat-sidewalk-rain-puddle.gif" alt="Paper Boat Sailing Through a Sidewalk Puddle" width="360">
 
@@ -608,7 +622,7 @@ Looping animation of a tiny paper boat sailing through a rain puddle on a city s
 
 `paper-boat` `rain` `puddle` `flat-illustration`
 
-### 2. Watercolor Ginger Cat on a Sunny Windowsill
+### 3. Watercolor Ginger Cat on a Sunny Windowsill
 
 <img src="gifs/watercolor-ginger-cat-sunny-windowsill.gif" alt="Watercolor Ginger Cat on a Sunny Windowsill" width="360">
 
@@ -624,7 +638,7 @@ Looping animation of a ginger cat on a sunny windowsill, slowly blinking and fli
 
 `cat` `watercolor` `windowsill` `cozy`
 
-### 3. Rainy Window with Coffee Steam
+### 4. Rainy Window with Coffee Steam
 
 <img src="gifs/rainy-window-coffee-steam.gif" alt="Rainy Window with Coffee Steam" width="360">
 
@@ -640,7 +654,7 @@ Looping animation of a ginger cat on a sunny windowsill, slowly blinking and fli
 
 `rain` `coffee` `cozy` `lofi` `minimal-prompt`
 
-### 4. White Dove in Golden Cloud Light
+### 5. White Dove in Golden Cloud Light
 
 <img src="gifs/golden-cloud-dove-light-rays.gif" alt="White Dove in Golden Cloud Light" width="360">
 
@@ -656,7 +670,7 @@ A seamless looping GIF of a radiant white dove hovering gently in the center of 
 
 `dove` `clouds` `light-rays` `serene`
 
-### 5. Zebra in a Fingerprint Tunnel
+### 6. Zebra in a Fingerprint Tunnel
 
 <img src="gifs/fingerprint-zebra-tunnel.gif" alt="Zebra in a Fingerprint Tunnel" width="360">
 
@@ -678,7 +692,7 @@ PALETTE: pure black, charcoal, soft white, pearl grey. Graphic poster feel, mini
 
 `zebra` `surreal` `monochrome`
 
-### 6. Riverbank Walk with a Baby Elephant
+### 7. Riverbank Walk with a Baby Elephant
 
 <img src="gifs/raincoat-girl-baby-elephant.gif" alt="Riverbank Walk with a Baby Elephant" width="360">
 
@@ -694,7 +708,7 @@ PALETTE: pure black, charcoal, soft white, pearl grey. Graphic poster feel, mini
 
 `3d` `animatic` `elephant`
 
-### 7. Purple Spark Tracing a Cyan Circle
+### 8. Purple Spark Tracing a Cyan Circle
 
 <img src="gifs/purple-spark-cyan-orbit.gif" alt="Purple Spark Tracing a Cyan Circle" width="360">
 
@@ -710,7 +724,7 @@ Create a seamless animated GIF of a purple rounded creative spark that gently pu
 
 `abstract` `spark` `minimal`
 
-### 8. Golden Leaf to Umbrella Boat at Sunset
+### 9. Golden Leaf to Umbrella Boat at Sunset
 
 <img src="gifs/golden-leaf-sunset-water.gif" alt="Golden Leaf to Umbrella Boat at Sunset" width="360">
 
@@ -727,7 +741,7 @@ A surreal scene featuring a small black boat with a billowing gold cloth inside,
 
 `nature` `water` `sunset` `calm`
 
-### 9. Street Tabby Cat Asleep in the Rain
+### 10. Street Tabby Cat Asleep in the Rain
 
 <img src="gifs/street-tabby-cat-sleeping.gif" alt="Street Tabby Cat Asleep in the Rain" width="360">
 
@@ -743,7 +757,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `cat` `sleeping` `breathing` `night-street`
 
-### 10. Retro 1970s Lava Lamp
+### 11. Retro 1970s Lava Lamp
 
 <img src="gifs/retro-lava-lamp-glow.gif" alt="Retro 1970s Lava Lamp" width="360">
 
@@ -761,7 +775,7 @@ The lamp glows and casts warm light on the wall. Seamless loop.
 
 `lava-lamp` `retro` `ambient` `loop`
 
-### 11. Ballerina Leap and Landing
+### 12. Ballerina Leap and Landing
 
 <img src="gifs/ballerina-leap-landing.gif" alt="Ballerina Leap and Landing" width="360">
 
@@ -777,23 +791,7 @@ The lamp glows and casts warm light on the wall. Seamless loop.
 
 `ballet` `dance` `leap` `short-prompt`
 
-### 12. Bubblegum Pop Studio Loop
-
-<img src="gifs/bubblegum-pop-loop.gif" alt="Bubblegum Pop Studio Loop" width="360">
-
-<sub>9 frames · 480×480 · 1.8s · GPT Image 2.6</sub>
-
-📌 **Source:** [@morphedai on X](https://x.com/morphedai/status/2118424987833094244)
-
-**Prompt**
-
-```text
-A seamless looping animated GIF. Young Scandinavian woman, 22, platinum blonde bob, freckles, hot pink oversized puffer jacket, on a flat saturated cobalt blue studio wall and floor. Medium shot. She blows a huge bubblegum bubble, it pops on her face, it resets, forever, her eyes bored and looking straight at the camera. Bold, bright, crisp photographic look, hard studio light, no text, no logos.
-```
-
-`bubblegum` `studio` `photoreal` `loop`
-
-**[See all 159 prompts in this category →](categories/loops.md)**
+**[See all 160 prompts in this category →](categories/loops.md)**
 
 ## Pixel Art & UI Motion
 
@@ -1196,7 +1194,49 @@ Simple science diagram of a green leaf: yellow sun rays enter from the top, blue
 
 ## Holidays & Greetings
 
-### 1. Paper Craft Turkey Fanning Its Feathers
+### 1. Menorah Candles Lighting Up
+
+<img src="gifs/hanukkah-candles-light-up.gif" alt="Menorah Candles Lighting Up" width="360">
+
+<sub>16 frames · 306×308 · 2.9s · gpt-image-2.6 · generated 2026-11-30</sub>
+
+**Prompt**
+
+```text
+A simple brass menorah on a windowsill at night; its candles light up one after another from right to left, each flame flickering gently against a deep blue sky with soft falling snow. Flat illustration style, warm glow, no text.
+```
+
+`hanukkah` `menorah` `candles` `holiday`
+
+### 2. Penguin Snow Globe Swirl
+
+<img src="gifs/snow-globe-penguin-shake.gif" alt="Penguin Snow Globe Swirl" width="360">
+
+<sub>16 frames · 309×309 · 2.9s · gpt-image-2.6 · generated 2026-11-30</sub>
+
+**Prompt**
+
+```text
+A glass snow globe on a wooden table holds a tiny penguin in a red scarf; snow swirls up around it and slowly settles as the penguin waves one flipper. Soft bokeh fairy lights in the background, cozy winter mood.
+```
+
+`snow globe` `penguin` `winter` `christmas`
+
+### 3. Advent Calendar Door Pop
+
+<img src="gifs/advent-calendar-door-pop.gif" alt="Advent Calendar Door Pop" width="360">
+
+<sub>16 frames · 380×252 · 2.9s · gpt-image-2.6 · generated 2026-11-30</sub>
+
+**Prompt**
+
+```text
+A cozy wooden advent calendar on a dark green wall; the small door numbered 1 swings open and a tiny felt star pops out, wobbles, and glows softly while snowflakes drift past. Warm craft style, soft lighting.
+```
+
+`advent` `christmas` `december` `calendar`
+
+### 4. Paper Craft Turkey Fanning Its Feathers
 
 <img src="gifs/paper-turkey-feather-fan.gif" alt="Paper Craft Turkey Fanning Its Feathers" width="360">
 
@@ -1210,7 +1250,7 @@ A hand-cut paper craft turkey glued on kraft paper fans its tail of orange, yell
 
 `thanksgiving` `paper-craft` `turkey` `card`
 
-### 2. Wreath Bell on a Blue Door
+### 5. Wreath Bell on a Blue Door
 
 <img src="gifs/cranberry-wreath-door-bell.gif" alt="Wreath Bell on a Blue Door" width="360">
 
@@ -1224,7 +1264,7 @@ A round wreath of pine branches and red cranberries hangs on a dark blue front d
 
 `christmas` `wreath` `greeting` `winter`
 
-### 3. Retro Christmas Dancer with Cartoon-Eye Glasses
+### 6. Retro Christmas Dancer with Cartoon-Eye Glasses
 
 <img src="gifs/retro-christmas-dancer-cartoon-glasses.gif" alt="Retro Christmas Dancer with Cartoon-Eye Glasses" width="360">
 
@@ -1240,7 +1280,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `christmas` `dance` `retro` `90s` `portrait`
 
-### 4. Gift Box Pops Open with a Little Ghost
+### 7. Gift Box Pops Open with a Little Ghost
 
 <img src="gifs/clay-gift-box-ghost-pop.gif" alt="Gift Box Pops Open with a Little Ghost" width="360">
 
@@ -1256,7 +1296,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `gift` `surprise` `3d` `blender` `squash-and-stretch` `chinese`
 
-### 5. Felt-style birthday cake with a party kitten
+### 8. Felt-style birthday cake with a party kitten
 
 <img src="gifs/felt-birthday-cake-kitten.gif" alt="Felt-style birthday cake with a party kitten" width="360">
 
@@ -1272,7 +1312,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `birthday` `felt` `greeting`
 
-### 6. Thank-you pie with rising steam
+### 9. Thank-you pie with rising steam
 
 <img src="gifs/harvest-pie-steam.gif" alt="Thank-you pie with rising steam" width="360">
 
@@ -1286,7 +1326,7 @@ A whole pumpkin pie on a checkered cloth with three curls of steam rising and fa
 
 `thanksgiving` `pie` `thank you`
 
-### 7. Gingerbread house waving
+### 10. Gingerbread house waving
 
 <img src="gifs/gingerbread-door-wave.gif" alt="Gingerbread house waving" width="360">
 
@@ -1302,9 +1342,53 @@ A tiny gingerbread figure with white icing buttons stands in the doorway of a ca
 
 ## Product Showcase
 
-The 12 newest of 15 prompts in this category. [See all 15 →](categories/product.md)
+The 12 newest of 18 prompts in this category. [See all 18 →](categories/product.md)
 
-### 1. Backpack Zipper Opening
+### 1. Matte Black Mug with Rising Steam
+
+<img src="gifs/matte-black-mug-steam.gif" alt="Matte Black Mug with Rising Steam" width="360">
+
+<sub>18 frames · 438×386 · 4.1s · GPT Image 2.6</sub>
+
+📌 **Source:** [@mokhames1987 on X](https://x.com/mokhames1987/status/2127035059010163064)
+
+**Prompt**
+
+```text
+A matte black coffee mug on a wooden table, steam rising slowly.
+```
+
+`mug` `coffee` `steam` `product`
+
+### 2. Smart Speaker Light Ring
+
+<img src="gifs/smart-speaker-ring-pulse.gif" alt="Smart Speaker Light Ring" width="360">
+
+<sub>16 frames · 309×309 · 1.9s · gpt-image-2.6 · generated 2026-11-30</sub>
+
+**Prompt**
+
+```text
+A tall hexagonal smart speaker made of dark walnut wood with a brass top stands on a light oak shelf; a thin ring of warm amber light around its top pulses and travels in a circle as if listening, then fades back to a soft glow. Minimal Scandinavian interior, product photography, fixed camera.
+```
+
+`smart speaker` `tech` `product` `glow`
+
+### 3. Lipstick Twist-Up Reveal
+
+<img src="gifs/lipstick-twist-up-product.gif" alt="Lipstick Twist-Up Reveal" width="360">
+
+<sub>9 frames · 414×413 · 1.6s · gpt-image-2.6 · generated 2026-11-30</sub>
+
+**Prompt**
+
+```text
+A matte gold lipstick tube stands on a blush pink podium; the cap lifts away and the deep red bullet smoothly twists up, catching a soft highlight. Clean studio product shot, pastel background, fixed camera.
+```
+
+`lipstick` `cosmetics` `product` `beauty`
+
+### 4. Backpack Zipper Opening
 
 <img src="gifs/backpack-zipper-reveal.gif" alt="Backpack Zipper Opening" width="360">
 
@@ -1318,7 +1402,7 @@ A forest green canvas backpack stands upright on a light grey studio floor; its 
 
 `backpack` `fashion` `product-shot` `ecommerce`
 
-### 2. Mechanical Keyboard Key Wave
+### 5. Mechanical Keyboard Key Wave
 
 <img src="gifs/keyboard-keypress-wave.gif" alt="Mechanical Keyboard Key Wave" width="360">
 
@@ -1332,7 +1416,7 @@ A compact mechanical keyboard with cream and sage green keycaps sits on a light 
 
 `keyboard` `tech` `product-shot` `desk`
 
-### 3. Frosted Perfume Light Sweep
+### 6. Frosted Perfume Light Sweep
 
 <img src="gifs/frosted-perfume-light-band.gif" alt="Frosted Perfume Light Sweep" width="360">
 
@@ -1348,7 +1432,7 @@ A frosted glass perfume bottle on a round stone pedestal. The sequence: a soft b
 
 `perfume` `light-sweep` `product`
 
-### 4. NIGHT LAB Mug Steam Loop
+### 7. NIGHT LAB Mug Steam Loop
 
 <img src="gifs/night-lab-mug-steam.gif" alt="NIGHT LAB Mug Steam Loop" width="360">
 
@@ -1364,7 +1448,7 @@ Seamless looping product animation. One ivory ceramic mug with a simple teal owl
 
 `mug` `steam` `product`
 
-### 5. Noise-Cancelling: Street Turns to White Studio
+### 8. Noise-Cancelling: Street Turns to White Studio
 
 <img src="gifs/noise-cancelling-street-to-studio.gif" alt="Noise-Cancelling: Street Turns to White Studio" width="360">
 
@@ -1380,7 +1464,7 @@ Seamless looping product animation. One ivory ceramic mug with a simple teal owl
 
 `product` `headphones` `ad` `transformation`
 
-### 6. Sword in Stone 360 Turntable
+### 9. Sword in Stone 360 Turntable
 
 <img src="gifs/sword-in-stone-360-turntable.gif" alt="Sword in Stone 360 Turntable" width="360">
 
@@ -1396,7 +1480,7 @@ create a gif of a "3d legendary sword in a stone game asset" spinning full 360 d
 
 `3d` `game-asset` `turntable` `sword`
 
-### 7. Futuristic Motorbike 360 Turntable
+### 10. Futuristic Motorbike 360 Turntable
 
 <img src="gifs/futuristic-motorbike-360-turntable.gif" alt="Futuristic Motorbike 360 Turntable" width="360">
 
@@ -1412,7 +1496,7 @@ create a gif of a "AAA 3d futuristic motorbike game asset" spinning full 360 deg
 
 `3d` `game-asset` `turntable` `motorbike`
 
-### 8. 3D Dwarf Model 360 Turntable
+### 11. 3D Dwarf Model 360 Turntable
 
 <img src="gifs/dwarf-axe-360-turntable.gif" alt="3D Dwarf Model 360 Turntable" width="360">
 
@@ -1428,7 +1512,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `3d` `game-asset` `turntable` `dwarf`
 
-### 9. Bathroom remodel banner with rising steam
+### 12. Bathroom remodel banner with rising steam
 
 <img src="gifs/bath-remodel-steam-banner.gif" alt="Bathroom remodel banner with rising steam" width="360">
 
@@ -1444,59 +1528,41 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `banner` `ad` `japanese`
 
-### 10. Earbuds case lid opens and closes
-
-<img src="gifs/earbuds-case-lid-open-close.gif" alt="Earbuds case lid opens and closes" width="360">
-
-<sub>12 frames · 358×358 · 1.9s · GPT Image 2.6</sub>
-
-📌 **Source:** [蘇柔瑋 on 數位時代 BusinessNext](https://www.bnext.com.tw/article/92943/chatgpt-gif-generator-prompts)
-
-**Prompt**
-
-```text
-請製作一張 1:1 的高質感產品展示 GIF。畫面中央是一個【極簡白色無線耳機充電盒】，放置於淡灰色攝影棚背景。動畫從盒蓋關閉開始，接著盒蓋慢慢打開，展示內部耳機，最後緩緩關閉。商品外觀、比例、材質與顏色必須保持一致，鏡頭固定，使用柔和商業攝影光線，製作平滑循環動畫，不要加入文字。
-```
-
-`product` `tech` `ecommerce`
-
-### 11. Earbuds case with pulsing LED
-
-<img src="gifs/earbuds-case-led-pulse.gif" alt="Earbuds case with pulsing LED" width="360">
-
-<sub>9 frames · 480×270 · 1.6s · GPT Image 2.6</sub>
-
-📌 **Source:** [Fuxuan Guo on ChatCut Blog](https://chatcut.io/blog/chatgpt-gif)
-
-**Prompt**
-
-```text
-Locked macro studio product shot on a dark brushed-aluminum desk. A matte smoke-gray wireless earbuds charging case sits open with both earbuds resting inside, completely motionless. Only the tiny round emerald-green status LED on the front lip of the case pulses smoothly from dim to bright green with a soft tiny halo and fades back to dim on the final frame for a clean loop. Keep the case, earbuds, and reflections completely still, no text.
-```
-
-`product` `tech` `macro`
-
-### 12. Coffee bag hero shot with espresso steam
-
-<img src="gifs/coffee-bag-espresso-steam.gif" alt="Coffee bag hero shot with espresso steam" width="360">
-
-<sub>9 frames · 480×606 · 1.8s · GPT Image 2.6</sub>
-
-📌 **Source:** [Fuxuan Guo on ChatCut Blog](https://chatcut.io/blog/chatgpt-gif)
-
-**Prompt**
-
-```text
-Locked tripod commercial product shot in soft morning studio light. A matte terracotta kraft coffee bag with a clean cream front label reading "MORNING ROAST" in sharp dark-brown sans-serif type stands completely motionless beside a speckled stoneware espresso cup on a travertine counter. Only a thin ribbon of warm white steam curls gently upward from the cup and settles back to the exact starting wisp on the final frame for a clean loop. Keep the coffee bag, label text, and cup completely still across every frame.
-```
-
-`product` `coffee` `steam`
-
-**[See all 15 prompts in this category →](categories/product.md)**
+**[See all 18 prompts in this category →](categories/product.md)**
 
 ## Food & Drinks
 
-### 1. Cream Swirling into Iced Coffee
+The 12 newest of 13 prompts in this category. [See all 13 →](categories/food.md)
+
+### 1. Steamer Lid Lifting on Dumplings
+
+<img src="gifs/dumplings-steamer-lid-lift.gif" alt="Steamer Lid Lifting on Dumplings" width="360">
+
+<sub>9 frames · 411×411 · 1.6s · gpt-image-2.6 · generated 2026-11-30</sub>
+
+**Prompt**
+
+```text
+A bamboo steamer on a dark wooden table; the lid lifts up and a big puff of steam rolls out, revealing six plump pleated dumplings glistening inside. Top-down angle, moody restaurant lighting.
+```
+
+`dumplings` `steam` `asian food` `food`
+
+### 2. Marshmallows Melting in Cocoa
+
+<img src="gifs/hot-chocolate-marshmallow-melt.gif" alt="Marshmallows Melting in Cocoa" width="360">
+
+<sub>16 frames · 309×309 · 2.9s · gpt-image-2.6 · generated 2026-11-30</sub>
+
+**Prompt**
+
+```text
+A ceramic mug of hot chocolate on a knitted placemat; three marshmallows bob on top and slowly sink and melt into the foam while a curl of steam rises. Close-up, warm cabin light, shallow depth of field.
+```
+
+`hot chocolate` `marshmallow` `winter` `drink`
+
+### 3. Cream Swirling into Iced Coffee
 
 <img src="gifs/iced-coffee-cream-swirl.gif" alt="Cream Swirling into Iced Coffee" width="360">
 
@@ -1510,7 +1576,7 @@ Fresh cream is poured into a tall glass of iced coffee, blooming into soft white
 
 `coffee` `drink` `pour` `cafe`
 
-### 2. Croissant Pulled Apart
+### 4. Croissant Pulled Apart
 
 <img src="gifs/croissant-flaky-pull-apart.gif" alt="Croissant Pulled Apart" width="360">
 
@@ -1524,7 +1590,7 @@ Two hands slowly pull apart a golden butter croissant above a wooden board, flak
 
 `croissant` `bakery` `close-up` `breakfast`
 
-### 3. Clay Cat at a Neon Ramen Stall
+### 5. Clay Cat at a Neon Ramen Stall
 
 <img src="gifs/clay-cat-sunglasses-ramen.gif" alt="Clay Cat at a Neon Ramen Stall" width="360">
 
@@ -1540,7 +1606,7 @@ Two hands slowly pull apart a golden butter croissant above a wooden board, flak
 
 `cat` `ramen` `claymation`
 
-### 4. Heart Latte by the Window
+### 6. Heart Latte by the Window
 
 <img src="gifs/heart-latte-window-steam.gif" alt="Heart Latte by the Window" width="360">
 
@@ -1556,7 +1622,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `coffee` `steam` `cafe`
 
-### 5. Clay Cat Barista Coffee Sip
+### 7. Clay Cat Barista Coffee Sip
 
 <img src="gifs/clay-cat-barista-sip.gif" alt="Clay Cat Barista Coffee Sip" width="360">
 
@@ -1572,7 +1638,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `cat` `coffee` `clay` `sprite-sheet`
 
-### 6. Coffee Steam by a Night Window
+### 8. Coffee Steam by a Night Window
 
 <img src="gifs/coffee-cup-steam-night-window.gif" alt="Coffee Steam by a Night Window" width="360">
 
@@ -1589,7 +1655,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `coffee` `steam` `night` `cozy`
 
-### 7. Espresso Steam Cinemagraph
+### 9. Espresso Steam Cinemagraph
 
 <img src="gifs/espresso-steam-cinemagraph.gif" alt="Espresso Steam Cinemagraph" width="360">
 
@@ -1605,7 +1671,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `cinemagraph` `steam` `product`
 
-### 8. Hand-drawn coffee cup with rising steam
+### 10. Hand-drawn coffee cup with rising steam
 
 <img src="gifs/handdrawn-coffee-steam.gif" alt="Hand-drawn coffee cup with rising steam" width="360">
 
@@ -1621,7 +1687,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `hand-drawn` `cozy`
 
-### 9. Latte art with rising steam in a sunny cafe
+### 11. Latte art with rising steam in a sunny cafe
 
 <img src="gifs/latte-art-steam-cafe.gif" alt="Latte art with rising steam in a sunny cafe" width="360">
 
@@ -1637,7 +1703,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `cafe` `steam`
 
-### 10. Pizza slice cheese pull
+### 12. Pizza slice cheese pull
 
 <img src="gifs/pizza-cheese-pull.gif" alt="Pizza slice cheese pull" width="360">
 
@@ -1651,23 +1717,39 @@ A hand lifts one slice of pepperoni pizza away from the whole pie, long strings 
 
 `pizza` `cheese` `food`
 
-### 11. Milk tea pearls pour
+**[See all 13 prompts in this category →](categories/food.md)**
 
-<img src="gifs/boba-pearls-pour.gif" alt="Milk tea pearls pour" width="360">
+## Animated Avatars
 
-<sub>16 frames · 322×292 · 2.2s · gpt-image-2.6 · generated 2026-11-18</sub>
+### 1. Owl Adjusting Reading Glasses
+
+<img src="gifs/owl-reading-glasses-avatar.gif" alt="Owl Adjusting Reading Glasses" width="360">
+
+<sub>9 frames · 412×413 · 1.6s · gpt-image-2.6 · generated 2026-11-30</sub>
 
 **Prompt**
 
 ```text
-A clear cup of milk tea sits on a counter as a spoonful of dark tapioca pearls drops in and sinks, swirling brown sugar streaks along the glass. Bright cute flat illustration, pastel pink background.
+Round profile avatar of a brown barn owl wearing tiny round reading glasses, centered on a warm mustard background; it pushes the glasses up with one wing tip and gives a slow wise blink. Flat vector style, clean shapes.
 ```
 
-`bubble tea` `boba` `drink`
+`owl` `avatar` `glasses` `smart`
 
-## Animated Avatars
+### 2. Axolotl Blowing Bubbles
 
-### 1. Raccoon in a Hoodie Head Tilt
+<img src="gifs/axolotl-bubble-avatar.gif" alt="Axolotl Blowing Bubbles" width="360">
+
+<sub>9 frames · 414×411 · 1.4s · gpt-image-2.6 · generated 2026-11-30</sub>
+
+**Prompt**
+
+```text
+Round profile avatar of a pink axolotl with frilly gills, head and shoulders centered on a soft teal background; it blinks and blows one small bubble that floats up and pops. Cute 3D clay style, soft studio light.
+```
+
+`axolotl` `avatar` `cute` `bubbles`
+
+### 3. Raccoon in a Hoodie Head Tilt
 
 <img src="gifs/raccoon-hoodie-head-tilt.gif" alt="Raccoon in a Hoodie Head Tilt" width="360">
 
@@ -1681,7 +1763,7 @@ Circular profile avatar of a raccoon in a mustard yellow hoodie, tilting its hea
 
 `avatar` `raccoon` `flat` `hoodie`
 
-### 2. Hedgehog in Sunglasses Avatar
+### 4. Hedgehog in Sunglasses Avatar
 
 <img src="gifs/hedgehog-sunglasses-avatar.gif" alt="Hedgehog in Sunglasses Avatar" width="360">
 
@@ -1695,7 +1777,7 @@ Circular profile avatar of a round brown hedgehog wearing small heart-shaped pin
 
 `avatar` `hedgehog` `3d` `cute`
 
-### 3. Orange Cat Mascot with a Lantern
+### 5. Orange Cat Mascot with a Lantern
 
 <img src="gifs/lantern-cat-mascot-hello.gif" alt="Orange Cat Mascot with a Lantern" width="360">
 
@@ -1711,7 +1793,7 @@ A cheerful round orange cat mascot with a tiny lantern, waving hello and blinkin
 
 `cat` `mascot` `lantern`
 
-### 4. Orange Fox Mascot Hello
+### 6. Orange Fox Mascot Hello
 
 <img src="gifs/fox-brand-mascot-hello.gif" alt="Orange Fox Mascot Hello" width="360">
 
@@ -1727,7 +1809,7 @@ A cute orange fox brand mascot waving hello and blinking, flat vector sticker st
 
 `fox` `mascot` `wave`
 
-### 5. Potted Cactus Mascot Wave
+### 7. Potted Cactus Mascot Wave
 
 <img src="gifs/terracotta-cactus-mascot-wave.gif" alt="Potted Cactus Mascot Wave" width="360">
 
@@ -1743,7 +1825,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A cheerful ca
 
 `cactus` `mascot` `wave`
 
-### 6. Teal Owl Wing Wave
+### 8. Teal Owl Wing Wave
 
 <img src="gifs/teal-owl-wing-wave.gif" alt="Teal Owl Wing Wave" width="360">
 
@@ -1759,7 +1841,7 @@ A seamless looping animation of one adorable rounded teal owl with amber eyes, c
 
 `owl` `mascot` `wave`
 
-### 7. Small Orange Robot Waving
+### 9. Small Orange Robot Waving
 
 <img src="gifs/orange-robot-tiny-wave.gif" alt="Small Orange Robot Waving" width="360">
 
@@ -1775,7 +1857,7 @@ A friendly small orange robot waves one hand hello. Clean white background, fixe
 
 `robot` `wave` `3d` `mascot`
 
-### 8. Astronaut cat blinking
+### 10. Astronaut cat blinking
 
 <img src="gifs/astronaut-cat-blink.gif" alt="Astronaut cat blinking" width="360">
 
@@ -1789,7 +1871,7 @@ Circular profile avatar of a grey cat inside a round astronaut helmet, blinking 
 
 `avatar` `cat` `space`
 
-### 9. Fox with headphones nodding
+### 11. Fox with headphones nodding
 
 <img src="gifs/fox-headphones-nod.gif" alt="Fox with headphones nodding" width="360">
 

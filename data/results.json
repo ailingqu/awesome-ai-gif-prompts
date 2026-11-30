@@ -7032,5 +7032,135 @@
     "generatedAt": "2026-11-29",
     "seconds": 120,
     "via": "vinano.ai"
+  },
+  "advent-calendar-door-pop": {
+    "width": 380,
+    "height": 252,
+    "frames": 16,
+    "durationMs": 2880,
+    "bytes": 779201,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-30",
+    "seconds": 51,
+    "via": "vinano.ai"
+  },
+  "snow-globe-penguin-shake": {
+    "width": 309,
+    "height": 309,
+    "frames": 16,
+    "durationMs": 2880,
+    "bytes": 858034,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-30",
+    "seconds": 57,
+    "via": "vinano.ai"
+  },
+  "hanukkah-candles-light-up": {
+    "width": 306,
+    "height": 308,
+    "frames": 16,
+    "durationMs": 2880,
+    "bytes": 644501,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-30",
+    "seconds": 88,
+    "via": "vinano.ai"
+  },
+  "lipstick-twist-up-product": {
+    "width": 414,
+    "height": 413,
+    "frames": 9,
+    "durationMs": 1620,
+    "bytes": 414997,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-30",
+    "seconds": 45,
+    "via": "vinano.ai"
+  },
+  "smart-speaker-ring-pulse": {
+    "width": 309,
+    "height": 309,
+    "frames": 16,
+    "durationMs": 1920,
+    "bytes": 511535,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-30",
+    "seconds": 65,
+    "via": "vinano.ai"
+  },
+  "hot-chocolate-marshmallow-melt": {
+    "width": 309,
+    "height": 309,
+    "frames": 16,
+    "durationMs": 2880,
+    "bytes": 845201,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-30",
+    "seconds": 46,
+    "via": "vinano.ai"
+  },
+  "dumplings-steamer-lid-lift": {
+    "width": 411,
+    "height": 411,
+    "frames": 9,
+    "durationMs": 1620,
+    "bytes": 673836,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-30",
+    "seconds": 51,
+    "via": "vinano.ai"
+  },
+  "axolotl-bubble-avatar": {
+    "width": 414,
+    "height": 411,
+    "frames": 9,
+    "durationMs": 1440,
+    "bytes": 493380,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-30",
+    "seconds": 87,
+    "via": "vinano.ai"
+  },
+  "toast-pops-surprised": {
+    "width": 307,
+    "height": 307,
+    "frames": 16,
+    "durationMs": 1760,
+    "bytes": 420388,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-30",
+    "seconds": 108,
+    "via": "vinano.ai"
+  },
+  "owl-reading-glasses-avatar": {
+    "width": 412,
+    "height": 413,
+    "frames": 9,
+    "durationMs": 1620,
+    "bytes": 538029,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-11-30",
+    "seconds": 49,
+    "via": "vinano.ai"
+  },
+  "paper-plane-sky-loop": {
+    "width": 438,
+    "height": 388,
+    "frames": 9,
+    "durationMs": 1580,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-11-30",
+    "via": "source",
+    "bytes": 303049
+  },
+  "matte-black-mug-steam": {
+    "width": 438,
+    "height": 386,
+    "frames": 18,
+    "durationMs": 4080,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-11-30",
+    "via": "source",
+    "bytes": 727912
   }
 }
