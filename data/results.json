@@ -7162,5 +7162,115 @@
     "generatedAt": "2026-11-30",
     "via": "source",
     "bytes": 727912
+  },
+  "plush-reindeer-bell-jingle": {
+    "width": 414,
+    "height": 412,
+    "frames": 9,
+    "durationMs": 1260,
+    "bytes": 765421,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-01",
+    "seconds": 83,
+    "via": "vinano.ai"
+  },
+  "party-popper-confetti-burst": {
+    "width": 308,
+    "height": 308,
+    "frames": 16,
+    "durationMs": 1920,
+    "bytes": 213708,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-01",
+    "seconds": 66,
+    "via": "vinano.ai"
+  },
+  "pancake-stack-syrup-drip": {
+    "width": 414,
+    "height": 400,
+    "frames": 9,
+    "durationMs": 1620,
+    "bytes": 658133,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-01",
+    "seconds": 120,
+    "via": "vinano.ai"
+  },
+  "mulled-wine-cinnamon-steam": {
+    "width": 414,
+    "height": 414,
+    "frames": 9,
+    "durationMs": 1620,
+    "bytes": 866356,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-01",
+    "seconds": 66,
+    "via": "vinano.ai"
+  },
+  "polar-bear-cub-beanie-avatar": {
+    "width": 412,
+    "height": 414,
+    "frames": 8,
+    "durationMs": 1440,
+    "bytes": 566756,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-01",
+    "seconds": 55,
+    "via": "vinano.ai"
+  },
+  "wireless-charger-ring-glow": {
+    "width": 412,
+    "height": 414,
+    "frames": 9,
+    "durationMs": 1620,
+    "bytes": 399100,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-01",
+    "seconds": 77,
+    "via": "vinano.ai"
+  },
+  "cat-blanket-burrito-sticker": {
+    "width": 414,
+    "height": 413,
+    "frames": 9,
+    "durationMs": 1620,
+    "bytes": 670077,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-01",
+    "seconds": 55,
+    "via": "vinano.ai"
+  },
+  "snowy-cabin-chimney-smoke": {
+    "width": 309,
+    "height": 306,
+    "frames": 16,
+    "durationMs": 2880,
+    "bytes": 727450,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-01",
+    "seconds": 62,
+    "via": "vinano.ai"
+  },
+  "christmas-tree-star-twinkle": {
+    "width": 414,
+    "height": 413,
+    "frames": 9,
+    "durationMs": 1620,
+    "bytes": 726487,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-01",
+    "seconds": 57,
+    "via": "vinano.ai"
+  },
+  "sheep-earmuffs-head-tilt-avatar": {
+    "width": 412,
+    "height": 410,
+    "frames": 8,
+    "durationMs": 1120,
+    "bytes": 427417,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-01",
+    "seconds": 50,
+    "via": "vinano.ai"
   }
 }

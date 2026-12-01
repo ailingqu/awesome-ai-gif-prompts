@@ -1,8 +1,36 @@
-# Food & Drinks · 13 prompts
+# Food & Drinks · 15 prompts
 
 [← README](../README.md)
 
-### 1. Steamer Lid Lifting on Dumplings
+### 1. Mulled Wine with Cinnamon Steam
+
+<img src="../gifs/mulled-wine-cinnamon-steam.gif" alt="Mulled Wine with Cinnamon Steam" width="360">
+
+<sub>9 frames · 414×414 · 1.6s · gpt-image-2.6 · generated 2026-12-01</sub>
+
+**Prompt**
+
+```text
+A clear glass mug of mulled wine with an orange slice and a cinnamon stick, steam curling up from the cup beside a frosty window with snow falling outside.
+```
+
+`mulled wine` `winter` `drink` `steam`
+
+### 2. Pancake Stack Syrup Drip
+
+<img src="../gifs/pancake-stack-syrup-drip.gif" alt="Pancake Stack Syrup Drip" width="360">
+
+<sub>9 frames · 414×400 · 1.6s · gpt-image-2.6 · generated 2026-12-01</sub>
+
+**Prompt**
+
+```text
+A tall stack of fluffy golden pancakes topped with a melting pat of butter on a white plate, amber maple syrup slowly dripping down the sides.
+```
+
+`pancake` `syrup` `breakfast` `food`
+
+### 3. Steamer Lid Lifting on Dumplings
 
 <img src="../gifs/dumplings-steamer-lid-lift.gif" alt="Steamer Lid Lifting on Dumplings" width="360">
 
@@ -16,7 +44,7 @@ A bamboo steamer on a dark wooden table; the lid lifts up and a big puff of stea
 
 `dumplings` `steam` `asian food` `food`
 
-### 2. Marshmallows Melting in Cocoa
+### 4. Marshmallows Melting in Cocoa
 
 <img src="../gifs/hot-chocolate-marshmallow-melt.gif" alt="Marshmallows Melting in Cocoa" width="360">
 
@@ -30,7 +58,7 @@ A ceramic mug of hot chocolate on a knitted placemat; three marshmallows bob on 
 
 `hot chocolate` `marshmallow` `winter` `drink`
 
-### 3. Cream Swirling into Iced Coffee
+### 5. Cream Swirling into Iced Coffee
 
 <img src="../gifs/iced-coffee-cream-swirl.gif" alt="Cream Swirling into Iced Coffee" width="360">
 
@@ -44,7 +72,7 @@ Fresh cream is poured into a tall glass of iced coffee, blooming into soft white
 
 `coffee` `drink` `pour` `cafe`
 
-### 4. Croissant Pulled Apart
+### 6. Croissant Pulled Apart
 
 <img src="../gifs/croissant-flaky-pull-apart.gif" alt="Croissant Pulled Apart" width="360">
 
@@ -58,7 +86,7 @@ Two hands slowly pull apart a golden butter croissant above a wooden board, flak
 
 `croissant` `bakery` `close-up` `breakfast`
 
-### 5. Clay Cat at a Neon Ramen Stall
+### 7. Clay Cat at a Neon Ramen Stall
 
 <img src="../gifs/clay-cat-sunglasses-ramen.gif" alt="Clay Cat at a Neon Ramen Stall" width="360">
 
@@ -74,7 +102,7 @@ Two hands slowly pull apart a golden butter croissant above a wooden board, flak
 
 `cat` `ramen` `claymation`
 
-### 6. Heart Latte by the Window
+### 8. Heart Latte by the Window
 
 <img src="../gifs/heart-latte-window-steam.gif" alt="Heart Latte by the Window" width="360">
 
@@ -90,7 +118,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `coffee` `steam` `cafe`
 
-### 7. Clay Cat Barista Coffee Sip
+### 9. Clay Cat Barista Coffee Sip
 
 <img src="../gifs/clay-cat-barista-sip.gif" alt="Clay Cat Barista Coffee Sip" width="360">
 
@@ -106,7 +134,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `cat` `coffee` `clay` `sprite-sheet`
 
-### 8. Coffee Steam by a Night Window
+### 10. Coffee Steam by a Night Window
 
 <img src="../gifs/coffee-cup-steam-night-window.gif" alt="Coffee Steam by a Night Window" width="360">
 
@@ -123,7 +151,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `coffee` `steam` `night` `cozy`
 
-### 9. Espresso Steam Cinemagraph
+### 11. Espresso Steam Cinemagraph
 
 <img src="../gifs/espresso-steam-cinemagraph.gif" alt="Espresso Steam Cinemagraph" width="360">
 
@@ -139,7 +167,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `cinemagraph` `steam` `product`
 
-### 10. Hand-drawn coffee cup with rising steam
+### 12. Hand-drawn coffee cup with rising steam
 
 <img src="../gifs/handdrawn-coffee-steam.gif" alt="Hand-drawn coffee cup with rising steam" width="360">
 
@@ -155,7 +183,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `hand-drawn` `cozy`
 
-### 11. Latte art with rising steam in a sunny cafe
+### 13. Latte art with rising steam in a sunny cafe
 
 <img src="../gifs/latte-art-steam-cafe.gif" alt="Latte art with rising steam in a sunny cafe" width="360">
 
@@ -171,7 +199,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `cafe` `steam`
 
-### 12. Pizza slice cheese pull
+### 14. Pizza slice cheese pull
 
 <img src="../gifs/pizza-cheese-pull.gif" alt="Pizza slice cheese pull" width="360">
 
@@ -185,7 +213,7 @@ A hand lifts one slice of pepperoni pizza away from the whole pie, long strings 
 
 `pizza` `cheese` `food`
 
-### 13. Milk tea pearls pour
+### 15. Milk tea pearls pour
 
 <img src="../gifs/boba-pearls-pour.gif" alt="Milk tea pearls pour" width="360">
 

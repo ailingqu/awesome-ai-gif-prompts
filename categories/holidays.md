@@ -1,8 +1,50 @@
-# Holidays & Greetings · 10 prompts
+# Holidays & Greetings · 13 prompts
 
 [← README](../README.md)
 
-### 1. Menorah Candles Lighting Up
+### 1. Party Popper Confetti Burst
+
+<img src="../gifs/party-popper-confetti-burst.gif" alt="Party Popper Confetti Burst" width="360">
+
+<sub>16 frames · 308×308 · 1.9s · gpt-image-2.6 · generated 2026-12-01</sub>
+
+**Prompt**
+
+```text
+A striped paper party popper on a deep navy background bursts open, shooting colorful confetti and curly streamers that drift slowly back down, no text.
+```
+
+`new year` `party` `confetti` `celebration`
+
+### 2. Plush Reindeer Bell Jingle
+
+<img src="../gifs/plush-reindeer-bell-jingle.gif" alt="Plush Reindeer Bell Jingle" width="360">
+
+<sub>9 frames · 414×412 · 1.3s · gpt-image-2.6 · generated 2026-12-01</sub>
+
+**Prompt**
+
+```text
+A plush brown reindeer toy with stubby felt antlers and a red ribbon collar, sitting on a snowy windowsill and shaking its head so the little gold bell swings side to side.
+```
+
+`reindeer` `plush` `bell` `christmas`
+
+### 3. Christmas Tree Star Twinkle
+
+<img src="../gifs/christmas-tree-star-twinkle.gif" alt="Christmas Tree Star Twinkle" width="360">
+
+<sub>9 frames · 414×413 · 1.6s · gpt-image-2.6 · generated 2026-12-01</sub>
+
+**Prompt**
+
+```text
+A small decorated Christmas tree in a cozy living-room corner, the gold star on top twinkling on and off while round glass ornaments sway gently on the branches.
+```
+
+`christmas` `tree` `star` `holiday`
+
+### 4. Menorah Candles Lighting Up
 
 <img src="../gifs/hanukkah-candles-light-up.gif" alt="Menorah Candles Lighting Up" width="360">
 
@@ -16,7 +58,7 @@ A simple brass menorah on a windowsill at night; its candles light up one after 
 
 `hanukkah` `menorah` `candles` `holiday`
 
-### 2. Penguin Snow Globe Swirl
+### 5. Penguin Snow Globe Swirl
 
 <img src="../gifs/snow-globe-penguin-shake.gif" alt="Penguin Snow Globe Swirl" width="360">
 
@@ -30,7 +72,7 @@ A glass snow globe on a wooden table holds a tiny penguin in a red scarf; snow s
 
 `snow globe` `penguin` `winter` `christmas`
 
-### 3. Advent Calendar Door Pop
+### 6. Advent Calendar Door Pop
 
 <img src="../gifs/advent-calendar-door-pop.gif" alt="Advent Calendar Door Pop" width="360">
 
@@ -44,7 +86,7 @@ A cozy wooden advent calendar on a dark green wall; the small door numbered 1 sw
 
 `advent` `christmas` `december` `calendar`
 
-### 4. Paper Craft Turkey Fanning Its Feathers
+### 7. Paper Craft Turkey Fanning Its Feathers
 
 <img src="../gifs/paper-turkey-feather-fan.gif" alt="Paper Craft Turkey Fanning Its Feathers" width="360">
 
@@ -58,7 +100,7 @@ A hand-cut paper craft turkey glued on kraft paper fans its tail of orange, yell
 
 `thanksgiving` `paper-craft` `turkey` `card`
 
-### 5. Wreath Bell on a Blue Door
+### 8. Wreath Bell on a Blue Door
 
 <img src="../gifs/cranberry-wreath-door-bell.gif" alt="Wreath Bell on a Blue Door" width="360">
 
@@ -72,7 +114,7 @@ A round wreath of pine branches and red cranberries hangs on a dark blue front d
 
 `christmas` `wreath` `greeting` `winter`
 
-### 6. Retro Christmas Dancer with Cartoon-Eye Glasses
+### 9. Retro Christmas Dancer with Cartoon-Eye Glasses
 
 <img src="../gifs/retro-christmas-dancer-cartoon-glasses.gif" alt="Retro Christmas Dancer with Cartoon-Eye Glasses" width="360">
 
@@ -88,7 +130,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `christmas` `dance` `retro` `90s` `portrait`
 
-### 7. Gift Box Pops Open with a Little Ghost
+### 10. Gift Box Pops Open with a Little Ghost
 
 <img src="../gifs/clay-gift-box-ghost-pop.gif" alt="Gift Box Pops Open with a Little Ghost" width="360">
 
@@ -104,7 +146,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `gift` `surprise` `3d` `blender` `squash-and-stretch` `chinese`
 
-### 8. Felt-style birthday cake with a party kitten
+### 11. Felt-style birthday cake with a party kitten
 
 <img src="../gifs/felt-birthday-cake-kitten.gif" alt="Felt-style birthday cake with a party kitten" width="360">
 
@@ -120,7 +162,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `birthday` `felt` `greeting`
 
-### 9. Thank-you pie with rising steam
+### 12. Thank-you pie with rising steam
 
 <img src="../gifs/harvest-pie-steam.gif" alt="Thank-you pie with rising steam" width="360">
 
@@ -134,7 +176,7 @@ A whole pumpkin pie on a checkered cloth with three curls of steam rising and fa
 
 `thanksgiving` `pie` `thank you`
 
-### 10. Gingerbread house waving
+### 13. Gingerbread house waving
 
 <img src="../gifs/gingerbread-door-wave.gif" alt="Gingerbread house waving" width="360">
 

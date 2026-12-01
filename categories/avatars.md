@@ -1,8 +1,36 @@
-# Animated Avatars · 11 prompts
+# Animated Avatars · 13 prompts
 
 [← README](../README.md)
 
-### 1. Owl Adjusting Reading Glasses
+### 1. Sheep with Earmuffs Head Tilt
+
+<img src="../gifs/sheep-earmuffs-head-tilt-avatar.gif" alt="Sheep with Earmuffs Head Tilt" width="360">
+
+<sub>8 frames · 412×410 · 1.1s · gpt-image-2.6 · generated 2026-12-01</sub>
+
+**Prompt**
+
+```text
+A fluffy white sheep with a dark face and fuzzy lavender earmuffs, head-and-shoulders portrait on a pale yellow circle, tilting its head to one side and back.
+```
+
+`sheep` `avatar` `earmuffs` `winter`
+
+### 2. Polar Bear Cub in a Beanie
+
+<img src="../gifs/polar-bear-cub-beanie-avatar.gif" alt="Polar Bear Cub in a Beanie" width="360">
+
+<sub>8 frames · 412×414 · 1.4s · gpt-image-2.6 · generated 2026-12-01</sub>
+
+**Prompt**
+
+```text
+A round, fluffy polar bear cub wearing a knitted teal beanie with a pom-pom, head-and-shoulders portrait centered on a soft pink circle, blinking slowly and giving a small smile.
+```
+
+`polar bear` `avatar` `beanie` `cute`
+
+### 3. Owl Adjusting Reading Glasses
 
 <img src="../gifs/owl-reading-glasses-avatar.gif" alt="Owl Adjusting Reading Glasses" width="360">
 
@@ -16,7 +44,7 @@ Round profile avatar of a brown barn owl wearing tiny round reading glasses, cen
 
 `owl` `avatar` `glasses` `smart`
 
-### 2. Axolotl Blowing Bubbles
+### 4. Axolotl Blowing Bubbles
 
 <img src="../gifs/axolotl-bubble-avatar.gif" alt="Axolotl Blowing Bubbles" width="360">
 
@@ -30,7 +58,7 @@ Round profile avatar of a pink axolotl with frilly gills, head and shoulders cen
 
 `axolotl` `avatar` `cute` `bubbles`
 
-### 3. Raccoon in a Hoodie Head Tilt
+### 5. Raccoon in a Hoodie Head Tilt
 
 <img src="../gifs/raccoon-hoodie-head-tilt.gif" alt="Raccoon in a Hoodie Head Tilt" width="360">
 
@@ -44,7 +72,7 @@ Circular profile avatar of a raccoon in a mustard yellow hoodie, tilting its hea
 
 `avatar` `raccoon` `flat` `hoodie`
 
-### 4. Hedgehog in Sunglasses Avatar
+### 6. Hedgehog in Sunglasses Avatar
 
 <img src="../gifs/hedgehog-sunglasses-avatar.gif" alt="Hedgehog in Sunglasses Avatar" width="360">
 
@@ -58,7 +86,7 @@ Circular profile avatar of a round brown hedgehog wearing small heart-shaped pin
 
 `avatar` `hedgehog` `3d` `cute`
 
-### 5. Orange Cat Mascot with a Lantern
+### 7. Orange Cat Mascot with a Lantern
 
 <img src="../gifs/lantern-cat-mascot-hello.gif" alt="Orange Cat Mascot with a Lantern" width="360">
 
@@ -74,7 +102,7 @@ A cheerful round orange cat mascot with a tiny lantern, waving hello and blinkin
 
 `cat` `mascot` `lantern`
 
-### 6. Orange Fox Mascot Hello
+### 8. Orange Fox Mascot Hello
 
 <img src="../gifs/fox-brand-mascot-hello.gif" alt="Orange Fox Mascot Hello" width="360">
 
@@ -90,7 +118,7 @@ A cute orange fox brand mascot waving hello and blinking, flat vector sticker st
 
 `fox` `mascot` `wave`
 
-### 7. Potted Cactus Mascot Wave
+### 9. Potted Cactus Mascot Wave
 
 <img src="../gifs/terracotta-cactus-mascot-wave.gif" alt="Potted Cactus Mascot Wave" width="360">
 
@@ -106,7 +134,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A cheerful ca
 
 `cactus` `mascot` `wave`
 
-### 8. Teal Owl Wing Wave
+### 10. Teal Owl Wing Wave
 
 <img src="../gifs/teal-owl-wing-wave.gif" alt="Teal Owl Wing Wave" width="360">
 
@@ -122,7 +150,7 @@ A seamless looping animation of one adorable rounded teal owl with amber eyes, c
 
 `owl` `mascot` `wave`
 
-### 9. Small Orange Robot Waving
+### 11. Small Orange Robot Waving
 
 <img src="../gifs/orange-robot-tiny-wave.gif" alt="Small Orange Robot Waving" width="360">
 
@@ -138,7 +166,7 @@ A friendly small orange robot waves one hand hello. Clean white background, fixe
 
 `robot` `wave` `3d` `mascot`
 
-### 10. Astronaut cat blinking
+### 12. Astronaut cat blinking
 
 <img src="../gifs/astronaut-cat-blink.gif" alt="Astronaut cat blinking" width="360">
 
@@ -152,7 +180,7 @@ Circular profile avatar of a grey cat inside a round astronaut helmet, blinking 
 
 `avatar` `cat` `space`
 
-### 11. Fox with headphones nodding
+### 13. Fox with headphones nodding
 
 <img src="../gifs/fox-headphones-nod.gif" alt="Fox with headphones nodding" width="360">
 

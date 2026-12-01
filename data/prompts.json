@@ -9198,6 +9198,136 @@
         "handle": "mokhames1987",
         "profile_url": "https://x.com/mokhames1987"
       }
+    },
+    {
+      "id": "christmas-tree-star-twinkle",
+      "category": "holidays",
+      "title": "Christmas Tree Star Twinkle",
+      "title_zh": "圣诞树顶星星闪烁",
+      "prompt": "A small decorated Christmas tree in a cozy living-room corner, the gold star on top twinkling on and off while round glass ornaments sway gently on the branches.",
+      "tags": [
+        "christmas",
+        "tree",
+        "star",
+        "holiday"
+      ]
+    },
+    {
+      "id": "plush-reindeer-bell-jingle",
+      "category": "holidays",
+      "title": "Plush Reindeer Bell Jingle",
+      "title_zh": "毛绒驯鹿摇铃铛",
+      "prompt": "A plush brown reindeer toy with stubby felt antlers and a red ribbon collar, sitting on a snowy windowsill and shaking its head so the little gold bell swings side to side.",
+      "tags": [
+        "reindeer",
+        "plush",
+        "bell",
+        "christmas"
+      ]
+    },
+    {
+      "id": "party-popper-confetti-burst",
+      "category": "holidays",
+      "title": "Party Popper Confetti Burst",
+      "title_zh": "礼花筒喷彩纸",
+      "prompt": "A striped paper party popper on a deep navy background bursts open, shooting colorful confetti and curly streamers that drift slowly back down, no text.",
+      "tags": [
+        "new year",
+        "party",
+        "confetti",
+        "celebration"
+      ]
+    },
+    {
+      "id": "pancake-stack-syrup-drip",
+      "category": "food",
+      "title": "Pancake Stack Syrup Drip",
+      "title_zh": "松饼淋枫糖浆",
+      "prompt": "A tall stack of fluffy golden pancakes topped with a melting pat of butter on a white plate, amber maple syrup slowly dripping down the sides.",
+      "tags": [
+        "pancake",
+        "syrup",
+        "breakfast",
+        "food"
+      ]
+    },
+    {
+      "id": "mulled-wine-cinnamon-steam",
+      "category": "food",
+      "title": "Mulled Wine with Cinnamon Steam",
+      "title_zh": "热红酒冒热气",
+      "prompt": "A clear glass mug of mulled wine with an orange slice and a cinnamon stick, steam curling up from the cup beside a frosty window with snow falling outside.",
+      "tags": [
+        "mulled wine",
+        "winter",
+        "drink",
+        "steam"
+      ]
+    },
+    {
+      "id": "polar-bear-cub-beanie-avatar",
+      "category": "avatars",
+      "title": "Polar Bear Cub in a Beanie",
+      "title_zh": "戴毛线帽的北极熊头像",
+      "prompt": "A round, fluffy polar bear cub wearing a knitted teal beanie with a pom-pom, head-and-shoulders portrait centered on a soft pink circle, blinking slowly and giving a small smile.",
+      "tags": [
+        "polar bear",
+        "avatar",
+        "beanie",
+        "cute"
+      ]
+    },
+    {
+      "id": "sheep-earmuffs-head-tilt-avatar",
+      "category": "avatars",
+      "title": "Sheep with Earmuffs Head Tilt",
+      "title_zh": "戴耳罩的小羊歪头",
+      "prompt": "A fluffy white sheep with a dark face and fuzzy lavender earmuffs, head-and-shoulders portrait on a pale yellow circle, tilting its head to one side and back.",
+      "tags": [
+        "sheep",
+        "avatar",
+        "earmuffs",
+        "winter"
+      ]
+    },
+    {
+      "id": "wireless-charger-ring-glow",
+      "category": "product",
+      "title": "Wireless Charger Ring Glow",
+      "title_zh": "无线充电座光圈脉动",
+      "prompt": "A smartphone resting on a round white wireless charging pad on a light oak desk, a soft blue ring of light pulsing around the edge of the pad, clean studio lighting.",
+      "tags": [
+        "charger",
+        "wireless",
+        "tech",
+        "product"
+      ]
+    },
+    {
+      "id": "cat-blanket-burrito-sticker",
+      "category": "stickers",
+      "title": "Cat Blanket Burrito",
+      "title_zh": "裹成卷饼的猫",
+      "prompt": "A chubby gray cat rolled up in a cream blanket like a burrito, sticker style with a thick white outline, only its head peeking out as it slowly blinks sleepy eyes.",
+      "tags": [
+        "cat",
+        "blanket",
+        "sleepy",
+        "sticker"
+      ]
+    },
+    {
+      "id": "snowy-cabin-chimney-smoke",
+      "category": "loops",
+      "title": "Snowy Cabin Chimney Smoke",
+      "title_zh": "雪中小屋炊烟",
+      "prompt": "A small wooden cabin on a snowy hillside at dusk, warm light glowing in the windows and gray smoke drifting from the chimney while light snow falls.",
+      "tags": [
+        "cabin",
+        "snow",
+        "winter",
+        "cozy"
+      ]
     }
   ]
 }
