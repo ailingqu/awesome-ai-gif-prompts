@@ -7272,5 +7272,115 @@
     "generatedAt": "2026-12-01",
     "seconds": 50,
     "via": "vinano.ai"
+  },
+  "paper-snowflake-garland-sway": {
+    "width": 307,
+    "height": 306,
+    "frames": 16,
+    "durationMs": 1920,
+    "bytes": 509104,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-02",
+    "seconds": 64,
+    "via": "vinano.ai"
+  },
+  "new-year-sparkler-heart": {
+    "width": 414,
+    "height": 414,
+    "frames": 9,
+    "durationMs": 1440,
+    "bytes": 383360,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-02",
+    "seconds": 51,
+    "via": "vinano.ai"
+  },
+  "ramen-bowl-chopstick-lift": {
+    "width": 309,
+    "height": 299,
+    "frames": 16,
+    "durationMs": 2240,
+    "bytes": 705562,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-02",
+    "seconds": 77,
+    "via": "vinano.ai"
+  },
+  "strawberry-chocolate-dip": {
+    "width": 309,
+    "height": 309,
+    "frames": 16,
+    "durationMs": 2240,
+    "bytes": 659749,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-02",
+    "seconds": 57,
+    "via": "vinano.ai"
+  },
+  "penguin-scarf-wink-avatar": {
+    "width": 413,
+    "height": 414,
+    "frames": 9,
+    "durationMs": 1260,
+    "bytes": 533166,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-02",
+    "seconds": 51,
+    "via": "vinano.ai"
+  },
+  "corgi-beret-artist-avatar": {
+    "width": 414,
+    "height": 414,
+    "frames": 9,
+    "durationMs": 1440,
+    "bytes": 603135,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-02",
+    "seconds": 51,
+    "via": "vinano.ai"
+  },
+  "glass-candle-jar-flicker": {
+    "width": 309,
+    "height": 309,
+    "frames": 16,
+    "durationMs": 1920,
+    "bytes": 456634,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-02",
+    "seconds": 50,
+    "via": "vinano.ai"
+  },
+  "sleepy-sloth-coffee-sticker": {
+    "width": 307,
+    "height": 307,
+    "frames": 16,
+    "durationMs": 2880,
+    "bytes": 542293,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-02",
+    "seconds": 56,
+    "via": "vinano.ai"
+  },
+  "moon-phases-orbit-explainer": {
+    "width": 308,
+    "height": 308,
+    "frames": 16,
+    "durationMs": 1920,
+    "bytes": 240010,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-02",
+    "seconds": 45,
+    "via": "vinano.ai"
+  },
+  "clay-snowman-scarf-wave": {
+    "width": 309,
+    "height": 309,
+    "frames": 16,
+    "durationMs": 2240,
+    "bytes": 687977,
+    "model": "gpt-image-2.6",
+    "generatedAt": "2026-12-02",
+    "seconds": 141,
+    "via": "vinano.ai"
   }
 }

@@ -1,8 +1,36 @@
-# Animated Avatars · 13 prompts
+# Animated Avatars · 15 prompts
 
 [← README](../README.md)
 
-### 1. Sheep with Earmuffs Head Tilt
+### 1. Corgi Beret Artist Avatar
+
+<img src="../gifs/corgi-beret-artist-avatar.gif" alt="Corgi Beret Artist Avatar" width="360">
+
+<sub>9 frames · 414×414 · 1.4s · gpt-image-2.6 · generated 2026-12-02</sub>
+
+**Prompt**
+
+```text
+Circular profile avatar of a corgi wearing a tilted mustard beret on a soft lavender background, head and shoulders framed, ears perking up as it tilts its head and blinks.
+```
+
+`corgi` `avatar` `dog` `beret`
+
+### 2. Penguin Scarf Wink Avatar
+
+<img src="../gifs/penguin-scarf-wink-avatar.gif" alt="Penguin Scarf Wink Avatar" width="360">
+
+<sub>9 frames · 413×414 · 1.3s · gpt-image-2.6 · generated 2026-12-02</sub>
+
+**Prompt**
+
+```text
+Circular profile avatar of a chubby penguin wearing a striped mint scarf on a pale peach background, head and shoulders framed, giving a playful one-eye wink and a small smile.
+```
+
+`penguin` `avatar` `wink` `winter`
+
+### 3. Sheep with Earmuffs Head Tilt
 
 <img src="../gifs/sheep-earmuffs-head-tilt-avatar.gif" alt="Sheep with Earmuffs Head Tilt" width="360">
 
@@ -16,7 +44,7 @@ A fluffy white sheep with a dark face and fuzzy lavender earmuffs, head-and-shou
 
 `sheep` `avatar` `earmuffs` `winter`
 
-### 2. Polar Bear Cub in a Beanie
+### 4. Polar Bear Cub in a Beanie
 
 <img src="../gifs/polar-bear-cub-beanie-avatar.gif" alt="Polar Bear Cub in a Beanie" width="360">
 
@@ -30,7 +58,7 @@ A round, fluffy polar bear cub wearing a knitted teal beanie with a pom-pom, hea
 
 `polar bear` `avatar` `beanie` `cute`
 
-### 3. Owl Adjusting Reading Glasses
+### 5. Owl Adjusting Reading Glasses
 
 <img src="../gifs/owl-reading-glasses-avatar.gif" alt="Owl Adjusting Reading Glasses" width="360">
 
@@ -44,7 +72,7 @@ Round profile avatar of a brown barn owl wearing tiny round reading glasses, cen
 
 `owl` `avatar` `glasses` `smart`
 
-### 4. Axolotl Blowing Bubbles
+### 6. Axolotl Blowing Bubbles
 
 <img src="../gifs/axolotl-bubble-avatar.gif" alt="Axolotl Blowing Bubbles" width="360">
 
@@ -58,7 +86,7 @@ Round profile avatar of a pink axolotl with frilly gills, head and shoulders cen
 
 `axolotl` `avatar` `cute` `bubbles`
 
-### 5. Raccoon in a Hoodie Head Tilt
+### 7. Raccoon in a Hoodie Head Tilt
 
 <img src="../gifs/raccoon-hoodie-head-tilt.gif" alt="Raccoon in a Hoodie Head Tilt" width="360">
 
@@ -72,7 +100,7 @@ Circular profile avatar of a raccoon in a mustard yellow hoodie, tilting its hea
 
 `avatar` `raccoon` `flat` `hoodie`
 
-### 6. Hedgehog in Sunglasses Avatar
+### 8. Hedgehog in Sunglasses Avatar
 
 <img src="../gifs/hedgehog-sunglasses-avatar.gif" alt="Hedgehog in Sunglasses Avatar" width="360">
 
@@ -86,7 +114,7 @@ Circular profile avatar of a round brown hedgehog wearing small heart-shaped pin
 
 `avatar` `hedgehog` `3d` `cute`
 
-### 7. Orange Cat Mascot with a Lantern
+### 9. Orange Cat Mascot with a Lantern
 
 <img src="../gifs/lantern-cat-mascot-hello.gif" alt="Orange Cat Mascot with a Lantern" width="360">
 
@@ -102,7 +130,7 @@ A cheerful round orange cat mascot with a tiny lantern, waving hello and blinkin
 
 `cat` `mascot` `lantern`
 
-### 8. Orange Fox Mascot Hello
+### 10. Orange Fox Mascot Hello
 
 <img src="../gifs/fox-brand-mascot-hello.gif" alt="Orange Fox Mascot Hello" width="360">
 
@@ -118,7 +146,7 @@ A cute orange fox brand mascot waving hello and blinking, flat vector sticker st
 
 `fox` `mascot` `wave`
 
-### 9. Potted Cactus Mascot Wave
+### 11. Potted Cactus Mascot Wave
 
 <img src="../gifs/terracotta-cactus-mascot-wave.gif" alt="Potted Cactus Mascot Wave" width="360">
 
@@ -134,7 +162,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A cheerful ca
 
 `cactus` `mascot` `wave`
 
-### 10. Teal Owl Wing Wave
+### 12. Teal Owl Wing Wave
 
 <img src="../gifs/teal-owl-wing-wave.gif" alt="Teal Owl Wing Wave" width="360">
 
@@ -150,7 +178,7 @@ A seamless looping animation of one adorable rounded teal owl with amber eyes, c
 
 `owl` `mascot` `wave`
 
-### 11. Small Orange Robot Waving
+### 13. Small Orange Robot Waving
 
 <img src="../gifs/orange-robot-tiny-wave.gif" alt="Small Orange Robot Waving" width="360">
 
@@ -166,7 +194,7 @@ A friendly small orange robot waves one hand hello. Clean white background, fixe
 
 `robot` `wave` `3d` `mascot`
 
-### 12. Astronaut cat blinking
+### 14. Astronaut cat blinking
 
 <img src="../gifs/astronaut-cat-blink.gif" alt="Astronaut cat blinking" width="360">
 
@@ -180,7 +208,7 @@ Circular profile avatar of a grey cat inside a round astronaut helmet, blinking 
 
 `avatar` `cat` `space`
 
-### 13. Fox with headphones nodding
+### 15. Fox with headphones nodding
 
 <img src="../gifs/fox-headphones-nod.gif" alt="Fox with headphones nodding" width="360">
 

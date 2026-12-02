@@ -1,8 +1,36 @@
-# 动态头像 · 13 条提示词
+# 动态头像 · 15 条提示词
 
 [← README](../README_zh.md)
 
-### 1. 戴耳罩的小羊歪头
+### 1. 贝雷帽柯基画家头像
+
+<img src="../gifs/corgi-beret-artist-avatar.gif" alt="贝雷帽柯基画家头像" width="360">
+
+<sub>9 帧 · 414×414 · 1.4s · gpt-image-2.6 · 生成于 2026-12-02</sub>
+
+**提示词**
+
+```text
+Circular profile avatar of a corgi wearing a tilted mustard beret on a soft lavender background, head and shoulders framed, ears perking up as it tilts its head and blinks.
+```
+
+`corgi` `avatar` `dog` `beret`
+
+### 2. 围巾企鹅眨眼头像
+
+<img src="../gifs/penguin-scarf-wink-avatar.gif" alt="围巾企鹅眨眼头像" width="360">
+
+<sub>9 帧 · 413×414 · 1.3s · gpt-image-2.6 · 生成于 2026-12-02</sub>
+
+**提示词**
+
+```text
+Circular profile avatar of a chubby penguin wearing a striped mint scarf on a pale peach background, head and shoulders framed, giving a playful one-eye wink and a small smile.
+```
+
+`penguin` `avatar` `wink` `winter`
+
+### 3. 戴耳罩的小羊歪头
 
 <img src="../gifs/sheep-earmuffs-head-tilt-avatar.gif" alt="戴耳罩的小羊歪头" width="360">
 
@@ -16,7 +44,7 @@ A fluffy white sheep with a dark face and fuzzy lavender earmuffs, head-and-shou
 
 `sheep` `avatar` `earmuffs` `winter`
 
-### 2. 戴毛线帽的北极熊头像
+### 4. 戴毛线帽的北极熊头像
 
 <img src="../gifs/polar-bear-cub-beanie-avatar.gif" alt="戴毛线帽的北极熊头像" width="360">
 
@@ -30,7 +58,7 @@ A round, fluffy polar bear cub wearing a knitted teal beanie with a pom-pom, hea
 
 `polar bear` `avatar` `beanie` `cute`
 
-### 3. 扶眼镜的猫头鹰头像
+### 5. 扶眼镜的猫头鹰头像
 
 <img src="../gifs/owl-reading-glasses-avatar.gif" alt="扶眼镜的猫头鹰头像" width="360">
 
@@ -44,7 +72,7 @@ Round profile avatar of a brown barn owl wearing tiny round reading glasses, cen
 
 `owl` `avatar` `glasses` `smart`
 
-### 4. 吹泡泡的六角恐龙头像
+### 6. 吹泡泡的六角恐龙头像
 
 <img src="../gifs/axolotl-bubble-avatar.gif" alt="吹泡泡的六角恐龙头像" width="360">
 
@@ -58,7 +86,7 @@ Round profile avatar of a pink axolotl with frilly gills, head and shoulders cen
 
 `axolotl` `avatar` `cute` `bubbles`
 
-### 5. 穿卫衣的浣熊歪头
+### 7. 穿卫衣的浣熊歪头
 
 <img src="../gifs/raccoon-hoodie-head-tilt.gif" alt="穿卫衣的浣熊歪头" width="360">
 
@@ -72,7 +100,7 @@ Circular profile avatar of a raccoon in a mustard yellow hoodie, tilting its hea
 
 `avatar` `raccoon` `flat` `hoodie`
 
-### 6. 戴墨镜的刺猬头像
+### 8. 戴墨镜的刺猬头像
 
 <img src="../gifs/hedgehog-sunglasses-avatar.gif" alt="戴墨镜的刺猬头像" width="360">
 
@@ -86,7 +114,7 @@ Circular profile avatar of a round brown hedgehog wearing small heart-shaped pin
 
 `avatar` `hedgehog` `3d` `cute`
 
-### 7. 提灯橘猫吉祥物打招呼
+### 9. 提灯橘猫吉祥物打招呼
 
 <img src="../gifs/lantern-cat-mascot-hello.gif" alt="提灯橘猫吉祥物打招呼" width="360">
 
@@ -102,7 +130,7 @@ A cheerful round orange cat mascot with a tiny lantern, waving hello and blinkin
 
 `cat` `mascot` `lantern`
 
-### 8. 橙色狐狸品牌吉祥物打招呼
+### 10. 橙色狐狸品牌吉祥物打招呼
 
 <img src="../gifs/fox-brand-mascot-hello.gif" alt="橙色狐狸品牌吉祥物打招呼" width="360">
 
@@ -118,7 +146,7 @@ A cute orange fox brand mascot waving hello and blinking, flat vector sticker st
 
 `fox` `mascot` `wave`
 
-### 9. 陶盆仙人掌吉祥物招手
+### 11. 陶盆仙人掌吉祥物招手
 
 <img src="../gifs/terracotta-cactus-mascot-wave.gif" alt="陶盆仙人掌吉祥物招手" width="360">
 
@@ -134,7 +162,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A cheerful ca
 
 `cactus` `mascot` `wave`
 
-### 10. 青色猫头鹰挥翅
+### 12. 青色猫头鹰挥翅
 
 <img src="../gifs/teal-owl-wing-wave.gif" alt="青色猫头鹰挥翅" width="360">
 
@@ -150,7 +178,7 @@ A seamless looping animation of one adorable rounded teal owl with amber eyes, c
 
 `owl` `mascot` `wave`
 
-### 11. 橙色小机器人挥手
+### 13. 橙色小机器人挥手
 
 <img src="../gifs/orange-robot-tiny-wave.gif" alt="橙色小机器人挥手" width="360">
 
@@ -166,7 +194,7 @@ A friendly small orange robot waves one hand hello. Clean white background, fixe
 
 `robot` `wave` `3d` `mascot`
 
-### 12. 宇航员猫咪眨眼头像
+### 14. 宇航员猫咪眨眼头像
 
 <img src="../gifs/astronaut-cat-blink.gif" alt="宇航员猫咪眨眼头像" width="360">
 
@@ -180,7 +208,7 @@ Circular profile avatar of a grey cat inside a round astronaut helmet, blinking 
 
 `avatar` `cat` `space`
 
-### 13. 戴耳机点头的狐狸头像
+### 15. 戴耳机点头的狐狸头像
 
 <img src="../gifs/fox-headphones-nod.gif" alt="戴耳机点头的狐狸头像" width="360">
 

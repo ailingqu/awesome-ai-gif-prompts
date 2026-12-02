@@ -9328,6 +9328,136 @@
         "winter",
         "cozy"
       ]
+    },
+    {
+      "id": "paper-snowflake-garland-sway",
+      "category": "holidays",
+      "title": "Paper Snowflake Garland Sway",
+      "title_zh": "剪纸雪花彩带摇摆",
+      "prompt": "A string of white cut-paper snowflakes hanging across a dark blue wall, the garland swaying gently side to side while the snowflakes slowly spin on their threads.",
+      "tags": [
+        "winter",
+        "paper craft",
+        "snowflake",
+        "decoration"
+      ]
+    },
+    {
+      "id": "clay-snowman-scarf-wave",
+      "category": "holidays",
+      "title": "Clay Snowman Scarf Wave",
+      "title_zh": "黏土雪人挥手",
+      "prompt": "A round clay snowman with a knitted red scarf and a carrot nose standing on soft snow, lifting one twig arm to wave hello while the scarf tail flutters in a light breeze.",
+      "tags": [
+        "snowman",
+        "clay",
+        "winter",
+        "greeting"
+      ]
+    },
+    {
+      "id": "new-year-sparkler-heart",
+      "category": "holidays",
+      "title": "New Year Sparkler Heart",
+      "title_zh": "新年仙女棒画爱心",
+      "prompt": "A gloved hand holding a lit sparkler against a black night sky, tracing a glowing golden heart in the air with bright sparks scattering from the tip.",
+      "tags": [
+        "new year",
+        "sparkler",
+        "heart",
+        "night"
+      ]
+    },
+    {
+      "id": "ramen-bowl-chopstick-lift",
+      "category": "food",
+      "title": "Ramen Bowl Chopstick Lift",
+      "title_zh": "筷子夹起拉面",
+      "prompt": "A steaming bowl of ramen with a soft-boiled egg and green onions on a wooden counter, a pair of chopsticks lifting a bundle of noodles up from the broth as steam rises.",
+      "tags": [
+        "ramen",
+        "noodles",
+        "steam",
+        "japanese food"
+      ]
+    },
+    {
+      "id": "strawberry-chocolate-dip",
+      "category": "food",
+      "title": "Strawberry Chocolate Dip",
+      "title_zh": "草莓蘸巧克力",
+      "prompt": "A fresh strawberry held by its stem dipping into a bowl of glossy melted dark chocolate, rising back out coated and shiny with a slow drip falling from the tip.",
+      "tags": [
+        "strawberry",
+        "chocolate",
+        "dessert",
+        "close-up"
+      ]
+    },
+    {
+      "id": "penguin-scarf-wink-avatar",
+      "category": "avatars",
+      "title": "Penguin Scarf Wink Avatar",
+      "title_zh": "围巾企鹅眨眼头像",
+      "prompt": "Circular profile avatar of a chubby penguin wearing a striped mint scarf on a pale peach background, head and shoulders framed, giving a playful one-eye wink and a small smile.",
+      "tags": [
+        "penguin",
+        "avatar",
+        "wink",
+        "winter"
+      ]
+    },
+    {
+      "id": "corgi-beret-artist-avatar",
+      "category": "avatars",
+      "title": "Corgi Beret Artist Avatar",
+      "title_zh": "贝雷帽柯基画家头像",
+      "prompt": "Circular profile avatar of a corgi wearing a tilted mustard beret on a soft lavender background, head and shoulders framed, ears perking up as it tilts its head and blinks.",
+      "tags": [
+        "corgi",
+        "avatar",
+        "dog",
+        "beret"
+      ]
+    },
+    {
+      "id": "glass-candle-jar-flicker",
+      "category": "product",
+      "title": "Glass Candle Jar Flicker",
+      "title_zh": "玻璃香薰蜡烛跳动",
+      "prompt": "A frosted amber glass candle jar with a blank cream label on a light oak table, the flame flickering softly and casting a warm glow that pulses on the wall behind it.",
+      "tags": [
+        "candle",
+        "product",
+        "home decor",
+        "warm light"
+      ]
+    },
+    {
+      "id": "sleepy-sloth-coffee-sticker",
+      "category": "stickers",
+      "title": "Sleepy Sloth Coffee Sticker",
+      "title_zh": "困倦树懒喝咖啡贴纸",
+      "prompt": "Sticker-style cartoon of a sleepy sloth in pajamas hugging a giant coffee mug on a white background, eyelids drooping shut then snapping open after a sip.",
+      "tags": [
+        "sloth",
+        "coffee",
+        "sleepy",
+        "sticker"
+      ]
+    },
+    {
+      "id": "moon-phases-orbit-explainer",
+      "category": "explainers",
+      "title": "Moon Phases Orbit Explainer",
+      "title_zh": "月相变化科普",
+      "prompt": "Simple flat diagram on a navy background with the Earth in the center and the Moon circling it, the sunlit half of the Moon shifting so its visible shape cycles from new to full and back.",
+      "tags": [
+        "moon",
+        "astronomy",
+        "diagram",
+        "science"
+      ]
     }
   ]
 }
