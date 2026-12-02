@@ -26,6 +26,7 @@ const T = {
       'GPT Image 2.6 can return an animated GIF instead of a still image when you request `output_format: "gif"`. The model decides the frame count, timing and pixel size on its own.',
       'Each prompt in this repo is sent with one extra sentence appended, which asks for a clean loop:',
     ],
+    howFlow: (d) => `Since ${d} our own daily examples are made in Google Flow instead: the same prompt, with the same extra sentence, goes to a video model, and the 4-second clip it returns is converted to a GIF (resized, lower frame rate, compressed — nothing is cropped or retouched). Those entries say so in the line under the GIF, for example \`Omni 1.2 Flash (Google Flow, video to GIF)\`. A video model returns a wide or tall clip rather than a square sticker, so the same prompt will look different when you run it with GPT Image 2.6.`,
     formula: 'Prompt formula',
     formulaBody: '**Subject** (one clear character or object) + **Motion** (1–2 verbs: waving, bouncing, drifting, flickering) + **Style** (flat illustration, chibi sticker, pixel art, photo) + **Background** (plain, high-contrast color for stickers)',
     tips: 'Tips',
@@ -72,6 +73,7 @@ const T = {
       '在请求里设置 `output_format: "gif"`，GPT Image 2.6 就会直接返回 GIF 动图而不是静态图。帧数、每帧时长和尺寸由模型自行决定。',
       '本仓库的每条提示词在发送时都会追加一句话，要求生成无缝循环：',
     ],
+    howFlow: (d) => `${d} 起，自有示例改在 Google Flow 里生成：同一条提示词（同样追加上面那句话）交给视频模型，得到的 4 秒短片再转成 GIF（只缩小尺寸、降低帧率并压缩，不裁剪、不修图）。这类条目在 GIF 下方那一行有标注，例如 \`Omni 1.2 Flash (Google Flow, video to GIF)\`。视频模型出的是横版或竖版短片，不是方形贴纸，所以同一条提示词用 GPT Image 2.6 生成，观感会不一样。`,
     formula: '提示词公式',
     formulaBody: '**主体**（一个清晰的角色或物体）+ **动作**（1–2 个动词：挥手、弹跳、飘动、闪烁）+ **风格**（扁平插画、Q 版贴纸、像素风、摄影）+ **背景**（做贴纸时用纯色、高对比背景）',
     tips: '技巧',
@@ -172,6 +174,9 @@ async function build(lang) {
   out.push(`- [${t.api}](#${slug(t.api)})`, '');
 
   out.push(`## ${t.how}`, '', t.howBody[0], '', t.howBody[1], '', '```text', data.loopSuffix, '```', '');
+  // 有 Google Flow 生成的自有示例时才写这一段；起始日期取这类示例里最早的 generatedAt
+  const flowSince = Object.values(results).filter((r) => r.via === 'Google Flow' && r.generatedAt).map((r) => r.generatedAt).sort()[0];
+  if (flowSince) out.push(t.howFlow(flowSince), '');
   out.push(`### ${t.formula}`, '', t.formulaBody, '');
   out.push(`### ${t.tips}`, '', ...t.tipsList.map((s) => `- ${s}`), '');
 
