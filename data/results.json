@@ -7382,5 +7382,115 @@
     "generatedAt": "2026-12-02",
     "seconds": 141,
     "via": "vinano.ai"
+  },
+  "christmas-cookie-sprinkle-shake": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 857987,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-04",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "desert-dunes-wind-loop": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 427165,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-04",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "earth-axial-tilt-seasons": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 297535,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-04",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "hotpot-broth-bubble": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 1013229,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-04",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "insulated-tumbler-ice-clink": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 497891,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-04",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "kinara-candles-glow": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 572990,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-04",
+    "seconds": 47,
+    "via": "Google Flow"
+  },
+  "koala-headphones-nod-avatar": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 769403,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-04",
+    "seconds": 54,
+    "via": "Google Flow"
+  },
+  "octopus-juggling-oranges-sticker": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 705148,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-04",
+    "seconds": 46,
+    "via": "Google Flow"
+  },
+  "snow-leopard-mitten-wave-avatar": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 946060,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-04",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "waffle-butter-melt": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 510205,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-04",
+    "seconds": 44,
+    "via": "Google Flow"
   }
 }

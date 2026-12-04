@@ -9458,6 +9458,136 @@
         "diagram",
         "science"
       ]
+    },
+    {
+      "id": "kinara-candles-glow",
+      "category": "holidays",
+      "title": "Kinara Candles Glow",
+      "title_zh": "七烛台烛光",
+      "prompt": "Flat warm illustration of a wooden candle holder with seven candles, three red, one black and three green, standing on a woven mat; the flames flicker softly and a gentle golden glow pulses on the wall behind. Fixed camera, no cuts, no zoom, no text.",
+      "tags": [
+        "kwanzaa",
+        "candles",
+        "holiday",
+        "warm"
+      ]
+    },
+    {
+      "id": "christmas-cookie-sprinkle-shake",
+      "category": "holidays",
+      "title": "Christmas Cookie Sprinkles",
+      "title_zh": "圣诞饼干撒糖粒",
+      "prompt": "Top-down view of a star-shaped sugar cookie with white icing on a red checkered cloth, colorful sprinkles falling from above and bouncing onto the icing. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "christmas",
+        "cookie",
+        "baking",
+        "holiday"
+      ]
+    },
+    {
+      "id": "waffle-butter-melt",
+      "category": "food",
+      "title": "Waffle Butter Melt",
+      "title_zh": "华夫饼黄油融化",
+      "prompt": "Close-up of a golden square waffle on a white plate, a cube of butter on top slowly melting and running into the grid pockets while thin steam rises. Soft morning light, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "waffle",
+        "breakfast",
+        "butter",
+        "food"
+      ]
+    },
+    {
+      "id": "hotpot-broth-bubble",
+      "category": "food",
+      "title": "Hot Pot Broth Bubbles",
+      "title_zh": "鸳鸯火锅翻滚",
+      "prompt": "Overhead view of a split hot pot, one side red chili broth and the other clear mushroom broth, both bubbling steadily while chopsticks dip a slice of mushroom in and lift it out. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "hotpot",
+        "soup",
+        "chinese food",
+        "steam"
+      ]
+    },
+    {
+      "id": "koala-headphones-nod-avatar",
+      "category": "avatars",
+      "title": "Koala Headphones Nod",
+      "title_zh": "戴耳机点头的考拉",
+      "prompt": "Cute chibi koala wearing chunky yellow headphones, eyes closed, nodding its head to a beat with a small smile, centered on a mint green circle background. Flat cartoon style, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "koala",
+        "avatar",
+        "music",
+        "cute"
+      ]
+    },
+    {
+      "id": "snow-leopard-mitten-wave-avatar",
+      "category": "avatars",
+      "title": "Snow Leopard Mitten Wave",
+      "title_zh": "戴手套挥手的雪豹",
+      "prompt": "Round-faced chibi snow leopard wearing red knitted mittens, waving one paw hello and blinking, with soft snowflakes drifting behind it on a pale blue background. Flat cartoon avatar, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "snow leopard",
+        "avatar",
+        "winter",
+        "wave"
+      ]
+    },
+    {
+      "id": "earth-axial-tilt-seasons",
+      "category": "explainers",
+      "title": "Earth Tilt and Seasons",
+      "title_zh": "地轴倾斜与四季",
+      "prompt": "Simple flat diagram on a dark navy background: a glowing yellow Sun in the center and a tilted Earth circling it on a thin elliptical path, the Earth's axis staying pointed the same way so the lit half shifts between the northern and southern hemispheres. No text labels, fixed camera.",
+      "tags": [
+        "earth",
+        "seasons",
+        "astronomy",
+        "diagram"
+      ]
+    },
+    {
+      "id": "insulated-tumbler-ice-clink",
+      "category": "product",
+      "title": "Tumbler Ice Clink",
+      "title_zh": "保温杯冰块碰撞",
+      "prompt": "Clean product shot of a sage green stainless steel tumbler on a light stone pedestal, ice cubes dropping into it from above with small water droplets splashing, condensation beads forming on the sides. Studio lighting, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "tumbler",
+        "drinkware",
+        "product",
+        "ice"
+      ]
+    },
+    {
+      "id": "octopus-juggling-oranges-sticker",
+      "category": "stickers",
+      "title": "Octopus Juggling Oranges",
+      "title_zh": "杂耍橙子的章鱼",
+      "prompt": "Chibi pink octopus sticker with a thick white outline, juggling three oranges with its tentacles in a smooth circle and grinning proudly, on a plain lilac background. Flat cartoon style, fixed camera.",
+      "tags": [
+        "octopus",
+        "juggling",
+        "sticker",
+        "cute"
+      ]
+    },
+    {
+      "id": "desert-dunes-wind-loop",
+      "category": "loops",
+      "title": "Desert Dunes Wind",
+      "title_zh": "沙丘风吹",
+      "prompt": "Wide calm landscape of orange sand dunes under a soft pink dusk sky, wind lifting thin ribbons of sand off the dune crests while a few small clouds drift slowly. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "desert",
+        "dunes",
+        "wind",
+        "landscape"
+      ]
     }
   ]
 }

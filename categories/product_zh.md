@@ -1,8 +1,22 @@
-# 电商与产品展示 · 20 条提示词
+# 电商与产品展示 · 21 条提示词
 
 [← README](../README_zh.md)
 
-### 1. 玻璃香薰蜡烛跳动
+### 1. 保温杯冰块碰撞
+
+<img src="../gifs/insulated-tumbler-ice-clink.gif" alt="保温杯冰块碰撞" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-04</sub>
+
+**提示词**
+
+```text
+Clean product shot of a sage green stainless steel tumbler on a light stone pedestal, ice cubes dropping into it from above with small water droplets splashing, condensation beads forming on the sides. Studio lighting, fixed camera, no cuts, no zoom.
+```
+
+`tumbler` `drinkware` `product` `ice`
+
+### 2. 玻璃香薰蜡烛跳动
 
 <img src="../gifs/glass-candle-jar-flicker.gif" alt="玻璃香薰蜡烛跳动" width="360">
 
@@ -16,7 +30,7 @@ A frosted amber glass candle jar with a blank cream label on a light oak table, 
 
 `candle` `product` `home decor` `warm light`
 
-### 2. 无线充电座光圈脉动
+### 3. 无线充电座光圈脉动
 
 <img src="../gifs/wireless-charger-ring-glow.gif" alt="无线充电座光圈脉动" width="360">
 
@@ -30,7 +44,7 @@ A smartphone resting on a round white wireless charging pad on a light oak desk,
 
 `charger` `wireless` `tech` `product`
 
-### 3. 哑光黑咖啡杯冒热气
+### 4. 哑光黑咖啡杯冒热气
 
 <img src="../gifs/matte-black-mug-steam.gif" alt="哑光黑咖啡杯冒热气" width="360">
 
@@ -46,7 +60,7 @@ A matte black coffee mug on a wooden table, steam rising slowly.
 
 `mug` `coffee` `steam` `product`
 
-### 4. 智能音箱光环呼吸
+### 5. 智能音箱光环呼吸
 
 <img src="../gifs/smart-speaker-ring-pulse.gif" alt="智能音箱光环呼吸" width="360">
 
@@ -60,7 +74,7 @@ A tall hexagonal smart speaker made of dark walnut wood with a brass top stands 
 
 `smart speaker` `tech` `product` `glow`
 
-### 5. 口红旋出展示
+### 6. 口红旋出展示
 
 <img src="../gifs/lipstick-twist-up-product.gif" alt="口红旋出展示" width="360">
 
@@ -74,7 +88,7 @@ A matte gold lipstick tube stands on a blush pink podium; the cap lifts away and
 
 `lipstick` `cosmetics` `product` `beauty`
 
-### 6. 双肩包拉链拉开
+### 7. 双肩包拉链拉开
 
 <img src="../gifs/backpack-zipper-reveal.gif" alt="双肩包拉链拉开" width="360">
 
@@ -88,7 +102,7 @@ A forest green canvas backpack stands upright on a light grey studio floor; its 
 
 `backpack` `fashion` `product-shot` `ecommerce`
 
-### 7. 机械键盘按键波浪
+### 8. 机械键盘按键波浪
 
 <img src="../gifs/keyboard-keypress-wave.gif" alt="机械键盘按键波浪" width="360">
 
@@ -102,7 +116,7 @@ A compact mechanical keyboard with cream and sage green keycaps sits on a light 
 
 `keyboard` `tech` `product-shot` `desk`
 
-### 8. 磨砂香水瓶光带扫过
+### 9. 磨砂香水瓶光带扫过
 
 <img src="../gifs/frosted-perfume-light-band.gif" alt="磨砂香水瓶光带扫过" width="360">
 
@@ -118,7 +132,7 @@ A frosted glass perfume bottle on a round stone pedestal. The sequence: a soft b
 
 `perfume` `light-sweep` `product`
 
-### 9. NIGHT LAB 马克杯热气循环
+### 10. NIGHT LAB 马克杯热气循环
 
 <img src="../gifs/night-lab-mug-steam.gif" alt="NIGHT LAB 马克杯热气循环" width="360">
 
@@ -134,7 +148,7 @@ Seamless looping product animation. One ivory ceramic mug with a simple teal owl
 
 `mug` `steam` `product`
 
-### 10. 降噪耳机：喧嚣街头瞬间变白棚
+### 11. 降噪耳机：喧嚣街头瞬间变白棚
 
 <img src="../gifs/noise-cancelling-street-to-studio.gif" alt="降噪耳机：喧嚣街头瞬间变白棚" width="360">
 
@@ -150,7 +164,7 @@ Seamless looping product animation. One ivory ceramic mug with a simple teal owl
 
 `product` `headphones` `ad` `transformation`
 
-### 11. 石中剑360度旋转
+### 12. 石中剑360度旋转
 
 <img src="../gifs/sword-in-stone-360-turntable.gif" alt="石中剑360度旋转" width="360">
 
@@ -166,7 +180,7 @@ create a gif of a "3d legendary sword in a stone game asset" spinning full 360 d
 
 `3d` `game-asset` `turntable` `sword`
 
-### 12. 未来摩托车360度展示
+### 13. 未来摩托车360度展示
 
 <img src="../gifs/futuristic-motorbike-360-turntable.gif" alt="未来摩托车360度展示" width="360">
 
@@ -182,7 +196,7 @@ create a gif of a "AAA 3d futuristic motorbike game asset" spinning full 360 deg
 
 `3d` `game-asset` `turntable` `motorbike`
 
-### 13. 3D矮人模型360度旋转
+### 14. 3D矮人模型360度旋转
 
 <img src="../gifs/dwarf-axe-360-turntable.gif" alt="3D矮人模型360度旋转" width="360">
 
@@ -198,7 +212,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `3d` `game-asset` `turntable` `dwarf`
 
-### 14. 浴室翻新广告横幅热气升腾
+### 15. 浴室翻新广告横幅热气升腾
 
 <img src="../gifs/bath-remodel-steam-banner.gif" alt="浴室翻新广告横幅热气升腾" width="360">
 
@@ -214,7 +228,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `banner` `ad` `japanese`
 
-### 15. 耳机充电盒开合展示
+### 16. 耳机充电盒开合展示
 
 <img src="../gifs/earbuds-case-lid-open-close.gif" alt="耳机充电盒开合展示" width="360">
 
@@ -230,7 +244,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `product` `tech` `ecommerce`
 
-### 16. 耳机充电盒指示灯呼吸
+### 17. 耳机充电盒指示灯呼吸
 
 <img src="../gifs/earbuds-case-led-pulse.gif" alt="耳机充电盒指示灯呼吸" width="360">
 
@@ -246,7 +260,7 @@ Locked macro studio product shot on a dark brushed-aluminum desk. A matte smoke-
 
 `product` `tech` `macro`
 
-### 17. 咖啡豆袋主图＋浓缩咖啡热气
+### 18. 咖啡豆袋主图＋浓缩咖啡热气
 
 <img src="../gifs/coffee-bag-espresso-steam.gif" alt="咖啡豆袋主图＋浓缩咖啡热气" width="360">
 
@@ -262,7 +276,7 @@ Locked tripod commercial product shot in soft morning studio light. A matte terr
 
 `product` `coffee` `steam`
 
-### 18. 左右摇摆的水杯产品动图
+### 19. 左右摇摆的水杯产品动图
 
 <img src="../gifs/water-bottle-rock-product.gif" alt="左右摇摆的水杯产品动图" width="360">
 
@@ -278,7 +292,7 @@ Generate an actual animated GIF file, not a still picture, sprite sheet, video, 
 
 `product` `bottle` `api`
 
-### 19. 智能手表亮屏
+### 20. 智能手表亮屏
 
 <img src="../gifs/smartwatch-face-glow.gif" alt="智能手表亮屏" width="360">
 
@@ -292,7 +306,7 @@ A round matte black smartwatch with a sage green strap lies on a light stone sur
 
 `smartwatch` `wearable` `product shot`
 
-### 20. 转台上旋转的运动鞋
+### 21. 转台上旋转的运动鞋
 
 <img src="../gifs/sneaker-turntable-spin.gif" alt="转台上旋转的运动鞋" width="360">
 
