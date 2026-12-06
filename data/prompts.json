@@ -9588,6 +9588,136 @@
         "wind",
         "landscape"
       ]
+    },
+    {
+      "id": "chameleon-beanie-color-shift-avatar",
+      "category": "avatars",
+      "title": "Chameleon Color Shift Avatar",
+      "title_zh": "变色龙毛线帽头像",
+      "prompt": "Cute chibi chameleon wearing a mustard knit beanie, head and shoulders centered on a soft mint background, its skin slowly shifting from green to coral to teal while its big round eyes swivel left and right. Flat vector illustration, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "chameleon",
+        "avatar",
+        "color-shift",
+        "cute"
+      ]
+    },
+    {
+      "id": "hamster-chef-hat-nod-avatar",
+      "category": "avatars",
+      "title": "Hamster Chef Nod Avatar",
+      "title_zh": "仓鼠厨师帽点头头像",
+      "prompt": "Round golden hamster in a tall white chef hat, head and shoulders centered on a warm peach background, nodding happily twice with its cheeks puffing out, the hat wobbling. Soft 3D clay style, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "hamster",
+        "chef",
+        "avatar",
+        "nod"
+      ]
+    },
+    {
+      "id": "fennec-fox-earmuff-blink-avatar",
+      "category": "avatars",
+      "title": "Fennec Fox Earmuff Avatar",
+      "title_zh": "耳廓狐耳罩眨眼头像",
+      "prompt": "Fennec fox with oversized ears tucked under fluffy pink earmuffs, head and shoulders centered on a pale lavender background with light snowflakes drifting, the fox blinks slowly and its ears twitch once. Soft pastel illustration, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "fox",
+        "winter",
+        "avatar",
+        "blink"
+      ]
+    },
+    {
+      "id": "glass-bauble-branch-sway",
+      "category": "holidays",
+      "title": "Glass Bauble Sway",
+      "title_zh": "玻璃彩球枝头摇摆",
+      "prompt": "Close-up of a single deep red glass bauble hanging from a frosted pine branch, swaying gently side to side, warm string lights blurred into bokeh behind it, a small glint of light sliding across the glass surface. Cozy Christmas mood, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "christmas",
+        "ornament",
+        "bauble",
+        "holiday"
+      ]
+    },
+    {
+      "id": "paper-star-lantern-glow-spin",
+      "category": "holidays",
+      "title": "Paper Star Lantern Spin",
+      "title_zh": "纸星灯笼旋转发光",
+      "prompt": "A folded white paper star lantern hanging in a dark window, slowly rotating on its string, warm candlelight inside glowing through the paper and casting soft star-shaped shadows on the wall. Winter evening, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "lantern",
+        "star",
+        "holiday",
+        "winter"
+      ]
+    },
+    {
+      "id": "cinnamon-roll-icing-drizzle",
+      "category": "food",
+      "title": "Cinnamon Roll Icing Drizzle",
+      "title_zh": "肉桂卷淋糖霜",
+      "prompt": "Fresh cinnamon roll on a small ceramic plate, thick white icing drizzling from a spoon above in a slow ribbon and spreading into the swirls, light steam rising. Warm morning light on a wooden table, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "cinnamon-roll",
+        "pastry",
+        "icing",
+        "food"
+      ]
+    },
+    {
+      "id": "cheese-fondue-bread-dip",
+      "category": "food",
+      "title": "Cheese Fondue Dip",
+      "title_zh": "芝士火锅蘸面包",
+      "prompt": "Small cast iron fondue pot of bubbling melted cheese, a cube of bread on a long fork dipping in and lifting out with a stretchy cheese string, gentle bubbles popping on the surface. Cozy cabin table, warm light, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "fondue",
+        "cheese",
+        "winter",
+        "food"
+      ]
+    },
+    {
+      "id": "fountain-pen-turntable-ink-drop",
+      "category": "product",
+      "title": "Fountain Pen Ink Drop",
+      "title_zh": "钢笔转台墨滴",
+      "prompt": "Clean product shot of a navy blue fountain pen with a gold nib lying on a slowly rotating white turntable, a single drop of ink forming at the nib tip and falling onto a sheet of cream paper. Soft studio lighting, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "pen",
+        "stationery",
+        "product",
+        "turntable"
+      ]
+    },
+    {
+      "id": "pixel-ice-skating-pond-loop",
+      "category": "pixel-ui",
+      "title": "Pixel Ice Skating Pond",
+      "title_zh": "像素风冰湖滑冰",
+      "prompt": "16-bit pixel art scene of a small frozen pond at night ringed by snowy pine trees, two tiny skaters in red and blue scarves gliding in a circle on the ice, snow falling and lamp posts glowing. Retro game style, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "pixel-art",
+        "winter",
+        "skating",
+        "night"
+      ]
+    },
+    {
+      "id": "winter-pine-branch-snowfall-loop",
+      "category": "loops",
+      "title": "Pine Branch Snowfall",
+      "title_zh": "松枝落雪",
+      "prompt": "Close-up of a dark green pine branch heavy with fresh snow, the branch dipping slightly as a clump of snow slides off and falls, light snowflakes drifting down past it against a soft grey-blue sky. Quiet winter mood, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "winter",
+        "snow",
+        "nature",
+        "pine"
+      ]
     }
   ]
 }

@@ -7492,5 +7492,115 @@
     "generatedAt": "2026-12-04",
     "seconds": 44,
     "via": "Google Flow"
+  },
+  "chameleon-beanie-color-shift-avatar": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 638466,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-06",
+    "seconds": 49,
+    "via": "Google Flow"
+  },
+  "cheese-fondue-bread-dip": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 600720,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-06",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "cinnamon-roll-icing-drizzle": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 650989,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-06",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "fennec-fox-earmuff-blink-avatar": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 1015255,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-06",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "fountain-pen-turntable-ink-drop": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 393137,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-06",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "glass-bauble-branch-sway": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 780648,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-06",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "hamster-chef-hat-nod-avatar": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 687880,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-06",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "paper-star-lantern-glow-spin": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 767560,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-06",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "pixel-ice-skating-pond-loop": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 877116,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-06",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "winter-pine-branch-snowfall-loop": {
+    "width": 360,
+    "height": 202,
+    "frames": 24,
+    "durationMs": 4000,
+    "bytes": 950540,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-06",
+    "seconds": 44,
+    "via": "Google Flow"
   }
 }
