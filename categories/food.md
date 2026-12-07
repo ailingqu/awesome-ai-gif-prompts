@@ -1,8 +1,36 @@
-# Food & Drinks · 21 prompts
+# Food & Drinks · 23 prompts
 
 [← README](../README.md)
 
-### 1. Cheese Fondue Dip
+### 1. Churros Sugar Dusting
+
+<img src="../gifs/churros-cinnamon-sugar-dust.gif" alt="Churros Sugar Dusting" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-07</sub>
+
+**Prompt**
+
+```text
+Three golden ridged churros on brown paper next to a small cup of chocolate sauce, a sprinkle of cinnamon sugar falling from above and settling on the churros in a glittering shower. Warm cafe lighting, close-up, fixed camera, no cuts, no zoom.
+```
+
+`food` `churros` `dessert` `sugar`
+
+### 2. Strawberry Daifuku Cut
+
+<img src="../gifs/strawberry-daifuku-knife-cut.gif" alt="Strawberry Daifuku Cut" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-07</sub>
+
+**Prompt**
+
+```text
+Close-up of a round white strawberry daifuku on a small black slate plate, a knife slicing slowly down through the middle and the two halves parting to reveal a whole red strawberry wrapped in smooth red bean paste. Soft natural light, fixed camera, no cuts, no zoom.
+```
+
+`food` `mochi` `japanese-dessert` `strawberry`
+
+### 3. Cheese Fondue Dip
 
 <img src="../gifs/cheese-fondue-bread-dip.gif" alt="Cheese Fondue Dip" width="360">
 
@@ -16,7 +44,7 @@ Small cast iron fondue pot of bubbling melted cheese, a cube of bread on a long 
 
 `fondue` `cheese` `winter` `food`
 
-### 2. Cinnamon Roll Icing Drizzle
+### 4. Cinnamon Roll Icing Drizzle
 
 <img src="../gifs/cinnamon-roll-icing-drizzle.gif" alt="Cinnamon Roll Icing Drizzle" width="360">
 
@@ -30,7 +58,7 @@ Fresh cinnamon roll on a small ceramic plate, thick white icing drizzling from a
 
 `cinnamon-roll` `pastry` `icing` `food`
 
-### 3. Hot Pot Broth Bubbles
+### 5. Hot Pot Broth Bubbles
 
 <img src="../gifs/hotpot-broth-bubble.gif" alt="Hot Pot Broth Bubbles" width="360">
 
@@ -44,7 +72,7 @@ Overhead view of a split hot pot, one side red chili broth and the other clear m
 
 `hotpot` `soup` `chinese food` `steam`
 
-### 4. Waffle Butter Melt
+### 6. Waffle Butter Melt
 
 <img src="../gifs/waffle-butter-melt.gif" alt="Waffle Butter Melt" width="360">
 
@@ -58,7 +86,7 @@ Close-up of a golden square waffle on a white plate, a cube of butter on top slo
 
 `waffle` `breakfast` `butter` `food`
 
-### 5. Strawberry Chocolate Dip
+### 7. Strawberry Chocolate Dip
 
 <img src="../gifs/strawberry-chocolate-dip.gif" alt="Strawberry Chocolate Dip" width="360">
 
@@ -72,7 +100,7 @@ A fresh strawberry held by its stem dipping into a bowl of glossy melted dark ch
 
 `strawberry` `chocolate` `dessert` `close-up`
 
-### 6. Ramen Bowl Chopstick Lift
+### 8. Ramen Bowl Chopstick Lift
 
 <img src="../gifs/ramen-bowl-chopstick-lift.gif" alt="Ramen Bowl Chopstick Lift" width="360">
 
@@ -86,7 +114,7 @@ A steaming bowl of ramen with a soft-boiled egg and green onions on a wooden cou
 
 `ramen` `noodles` `steam` `japanese food`
 
-### 7. Mulled Wine with Cinnamon Steam
+### 9. Mulled Wine with Cinnamon Steam
 
 <img src="../gifs/mulled-wine-cinnamon-steam.gif" alt="Mulled Wine with Cinnamon Steam" width="360">
 
@@ -100,7 +128,7 @@ A clear glass mug of mulled wine with an orange slice and a cinnamon stick, stea
 
 `mulled wine` `winter` `drink` `steam`
 
-### 8. Pancake Stack Syrup Drip
+### 10. Pancake Stack Syrup Drip
 
 <img src="../gifs/pancake-stack-syrup-drip.gif" alt="Pancake Stack Syrup Drip" width="360">
 
@@ -114,7 +142,7 @@ A tall stack of fluffy golden pancakes topped with a melting pat of butter on a 
 
 `pancake` `syrup` `breakfast` `food`
 
-### 9. Steamer Lid Lifting on Dumplings
+### 11. Steamer Lid Lifting on Dumplings
 
 <img src="../gifs/dumplings-steamer-lid-lift.gif" alt="Steamer Lid Lifting on Dumplings" width="360">
 
@@ -128,7 +156,7 @@ A bamboo steamer on a dark wooden table; the lid lifts up and a big puff of stea
 
 `dumplings` `steam` `asian food` `food`
 
-### 10. Marshmallows Melting in Cocoa
+### 12. Marshmallows Melting in Cocoa
 
 <img src="../gifs/hot-chocolate-marshmallow-melt.gif" alt="Marshmallows Melting in Cocoa" width="360">
 
@@ -142,7 +170,7 @@ A ceramic mug of hot chocolate on a knitted placemat; three marshmallows bob on 
 
 `hot chocolate` `marshmallow` `winter` `drink`
 
-### 11. Cream Swirling into Iced Coffee
+### 13. Cream Swirling into Iced Coffee
 
 <img src="../gifs/iced-coffee-cream-swirl.gif" alt="Cream Swirling into Iced Coffee" width="360">
 
@@ -156,7 +184,7 @@ Fresh cream is poured into a tall glass of iced coffee, blooming into soft white
 
 `coffee` `drink` `pour` `cafe`
 
-### 12. Croissant Pulled Apart
+### 14. Croissant Pulled Apart
 
 <img src="../gifs/croissant-flaky-pull-apart.gif" alt="Croissant Pulled Apart" width="360">
 
@@ -170,7 +198,7 @@ Two hands slowly pull apart a golden butter croissant above a wooden board, flak
 
 `croissant` `bakery` `close-up` `breakfast`
 
-### 13. Clay Cat at a Neon Ramen Stall
+### 15. Clay Cat at a Neon Ramen Stall
 
 <img src="../gifs/clay-cat-sunglasses-ramen.gif" alt="Clay Cat at a Neon Ramen Stall" width="360">
 
@@ -186,7 +214,7 @@ Two hands slowly pull apart a golden butter croissant above a wooden board, flak
 
 `cat` `ramen` `claymation`
 
-### 14. Heart Latte by the Window
+### 16. Heart Latte by the Window
 
 <img src="../gifs/heart-latte-window-steam.gif" alt="Heart Latte by the Window" width="360">
 
@@ -202,7 +230,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `coffee` `steam` `cafe`
 
-### 15. Clay Cat Barista Coffee Sip
+### 17. Clay Cat Barista Coffee Sip
 
 <img src="../gifs/clay-cat-barista-sip.gif" alt="Clay Cat Barista Coffee Sip" width="360">
 
@@ -218,7 +246,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `cat` `coffee` `clay` `sprite-sheet`
 
-### 16. Coffee Steam by a Night Window
+### 18. Coffee Steam by a Night Window
 
 <img src="../gifs/coffee-cup-steam-night-window.gif" alt="Coffee Steam by a Night Window" width="360">
 
@@ -235,7 +263,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `coffee` `steam` `night` `cozy`
 
-### 17. Espresso Steam Cinemagraph
+### 19. Espresso Steam Cinemagraph
 
 <img src="../gifs/espresso-steam-cinemagraph.gif" alt="Espresso Steam Cinemagraph" width="360">
 
@@ -251,7 +279,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `cinemagraph` `steam` `product`
 
-### 18. Hand-drawn coffee cup with rising steam
+### 20. Hand-drawn coffee cup with rising steam
 
 <img src="../gifs/handdrawn-coffee-steam.gif" alt="Hand-drawn coffee cup with rising steam" width="360">
 
@@ -267,7 +295,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `hand-drawn` `cozy`
 
-### 19. Latte art with rising steam in a sunny cafe
+### 21. Latte art with rising steam in a sunny cafe
 
 <img src="../gifs/latte-art-steam-cafe.gif" alt="Latte art with rising steam in a sunny cafe" width="360">
 
@@ -283,7 +311,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `cafe` `steam`
 
-### 20. Pizza slice cheese pull
+### 22. Pizza slice cheese pull
 
 <img src="../gifs/pizza-cheese-pull.gif" alt="Pizza slice cheese pull" width="360">
 
@@ -297,7 +325,7 @@ A hand lifts one slice of pepperoni pizza away from the whole pie, long strings 
 
 `pizza` `cheese` `food`
 
-### 21. Milk tea pearls pour
+### 23. Milk tea pearls pour
 
 <img src="../gifs/boba-pearls-pour.gif" alt="Milk tea pearls pour" width="360">
 

@@ -9718,6 +9718,136 @@
         "nature",
         "pine"
       ]
+    },
+    {
+      "id": "red-mailbox-holiday-letters",
+      "category": "holidays",
+      "title": "Holiday Mailbox Letters",
+      "title_zh": "节日邮筒飞出信件",
+      "prompt": "Claymation scene of a small round red mailbox standing in fresh snow, its front flap popping open and three little white envelopes with red wax seals fluttering out and up into the falling snow. Warm cozy holiday lighting, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "holiday",
+        "christmas",
+        "mailbox",
+        "claymation"
+      ]
+    },
+    {
+      "id": "winter-solstice-tangyuan-bowl",
+      "category": "holidays",
+      "title": "Winter Solstice Tangyuan",
+      "title_zh": "冬至汤圆",
+      "prompt": "Close-up of a white porcelain bowl of pink and white glutinous rice balls in clear sweet soup on a wooden table, a ceramic spoon slowly lifting one rice ball out of the soup while soft steam rises. Warm winter evening light, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "winter-solstice",
+        "tangyuan",
+        "chinese-festival",
+        "steam"
+      ]
+    },
+    {
+      "id": "snowflake-hexagon-growth-explainer",
+      "category": "explainers",
+      "title": "How a Snowflake Grows",
+      "title_zh": "雪花的六角生长",
+      "prompt": "Flat vector science illustration on a dark navy background: a tiny ice dot in the center grows into a six-armed snowflake, each arm extending outward at the same time and sprouting symmetrical side branches. Clean white and icy blue lines, minimal infographic style, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "science",
+        "snowflake",
+        "crystal",
+        "explainer"
+      ]
+    },
+    {
+      "id": "bee-pollination-flower-explainer",
+      "category": "explainers",
+      "title": "Bee Pollination",
+      "title_zh": "蜜蜂传粉",
+      "prompt": "Flat educational illustration of a honeybee landing on a large yellow flower in the center, golden pollen grains sticking to its fuzzy legs, then the bee lifting off toward a second flower on the right with small dotted arrows showing the path. Simple pastel colors, textbook diagram style, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "science",
+        "bee",
+        "pollination",
+        "explainer"
+      ]
+    },
+    {
+      "id": "knit-beanie-pompom-turntable",
+      "category": "product",
+      "title": "Knit Beanie Turntable",
+      "title_zh": "毛线帽转台展示",
+      "prompt": "Clean product shot of a chunky cream knit beanie with a fluffy oatmeal pom-pom slowly rotating on a light grey turntable, the pom-pom bouncing gently with each turn. Soft diffused studio light, plain warm grey background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "product",
+        "beanie",
+        "knitwear",
+        "turntable"
+      ]
+    },
+    {
+      "id": "amber-glass-diffuser-mist",
+      "category": "product",
+      "title": "Aroma Diffuser Mist",
+      "title_zh": "香薰机喷雾",
+      "prompt": "Product shot of an amber glass essential oil diffuser with a light wood base on a linen-covered shelf, a soft column of white mist rising and curling from its top while a warm glow pulses in the base. Calm spa mood, shallow depth of field, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "product",
+        "diffuser",
+        "home",
+        "mist"
+      ]
+    },
+    {
+      "id": "strawberry-daifuku-knife-cut",
+      "category": "food",
+      "title": "Strawberry Daifuku Cut",
+      "title_zh": "草莓大福切开",
+      "prompt": "Close-up of a round white strawberry daifuku on a small black slate plate, a knife slicing slowly down through the middle and the two halves parting to reveal a whole red strawberry wrapped in smooth red bean paste. Soft natural light, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "food",
+        "mochi",
+        "japanese-dessert",
+        "strawberry"
+      ]
+    },
+    {
+      "id": "churros-cinnamon-sugar-dust",
+      "category": "food",
+      "title": "Churros Sugar Dusting",
+      "title_zh": "吉事果撒肉桂糖",
+      "prompt": "Three golden ridged churros on brown paper next to a small cup of chocolate sauce, a sprinkle of cinnamon sugar falling from above and settling on the churros in a glittering shower. Warm cafe lighting, close-up, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "food",
+        "churros",
+        "dessert",
+        "sugar"
+      ]
+    },
+    {
+      "id": "hedgehog-scarf-mug-sip-avatar",
+      "category": "avatars",
+      "title": "Hedgehog Mug Sip Avatar",
+      "title_zh": "围巾刺猬喝热饮头像",
+      "prompt": "Cute chibi hedgehog wearing a striped mustard scarf holding a tiny red mug with both paws in the center of the frame, lifting it to take a sip and then closing its eyes happily as a little steam curl rises. Soft pastel peach background, flat illustration avatar style, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "avatar",
+        "hedgehog",
+        "cute",
+        "winter"
+      ]
+    },
+    {
+      "id": "frozen-waterfall-icicle-drip-loop",
+      "category": "loops",
+      "title": "Frozen Waterfall Drip",
+      "title_zh": "冰瀑滴水",
+      "prompt": "Wide shot of a small frozen waterfall in a snowy forest, long blue-white icicles hanging from a rocky ledge, single water drops falling from the icicle tips into a dark half-frozen pool below while light snow drifts down. Quiet blue winter morning, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "winter",
+        "ice",
+        "waterfall",
+        "nature"
+      ]
     }
   ]
 }
