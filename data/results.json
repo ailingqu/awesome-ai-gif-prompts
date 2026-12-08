@@ -7712,5 +7712,115 @@
     "generatedAt": "2026-12-07",
     "seconds": 55,
     "via": "Google Flow"
+  },
+  "front-door-wreath-bell-jingle": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 945350,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-08",
+    "seconds": 57,
+    "via": "Google Flow"
+  },
+  "gooseneck-kettle-pour-over-drip": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 619495,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-08",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "lantern-snowy-alley-loop": {
+    "width": 270,
+    "height": 480,
+    "frames": 24,
+    "durationMs": 4000,
+    "bytes": 955690,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-08",
+    "seconds": 45,
+    "via": "Google Flow"
+  },
+  "lemon-battery-led-explainer": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 395311,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-08",
+    "seconds": 47,
+    "via": "Google Flow"
+  },
+  "lynx-earflap-hat-blink-avatar": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 790841,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-08",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "mulled-wine-orange-star-anise-stir": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 683190,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-08",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "pixel-snowball-loading-bar": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 451257,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-08",
+    "seconds": 45,
+    "via": "Google Flow"
+  },
+  "polar-bear-cub-sled-slide-sticker": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 969140,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-08",
+    "seconds": 54,
+    "via": "Google Flow"
+  },
+  "vinano-paper-fold-reveal": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 486056,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-08",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "walrus-mitten-clap-sticker": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 712026,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-08",
+    "seconds": 57,
+    "via": "Google Flow"
   }
 }

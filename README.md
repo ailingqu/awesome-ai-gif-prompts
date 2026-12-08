@@ -1,12 +1,12 @@
-# Awesome AI GIF Prompts · 717+ Cases
+# Awesome AI GIF Prompts · 727+ Cases
 
 **English** · [简体中文](README_zh.md)
 
-![prompts](https://img.shields.io/badge/prompts-717-ff713a) ![model](https://img.shields.io/badge/model-GPT%20Image%202.6-8a63d2) ![updated](https://img.shields.io/badge/updated-2026--12--07-2ea44f) ![license](https://img.shields.io/badge/license-CC%20BY%204.0-2bb3a3) [![awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![prompts](https://img.shields.io/badge/prompts-727-ff713a) ![model](https://img.shields.io/badge/model-GPT%20Image%202.6-8a63d2) ![updated](https://img.shields.io/badge/updated-2026--12--08-2ea44f) ![license](https://img.shields.io/badge/license-CC%20BY%204.0-2bb3a3) [![awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 A curated collection of prompts for making **animated GIFs directly with AI** — stickers, reactions, flash cuts, brand reels, ambient loops and pixel art. Our own examples were generated from the exact prompt shown, with no editing; community picks are marked with their source and credited to their creators.
 
-> 🔄 **Updated daily** — 10 new prompts tested by us plus up to 10 credited community picks from X and the web, almost every day. Last update: **2026-12-07**. ⭐ Star or 👀 watch the repo to get new cases.
+> 🔄 **Updated daily** — 10 new prompts tested by us plus up to 10 credited community picks from X and the web, almost every day. Last update: **2026-12-08**. ⭐ Star or 👀 watch the repo to get new cases.
 >
 > 🎞️ **Try these prompts online:** paste any prompt into the [ViNano AI GIF Generator](https://vinano.ai/gif-generator) — text or a photo in, looping GIF out, powered by GPT Image 2.6.
 
@@ -25,15 +25,15 @@ A curated collection of prompts for making **animated GIFs directly with AI** �
 ## Contents
 
 - [How these GIFs are made](#how-these-gifs-are-made)
-- [Stickers & Reactions](#stickers-reactions) · 241 prompts
-- [Flash Cuts & Brand Reels](#flash-cuts-brand-reels) · 94 prompts
-- [Ambient Loops](#ambient-loops) · 164 prompts
-- [Pixel Art & UI Motion](#pixel-art-ui-motion) · 104 prompts
-- [Science & Explainers](#science-explainers) · 24 prompts
-- [Holidays & Greetings](#holidays-greetings) · 22 prompts
-- [Product Showcase](#product-showcase) · 24 prompts
-- [Food & Drinks](#food-drinks) · 23 prompts
-- [Animated Avatars](#animated-avatars) · 21 prompts
+- [Stickers & Reactions](#stickers-reactions) · 243 prompts
+- [Flash Cuts & Brand Reels](#flash-cuts-brand-reels) · 95 prompts
+- [Ambient Loops](#ambient-loops) · 165 prompts
+- [Pixel Art & UI Motion](#pixel-art-ui-motion) · 105 prompts
+- [Science & Explainers](#science-explainers) · 25 prompts
+- [Holidays & Greetings](#holidays-greetings) · 23 prompts
+- [Product Showcase](#product-showcase) · 25 prompts
+- [Food & Drinks](#food-drinks) · 24 prompts
+- [Animated Avatars](#animated-avatars) · 22 prompts
 - [Generate them yourself](#generate-them-yourself)
 
 ## How these GIFs are made
@@ -64,9 +64,37 @@ Since 2026-12-04 our own daily examples are made in Google Flow instead: the sam
 
 ## Stickers & Reactions
 
-The 12 newest of 241 prompts in this category. [See all 241 →](categories/stickers.md)
+The 12 newest of 243 prompts in this category. [See all 243 →](categories/stickers.md)
 
-### 1. Octopus Juggling Oranges
+### 1. Walrus Mitten Clap
+
+<img src="gifs/walrus-mitten-clap-sticker.gif" alt="Walrus Mitten Clap" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-08</sub>
+
+**Prompt**
+
+```text
+Round cartoon walrus with small ivory tusks wearing teal mittens on its flippers, sitting in the center of the frame and clapping three times with a big happy grin while tiny sparkles pop around it. Soft lavender background, flat sticker illustration with thick white outline, fixed camera, no cuts, no zoom.
+```
+
+`sticker` `walrus` `applause` `reaction`
+
+### 2. Polar Bear Cub Sled Slide
+
+<img src="gifs/polar-bear-cub-sled-slide-sticker.gif" alt="Polar Bear Cub Sled Slide" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-08</sub>
+
+**Prompt**
+
+```text
+Chubby chibi polar bear cub in a red knit hat sitting on a small wooden sled in the center of the frame, raising both paws and cheering as the sled glides a little forward over soft snow and settles back. Pale icy blue background with a few snowflakes, flat sticker illustration with thick white outline, fixed camera, no cuts, no zoom.
+```
+
+`sticker` `polar-bear` `winter` `cute`
+
+### 3. Octopus Juggling Oranges
 
 <img src="gifs/octopus-juggling-oranges-sticker.gif" alt="Octopus Juggling Oranges" width="360">
 
@@ -80,7 +108,7 @@ Chibi pink octopus sticker with a thick white outline, juggling three oranges wi
 
 `octopus` `juggling` `sticker` `cute`
 
-### 2. Sleepy Sloth Coffee Sticker
+### 4. Sleepy Sloth Coffee Sticker
 
 <img src="gifs/sleepy-sloth-coffee-sticker.gif" alt="Sleepy Sloth Coffee Sticker" width="360">
 
@@ -94,7 +122,7 @@ Sticker-style cartoon of a sleepy sloth in pajamas hugging a giant coffee mug on
 
 `sloth` `coffee` `sleepy` `sticker`
 
-### 3. Cat Blanket Burrito
+### 5. Cat Blanket Burrito
 
 <img src="gifs/cat-blanket-burrito-sticker.gif" alt="Cat Blanket Burrito" width="360">
 
@@ -108,7 +136,7 @@ A chubby gray cat rolled up in a cream blanket like a burrito, sticker style wit
 
 `cat` `blanket` `sleepy` `sticker`
 
-### 4. Surprised Toast Pop-Up
+### 6. Surprised Toast Pop-Up
 
 <img src="gifs/toast-pops-surprised.gif" alt="Surprised Toast Pop-Up" width="360">
 
@@ -122,7 +150,7 @@ A cheerful retro toaster on a white background; two slices of toast with cartoon
 
 `toast` `breakfast` `sticker` `funny`
 
-### 5. Sloth Hitting Snooze
+### 7. Sloth Hitting Snooze
 
 <img src="gifs/sloth-alarm-snooze.gif" alt="Sloth Hitting Snooze" width="360">
 
@@ -136,7 +164,7 @@ A chubby cartoon sloth in pajamas lies in bed as a red alarm clock rings and sha
 
 `sloth` `morning` `sticker` `sleepy`
 
-### 6. Cat Typing at Furious Speed
+### 8. Cat Typing at Furious Speed
 
 <img src="gifs/cat-typing-keyboard-fast.gif" alt="Cat Typing at Furious Speed" width="360">
 
@@ -152,7 +180,7 @@ A chubby cartoon sloth in pajamas lies in bed as a red alarm clock rings and sha
 
 `cat` `keyboard` `work` `meme` `minimal-prompt`
 
-### 7. Dancing Cat in a Flower Costume
+### 9. Dancing Cat in a Flower Costume
 
 <img src="gifs/flower-costume-cat-dance.gif" alt="Dancing Cat in a Flower Costume" width="360">
 
@@ -168,7 +196,7 @@ A chubby cartoon sloth in pajamas lies in bed as a red alarm clock rings and sha
 
 `cat` `dance` `costume` `minimal-prompt` `japanese`
 
-### 8. Suit Cat Leaving Work with Pop-in Caption
+### 10. Suit Cat Leaving Work with Pop-in Caption
 
 <img src="gifs/suit-cat-osakini-shitsurei.gif" alt="Suit Cat Leaving Work with Pop-in Caption" width="360">
 
@@ -184,7 +212,7 @@ GIFを作って。スーツを着た白い猫が、鞄を持って、会釈し�
 
 `cat` `office` `caption` `japanese-text` `greeting`
 
-### 9. White Cat "Big Success" Jump
+### 11. White Cat "Big Success" Jump
 
 <img src="gifs/white-cat-big-success-jump.gif" alt="White Cat "Big Success" Jump" width="360">
 
@@ -200,7 +228,7 @@ GIFを作って。白いふわふわの猫のキャラクターが「大成功�
 
 `cat` `celebration` `squash-and-stretch` `confetti` `japanese`
 
-### 10. Cat Dancing (OpenAI Demo Prompt)
+### 12. Cat Dancing (OpenAI Demo Prompt)
 
 <img src="gifs/openai-demo-cat-dancing.gif" alt="Cat Dancing (OpenAI Demo Prompt)" width="360">
 
@@ -216,71 +244,27 @@ make a gif of a cat dancing
 
 `cat` `dance` `minimal-prompt`
 
-### 11. Office Pigeon Cries Over a Stock Crash
-
-<img src="gifs/office-pigeon-stock-crash-cry.gif" alt="Office Pigeon Cries Over a Stock Crash" width="360">
-
-<sub>15 frames · 480×480 · 3.7s · GPT Image 2.6</sub>
-
-📌 **Source:** [@aiacademyus on X](https://x.com/aiacademyus/status/2118395609594147237)
-
-**Prompt**
-
-```text
-Create a single animation sprite sheet for a seamless looping GIF.
-
-A photorealistic gray pigeon works in a cozy miniature office, sitting upright in a brown leather chair at a wooden desk. The pigeon has detailed gray feathers, black-and-white patterned wings, an iridescent green and purple neck, expressive orange eyes, and pink feet. It wears a white office shirt collar, a loosened red tie, and a small blank employee badge.
-
-One foot rests protectively on its last coin beneath the desk. In front of the pigeon, a computer monitor displays a clearly plunging red stock-market line chart. A keyboard, a ceramic pigeon mug, pencils, books, and a trailing green plant sit on the desk. In the background are bookshelves, a globe, a framed bird picture, a window, and a warm desk lamp.
-
-Exactly 6 sequential frames arranged in a precise 3-column by 2-row grid, read left-to-right and then top-to-bottom. Every panel has identical dimensions. Fixed front three-quarter camera, consistent character identity, body proportions, desk, monitor, clothing, lighting, and background in every frame.
-
-Animation sequence:
-
-Frame 1: The pigeon sits upright and looks at the monitor with a quietly hopeful expression, one foot resting on the coin.
-
-Frame 2: The pigeon notices the chart falling and slowly lowers its head, looking worried.
-
-Frame 3: Its orange eyes widen, and its beak opens slightly in shock as it stares at the plunging chart.
-
-Frame 4: Its face crumples, eyes squeeze shut, and its head droops in sadness.
-
-Frame 5: Large cartoon tears stream down both cheeks as the pigeon cries over its last coin.
-
-Frame 6: The pigeon quietly wipes away its tears with one wing while looking toward the monitor. Its expression begins to relax and its posture starts returning toward the first frame.
-
-Clear incremental facial, head, wing, and tear movement between frames. Keep the camera, composition, object placement, and character scale fixed. Make the sixth frame transition smoothly toward the first for a looping animation.
-
-Photorealistic pigeon with subtly anthropomorphic expressions, highly detailed feathers, cinematic warm lighting, cozy miniature office atmosphere, humorous and sympathetic mood, polished digital artwork.
-
-No captions, no words, no numbers, no logos, no watermark, no speech bubbles, no panel labels, no borders, no gutters.
-```
-
-`pigeon` `stocks` `crying` `sprite-sheet`
-
-### 12. Bowl-Cut Dog Scrolling on the Toilet
-
-<img src="gifs/bowl-cut-dog-toilet-scroll.gif" alt="Bowl-Cut Dog Scrolling on the Toilet" width="360">
-
-<sub>7 frames · 480×480 · 1.8s · GPT Image 2.6</sub>
-
-📌 **Source:** [@aiacademyus on X](https://x.com/aiacademyus/status/2118929517242978439)
-
-**Prompt**
-
-```text
-Create a single animation sprite sheet for a seamless looping GIF. A photorealistic brown dog with a bowl-cut hairstyle, a straight fringe across its forehead, sits upright on a white toilet like a human in a clean bathroom with white tiles and a white sink in the background, holding a smartphone in both front paws and looking down at the screen. A small watermark reading 'aioae.us' appears in the bottom-right corner of every panel, applied to each of the 6 frames individually at 70% transparency (30% opacity), identical in size, position, and wording in every frame. Exactly 6 sequential frames arranged in a precise 3-column by 2-row grid, read left-to-right and then top-to-bottom. Every panel has identical dimensions. Fixed front camera, consistent character identity, body proportions, fur, lighting, watermark, and background in every frame. Animation sequence: Frame 1: The dog sits on the toilet holding the phone in both paws, eyes on the screen, neutral expression. Frame 2: The dog scrolls the phone with one paw, head tilting slightly, focused. Frame 3: The dog's eyes widen at something on the screen, mouth opening slightly in surprise. Frame 4: The dog smirks and chuckles, scrolling faster, head bobbing. Frame 5: The dog looks up briefly with an annoyed expression, then glances back down at the phone. Frame 6: The dog settles back into scrolling calmly, expression relaxing, posture returning toward the first frame. Clear incremental head, paw, and facial movement between frames. Keep the camera, composition, and character scale fixed. Make the sixth frame transition smoothly toward the first for a looping animation. Photorealistic dog, highly detailed fur, bright bathroom lighting, deadpan and funny mood, polished digital artwork. No captions, no words, no numbers, no logos, no speech bubbles, no panel labels, no borders, no gutters. The only text in the image is the small 'aioae.us' watermark.
-```
-
-`dog` `phone` `sprite-sheet` `funny`
-
-**[See all 241 prompts in this category →](categories/stickers.md)**
+**[See all 243 prompts in this category →](categories/stickers.md)**
 
 ## Flash Cuts & Brand Reels
 
-The 12 newest of 94 prompts in this category. [See all 94 →](categories/flash.md)
+The 12 newest of 95 prompts in this category. [See all 95 →](categories/flash.md)
 
-### 1. Silver Balloon Thank You
+### 1. ViNano Paper Fold Reveal
+
+<img src="gifs/vinano-paper-fold-reveal.gif" alt="ViNano Paper Fold Reveal" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-08</sub>
+
+**Prompt**
+
+```text
+A square sheet of coral paper on a soft cream background folds open in two quick creases like origami, revealing the word "ViNano" printed in bold dark navy letters in the center, then a small paper star pops up beside it. Clean flat motion graphics style, soft shadows, fixed camera, no cuts, no zoom.
+```
+
+`brand` `logo-reveal` `paper` `motion-graphics`
+
+### 2. Silver Balloon Thank You
 
 <img src="gifs/silver-balloon-thank-you.gif" alt="Silver Balloon Thank You" width="360">
 
@@ -297,7 +281,7 @@ The 12 newest of 94 prompts in this category. [See all 94 →](categories/flash.
 
 `thank-you` `balloon` `bubbles`
 
-### 2. Flickering Hebrew Neon Bakery Sign
+### 3. Flickering Hebrew Neon Bakery Sign
 
 <img src="gifs/hebrew-neon-bakery-sign.gif" alt="Flickering Hebrew Neon Bakery Sign" width="360">
 
@@ -313,7 +297,7 @@ A seamless looping animated GIF of a glowing neon sign on a dark brick wall of a
 
 `neon` `sign` `text-in-gif` `hebrew` `night`
 
-### 3. Heisei Era SNS GIF
+### 4. Heisei Era SNS GIF
 
 <img src="gifs/heisei-era-sns-gif.gif" alt="Heisei Era SNS GIF" width="360">
 
@@ -329,7 +313,7 @@ A seamless looping animated GIF of a glowing neon sign on a dark brick wall of a
 
 `heisei` `retro` `nostalgia` `social`
 
-### 4. Orange bear mascot with scarf waves
+### 5. Orange bear mascot with scarf waves
 
 <img src="gifs/orange-bear-scarf-mascot.gif" alt="Orange bear mascot with scarf waves" width="360">
 
@@ -345,7 +329,7 @@ A seamless looping animated GIF of a glowing neon sign on a dark brick wall of a
 
 `mascot` `bear` `brand`
 
-### 5. Round robot mascot welcome wave
+### 6. Round robot mascot welcome wave
 
 <img src="gifs/robot-mascot-welcome-wave.gif" alt="Round robot mascot welcome wave" width="360">
 
@@ -361,7 +345,7 @@ A seamless looping animated GIF of a glowing neon sign on a dark brick wall of a
 
 `mascot` `brand` `3d`
 
-### 6. "ON AIR" neon sign with level meter
+### 7. "ON AIR" neon sign with level meter
 
 <img src="gifs/on-air-neon-meter-pulse.gif" alt=""ON AIR" neon sign with level meter" width="360">
 
@@ -377,7 +361,7 @@ Locked tripod close-up shot through a dark midnight recording studio glass booth
 
 `neon` `studio` `text`
 
-### 7. EMBER logo with flickering flame
+### 8. EMBER logo with flickering flame
 
 <img src="gifs/ember-logo-flame-flicker.gif" alt="EMBER logo with flickering flame" width="360">
 
@@ -393,7 +377,7 @@ Minimalist flat vector brand logo lockup on a solid charcoal-black square backgr
 
 `logo` `brand` `flat`
 
-### 8. 360 kickflip on a skateboard
+### 9. 360 kickflip on a skateboard
 
 <img src="gifs/skateboard-kickflip-360.gif" alt="360 kickflip on a skateboard" width="360">
 
@@ -409,7 +393,7 @@ Create a GIF of a 360 kickflip on a skateboard
 
 `skateboard` `sport` `trick`
 
-### 9. Idiom riddle: four ceramic props bounce in turn
+### 10. Idiom riddle: four ceramic props bounce in turn
 
 <img src="gifs/idiom-riddle-ceramic-props.gif" alt="Idiom riddle: four ceramic props bounce in turn" width="360">
 
@@ -534,7 +518,7 @@ Create a GIF of a 360 kickflip on a skateboard
 
 `riddle` `chinese idiom` `3d`
 
-### 10. Psychedelic dancing cat
+### 11. Psychedelic dancing cat
 
 <img src="gifs/psychedelic-cat-dance.gif" alt="Psychedelic dancing cat" width="360">
 
@@ -550,7 +534,7 @@ psychedelic gif of cat dancing
 
 `cat` `psychedelic` `dance`
 
-### 11. Roast dinner reveal
+### 12. Roast dinner reveal
 
 <img src="gifs/turkey-dinner-steam.gif" alt="Roast dinner reveal" width="360">
 
@@ -564,27 +548,27 @@ A silver dome lid lifts off a golden roast chicken on a platter, a burst of stea
 
 `dinner` `holiday` `food`
 
-### 12. Popcorn popping
+**[See all 95 prompts in this category →](categories/flash.md)**
 
-<img src="gifs/popcorn-bowl-pop.gif" alt="Popcorn popping" width="360">
+## Ambient Loops
 
-<sub>16 frames · 379×230 · 2.2s · gpt-image-2.6 · generated 2026-11-17</sub>
+The 12 newest of 165 prompts in this category. [See all 165 →](categories/loops.md)
+
+### 1. Lantern-Lit Snowy Alley
+
+<img src="gifs/lantern-snowy-alley-loop.gif" alt="Lantern-Lit Snowy Alley" width="360">
+
+<sub>24 frames · 270×480 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-08</sub>
 
 **Prompt**
 
 ```text
-Kernels in a red and white striped bowl burst into fluffy popcorn one by one, some pieces jumping out and tumbling back in. Bold movie-night ad style, deep blue background.
+Quiet narrow stone alley at night lined with small wooden shops, warm paper lanterns hanging along the eaves glow and sway slightly while gentle snow falls steadily through the lantern light. Deep blue night tones with warm orange highlights, painterly illustration, tall vertical composition, fixed camera, no cuts, no zoom.
 ```
 
-`popcorn` `snack` `movie`
+`loop` `snow` `night` `lanterns`
 
-**[See all 94 prompts in this category →](categories/flash.md)**
-
-## Ambient Loops
-
-The 12 newest of 164 prompts in this category. [See all 164 →](categories/loops.md)
-
-### 1. Frozen Waterfall Drip
+### 2. Frozen Waterfall Drip
 
 <img src="gifs/frozen-waterfall-icicle-drip-loop.gif" alt="Frozen Waterfall Drip" width="360">
 
@@ -598,7 +582,7 @@ Wide shot of a small frozen waterfall in a snowy forest, long blue-white icicles
 
 `winter` `ice` `waterfall` `nature`
 
-### 2. Pine Branch Snowfall
+### 3. Pine Branch Snowfall
 
 <img src="gifs/winter-pine-branch-snowfall-loop.gif" alt="Pine Branch Snowfall" width="360">
 
@@ -612,7 +596,7 @@ Close-up of a dark green pine branch heavy with fresh snow, the branch dipping s
 
 `winter` `snow` `nature` `pine`
 
-### 3. Desert Dunes Wind
+### 4. Desert Dunes Wind
 
 <img src="gifs/desert-dunes-wind-loop.gif" alt="Desert Dunes Wind" width="360">
 
@@ -626,7 +610,7 @@ Wide calm landscape of orange sand dunes under a soft pink dusk sky, wind liftin
 
 `desert` `dunes` `wind` `landscape`
 
-### 4. Snowy Cabin Chimney Smoke
+### 5. Snowy Cabin Chimney Smoke
 
 <img src="gifs/snowy-cabin-chimney-smoke.gif" alt="Snowy Cabin Chimney Smoke" width="360">
 
@@ -640,7 +624,7 @@ A small wooden cabin on a snowy hillside at dusk, warm light glowing in the wind
 
 `cabin` `snow` `winter` `cozy`
 
-### 5. Paper Plane Looping in the Sky
+### 6. Paper Plane Looping in the Sky
 
 <img src="gifs/paper-plane-sky-loop.gif" alt="Paper Plane Looping in the Sky" width="360">
 
@@ -656,7 +640,7 @@ Create a looping GIF of a paper plane doing a slow loop in the sky. Use flat ill
 
 `paper plane` `flat illustration` `sky` `loop`
 
-### 6. Paper Boat Sailing Through a Sidewalk Puddle
+### 7. Paper Boat Sailing Through a Sidewalk Puddle
 
 <img src="gifs/paper-boat-sidewalk-rain-puddle.gif" alt="Paper Boat Sailing Through a Sidewalk Puddle" width="360">
 
@@ -672,7 +656,7 @@ Looping animation of a tiny paper boat sailing through a rain puddle on a city s
 
 `paper-boat` `rain` `puddle` `flat-illustration`
 
-### 7. Watercolor Ginger Cat on a Sunny Windowsill
+### 8. Watercolor Ginger Cat on a Sunny Windowsill
 
 <img src="gifs/watercolor-ginger-cat-sunny-windowsill.gif" alt="Watercolor Ginger Cat on a Sunny Windowsill" width="360">
 
@@ -688,7 +672,7 @@ Looping animation of a ginger cat on a sunny windowsill, slowly blinking and fli
 
 `cat` `watercolor` `windowsill` `cozy`
 
-### 8. Rainy Window with Coffee Steam
+### 9. Rainy Window with Coffee Steam
 
 <img src="gifs/rainy-window-coffee-steam.gif" alt="Rainy Window with Coffee Steam" width="360">
 
@@ -704,7 +688,7 @@ Looping animation of a ginger cat on a sunny windowsill, slowly blinking and fli
 
 `rain` `coffee` `cozy` `lofi` `minimal-prompt`
 
-### 9. White Dove in Golden Cloud Light
+### 10. White Dove in Golden Cloud Light
 
 <img src="gifs/golden-cloud-dove-light-rays.gif" alt="White Dove in Golden Cloud Light" width="360">
 
@@ -720,7 +704,7 @@ A seamless looping GIF of a radiant white dove hovering gently in the center of 
 
 `dove` `clouds` `light-rays` `serene`
 
-### 10. Zebra in a Fingerprint Tunnel
+### 11. Zebra in a Fingerprint Tunnel
 
 <img src="gifs/fingerprint-zebra-tunnel.gif" alt="Zebra in a Fingerprint Tunnel" width="360">
 
@@ -742,7 +726,7 @@ PALETTE: pure black, charcoal, soft white, pearl grey. Graphic poster feel, mini
 
 `zebra` `surreal` `monochrome`
 
-### 11. Riverbank Walk with a Baby Elephant
+### 12. Riverbank Walk with a Baby Elephant
 
 <img src="gifs/raincoat-girl-baby-elephant.gif" alt="Riverbank Walk with a Baby Elephant" width="360">
 
@@ -758,29 +742,27 @@ PALETTE: pure black, charcoal, soft white, pearl grey. Graphic poster feel, mini
 
 `3d` `animatic` `elephant`
 
-### 12. Purple Spark Tracing a Cyan Circle
+**[See all 165 prompts in this category →](categories/loops.md)**
 
-<img src="gifs/purple-spark-cyan-orbit.gif" alt="Purple Spark Tracing a Cyan Circle" width="360">
+## Pixel Art & UI Motion
 
-<sub>9 frames · 480×480 · 1.4s · GPT Image 2.6 Flare</sub>
+The 12 newest of 105 prompts in this category. [See all 105 →](categories/pixel-ui.md)
 
-📌 **Source:** [@vegekyd-sys on GitHub](https://github.com/vegekyd-sys/ai-image-editor/blob/HEAD/evidence/gpt-image26-upgrade/26-flare-gif/receipt.json)
+### 1. Pixel Snowball Loading Bar
+
+<img src="gifs/pixel-snowball-loading-bar.gif" alt="Pixel Snowball Loading Bar" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-08</sub>
 
 **Prompt**
 
 ```text
-Create a seamless animated GIF of a purple rounded creative spark that gently pulses and traces a cyan circle on a cream background. Fixed camera, one clean object, smooth visible continuous motion. No text.
+Pixel art loading screen: a tiny yeti kid in a blue scarf stands on the left, rolls a snowball and throws it to the right, and the snowball lands on a white pixel loading bar that fills up one block further. Dark navy background, 16-bit retro game style, crisp pixels, fixed camera, no cuts, no zoom.
 ```
 
-`abstract` `spark` `minimal`
+`pixel-art` `loading` `ui` `winter`
 
-**[See all 164 prompts in this category →](categories/loops.md)**
-
-## Pixel Art & UI Motion
-
-The 12 newest of 104 prompts in this category. [See all 104 →](categories/pixel-ui.md)
-
-### 1. Pixel Ice Skating Pond
+### 2. Pixel Ice Skating Pond
 
 <img src="gifs/pixel-ice-skating-pond-loop.gif" alt="Pixel Ice Skating Pond" width="360">
 
@@ -794,7 +776,7 @@ The 12 newest of 104 prompts in this category. [See all 104 →](categories/pixe
 
 `pixel-art` `winter` `skating` `night`
 
-### 2. Pixel Campfire with a Sleeping Fox
+### 3. Pixel Campfire with a Sleeping Fox
 
 <img src="gifs/pixel-campfire-sleeping-fox.gif" alt="Pixel Campfire with a Sleeping Fox" width="360">
 
@@ -810,7 +792,7 @@ Looping pixel-art animation of a cozy campfire at night under a starry sky, flam
 
 `pixel-art` `campfire` `fox` `night` `cozy`
 
-### 3. Pixel Japanese Fantasy City
+### 4. Pixel Japanese Fantasy City
 
 <img src="gifs/pixel-japanese-fantasy-city.gif" alt="Pixel Japanese Fantasy City" width="360">
 
@@ -826,7 +808,7 @@ Looping pixel-art animation of a cozy campfire at night under a starry sky, flam
 
 `pixel-art` `city` `japanese` `fantasy` `minimal-prompt`
 
-### 4. Obsidian Flame Sword Cursor
+### 5. Obsidian Flame Sword Cursor
 
 <img src="gifs/obsidian-sword-flame-cursor.gif" alt="Obsidian Flame Sword Cursor" width="360">
 
@@ -842,7 +824,7 @@ An animation sprite sheet for a fantasy desktop cursor, inspired by a flaming-sw
 
 `cursor` `game-ui` `sprite-sheet`
 
-### 5. Pixel Cat Typing in a Rainy Café
+### 6. Pixel Cat Typing in a Rainy Café
 
 <img src="gifs/pixel-headphone-cat-rainy-cafe.gif" alt="Pixel Cat Typing in a Rainy Café" width="360">
 
@@ -858,7 +840,7 @@ An animation sprite sheet for a fantasy desktop cursor, inspired by a flaming-sw
 
 `pixel-art` `cat` `lofi` `rain` `cafe`
 
-### 6. 8-bit Ox Walk Cycle Sprite
+### 7. 8-bit Ox Walk Cycle Sprite
 
 <img src="gifs/pixel-ox-walk-cycle.gif" alt="8-bit Ox Walk Cycle Sprite" width="360">
 
@@ -876,7 +858,7 @@ cycle, flat sky blue background, crisp pixels, no blur.
 
 `pixel-art` `sprite` `walk-cycle` `game`
 
-### 7. Pixel Hero Sword Slash
+### 8. Pixel Hero Sword Slash
 
 <img src="gifs/pixel-hero-sword-slash.gif" alt="Pixel Hero Sword Slash" width="360">
 
@@ -893,7 +875,7 @@ GIFを作成。ドット絵の勇者。
 
 `pixel-art` `hero` `sword` `fx`
 
-### 8. Green CTA button with light sweep
+### 9. Green CTA button with light sweep
 
 <img src="gifs/green-quote-button-shine.gif" alt="Green CTA button with light sweep" width="360">
 
@@ -909,7 +891,7 @@ GIFを作成。ドット絵の勇者。
 
 `button` `ui` `japanese`
 
-### 9. Lightbulb icon glows on
+### 10. Lightbulb icon glows on
 
 <img src="gifs/lightbulb-icon-glow.gif" alt="Lightbulb icon glows on" width="360">
 
@@ -925,7 +907,7 @@ GIFを作成。ドット絵の勇者。
 
 `icon` `flat` `education`
 
-### 10. Pixel-art lightning strike
+### 11. Pixel-art lightning strike
 
 <img src="gifs/pixel-lightning-strike.gif" alt="Pixel-art lightning strike" width="360">
 
@@ -941,7 +923,7 @@ Make an animated GIF of a pixel-art lightning strike for a 2D side-view game, re
 
 `pixel-art` `game-fx` `lightning`
 
-### 11. Pixel-art fire pillar
+### 12. Pixel-art fire pillar
 
 <img src="gifs/pixel-fire-pillar-burst.gif" alt="Pixel-art fire pillar" width="360">
 
@@ -957,29 +939,27 @@ Make an animated GIF of a pixel-art fire pillar erupting from the ground, for a 
 
 `pixel-art` `game-fx` `fire-pillar`
 
-### 12. Pixel-art volcano eruption
+**[See all 105 prompts in this category →](categories/pixel-ui.md)**
 
-<img src="gifs/pixel-volcano-eruption.gif" alt="Pixel-art volcano eruption" width="360">
+## Science & Explainers
 
-<sub>16 frames · 309×308 · 1.4s · GPT Image 2.6</sub>
+The 12 newest of 25 prompts in this category. [See all 25 →](categories/explainers.md)
 
-📌 **Source:** [@kasperzackgames on GitHub](https://github.com/kasperzackgames/chatgpt-pixel-effects/tree/main/effects/eruption)
+### 1. Lemon Battery Lights an LED
+
+<img src="gifs/lemon-battery-led-explainer.gif" alt="Lemon Battery Lights an LED" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-08</sub>
 
 **Prompt**
 
 ```text
-Make an animated GIF of a pixel-art volcano eruption seen from far away, for the background of a 2D side-view game, in a square frame, rendered as large as you can. 16 frames, about 90 ms per frame. Use fine pixel art: each art pixel is exactly 2 image pixels wide. The camera does not move. The crater is at the bottom centre of the frame, at the same point in every frame; don't draw the mountain itself, only what comes out of the crater. Sequence: frames 1 to 4: the crater glows brighter and spits a few sparks; frame 5: a bright burst; frames 6 to 16: a full eruption that loops seamlessly from frame 16 back to frame 6: a fountain of glowing lava shooting straight up from the crater, glowing lava bombs flying out in high arcs and falling back down on both sides, and a thick dark ash column rising above it, its underside lit red and orange by the lava, the top of the ash staying inside the frame. Leave empty background around everything so nothing is cut off by the frame edges. True pixel art: crisp pixels on one even grid, hard edges, no anti-aliasing, no blur, no soft gradients, a limited palette of about 18 colours (white, yellows, oranges, reds, dark reds, and four dark grey-browns for the ash). Background: flat solid pure magenta #FF00FF in every frame, nothing else. No text, no borders.
+Clean science explainer illustration of a halved lemon on a white desk with a copper strip and a zinc strip pushed into it, two wires leading to a small red LED. Little yellow dots flow along the wires in a loop and the LED glows brighter. Flat vector style with soft shadows, plain light grey background, fixed camera, no cuts, no zoom.
 ```
 
-`pixel-art` `game-fx` `eruption`
+`explainer` `science` `electricity` `lemon`
 
-**[See all 104 prompts in this category →](categories/pixel-ui.md)**
-
-## Science & Explainers
-
-The 12 newest of 24 prompts in this category. [See all 24 →](categories/explainers.md)
-
-### 1. Bee Pollination
+### 2. Bee Pollination
 
 <img src="gifs/bee-pollination-flower-explainer.gif" alt="Bee Pollination" width="360">
 
@@ -993,7 +973,7 @@ Flat educational illustration of a honeybee landing on a large yellow flower in 
 
 `science` `bee` `pollination` `explainer`
 
-### 2. How a Snowflake Grows
+### 3. How a Snowflake Grows
 
 <img src="gifs/snowflake-hexagon-growth-explainer.gif" alt="How a Snowflake Grows" width="360">
 
@@ -1007,7 +987,7 @@ Flat vector science illustration on a dark navy background: a tiny ice dot in th
 
 `science` `snowflake` `crystal` `explainer`
 
-### 3. Earth Tilt and Seasons
+### 4. Earth Tilt and Seasons
 
 <img src="gifs/earth-axial-tilt-seasons.gif" alt="Earth Tilt and Seasons" width="360">
 
@@ -1021,7 +1001,7 @@ Simple flat diagram on a dark navy background: a glowing yellow Sun in the cente
 
 `earth` `seasons` `astronomy` `diagram`
 
-### 4. Moon Phases Orbit Explainer
+### 5. Moon Phases Orbit Explainer
 
 <img src="gifs/moon-phases-orbit-explainer.gif" alt="Moon Phases Orbit Explainer" width="360">
 
@@ -1035,7 +1015,7 @@ Simple flat diagram on a navy background with the Earth in the center and the Mo
 
 `moon` `astronomy` `diagram` `science`
 
-### 5. Magnetic Field Lines Forming
+### 6. Magnetic Field Lines Forming
 
 <img src="gifs/magnet-field-lines.gif" alt="Magnetic Field Lines Forming" width="360">
 
@@ -1049,7 +1029,7 @@ Simple science diagram of a red and blue bar magnet on white paper: scattered ir
 
 `physics` `magnet` `science` `diagram`
 
-### 6. How a Submarine Dives and Surfaces
+### 7. How a Submarine Dives and Surfaces
 
 <img src="gifs/submarine-dive-surface-explainer.gif" alt="How a Submarine Dives and Surfaces" width="360">
 
@@ -1065,7 +1045,7 @@ Simple science diagram of a red and blue bar magnet on white paper: scattered ir
 
 `science` `submarine` `buoyancy` `diagram` `chinese`
 
-### 7. Light Bulb Halo Pulse
+### 8. Light Bulb Halo Pulse
 
 <img src="gifs/light-bulb-halo-pulse.gif" alt="Light Bulb Halo Pulse" width="360">
 
@@ -1081,7 +1061,7 @@ A single centered minimalist light bulb, its soft golden halo gently pulsing bri
 
 `explainer` `light-bulb` `minimal`
 
-### 8. Luminol Chemiluminescence Vortex
+### 9. Luminol Chemiluminescence Vortex
 
 <img src="gifs/luminol-beaker-vortex.gif" alt="Luminol Chemiluminescence Vortex" width="360">
 
@@ -1101,7 +1081,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `chemistry` `luminol` `experiment` `science`
 
-### 9. Osaka Castle Construction Process
+### 10. Osaka Castle Construction Process
 
 <img src="gifs/osaka-castle-construction.gif" alt="Osaka Castle Construction Process" width="360">
 
@@ -1117,7 +1097,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `castle` `construction` `history` `process`
 
-### 10. Water Cycle Classroom Diagram
+### 11. Water Cycle Classroom Diagram
 
 <img src="gifs/water-cycle-classroom-diagram.gif" alt="Water Cycle Classroom Diagram" width="360">
 
@@ -1135,7 +1115,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `water-cycle` `education` `flat-design` `diagram` `chinese-labels`
 
-### 11. Paper invoice to spreadsheet via AI, 4 panels
+### 12. Paper invoice to spreadsheet via AI, 4 panels
 
 <img src="gifs/invoice-ai-scan-flow.gif" alt="Paper invoice to spreadsheet via AI, 4 panels" width="360">
 
@@ -1151,29 +1131,27 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `workflow` `business` `japanese`
 
-### 12. Seed sprouting in a soil cutaway
+**[See all 25 prompts in this category →](categories/explainers.md)**
 
-<img src="gifs/seed-sprout-soil-cutaway.gif" alt="Seed sprouting in a soil cutaway" width="360">
+## Holidays & Greetings
 
-<sub>12 frames · 358×358 · 3.1s · GPT Image 2.6</sub>
+The 12 newest of 23 prompts in this category. [See all 23 →](categories/holidays.md)
 
-📌 **Source:** [牧牧的成長實驗室 on 方格子 vocus](https://vocus.cc/article/6aebf9a0fd8978000170526d)
+### 1. Front Door Wreath Bell Jingle
+
+<img src="gifs/front-door-wreath-bell-jingle.gif" alt="Front Door Wreath Bell Jingle" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-08</sub>
 
 **Prompt**
 
 ```text
-製作一張教育用途的 GIF 動畫，呈現一顆種子逐漸發芽，長出嫩芽與兩片小葉子的過程。使用清楚的科普插畫風格，固定土壤剖面與攝影機視角，讓植物生長過程自然銜接，並設計成循環動畫。
+Close view of a dark green wooden front door with a round pine wreath tied with a red velvet bow, a small brass bell hanging under the bow swings and jingles while the wreath gently shakes, as if someone just knocked. Warm porch light, soft snow drifting past, cozy storybook illustration, fixed camera, no cuts, no zoom.
 ```
 
-`science` `plant` `education`
+`holiday` `christmas` `wreath` `door`
 
-**[See all 24 prompts in this category →](categories/explainers.md)**
-
-## Holidays & Greetings
-
-The 12 newest of 22 prompts in this category. [See all 22 →](categories/holidays.md)
-
-### 1. Winter Solstice Tangyuan
+### 2. Winter Solstice Tangyuan
 
 <img src="gifs/winter-solstice-tangyuan-bowl.gif" alt="Winter Solstice Tangyuan" width="360">
 
@@ -1187,7 +1165,7 @@ Close-up of a white porcelain bowl of pink and white glutinous rice balls in cle
 
 `winter-solstice` `tangyuan` `chinese-festival` `steam`
 
-### 2. Holiday Mailbox Letters
+### 3. Holiday Mailbox Letters
 
 <img src="gifs/red-mailbox-holiday-letters.gif" alt="Holiday Mailbox Letters" width="360">
 
@@ -1201,7 +1179,7 @@ Claymation scene of a small round red mailbox standing in fresh snow, its front 
 
 `holiday` `christmas` `mailbox` `claymation`
 
-### 3. Paper Star Lantern Spin
+### 4. Paper Star Lantern Spin
 
 <img src="gifs/paper-star-lantern-glow-spin.gif" alt="Paper Star Lantern Spin" width="360">
 
@@ -1215,7 +1193,7 @@ A folded white paper star lantern hanging in a dark window, slowly rotating on i
 
 `lantern` `star` `holiday` `winter`
 
-### 4. Glass Bauble Sway
+### 5. Glass Bauble Sway
 
 <img src="gifs/glass-bauble-branch-sway.gif" alt="Glass Bauble Sway" width="360">
 
@@ -1229,7 +1207,7 @@ Close-up of a single deep red glass bauble hanging from a frosted pine branch, s
 
 `christmas` `ornament` `bauble` `holiday`
 
-### 5. Christmas Cookie Sprinkles
+### 6. Christmas Cookie Sprinkles
 
 <img src="gifs/christmas-cookie-sprinkle-shake.gif" alt="Christmas Cookie Sprinkles" width="360">
 
@@ -1243,7 +1221,7 @@ Top-down view of a star-shaped sugar cookie with white icing on a red checkered 
 
 `christmas` `cookie` `baking` `holiday`
 
-### 6. Kinara Candles Glow
+### 7. Kinara Candles Glow
 
 <img src="gifs/kinara-candles-glow.gif" alt="Kinara Candles Glow" width="360">
 
@@ -1257,7 +1235,7 @@ Flat warm illustration of a wooden candle holder with seven candles, three red, 
 
 `kwanzaa` `candles` `holiday` `warm`
 
-### 7. New Year Sparkler Heart
+### 8. New Year Sparkler Heart
 
 <img src="gifs/new-year-sparkler-heart.gif" alt="New Year Sparkler Heart" width="360">
 
@@ -1271,7 +1249,7 @@ A gloved hand holding a lit sparkler against a black night sky, tracing a glowin
 
 `new year` `sparkler` `heart` `night`
 
-### 8. Clay Snowman Scarf Wave
+### 9. Clay Snowman Scarf Wave
 
 <img src="gifs/clay-snowman-scarf-wave.gif" alt="Clay Snowman Scarf Wave" width="360">
 
@@ -1285,7 +1263,7 @@ A round clay snowman with a knitted red scarf and a carrot nose standing on soft
 
 `snowman` `clay` `winter` `greeting`
 
-### 9. Paper Snowflake Garland Sway
+### 10. Paper Snowflake Garland Sway
 
 <img src="gifs/paper-snowflake-garland-sway.gif" alt="Paper Snowflake Garland Sway" width="360">
 
@@ -1299,7 +1277,7 @@ A string of white cut-paper snowflakes hanging across a dark blue wall, the garl
 
 `winter` `paper craft` `snowflake` `decoration`
 
-### 10. Party Popper Confetti Burst
+### 11. Party Popper Confetti Burst
 
 <img src="gifs/party-popper-confetti-burst.gif" alt="Party Popper Confetti Burst" width="360">
 
@@ -1313,7 +1291,7 @@ A striped paper party popper on a deep navy background bursts open, shooting col
 
 `new year` `party` `confetti` `celebration`
 
-### 11. Plush Reindeer Bell Jingle
+### 12. Plush Reindeer Bell Jingle
 
 <img src="gifs/plush-reindeer-bell-jingle.gif" alt="Plush Reindeer Bell Jingle" width="360">
 
@@ -1327,27 +1305,27 @@ A plush brown reindeer toy with stubby felt antlers and a red ribbon collar, sit
 
 `reindeer` `plush` `bell` `christmas`
 
-### 12. Christmas Tree Star Twinkle
+**[See all 23 prompts in this category →](categories/holidays.md)**
 
-<img src="gifs/christmas-tree-star-twinkle.gif" alt="Christmas Tree Star Twinkle" width="360">
+## Product Showcase
 
-<sub>9 frames · 414×413 · 1.6s · gpt-image-2.6 · generated 2026-12-01</sub>
+The 12 newest of 25 prompts in this category. [See all 25 →](categories/product.md)
+
+### 1. Gooseneck Kettle Pour-Over
+
+<img src="gifs/gooseneck-kettle-pour-over-drip.gif" alt="Gooseneck Kettle Pour-Over" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-08</sub>
 
 **Prompt**
 
 ```text
-A small decorated Christmas tree in a cozy living-room corner, the gold star on top twinkling on and off while round glass ornaments sway gently on the branches.
+Minimal product shot of a matte black gooseneck kettle pouring a thin steady stream of hot water in a slow circle into a white ceramic pour-over dripper on a clear glass carafe, coffee drips into the carafe below and a little steam rises. Warm beige studio background, soft side light, photorealistic, fixed camera, no cuts, no zoom.
 ```
 
-`christmas` `tree` `star` `holiday`
+`product` `coffee` `kettle` `pour-over`
 
-**[See all 22 prompts in this category →](categories/holidays.md)**
-
-## Product Showcase
-
-The 12 newest of 24 prompts in this category. [See all 24 →](categories/product.md)
-
-### 1. Aroma Diffuser Mist
+### 2. Aroma Diffuser Mist
 
 <img src="gifs/amber-glass-diffuser-mist.gif" alt="Aroma Diffuser Mist" width="360">
 
@@ -1361,7 +1339,7 @@ Product shot of an amber glass essential oil diffuser with a light wood base on 
 
 `product` `diffuser` `home` `mist`
 
-### 2. Knit Beanie Turntable
+### 3. Knit Beanie Turntable
 
 <img src="gifs/knit-beanie-pompom-turntable.gif" alt="Knit Beanie Turntable" width="360">
 
@@ -1375,7 +1353,7 @@ Clean product shot of a chunky cream knit beanie with a fluffy oatmeal pom-pom s
 
 `product` `beanie` `knitwear` `turntable`
 
-### 3. Fountain Pen Ink Drop
+### 4. Fountain Pen Ink Drop
 
 <img src="gifs/fountain-pen-turntable-ink-drop.gif" alt="Fountain Pen Ink Drop" width="360">
 
@@ -1389,7 +1367,7 @@ Clean product shot of a navy blue fountain pen with a gold nib lying on a slowly
 
 `pen` `stationery` `product` `turntable`
 
-### 4. Tumbler Ice Clink
+### 5. Tumbler Ice Clink
 
 <img src="gifs/insulated-tumbler-ice-clink.gif" alt="Tumbler Ice Clink" width="360">
 
@@ -1403,7 +1381,7 @@ Clean product shot of a sage green stainless steel tumbler on a light stone pede
 
 `tumbler` `drinkware` `product` `ice`
 
-### 5. Glass Candle Jar Flicker
+### 6. Glass Candle Jar Flicker
 
 <img src="gifs/glass-candle-jar-flicker.gif" alt="Glass Candle Jar Flicker" width="360">
 
@@ -1417,7 +1395,7 @@ A frosted amber glass candle jar with a blank cream label on a light oak table, 
 
 `candle` `product` `home decor` `warm light`
 
-### 6. Wireless Charger Ring Glow
+### 7. Wireless Charger Ring Glow
 
 <img src="gifs/wireless-charger-ring-glow.gif" alt="Wireless Charger Ring Glow" width="360">
 
@@ -1431,7 +1409,7 @@ A smartphone resting on a round white wireless charging pad on a light oak desk,
 
 `charger` `wireless` `tech` `product`
 
-### 7. Matte Black Mug with Rising Steam
+### 8. Matte Black Mug with Rising Steam
 
 <img src="gifs/matte-black-mug-steam.gif" alt="Matte Black Mug with Rising Steam" width="360">
 
@@ -1447,7 +1425,7 @@ A matte black coffee mug on a wooden table, steam rising slowly.
 
 `mug` `coffee` `steam` `product`
 
-### 8. Smart Speaker Light Ring
+### 9. Smart Speaker Light Ring
 
 <img src="gifs/smart-speaker-ring-pulse.gif" alt="Smart Speaker Light Ring" width="360">
 
@@ -1461,7 +1439,7 @@ A tall hexagonal smart speaker made of dark walnut wood with a brass top stands 
 
 `smart speaker` `tech` `product` `glow`
 
-### 9. Lipstick Twist-Up Reveal
+### 10. Lipstick Twist-Up Reveal
 
 <img src="gifs/lipstick-twist-up-product.gif" alt="Lipstick Twist-Up Reveal" width="360">
 
@@ -1475,7 +1453,7 @@ A matte gold lipstick tube stands on a blush pink podium; the cap lifts away and
 
 `lipstick` `cosmetics` `product` `beauty`
 
-### 10. Backpack Zipper Opening
+### 11. Backpack Zipper Opening
 
 <img src="gifs/backpack-zipper-reveal.gif" alt="Backpack Zipper Opening" width="360">
 
@@ -1489,7 +1467,7 @@ A forest green canvas backpack stands upright on a light grey studio floor; its 
 
 `backpack` `fashion` `product-shot` `ecommerce`
 
-### 11. Mechanical Keyboard Key Wave
+### 12. Mechanical Keyboard Key Wave
 
 <img src="gifs/keyboard-keypress-wave.gif" alt="Mechanical Keyboard Key Wave" width="360">
 
@@ -1503,29 +1481,27 @@ A compact mechanical keyboard with cream and sage green keycaps sits on a light 
 
 `keyboard` `tech` `product-shot` `desk`
 
-### 12. Frosted Perfume Light Sweep
+**[See all 25 prompts in this category →](categories/product.md)**
 
-<img src="gifs/frosted-perfume-light-band.gif" alt="Frosted Perfume Light Sweep" width="360">
+## Food & Drinks
 
-<sub>9 frames · 480×480 · 1.8s · GPT Image 2.6 Flare</sub>
+The 12 newest of 24 prompts in this category. [See all 24 →](categories/food.md)
 
-📌 **Source:** [Veevid Team on Veevid Blog](https://veevid.ai/blog/gpt-image-2-6-gif)
+### 1. Mulled Wine Stir
+
+<img src="gifs/mulled-wine-orange-star-anise-stir.gif" alt="Mulled Wine Stir" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-08</sub>
 
 **Prompt**
 
 ```text
-A frosted glass perfume bottle on a round stone pedestal. The sequence: a soft band of light sweeps slowly across the glass from left to right while tiny dust particles drift upward. Fixed camera, same bottle, same pedestal, warm beige studio background. The last frame transitions smoothly back to the first for a seamless loop. Clean product photography style. No captions, no words, no logos, no borders.
+Glass mug of deep red mulled wine on a wooden table with an orange slice, a star anise and a cinnamon stick floating on top, a cinnamon stick slowly stirs the drink in a circle and the orange slice turns with the swirl while steam rises. Warm candlelit background with soft bokeh, cozy food photography, fixed camera, no cuts, no zoom.
 ```
 
-`perfume` `light-sweep` `product`
+`food` `drink` `winter` `mulled-wine`
 
-**[See all 24 prompts in this category →](categories/product.md)**
-
-## Food & Drinks
-
-The 12 newest of 23 prompts in this category. [See all 23 →](categories/food.md)
-
-### 1. Churros Sugar Dusting
+### 2. Churros Sugar Dusting
 
 <img src="gifs/churros-cinnamon-sugar-dust.gif" alt="Churros Sugar Dusting" width="360">
 
@@ -1539,7 +1515,7 @@ Three golden ridged churros on brown paper next to a small cup of chocolate sauc
 
 `food` `churros` `dessert` `sugar`
 
-### 2. Strawberry Daifuku Cut
+### 3. Strawberry Daifuku Cut
 
 <img src="gifs/strawberry-daifuku-knife-cut.gif" alt="Strawberry Daifuku Cut" width="360">
 
@@ -1553,7 +1529,7 @@ Close-up of a round white strawberry daifuku on a small black slate plate, a kni
 
 `food` `mochi` `japanese-dessert` `strawberry`
 
-### 3. Cheese Fondue Dip
+### 4. Cheese Fondue Dip
 
 <img src="gifs/cheese-fondue-bread-dip.gif" alt="Cheese Fondue Dip" width="360">
 
@@ -1567,7 +1543,7 @@ Small cast iron fondue pot of bubbling melted cheese, a cube of bread on a long 
 
 `fondue` `cheese` `winter` `food`
 
-### 4. Cinnamon Roll Icing Drizzle
+### 5. Cinnamon Roll Icing Drizzle
 
 <img src="gifs/cinnamon-roll-icing-drizzle.gif" alt="Cinnamon Roll Icing Drizzle" width="360">
 
@@ -1581,7 +1557,7 @@ Fresh cinnamon roll on a small ceramic plate, thick white icing drizzling from a
 
 `cinnamon-roll` `pastry` `icing` `food`
 
-### 5. Hot Pot Broth Bubbles
+### 6. Hot Pot Broth Bubbles
 
 <img src="gifs/hotpot-broth-bubble.gif" alt="Hot Pot Broth Bubbles" width="360">
 
@@ -1595,7 +1571,7 @@ Overhead view of a split hot pot, one side red chili broth and the other clear m
 
 `hotpot` `soup` `chinese food` `steam`
 
-### 6. Waffle Butter Melt
+### 7. Waffle Butter Melt
 
 <img src="gifs/waffle-butter-melt.gif" alt="Waffle Butter Melt" width="360">
 
@@ -1609,7 +1585,7 @@ Close-up of a golden square waffle on a white plate, a cube of butter on top slo
 
 `waffle` `breakfast` `butter` `food`
 
-### 7. Strawberry Chocolate Dip
+### 8. Strawberry Chocolate Dip
 
 <img src="gifs/strawberry-chocolate-dip.gif" alt="Strawberry Chocolate Dip" width="360">
 
@@ -1623,7 +1599,7 @@ A fresh strawberry held by its stem dipping into a bowl of glossy melted dark ch
 
 `strawberry` `chocolate` `dessert` `close-up`
 
-### 8. Ramen Bowl Chopstick Lift
+### 9. Ramen Bowl Chopstick Lift
 
 <img src="gifs/ramen-bowl-chopstick-lift.gif" alt="Ramen Bowl Chopstick Lift" width="360">
 
@@ -1637,7 +1613,7 @@ A steaming bowl of ramen with a soft-boiled egg and green onions on a wooden cou
 
 `ramen` `noodles` `steam` `japanese food`
 
-### 9. Mulled Wine with Cinnamon Steam
+### 10. Mulled Wine with Cinnamon Steam
 
 <img src="gifs/mulled-wine-cinnamon-steam.gif" alt="Mulled Wine with Cinnamon Steam" width="360">
 
@@ -1651,7 +1627,7 @@ A clear glass mug of mulled wine with an orange slice and a cinnamon stick, stea
 
 `mulled wine` `winter` `drink` `steam`
 
-### 10. Pancake Stack Syrup Drip
+### 11. Pancake Stack Syrup Drip
 
 <img src="gifs/pancake-stack-syrup-drip.gif" alt="Pancake Stack Syrup Drip" width="360">
 
@@ -1665,7 +1641,7 @@ A tall stack of fluffy golden pancakes topped with a melting pat of butter on a 
 
 `pancake` `syrup` `breakfast` `food`
 
-### 11. Steamer Lid Lifting on Dumplings
+### 12. Steamer Lid Lifting on Dumplings
 
 <img src="gifs/dumplings-steamer-lid-lift.gif" alt="Steamer Lid Lifting on Dumplings" width="360">
 
@@ -1679,27 +1655,27 @@ A bamboo steamer on a dark wooden table; the lid lifts up and a big puff of stea
 
 `dumplings` `steam` `asian food` `food`
 
-### 12. Marshmallows Melting in Cocoa
+**[See all 24 prompts in this category →](categories/food.md)**
 
-<img src="gifs/hot-chocolate-marshmallow-melt.gif" alt="Marshmallows Melting in Cocoa" width="360">
+## Animated Avatars
 
-<sub>16 frames · 309×309 · 2.9s · gpt-image-2.6 · generated 2026-11-30</sub>
+The 12 newest of 22 prompts in this category. [See all 22 →](categories/avatars.md)
+
+### 1. Lynx Earflap Hat Avatar
+
+<img src="gifs/lynx-earflap-hat-blink-avatar.gif" alt="Lynx Earflap Hat Avatar" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-08</sub>
 
 **Prompt**
 
 ```text
-A ceramic mug of hot chocolate on a knitted placemat; three marshmallows bob on top and slowly sink and melt into the foam while a curl of steam rises. Close-up, warm cabin light, shallow depth of field.
+Cute chibi lynx with tufted ears poking through a cream earflap hat, head and shoulders centered in the frame, blinking slowly and then giving a small smile while its ear tufts twitch. Soft mint green background, flat illustration avatar style, fixed camera, no cuts, no zoom.
 ```
 
-`hot chocolate` `marshmallow` `winter` `drink`
+`avatar` `lynx` `winter` `cute`
 
-**[See all 23 prompts in this category →](categories/food.md)**
-
-## Animated Avatars
-
-The 12 newest of 21 prompts in this category. [See all 21 →](categories/avatars.md)
-
-### 1. Hedgehog Mug Sip Avatar
+### 2. Hedgehog Mug Sip Avatar
 
 <img src="gifs/hedgehog-scarf-mug-sip-avatar.gif" alt="Hedgehog Mug Sip Avatar" width="360">
 
@@ -1713,7 +1689,7 @@ Cute chibi hedgehog wearing a striped mustard scarf holding a tiny red mug with 
 
 `avatar` `hedgehog` `cute` `winter`
 
-### 2. Fennec Fox Earmuff Avatar
+### 3. Fennec Fox Earmuff Avatar
 
 <img src="gifs/fennec-fox-earmuff-blink-avatar.gif" alt="Fennec Fox Earmuff Avatar" width="360">
 
@@ -1727,7 +1703,7 @@ Fennec fox with oversized ears tucked under fluffy pink earmuffs, head and shoul
 
 `fox` `winter` `avatar` `blink`
 
-### 3. Hamster Chef Nod Avatar
+### 4. Hamster Chef Nod Avatar
 
 <img src="gifs/hamster-chef-hat-nod-avatar.gif" alt="Hamster Chef Nod Avatar" width="360">
 
@@ -1741,7 +1717,7 @@ Round golden hamster in a tall white chef hat, head and shoulders centered on a 
 
 `hamster` `chef` `avatar` `nod`
 
-### 4. Chameleon Color Shift Avatar
+### 5. Chameleon Color Shift Avatar
 
 <img src="gifs/chameleon-beanie-color-shift-avatar.gif" alt="Chameleon Color Shift Avatar" width="360">
 
@@ -1755,7 +1731,7 @@ Cute chibi chameleon wearing a mustard knit beanie, head and shoulders centered 
 
 `chameleon` `avatar` `color-shift` `cute`
 
-### 5. Snow Leopard Mitten Wave
+### 6. Snow Leopard Mitten Wave
 
 <img src="gifs/snow-leopard-mitten-wave-avatar.gif" alt="Snow Leopard Mitten Wave" width="360">
 
@@ -1769,7 +1745,7 @@ Round-faced chibi snow leopard wearing red knitted mittens, waving one paw hello
 
 `snow leopard` `avatar` `winter` `wave`
 
-### 6. Koala Headphones Nod
+### 7. Koala Headphones Nod
 
 <img src="gifs/koala-headphones-nod-avatar.gif" alt="Koala Headphones Nod" width="360">
 
@@ -1783,7 +1759,7 @@ Cute chibi koala wearing chunky yellow headphones, eyes closed, nodding its head
 
 `koala` `avatar` `music` `cute`
 
-### 7. Corgi Beret Artist Avatar
+### 8. Corgi Beret Artist Avatar
 
 <img src="gifs/corgi-beret-artist-avatar.gif" alt="Corgi Beret Artist Avatar" width="360">
 
@@ -1797,7 +1773,7 @@ Circular profile avatar of a corgi wearing a tilted mustard beret on a soft lave
 
 `corgi` `avatar` `dog` `beret`
 
-### 8. Penguin Scarf Wink Avatar
+### 9. Penguin Scarf Wink Avatar
 
 <img src="gifs/penguin-scarf-wink-avatar.gif" alt="Penguin Scarf Wink Avatar" width="360">
 
@@ -1811,7 +1787,7 @@ Circular profile avatar of a chubby penguin wearing a striped mint scarf on a pa
 
 `penguin` `avatar` `wink` `winter`
 
-### 9. Sheep with Earmuffs Head Tilt
+### 10. Sheep with Earmuffs Head Tilt
 
 <img src="gifs/sheep-earmuffs-head-tilt-avatar.gif" alt="Sheep with Earmuffs Head Tilt" width="360">
 
@@ -1825,7 +1801,7 @@ A fluffy white sheep with a dark face and fuzzy lavender earmuffs, head-and-shou
 
 `sheep` `avatar` `earmuffs` `winter`
 
-### 10. Polar Bear Cub in a Beanie
+### 11. Polar Bear Cub in a Beanie
 
 <img src="gifs/polar-bear-cub-beanie-avatar.gif" alt="Polar Bear Cub in a Beanie" width="360">
 
@@ -1839,7 +1815,7 @@ A round, fluffy polar bear cub wearing a knitted teal beanie with a pom-pom, hea
 
 `polar bear` `avatar` `beanie` `cute`
 
-### 11. Owl Adjusting Reading Glasses
+### 12. Owl Adjusting Reading Glasses
 
 <img src="gifs/owl-reading-glasses-avatar.gif" alt="Owl Adjusting Reading Glasses" width="360">
 
@@ -1853,21 +1829,7 @@ Round profile avatar of a brown barn owl wearing tiny round reading glasses, cen
 
 `owl` `avatar` `glasses` `smart`
 
-### 12. Axolotl Blowing Bubbles
-
-<img src="gifs/axolotl-bubble-avatar.gif" alt="Axolotl Blowing Bubbles" width="360">
-
-<sub>9 frames · 414×411 · 1.4s · gpt-image-2.6 · generated 2026-11-30</sub>
-
-**Prompt**
-
-```text
-Round profile avatar of a pink axolotl with frilly gills, head and shoulders centered on a soft teal background; it blinks and blows one small bubble that floats up and pops. Cute 3D clay style, soft studio light.
-```
-
-`axolotl` `avatar` `cute` `bubbles`
-
-**[See all 21 prompts in this category →](categories/avatars.md)**
+**[See all 22 prompts in this category →](categories/avatars.md)**
 
 ## Generate them yourself
 

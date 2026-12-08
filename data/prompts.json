@@ -9848,6 +9848,136 @@
         "waterfall",
         "nature"
       ]
+    },
+    {
+      "id": "polar-bear-cub-sled-slide-sticker",
+      "category": "stickers",
+      "title": "Polar Bear Cub Sled Slide",
+      "title_zh": "北极熊宝宝滑雪橇贴纸",
+      "prompt": "Chubby chibi polar bear cub in a red knit hat sitting on a small wooden sled in the center of the frame, raising both paws and cheering as the sled glides a little forward over soft snow and settles back. Pale icy blue background with a few snowflakes, flat sticker illustration with thick white outline, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "sticker",
+        "polar-bear",
+        "winter",
+        "cute"
+      ]
+    },
+    {
+      "id": "walrus-mitten-clap-sticker",
+      "category": "stickers",
+      "title": "Walrus Mitten Clap",
+      "title_zh": "海象戴手套鼓掌贴纸",
+      "prompt": "Round cartoon walrus with small ivory tusks wearing teal mittens on its flippers, sitting in the center of the frame and clapping three times with a big happy grin while tiny sparkles pop around it. Soft lavender background, flat sticker illustration with thick white outline, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "sticker",
+        "walrus",
+        "applause",
+        "reaction"
+      ]
+    },
+    {
+      "id": "front-door-wreath-bell-jingle",
+      "category": "holidays",
+      "title": "Front Door Wreath Bell Jingle",
+      "title_zh": "门上花环铃铛摇响",
+      "prompt": "Close view of a dark green wooden front door with a round pine wreath tied with a red velvet bow, a small brass bell hanging under the bow swings and jingles while the wreath gently shakes, as if someone just knocked. Warm porch light, soft snow drifting past, cozy storybook illustration, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "holiday",
+        "christmas",
+        "wreath",
+        "door"
+      ]
+    },
+    {
+      "id": "lemon-battery-led-explainer",
+      "category": "explainers",
+      "title": "Lemon Battery Lights an LED",
+      "title_zh": "柠檬电池点亮小灯",
+      "prompt": "Clean science explainer illustration of a halved lemon on a white desk with a copper strip and a zinc strip pushed into it, two wires leading to a small red LED. Little yellow dots flow along the wires in a loop and the LED glows brighter. Flat vector style with soft shadows, plain light grey background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "explainer",
+        "science",
+        "electricity",
+        "lemon"
+      ]
+    },
+    {
+      "id": "gooseneck-kettle-pour-over-drip",
+      "category": "product",
+      "title": "Gooseneck Kettle Pour-Over",
+      "title_zh": "细嘴壶手冲咖啡",
+      "prompt": "Minimal product shot of a matte black gooseneck kettle pouring a thin steady stream of hot water in a slow circle into a white ceramic pour-over dripper on a clear glass carafe, coffee drips into the carafe below and a little steam rises. Warm beige studio background, soft side light, photorealistic, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "product",
+        "coffee",
+        "kettle",
+        "pour-over"
+      ]
+    },
+    {
+      "id": "mulled-wine-orange-star-anise-stir",
+      "category": "food",
+      "title": "Mulled Wine Stir",
+      "title_zh": "热红酒搅拌香料",
+      "prompt": "Glass mug of deep red mulled wine on a wooden table with an orange slice, a star anise and a cinnamon stick floating on top, a cinnamon stick slowly stirs the drink in a circle and the orange slice turns with the swirl while steam rises. Warm candlelit background with soft bokeh, cozy food photography, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "food",
+        "drink",
+        "winter",
+        "mulled-wine"
+      ]
+    },
+    {
+      "id": "lynx-earflap-hat-blink-avatar",
+      "category": "avatars",
+      "title": "Lynx Earflap Hat Avatar",
+      "title_zh": "戴护耳帽的猞猁头像",
+      "prompt": "Cute chibi lynx with tufted ears poking through a cream earflap hat, head and shoulders centered in the frame, blinking slowly and then giving a small smile while its ear tufts twitch. Soft mint green background, flat illustration avatar style, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "avatar",
+        "lynx",
+        "winter",
+        "cute"
+      ]
+    },
+    {
+      "id": "lantern-snowy-alley-loop",
+      "category": "loops",
+      "title": "Lantern-Lit Snowy Alley",
+      "title_zh": "灯笼小巷落雪",
+      "prompt": "Quiet narrow stone alley at night lined with small wooden shops, warm paper lanterns hanging along the eaves glow and sway slightly while gentle snow falls steadily through the lantern light. Deep blue night tones with warm orange highlights, painterly illustration, tall vertical composition, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "loop",
+        "snow",
+        "night",
+        "lanterns"
+      ]
+    },
+    {
+      "id": "pixel-snowball-loading-bar",
+      "category": "pixel-ui",
+      "title": "Pixel Snowball Loading Bar",
+      "title_zh": "像素雪球加载条",
+      "prompt": "Pixel art loading screen: a tiny yeti kid in a blue scarf stands on the left, rolls a snowball and throws it to the right, and the snowball lands on a white pixel loading bar that fills up one block further. Dark navy background, 16-bit retro game style, crisp pixels, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "pixel-art",
+        "loading",
+        "ui",
+        "winter"
+      ]
+    },
+    {
+      "id": "vinano-paper-fold-reveal",
+      "category": "flash",
+      "title": "ViNano Paper Fold Reveal",
+      "title_zh": "纸张折叠揭示 ViNano",
+      "prompt": "A square sheet of coral paper on a soft cream background folds open in two quick creases like origami, revealing the word \"ViNano\" printed in bold dark navy letters in the center, then a small paper star pops up beside it. Clean flat motion graphics style, soft shadows, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "brand",
+        "logo-reveal",
+        "paper",
+        "motion-graphics"
+      ]
     }
   ]
 }
