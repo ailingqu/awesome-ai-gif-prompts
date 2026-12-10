@@ -9978,6 +9978,146 @@
         "paper",
         "motion-graphics"
       ]
+    },
+    {
+      "id": "otter-ice-skate-spin-sticker",
+      "category": "stickers",
+      "title": "Otter Ice Skate Spin",
+      "title_zh": "水獭滑冰转圈",
+      "prompt": "Chubby chibi sea otter in a mustard yellow scarf and tiny white ice skates standing in the center of the frame on a small frozen pond, doing one happy spin on the spot with its arms out, scarf ends fluttering, then stopping with a proud little pose. Flat sticker style with a thick white outline, pale icy blue background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "otter",
+        "ice skating",
+        "winter",
+        "sticker",
+        "chibi"
+      ]
+    },
+    {
+      "id": "raccoon-ribbon-tangle-wiggle-sticker",
+      "category": "stickers",
+      "title": "Raccoon Tangled in Gift Ribbon",
+      "title_zh": "浣熊被礼物丝带缠住",
+      "prompt": "Round cartoon raccoon sitting in the center of the frame, wrapped up in a long shiny red gift ribbon with a big bow on its head, wiggling side to side to get free until the ribbon loosens and it gives a sheepish grin. Flat sticker style with a thick white outline, soft cream background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "raccoon",
+        "gift",
+        "ribbon",
+        "christmas",
+        "sticker"
+      ]
+    },
+    {
+      "id": "gingerbread-house-icing-lights-twinkle",
+      "category": "holidays",
+      "title": "Gingerbread House Lights Up",
+      "title_zh": "姜饼屋亮灯",
+      "prompt": "Close view of a small gingerbread house on a wooden table with white icing on the roof edges and gumdrop decorations, tiny candy lights along the roof flicker on one by one in red, green and gold while a light dusting of powdered sugar snow drifts down. Warm cozy kitchen background softly blurred, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "gingerbread",
+        "christmas",
+        "holiday",
+        "lights",
+        "cozy"
+      ]
+    },
+    {
+      "id": "heat-convection-pot-explainer",
+      "category": "explainers",
+      "title": "Convection in a Pot of Water",
+      "title_zh": "锅中水的热对流",
+      "prompt": "Clean flat science explainer illustration of a cutaway glass pot of water on a stove flame, seen from the side. Small red arrows rise up the middle of the water from the hot bottom, curve outward at the surface, turn blue and sink down along the sides, forming two steady circular loops while a few bubbles rise. Plain white background, simple labels \"HOT\" and \"COOL\", fixed camera, no cuts, no zoom.",
+      "tags": [
+        "convection",
+        "heat",
+        "physics",
+        "science",
+        "explainer"
+      ]
+    },
+    {
+      "id": "camera-lens-aperture-blades-close",
+      "category": "product",
+      "title": "Camera Lens Aperture Blades",
+      "title_zh": "镜头光圈叶片开合",
+      "prompt": "Front close-up product shot of a black camera lens on a dark grey background, the metal aperture blades inside slowly close from wide open to a small hexagon and then open back up, a soft studio highlight sliding across the front glass. Sleek, minimal, high contrast, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "camera",
+        "lens",
+        "aperture",
+        "product",
+        "tech"
+      ]
+    },
+    {
+      "id": "roasted-sweet-potato-split-steam",
+      "category": "food",
+      "title": "Roasted Sweet Potato Split Open",
+      "title_zh": "烤红薯掰开冒热气",
+      "prompt": "Close view of a roasted sweet potato with dark caramelized skin resting on brown paper on a wooden table, two hands in grey knit gloves gently break it in half to reveal bright orange fluffy flesh, and a soft swirl of steam rises from the middle. Warm winter street-food mood, shallow depth of field, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "sweet potato",
+        "street food",
+        "winter",
+        "steam",
+        "food"
+      ]
+    },
+    {
+      "id": "arctic-hare-pom-hat-ear-flop-avatar",
+      "category": "avatars",
+      "title": "Arctic Hare in a Pom-Pom Hat",
+      "title_zh": "戴毛球帽的北极兔",
+      "prompt": "Cute chibi white arctic hare with long ears poking out of a red knit hat with a fluffy pom-pom, head and shoulders centered in the frame, one ear slowly flops down over its eye, the hare blinks and wiggles its nose, then the ear pops back up. Soft lavender background, clean flat illustration, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "hare",
+        "bunny",
+        "avatar",
+        "winter hat",
+        "chibi"
+      ]
+    },
+    {
+      "id": "ice-cave-light-ripple-loop",
+      "category": "loops",
+      "title": "Ice Cave Light Ripples",
+      "title_zh": "冰洞光影流动",
+      "prompt": "Wide view inside a glowing blue glacier ice cave, sunlight filtering through the translucent ice ceiling creates slow shimmering ripples of light across the frozen walls, while a few tiny ice crystals float and sparkle in the air. Calm, serene, cinematic, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "ice cave",
+        "glacier",
+        "ambient",
+        "winter",
+        "loop"
+      ]
+    },
+    {
+      "id": "pixel-heater-warmup-meter",
+      "category": "pixel-ui",
+      "title": "Pixel Heater Warm-Up Meter",
+      "title_zh": "像素暖风机升温进度",
+      "prompt": "Pixel art scene of a small retro space heater on a wooden floor beside a shivering pixel cat, the heater coils glow from dark red to bright orange while a pixel temperature meter on the right fills up block by block from blue to red, and the cat stops shivering and curls up happily. 16-bit game style, dark navy background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "pixel art",
+        "heater",
+        "progress bar",
+        "cat",
+        "winter"
+      ]
+    },
+    {
+      "id": "vinano-neon-sign-flicker-on",
+      "category": "flash",
+      "title": "ViNano Neon Sign Flickers On",
+      "title_zh": "ViNano 霓虹招牌亮起",
+      "prompt": "A dark red brick wall at night with an unlit neon sign spelling the word \"ViNano\" in cursive letters, the sign flickers twice and then lights up in bright pink and cyan, casting a soft glow on the bricks, with a light snow falling in front. Moody urban look, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "neon",
+        "sign",
+        "brand",
+        "logo reveal",
+        "night"
+      ]
     }
   ]
 }

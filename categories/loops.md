@@ -1,8 +1,22 @@
-# Ambient Loops · 165 prompts
+# Ambient Loops · 166 prompts
 
 [← README](../README.md)
 
-### 1. Lantern-Lit Snowy Alley
+### 1. Ice Cave Light Ripples
+
+<img src="../gifs/ice-cave-light-ripple-loop.gif" alt="Ice Cave Light Ripples" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-10</sub>
+
+**Prompt**
+
+```text
+Wide view inside a glowing blue glacier ice cave, sunlight filtering through the translucent ice ceiling creates slow shimmering ripples of light across the frozen walls, while a few tiny ice crystals float and sparkle in the air. Calm, serene, cinematic, fixed camera, no cuts, no zoom.
+```
+
+`ice cave` `glacier` `ambient` `winter` `loop`
+
+### 2. Lantern-Lit Snowy Alley
 
 <img src="../gifs/lantern-snowy-alley-loop.gif" alt="Lantern-Lit Snowy Alley" width="360">
 
@@ -16,7 +30,7 @@ Quiet narrow stone alley at night lined with small wooden shops, warm paper lant
 
 `loop` `snow` `night` `lanterns`
 
-### 2. Frozen Waterfall Drip
+### 3. Frozen Waterfall Drip
 
 <img src="../gifs/frozen-waterfall-icicle-drip-loop.gif" alt="Frozen Waterfall Drip" width="360">
 
@@ -30,7 +44,7 @@ Wide shot of a small frozen waterfall in a snowy forest, long blue-white icicles
 
 `winter` `ice` `waterfall` `nature`
 
-### 3. Pine Branch Snowfall
+### 4. Pine Branch Snowfall
 
 <img src="../gifs/winter-pine-branch-snowfall-loop.gif" alt="Pine Branch Snowfall" width="360">
 
@@ -44,7 +58,7 @@ Close-up of a dark green pine branch heavy with fresh snow, the branch dipping s
 
 `winter` `snow` `nature` `pine`
 
-### 4. Desert Dunes Wind
+### 5. Desert Dunes Wind
 
 <img src="../gifs/desert-dunes-wind-loop.gif" alt="Desert Dunes Wind" width="360">
 
@@ -58,7 +72,7 @@ Wide calm landscape of orange sand dunes under a soft pink dusk sky, wind liftin
 
 `desert` `dunes` `wind` `landscape`
 
-### 5. Snowy Cabin Chimney Smoke
+### 6. Snowy Cabin Chimney Smoke
 
 <img src="../gifs/snowy-cabin-chimney-smoke.gif" alt="Snowy Cabin Chimney Smoke" width="360">
 
@@ -72,7 +86,7 @@ A small wooden cabin on a snowy hillside at dusk, warm light glowing in the wind
 
 `cabin` `snow` `winter` `cozy`
 
-### 6. Paper Plane Looping in the Sky
+### 7. Paper Plane Looping in the Sky
 
 <img src="../gifs/paper-plane-sky-loop.gif" alt="Paper Plane Looping in the Sky" width="360">
 
@@ -88,7 +102,7 @@ Create a looping GIF of a paper plane doing a slow loop in the sky. Use flat ill
 
 `paper plane` `flat illustration` `sky` `loop`
 
-### 7. Paper Boat Sailing Through a Sidewalk Puddle
+### 8. Paper Boat Sailing Through a Sidewalk Puddle
 
 <img src="../gifs/paper-boat-sidewalk-rain-puddle.gif" alt="Paper Boat Sailing Through a Sidewalk Puddle" width="360">
 
@@ -104,7 +118,7 @@ Looping animation of a tiny paper boat sailing through a rain puddle on a city s
 
 `paper-boat` `rain` `puddle` `flat-illustration`
 
-### 8. Watercolor Ginger Cat on a Sunny Windowsill
+### 9. Watercolor Ginger Cat on a Sunny Windowsill
 
 <img src="../gifs/watercolor-ginger-cat-sunny-windowsill.gif" alt="Watercolor Ginger Cat on a Sunny Windowsill" width="360">
 
@@ -120,7 +134,7 @@ Looping animation of a ginger cat on a sunny windowsill, slowly blinking and fli
 
 `cat` `watercolor` `windowsill` `cozy`
 
-### 9. Rainy Window with Coffee Steam
+### 10. Rainy Window with Coffee Steam
 
 <img src="../gifs/rainy-window-coffee-steam.gif" alt="Rainy Window with Coffee Steam" width="360">
 
@@ -136,7 +150,7 @@ Looping animation of a ginger cat on a sunny windowsill, slowly blinking and fli
 
 `rain` `coffee` `cozy` `lofi` `minimal-prompt`
 
-### 10. White Dove in Golden Cloud Light
+### 11. White Dove in Golden Cloud Light
 
 <img src="../gifs/golden-cloud-dove-light-rays.gif" alt="White Dove in Golden Cloud Light" width="360">
 
@@ -152,7 +166,7 @@ A seamless looping GIF of a radiant white dove hovering gently in the center of 
 
 `dove` `clouds` `light-rays` `serene`
 
-### 11. Zebra in a Fingerprint Tunnel
+### 12. Zebra in a Fingerprint Tunnel
 
 <img src="../gifs/fingerprint-zebra-tunnel.gif" alt="Zebra in a Fingerprint Tunnel" width="360">
 
@@ -174,7 +188,7 @@ PALETTE: pure black, charcoal, soft white, pearl grey. Graphic poster feel, mini
 
 `zebra` `surreal` `monochrome`
 
-### 12. Riverbank Walk with a Baby Elephant
+### 13. Riverbank Walk with a Baby Elephant
 
 <img src="../gifs/raincoat-girl-baby-elephant.gif" alt="Riverbank Walk with a Baby Elephant" width="360">
 
@@ -190,7 +204,7 @@ PALETTE: pure black, charcoal, soft white, pearl grey. Graphic poster feel, mini
 
 `3d` `animatic` `elephant`
 
-### 13. Purple Spark Tracing a Cyan Circle
+### 14. Purple Spark Tracing a Cyan Circle
 
 <img src="../gifs/purple-spark-cyan-orbit.gif" alt="Purple Spark Tracing a Cyan Circle" width="360">
 
@@ -206,7 +220,7 @@ Create a seamless animated GIF of a purple rounded creative spark that gently pu
 
 `abstract` `spark` `minimal`
 
-### 14. Golden Leaf to Umbrella Boat at Sunset
+### 15. Golden Leaf to Umbrella Boat at Sunset
 
 <img src="../gifs/golden-leaf-sunset-water.gif" alt="Golden Leaf to Umbrella Boat at Sunset" width="360">
 
@@ -223,7 +237,7 @@ A surreal scene featuring a small black boat with a billowing gold cloth inside,
 
 `nature` `water` `sunset` `calm`
 
-### 15. Street Tabby Cat Asleep in the Rain
+### 16. Street Tabby Cat Asleep in the Rain
 
 <img src="../gifs/street-tabby-cat-sleeping.gif" alt="Street Tabby Cat Asleep in the Rain" width="360">
 
@@ -239,7 +253,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `cat` `sleeping` `breathing` `night-street`
 
-### 16. Retro 1970s Lava Lamp
+### 17. Retro 1970s Lava Lamp
 
 <img src="../gifs/retro-lava-lamp-glow.gif" alt="Retro 1970s Lava Lamp" width="360">
 
@@ -257,7 +271,7 @@ The lamp glows and casts warm light on the wall. Seamless loop.
 
 `lava-lamp` `retro` `ambient` `loop`
 
-### 17. Ballerina Leap and Landing
+### 18. Ballerina Leap and Landing
 
 <img src="../gifs/ballerina-leap-landing.gif" alt="Ballerina Leap and Landing" width="360">
 
@@ -273,7 +287,7 @@ The lamp glows and casts warm light on the wall. Seamless loop.
 
 `ballet` `dance` `leap` `short-prompt`
 
-### 18. Bubblegum Pop Studio Loop
+### 19. Bubblegum Pop Studio Loop
 
 <img src="../gifs/bubblegum-pop-loop.gif" alt="Bubblegum Pop Studio Loop" width="360">
 
@@ -289,7 +303,7 @@ A seamless looping animated GIF. Young Scandinavian woman, 22, platinum blonde b
 
 `bubblegum` `studio` `photoreal` `loop`
 
-### 19. Mount Fuji Gouache Travel Poster
+### 20. Mount Fuji Gouache Travel Poster
 
 <img src="../gifs/mount-fuji-gouache-travel-poster.gif" alt="Mount Fuji Gouache Travel Poster" width="360">
 
@@ -305,7 +319,7 @@ A living mid-century gouache travel-poster painting of Mount Fuji behind a five-
 
 `gouache` `travel-poster` `japan` `cherry-blossom`
 
-### 20. Colosseum Gouache Travel Poster
+### 21. Colosseum Gouache Travel Poster
 
 <img src="../gifs/colosseum-gouache-travel-poster.gif" alt="Colosseum Gouache Travel Poster" width="360">
 
@@ -321,7 +335,7 @@ A living mid-century gouache travel-poster painting of the Roman Colosseum, lock
 
 `gouache` `travel-poster` `rome` `landmark`
 
-### 21. White House 360 Drone Orbit
+### 22. White House 360 Drone Orbit
 
 <img src="../gifs/white-house-drone-orbit.gif" alt="White House 360 Drone Orbit" width="360">
 
@@ -338,7 +352,7 @@ A living mid-century gouache travel-poster painting of the Roman Colosseum, lock
 
 `drone` `orbit` `architecture` `landmark`
 
-### 22. Golden Gate Gouache Travel Poster
+### 23. Golden Gate Gouache Travel Poster
 
 <img src="../gifs/golden-gate-gouache-travel-poster.gif" alt="Golden Gate Gouache Travel Poster" width="360">
 
@@ -354,7 +368,7 @@ A living mid-century gouache travel-poster painting of the Golden Gate Bridge se
 
 `gouache` `travel-poster` `bridge` `waves`
 
-### 23. Lantern Monkey in a Snowy Forest
+### 24. Lantern Monkey in a Snowy Forest
 
 <img src="../gifs/lantern-monkey-snowy-forest.gif" alt="Lantern Monkey in a Snowy Forest" width="360">
 
@@ -370,7 +384,7 @@ A little monkey in an olive-green hooded coat stands in a snowy pine forest at d
 
 `monkey` `lantern` `snow` `seamless`
 
-### 24. Robot Dancing Afrobeats in Lagos
+### 25. Robot Dancing Afrobeats in Lagos
 
 <img src="../gifs/robot-afrobeats-lagos-street.gif" alt="Robot Dancing Afrobeats in Lagos" width="360">
 
@@ -386,7 +400,7 @@ Create an animated GIF of a robot dancing to Afrobeats on a busy Lagos street. M
 
 `robot` `dance` `afrobeats` `street`
 
-### 25. NYC Snow Globe
+### 26. NYC Snow Globe
 
 <img src="../gifs/nyc-snow-globe.gif" alt="NYC Snow Globe" width="360">
 
@@ -402,7 +416,7 @@ generate an animated gif of a beautiful NYC snow globe
 
 `snow-globe` `city` `winter` `snow`
 
-### 26. Paper Boat Bobbing on Water
+### 27. Paper Boat Bobbing on Water
 
 <img src="../gifs/paper-boat-bobbing.gif" alt="Paper Boat Bobbing on Water" width="360">
 
@@ -418,7 +432,7 @@ Make a looping GIF of a paper boat bobbing on the water.
 
 `paper-boat` `water` `seamless` `calm`
 
-### 27. Robot Brewing Coffee
+### 28. Robot Brewing Coffee
 
 <img src="../gifs/robot-brewing-coffee.gif" alt="Robot Brewing Coffee" width="360">
 
@@ -434,7 +448,7 @@ Make a looping GIF of a paper boat bobbing on the water.
 
 `robot` `coffee` `brewing` `short-prompt`
 
-### 28. Grandpa Chopping Wood in Winter
+### 29. Grandpa Chopping Wood in Winter
 
 <img src="../gifs/grandpa-chopping-wood-winter.gif" alt="Grandpa Chopping Wood in Winter" width="360">
 
@@ -450,7 +464,7 @@ Make a looping GIF of a paper boat bobbing on the water.
 
 `winter` `wood-chopping` `yard` `everyday`
 
-### 29. Ginger Kitten Boops the Lens
+### 30. Ginger Kitten Boops the Lens
 
 <img src="../gifs/ginger-kitten-boops-lens.gif" alt="Ginger Kitten Boops the Lens" width="360">
 
@@ -466,7 +480,7 @@ Animated 9-frame looping GIF. Fixed camera at floor level, bright cozy living ro
 
 `kitten` `photoreal` `camera` `playful`
 
-### 30. Claymation Kitten in a Ball Pit
+### 31. Claymation Kitten in a Ball Pit
 
 <img src="../gifs/claymation-kitten-ball-pit.gif" alt="Claymation Kitten in a Ball Pit" width="360">
 
@@ -482,7 +496,7 @@ generate an animated gif of a claymation kitten playing in a plastic ball pit
 
 `kitten` `claymation` `ball-pit` `cute`
 
-### 31. Rooftop Astronaut and Glowing Paper Star
+### 32. Rooftop Astronaut and Glowing Paper Star
 
 <img src="../gifs/rooftop-astronaut-glowing-paper-star.gif" alt="Rooftop Astronaut and Glowing Paper Star" width="360">
 
@@ -498,7 +512,7 @@ Create a short, seamless looping GIF in a whimsical cinematic illustration style
 
 `astronaut` `night` `mini-story` `illustration`
 
-### 32. Travel Journal Spread with Drifting Palm Shadow
+### 33. Travel Journal Spread with Drifting Palm Shadow
 
 <img src="../gifs/sydney-travel-journal-palm-shadow.gif" alt="Travel Journal Spread with Drifting Palm Shadow" width="360">
 
@@ -518,7 +532,7 @@ Keep the same journal, photos, sketch and heading in every frame. Overhead camer
 
 `cinemagraph` `travel` `scrapbook` `journal` `shadow`
 
-### 33. Orange cat blinks by the window
+### 34. Orange cat blinks by the window
 
 <img src="../gifs/window-orange-cat-blink.gif" alt="Orange cat blinks by the window" width="360">
 
@@ -534,7 +548,7 @@ Keep the same journal, photos, sketch and heading in every frame. Overhead camer
 
 `cat` `cozy` `illustration`
 
-### 34. Watercolor sakura town in the breeze
+### 35. Watercolor sakura town in the breeze
 
 <img src="../gifs/watercolor-sakura-town-breeze.gif" alt="Watercolor sakura town in the breeze" width="360">
 
@@ -550,7 +564,7 @@ Keep the same journal, photos, sketch and heading in every frame. Overhead camer
 
 `watercolor` `sakura` `storybook`
 
-### 35. Vintage brass metronome swing
+### 36. Vintage brass metronome swing
 
 <img src="../gifs/brass-metronome-swing.gif" alt="Vintage brass metronome swing" width="360">
 
@@ -566,7 +580,7 @@ Clean studio illustration on a muted sage-green background, locked dead-center f
 
 `metronome` `mechanical` `loop`
 
-### 36. Snowy twilight campfire (16 frames)
+### 37. Snowy twilight campfire (16 frames)
 
 <img src="../gifs/snowy-twilight-campfire.gif" alt="Snowy twilight campfire (16 frames)" width="360">
 
@@ -582,7 +596,7 @@ Flat storybook winter landscape illustration, locked wide camera. In a quiet twi
 
 `winter` `campfire` `storybook`
 
-### 37. Rainy dusk window with puddle ripples
+### 38. Rainy dusk window with puddle ripples
 
 <img src="../gifs/rainy-dusk-window-puddle.gif" alt="Rainy dusk window with puddle ripples" width="360">
 
@@ -598,7 +612,7 @@ Cozy lo-fi anime illustration seen through a dark wooden apartment window at dus
 
 `rain` `lo-fi` `anime`
 
-### 38. Canton Tower rising from morning mist
+### 39. Canton Tower rising from morning mist
 
 <img src="../gifs/canton-tower-morning-mist.gif" alt="Canton Tower rising from morning mist" width="360">
 
@@ -614,7 +628,7 @@ Cozy lo-fi anime illustration seen through a dark wooden apartment window at dus
 
 `city` `mist` `river`
 
-### 39. Orange bird flapping on a branch
+### 40. Orange bird flapping on a branch
 
 <img src="../gifs/orange-bird-branch-flap.gif" alt="Orange bird flapping on a branch" width="360">
 
@@ -630,7 +644,7 @@ Create a looping animation of a small orange bird on a stationary branch against
 
 `bird` `loop` `api`
 
-### 40. Snow globe swirl
+### 41. Snow globe swirl
 
 <img src="../gifs/snow-globe-cabin-shake.gif" alt="Snow globe swirl" width="360">
 
@@ -644,7 +658,7 @@ A glass snow globe with a tiny red cabin and pine trees inside; snowflakes swirl
 
 `snow-globe` `winter` `cozy`
 
-### 41. Roasting chestnuts
+### 42. Roasting chestnuts
 
 <img src="../gifs/chestnut-roast-pan.gif" alt="Roasting chestnuts" width="360">
 
@@ -658,7 +672,7 @@ A big iron wok of chestnuts and dark sand is stirred by a wooden paddle, steam c
 
 `chestnut` `street-food` `winter`
 
-### 42. First snow under a lamp
+### 43. First snow under a lamp
 
 <img src="../gifs/street-lamp-first-snow.gif" alt="First snow under a lamp" width="360">
 
@@ -672,7 +686,7 @@ Big soft snowflakes drift down through the warm cone of an old street lamp on a 
 
 `snow` `night` `street`
 
-### 43. Frost spreads on glass
+### 44. Frost spreads on glass
 
 <img src="../gifs/window-frost-spread.gif" alt="Frost spreads on glass" width="360">
 
@@ -686,7 +700,7 @@ Delicate fern-like frost patterns creep across a cold window pane from the corne
 
 `frost` `winter` `macro`
 
-### 44. Sky lanterns rising
+### 45. Sky lanterns rising
 
 <img src="../gifs/sky-lanterns-rise.gif" alt="Sky lanterns rising" width="360">
 
@@ -700,7 +714,7 @@ Dozens of warm glowing paper lanterns float slowly up into a deep blue night sky
 
 `lantern` `night` `festival`
 
-### 45. Ladybug and dewdrop
+### 46. Ladybug and dewdrop
 
 <img src="../gifs/ladybug-dew-slide.gif" alt="Ladybug and dewdrop" width="360">
 
@@ -714,7 +728,7 @@ A ladybug walks along a curved green leaf while a dewdrop at the leaf tip swells
 
 `ladybug` `macro` `nature`
 
-### 46. Bear snoring in a cave
+### 47. Bear snoring in a cave
 
 <img src="../gifs/bear-cave-snore.gif" alt="Bear snoring in a cave" width="360">
 
@@ -728,7 +742,7 @@ A brown bear sleeps curled up in a cozy cave, its belly rising and falling as a 
 
 `bear` `hibernation` `winter`
 
-### 47. Otter floats and naps
+### 48. Otter floats and naps
 
 <img src="../gifs/sea-otter-float-nap.gif" alt="Otter floats and naps" width="360">
 
@@ -742,7 +756,7 @@ A sea otter floats on its back in calm water, holding a small shell on its belly
 
 `otter` `sleep` `calm`
 
-### 48. Comet over the desert
+### 49. Comet over the desert
 
 <img src="../gifs/comet-desert-night.gif" alt="Comet over the desert" width="360">
 
@@ -756,7 +770,7 @@ A bright comet with a long glowing tail drifts slowly across a starry sky above 
 
 `comet` `night` `sky`
 
-### 49. Glowing mycelium bridge
+### 50. Glowing mycelium bridge
 
 <img src="../gifs/mycelium-bridge-glow.gif" alt="Glowing mycelium bridge" width="360">
 
@@ -770,7 +784,7 @@ A delicate bridge woven from glowing white fungal threads spans a misty canyon a
 
 `fantasy` `bridge` `glow`
 
-### 50. Naive geometric face
+### 51. Naive geometric face
 
 <img src="../gifs/geo-doodle-face-wobble.gif" alt="Naive geometric face" width="360">
 
@@ -784,7 +798,7 @@ A naive hand-drawn portrait of an imaginary character built from uneven circles,
 
 `illustration` `geometric` `ink`
 
-### 51. Cove waves cinemagraph
+### 52. Cove waves cinemagraph
 
 <img src="../gifs/cove-waves-cinemagraph.gif" alt="Cove waves cinemagraph" width="360">
 
@@ -800,7 +814,7 @@ A quiet rocky cove at golden hour where only the sea moves: small waves roll in 
 
 `sea` `cinemagraph` `calm`
 
-### 52. Peony blooms open
+### 53. Peony blooms open
 
 <img src="../gifs/peony-bloom-open.gif" alt="Peony blooms open" width="360">
 
@@ -816,7 +830,7 @@ A single pink peony bud slowly unfurls its layered petals into a full bloom, a f
 
 `flower` `bloom` `macro`
 
-### 53. Snail house lights up
+### 54. Snail house lights up
 
 <img src="../gifs/snail-shell-house-lights.gif" alt="Snail house lights up" width="360">
 
@@ -830,7 +844,7 @@ A snail carrying a tiny cottage on its back inches along a mossy log as the litt
 
 `snail` `cottage` `storybook`
 
-### 54. Sea turtle in sun rays
+### 55. Sea turtle in sun rays
 
 <img src="../gifs/sea-turtle-sunrays.gif" alt="Sea turtle in sun rays" width="360">
 
@@ -844,7 +858,7 @@ A green sea turtle paddles slowly through shafts of sunlight with small fish dri
 
 `turtle` `ocean` `calm`
 
-### 55. Pottery wheel
+### 56. Pottery wheel
 
 <img src="../gifs/pottery-wheel-bowl.gif" alt="Pottery wheel" width="360">
 
@@ -858,7 +872,7 @@ Clay-covered hands shape a bowl on a spinning pottery wheel, its rim rising slow
 
 `pottery` `craft` `calm`
 
-### 56. Raking a zen garden
+### 57. Raking a zen garden
 
 <img src="../gifs/zen-sand-rake.gif" alt="Raking a zen garden" width="360">
 
@@ -872,7 +886,7 @@ A wooden rake draws smooth curving lines through white sand around a mossy stone
 
 `zen` `garden` `calm`
 
-### 57. Volcano magma rising
+### 58. Volcano magma rising
 
 <img src="../gifs/volcano-cutaway-rise.gif" alt="Volcano magma rising" width="360">
 
@@ -886,7 +900,7 @@ A cross-section of a cone volcano with labeled layers; glowing magma climbs the 
 
 `cutaway` `volcano` `science`
 
-### 58. Ant nest cross-section
+### 59. Ant nest cross-section
 
 <img src="../gifs/ant-nest-cutaway.gif" alt="Ant nest cross-section" width="360">
 
@@ -900,7 +914,7 @@ A cross-section of an underground ant nest; ants carry crumbs and leaves along w
 
 `cutaway` `ants` `science`
 
-### 59. Submarine cross-section
+### 60. Submarine cross-section
 
 <img src="../gifs/submarine-cutaway.gif" alt="Submarine cross-section" width="360">
 
@@ -914,7 +928,7 @@ A cutaway view of a yellow submarine showing small rooms; tiny crew members walk
 
 `cutaway` `submarine` `infographic`
 
-### 60. Celestial clock cracks
+### 61. Celestial clock cracks
 
 <img src="../gifs/celestial-clock-shatter.gif" alt="Celestial clock cracks" width="360">
 
@@ -928,7 +942,7 @@ A brass astronomical clock with tiny planets on its rings cracks across the face
 
 `clock` `stars` `fantasy`
 
-### 61. Cloud pours coffee
+### 62. Cloud pours coffee
 
 <img src="../gifs/cloud-pours-coffee.gif" alt="Cloud pours coffee" width="360">
 
@@ -942,7 +956,7 @@ A fluffy white cloud with a sleepy face tilts and pours a thin stream of coffee 
 
 `cloud` `coffee` `morning`
 
-### 62. Seed sprouts in a pot
+### 63. Seed sprouts in a pot
 
 <img src="../gifs/seed-sprout-pot.gif" alt="Seed sprouts in a pot" width="360">
 
@@ -956,7 +970,7 @@ A seed in a small clay pot pushes up a green sprout that unfurls two leaves, a d
 
 `plant` `sprout` `growth`
 
-### 63. Rainy greenhouse
+### 64. Rainy greenhouse
 
 <img src="../gifs/rainy-greenhouse.gif" alt="Rainy greenhouse" width="360">
 
@@ -970,7 +984,7 @@ Rain streaks down the glass panes of a small greenhouse full of potted plants, d
 
 `greenhouse` `rain` `plants`
 
-### 64. Manta ray glide
+### 65. Manta ray glide
 
 <img src="../gifs/manta-ray-glide.gif" alt="Manta ray glide" width="360">
 
@@ -984,7 +998,7 @@ A manta ray glides through blue water, its wings rising and falling slowly while
 
 `ocean` `manta` `underwater`
 
-### 65. Night laundromat
+### 66. Night laundromat
 
 <img src="../gifs/laundromat-night-spin.gif" alt="Night laundromat" width="360">
 
@@ -998,7 +1012,7 @@ A front-loading washer spins colorful clothes behind its round glass door in an 
 
 `laundromat` `night` `lofi`
 
-### 66. Terrarium mist
+### 67. Terrarium mist
 
 <img src="../gifs/terrarium-mist.gif" alt="Terrarium mist" width="360">
 
@@ -1012,7 +1026,7 @@ Inside a glass terrarium with moss and tiny ferns, soft mist curls and a single 
 
 `terrarium` `plants` `mist`
 
-### 67. Brass gears turning
+### 68. Brass gears turning
 
 <img src="../gifs/brass-gears-turn.gif" alt="Brass gears turning" width="360">
 
@@ -1026,7 +1040,7 @@ A cluster of interlocking brass gears turns smoothly at different speeds, light 
 
 `gears` `steampunk` `machine`
 
-### 68. Beach hammock
+### 69. Beach hammock
 
 <img src="../gifs/beach-hammock-sway.gif" alt="Beach hammock" width="360">
 
@@ -1040,7 +1054,7 @@ An empty striped hammock sways between two palm trees while small waves roll ont
 
 `beach` `hammock` `summer`
 
-### 69. Wheat field in the wind
+### 70. Wheat field in the wind
 
 <img src="../gifs/wheat-field-wind.gif" alt="Wheat field in the wind" width="360">
 
@@ -1054,7 +1068,7 @@ Golden wheat sways in waves across a field as fluffy clouds drift slowly overhea
 
 `wheat` `wind` `nature`
 
-### 70. Moonlit boat
+### 71. Moonlit boat
 
 <img src="../gifs/moon-boat-rock.gif" alt="Moonlit boat" width="360">
 
@@ -1068,7 +1082,7 @@ A small wooden rowboat rocks gently on dark water under a full moon, its reflect
 
 `boat` `moon` `night`
 
-### 71. Library sunbeam dust
+### 72. Library sunbeam dust
 
 <img src="../gifs/library-dust-sunbeam.gif" alt="Library sunbeam dust" width="360">
 
@@ -1082,7 +1096,7 @@ Golden dust motes drift slowly through a beam of sunlight in a quiet wooden libr
 
 `library` `light` `calm`
 
-### 72. Cat portrait comes alive
+### 73. Cat portrait comes alive
 
 <img src="../gifs/painting-cat-blinks.gif" alt="Cat portrait comes alive" width="360">
 
@@ -1096,7 +1110,7 @@ An old oil painting in an ornate gold frame shows a noble cat wearing a lace ruf
 
 `painting` `cat` `museum`
 
-### 73. Cube morphs into a pavilion
+### 74. Cube morphs into a pavilion
 
 <img src="../gifs/cube-morph-pavilion.gif" alt="Cube morphs into a pavilion" width="360">
 
@@ -1110,7 +1124,7 @@ A plain white cube architectural model on a concrete plinth smoothly melts and s
 
 `architecture` `morph` `model`
 
-### 74. Felted sheep on a felt hill
+### 75. Felted sheep on a felt hill
 
 <img src="../gifs/felt-sheep-hill-walk.gif" alt="Felted sheep on a felt hill" width="360">
 
@@ -1126,7 +1140,7 @@ A needle-felted wool sheep trots across a rolling felt hill with tiny felt flowe
 
 `felt` `sheep` `craft`
 
-### 75. Origami fox unfolds
+### 76. Origami fox unfolds
 
 <img src="../gifs/origami-fox-unfold.gif" alt="Origami fox unfolds" width="360">
 
@@ -1140,7 +1154,7 @@ A flat sheet of orange paper folds itself into an origami fox that turns its hea
 
 `paper` `origami` `fox`
 
-### 76. Light-bulb head collage
+### 77. Light-bulb head collage
 
 <img src="../gifs/bulb-head-collage.gif" alt="Light-bulb head collage" width="360">
 
@@ -1154,7 +1168,7 @@ Cut-paper collage of a figure with a light-bulb head; gears inside the bulb turn
 
 `collage` `idea` `paper`
 
-### 77. Winter bunny catches snow
+### 78. Winter bunny catches snow
 
 <img src="../gifs/winter-bunny-snowflakes.gif" alt="Winter bunny catches snow" width="360">
 
@@ -1168,7 +1182,7 @@ A small bunny in a green knitted scarf looks up and catches falling snowflakes o
 
 `winter` `bunny` `cozy`
 
-### 78. Robot and scientist watch a test tube
+### 79. Robot and scientist watch a test tube
 
 <img src="../gifs/lab-robot-test-tube.gif" alt="Robot and scientist watch a test tube" width="360">
 
@@ -1182,7 +1196,7 @@ A scientist in a white coat and a small round robot lean in to watch a test tube
 
 `science` `robot` `illustration`
 
-### 79. Giant bubble in the park
+### 80. Giant bubble in the park
 
 <img src="../gifs/bubble-wand-park.gif" alt="Giant bubble in the park" width="360">
 
@@ -1196,7 +1210,7 @@ A giant soap bubble wobbles and drifts across a green park, rainbow colors swirl
 
 `ambient` `bubble` `summer`
 
-### 80. Autumn tea on the table
+### 81. Autumn tea on the table
 
 <img src="../gifs/autumn-tea-steam.gif" alt="Autumn tea on the table" width="360">
 
@@ -1210,7 +1224,7 @@ A cup of tea on a wooden table by a window, steam curling up while maple leaves 
 
 `ambient` `autumn` `tea`
 
-### 81. Seaside cat nap
+### 82. Seaside cat nap
 
 <img src="../gifs/seaside-cat-nap.gif" alt="Seaside cat nap" width="360">
 
@@ -1224,7 +1238,7 @@ A calico cat naps on a sunny harbor wall, its tail flicking lazily while small w
 
 `ambient` `cat` `sea`
 
-### 82. Dusk tram passing
+### 83. Dusk tram passing
 
 <img src="../gifs/tram-city-dusk.gif" alt="Dusk tram passing" width="360">
 
@@ -1238,7 +1252,7 @@ A small yellow tram glides past a row of pastel buildings at dusk, its windows g
 
 `ambient` `city` `travel`
 
-### 83. Galaxy hourglass
+### 84. Galaxy hourglass
 
 <img src="../gifs/hourglass-galaxy.gif" alt="Galaxy hourglass" width="360">
 
@@ -1252,7 +1266,7 @@ A glass hourglass where tiny glowing stars trickle down instead of sand, forming
 
 `ambient` `space` `magic`
 
-### 84. Socks by the fireplace
+### 85. Socks by the fireplace
 
 <img src="../gifs/fireplace-sock-dry.gif" alt="Socks by the fireplace" width="360">
 
@@ -1266,7 +1280,7 @@ Knitted socks hang on a line above a crackling fireplace, flames dancing and the
 
 `ambient` `cozy` `winter`
 
-### 85. Porch wind chime
+### 86. Porch wind chime
 
 <img src="../gifs/windchime-porch.gif" alt="Porch wind chime" width="360">
 
@@ -1280,7 +1294,7 @@ A glass wind chime on a wooden porch sways in a summer breeze, its paper tag flu
 
 `ambient` `summer` `japan`
 
-### 86. Snowy ramen stall
+### 87. Snowy ramen stall
 
 <img src="../gifs/snowy-ramen-stall.gif" alt="Snowy ramen stall" width="360">
 
@@ -1294,7 +1308,7 @@ A tiny street ramen stall at night, steam rising from a pot and paper lanterns s
 
 `ambient` `food` `snow`
 
-### 87. Overhead koi pond
+### 88. Overhead koi pond
 
 <img src="../gifs/koi-pond-overhead.gif" alt="Overhead koi pond" width="360">
 
@@ -1308,7 +1322,7 @@ Top-down view of a dark pond where three orange and white koi glide in a slow ci
 
 `ambient` `fish` `water`
 
-### 88. Rainy candle shop window
+### 89. Rainy candle shop window
 
 <img src="../gifs/candle-shop-window.gif" alt="Rainy candle shop window" width="360">
 
@@ -1322,7 +1336,7 @@ A small candle shop window at night with dozens of candles flickering softly whi
 
 `ambient` `rain` `cozy`
 
-### 89. Glowing mushroom forest
+### 90. Glowing mushroom forest
 
 <img src="../gifs/glow-mushroom-forest.gif" alt="Glowing mushroom forest" width="360">
 
@@ -1336,7 +1350,7 @@ A mossy forest floor at night with clusters of bioluminescent blue mushrooms who
 
 `fantasy` `night` `nature`
 
-### 90. Music box dancer
+### 91. Music box dancer
 
 <img src="../gifs/music-box-dancer.gif" alt="Music box dancer" width="360">
 
@@ -1350,7 +1364,7 @@ Inside an open wooden music box lined with red velvet, a small porcelain dancer 
 
 `vintage` `music-box` `object`
 
-### 91. Wind over dunes
+### 92. Wind over dunes
 
 <img src="../gifs/desert-dune-wind.gif" alt="Wind over dunes" width="360">
 
@@ -1364,7 +1378,7 @@ Fine sand streams off the sharp crest of a golden desert dune in the wind, rippl
 
 `desert` `landscape` `wind`
 
-### 92. Tide pool crab
+### 93. Tide pool crab
 
 <img src="../gifs/tide-pool-crab.gif" alt="Tide pool crab" width="360">
 
@@ -1378,7 +1392,7 @@ A small orange crab scuttles sideways between pebbles in a clear tide pool as ge
 
 `nature` `ocean` `macro`
 
-### 93. Bread rising in the oven
+### 94. Bread rising in the oven
 
 <img src="../gifs/oven-bread-rise.gif" alt="Bread rising in the oven" width="360">
 
@@ -1392,7 +1406,7 @@ Through a glowing oven window, a braided loaf slowly puffs up and turns golden w
 
 `baking` `kitchen` `cozy`
 
-### 94. Floating river lanterns
+### 95. Floating river lanterns
 
 <img src="../gifs/river-lantern-float.gif" alt="Floating river lanterns" width="360">
 
@@ -1406,7 +1420,7 @@ Paper lotus lanterns with candle flames float slowly down a dark river at night,
 
 `lantern` `night` `festival`
 
-### 95. Picture-book bear makes tea
+### 96. Picture-book bear makes tea
 
 <img src="../gifs/bear-tea-picturebook.gif" alt="Picture-book bear makes tea" width="360">
 
@@ -1420,7 +1434,7 @@ a picture-book watercolor scene of a small brown bear in a striped apron pouring
 
 `picture-book` `watercolor` `cozy`
 
-### 96. Coastal convertible drive
+### 97. Coastal convertible drive
 
 <img src="../gifs/coastal-convertible.gif" alt="Coastal convertible drive" width="360">
 
@@ -1434,7 +1448,7 @@ A vintage red convertible drives along a cliffside coastal road at sunset, the c
 
 `car` `road-trip` `cinematic`
 
-### 97. Layered paper forest
+### 98. Layered paper forest
 
 <img src="../gifs/paper-parallax-forest.gif" alt="Layered paper forest" width="360">
 
@@ -1448,7 +1462,7 @@ A layered cut-paper diorama of a pine forest at dusk, five paper layers in deepe
 
 `paper-craft` `parallax` `scenery`
 
-### 98. Cyber pastel shrine
+### 99. Cyber pastel shrine
 
 <img src="../gifs/cyber-pastel-shrine.gif" alt="Cyber pastel shrine" width="360">
 
@@ -1462,7 +1476,7 @@ A small shrine gate on a floating island in soft pastel pink and lilac, glowing 
 
 `cyber` `pastel` `scenery`
 
-### 99. Shadow puppet scholar
+### 100. Shadow puppet scholar
 
 <img src="../gifs/shadow-puppet-turn.gif" alt="Shadow puppet scholar" width="360">
 
@@ -1476,7 +1490,7 @@ A traditional Chinese leather shadow puppet of a scholar holding a fan, transluc
 
 `shadow-puppet` `chinese` `folk-art`
 
-### 100. Bookshop window in the snow
+### 101. Bookshop window in the snow
 
 <img src="../gifs/bookshop-window-snow.gif" alt="Bookshop window in the snow" width="360">
 
@@ -1490,7 +1504,7 @@ A cozy bookshop window at night with warm light; a gray cat sleeps on a stack of
 
 `cozy` `snow` `cat`
 
-### 101. Autumn leaves swirl round a bench
+### 102. Autumn leaves swirl round a bench
 
 <img src="../gifs/park-bench-leaves.gif" alt="Autumn leaves swirl round a bench" width="360">
 
@@ -1504,7 +1518,7 @@ Golden and red autumn leaves swirl in a little gust around an empty wooden park 
 
 `autumn` `park` `wind`
 
-### 102. Meteor shower over a tent
+### 103. Meteor shower over a tent
 
 <img src="../gifs/meteor-tent-night.gif" alt="Meteor shower over a tent" width="360">
 
@@ -1518,7 +1532,7 @@ A small glowing orange tent on a hill under a deep blue sky, meteors streaking a
 
 `night` `camping` `stars`
 
-### 103. Umbrellas on a rainy crosswalk
+### 104. Umbrellas on a rainy crosswalk
 
 <img src="../gifs/crosswalk-umbrellas.gif" alt="Umbrellas on a rainy crosswalk" width="360">
 
@@ -1532,7 +1546,7 @@ Top-down view of a rainy crosswalk where colorful umbrellas move across the whit
 
 `rain` `city` `top-down`
 
-### 104. Tea leaves unfurl
+### 105. Tea leaves unfurl
 
 <img src="../gifs/tea-leaves-unfurl.gif" alt="Tea leaves unfurl" width="360">
 
@@ -1546,7 +1560,7 @@ Inside a clear glass teapot, rolled green tea leaves slowly unfurl and drift dow
 
 `tea` `macro` `calm`
 
-### 105. Ferris wheel at dusk
+### 106. Ferris wheel at dusk
 
 <img src="../gifs/dusk-ferris-wheel.gif" alt="Ferris wheel at dusk" width="360">
 
@@ -1560,7 +1574,7 @@ A ferris wheel at a seaside fair turns slowly at dusk, its bulb lights twinkling
 
 `fair` `dusk` `lights`
 
-### 106. Rooftop laundry in the breeze
+### 107. Rooftop laundry in the breeze
 
 <img src="../gifs/rooftop-laundry-breeze.gif" alt="Rooftop laundry in the breeze" width="360">
 
@@ -1574,7 +1588,7 @@ Colorful laundry hangs on a line across a city rooftop, shirts and sheets flappi
 
 `city` `breeze` `calm`
 
-### 107. Lava lamp blobs
+### 108. Lava lamp blobs
 
 <img src="../gifs/lava-lamp-glow.gif" alt="Lava lamp blobs" width="360">
 
@@ -1588,7 +1602,7 @@ A retro lava lamp on a dark shelf: orange wax blobs slowly rise, stretch, split,
 
 `retro` `lamp` `ambient`
 
-### 108. Kingfisher dives
+### 109. Kingfisher dives
 
 <img src="../gifs/kingfisher-dive.gif" alt="Kingfisher dives" width="360">
 
@@ -1602,7 +1616,7 @@ A bright blue and orange kingfisher dives from a branch into a calm river, a cro
 
 `bird` `nature` `splash`
 
-### 109. Garden hose rainbow
+### 110. Garden hose rainbow
 
 <img src="../gifs/garden-hose-rainbow.gif" alt="Garden hose rainbow" width="360">
 
@@ -1616,7 +1630,7 @@ A gardener in a wide straw hat, seen from behind, sprays a fan of water over a s
 
 `garden` `summer` `rainbow`
 
-### 110. Torn paper ocean waves
+### 111. Torn paper ocean waves
 
 <img src="../gifs/torn-paper-waves.gif" alt="Torn paper ocean waves" width="360">
 
@@ -1630,7 +1644,7 @@ Layered torn-paper ocean waves in shades of blue roll forward one behind another
 
 `paper` `ocean` `collage`
 
-### 111. Risograph shapes drift
+### 112. Risograph shapes drift
 
 <img src="../gifs/risograph-blob-drift.gif" alt="Risograph shapes drift" width="360">
 
@@ -1644,7 +1658,7 @@ Four flat textured shapes in risograph colors (pink, teal, yellow, blue) slowly 
 
 `abstract` `background` `texture`
 
-### 112. Roasting a marshmallow
+### 113. Roasting a marshmallow
 
 <img src="../gifs/marshmallow-roast.gif" alt="Roasting a marshmallow" width="360">
 
@@ -1658,7 +1672,7 @@ A marshmallow on a stick held over a campfire at night, slowly turning golden br
 
 `camping` `food` `cozy`
 
-### 113. Cherry blossoms over a stone bridge
+### 114. Cherry blossoms over a stone bridge
 
 <img src="../gifs/sakura-stone-bridge.gif" alt="Cherry blossoms over a stone bridge" width="360">
 
@@ -1672,7 +1686,7 @@ An arched stone bridge over a quiet stream lined with cherry trees in full bloom
 
 `spring` `flowers` `japan`
 
-### 114. Hot-air balloons at sunrise
+### 115. Hot-air balloons at sunrise
 
 <img src="../gifs/hot-air-balloons.gif" alt="Hot-air balloons at sunrise" width="360">
 
@@ -1686,7 +1700,7 @@ Several colorful hot-air balloons drifting gently over a canyon at sunrise, the 
 
 `travel` `sunrise` `sky`
 
-### 115. Aurora over a cabin
+### 116. Aurora over a cabin
 
 <img src="../gifs/aurora-cabin.gif" alt="Aurora over a cabin" width="360">
 
@@ -1700,7 +1714,7 @@ A small wooden cabin with glowing windows in a snowy valley, green and violet au
 
 `night` `winter` `aurora`
 
-### 116. Whisking matcha
+### 117. Whisking matcha
 
 <img src="../gifs/matcha-whisk.gif" alt="Whisking matcha" width="360">
 
@@ -1714,7 +1728,7 @@ A bamboo whisk briskly whisking bright green matcha in a dark ceramic bowl, fine
 
 `tea` `food` `asmr`
 
-### 117. View from a train window
+### 118. View from a train window
 
 <img src="../gifs/train-window-fields.gif" alt="View from a train window" width="360">
 
@@ -1728,7 +1742,7 @@ The view through a train window on a sunny afternoon: green rice fields and dist
 
 `travel` `train` `scenery`
 
-### 118. Swaying kelp forest
+### 119. Swaying kelp forest
 
 <img src="../gifs/kelp-forest-sway.gif" alt="Swaying kelp forest" width="360">
 
@@ -1742,7 +1756,7 @@ An underwater kelp forest with tall golden-green kelp swaying in the current, su
 
 `ocean` `calm` `nature`
 
-### 119. Bonsai with fireflies
+### 120. Bonsai with fireflies
 
 <img src="../gifs/bonsai-fireflies.gif" alt="Bonsai with fireflies" width="360">
 
@@ -1756,7 +1770,7 @@ A small bonsai pine in a ceramic pot on a wooden shelf at dusk, a few fireflies 
 
 `calm` `nature` `night`
 
-### 120. Astronaut with a paper star
+### 121. Astronaut with a paper star
 
 <img src="../gifs/rooftop-astronaut-star.gif" alt="Astronaut with a paper star" width="360">
 
@@ -1770,7 +1784,7 @@ A small astronaut sitting on a city rooftop at night holding a folded paper star
 
 `night` `dreamy` `space`
 
-### 121. Palm shadow on a travel journal
+### 122. Palm shadow on a travel journal
 
 <img src="../gifs/palm-shadow-journal.gif" alt="Palm shadow on a travel journal" width="360">
 
@@ -1784,7 +1798,7 @@ An open travel journal on a sunny café table with taped photos and a handwritte
 
 `cinemagraph` `travel` `shadow`
 
-### 122. Ink-wash moonlit window
+### 123. Ink-wash moonlit window
 
 <img src="../gifs/ink-moon-pipa.gif" alt="Ink-wash moonlit window" width="360">
 
@@ -1798,7 +1812,7 @@ A Chinese ink-wash painting of a moonlit round window with a pipa lute leaning a
 
 `ink` `chinese` `moon`
 
-### 123. Diwali oil lamps
+### 124. Diwali oil lamps
 
 <img src="../gifs/diya-lamps-glow.gif" alt="Diwali oil lamps" width="360">
 
@@ -1812,7 +1826,7 @@ A row of small clay diya oil lamps on a stone step decorated with a colorful ran
 
 `festival` `diwali` `lights`
 
-### 124. Picture-book bunny watering flowers
+### 125. Picture-book bunny watering flowers
 
 <img src="../gifs/storybook-bunny-garden.gif" alt="Picture-book bunny watering flowers" width="360">
 
@@ -1828,7 +1842,7 @@ A children's picture-book page in soft watercolor and colored pencil: a little b
 
 `storybook` `watercolor` `kids`
 
-### 125. Spinning vinyl record
+### 126. Spinning vinyl record
 
 <img src="../gifs/vinyl-turntable.gif" alt="Spinning vinyl record" width="360">
 
@@ -1842,7 +1856,7 @@ A vinyl record spinning on a wooden turntable with the tonearm resting on it, wa
 
 `music` `lofi` `cozy`
 
-### 126. Lifting ramen noodles
+### 127. Lifting ramen noodles
 
 <img src="../gifs/ramen-steam-lift.gif" alt="Lifting ramen noodles" width="360">
 
@@ -1856,7 +1870,7 @@ A bowl of ramen with a soft-boiled egg and green onions, chopsticks lifting a bu
 
 `food` `anime` `steam`
 
-### 127. Sushi conveyor belt
+### 128. Sushi conveyor belt
 
 <img src="../gifs/sushi-conveyor.gif" alt="Sushi conveyor belt" width="360">
 
@@ -1870,7 +1884,7 @@ A sushi conveyor belt in a small restaurant with colorful plates of nigiri slidi
 
 `food` `anime` `conveyor`
 
-### 128. Candle on a writing desk
+### 129. Candle on a writing desk
 
 <img src="../gifs/desk-candle-flicker.gif" alt="Candle on a writing desk" width="360">
 
@@ -1884,7 +1898,7 @@ A lit candle on an old wooden writing desk beside an open notebook and fountain 
 
 `candle` `cozy` `cinemagraph`
 
-### 129. Glowing jellyfish
+### 130. Glowing jellyfish
 
 <img src="../gifs/jellyfish-glow.gif" alt="Glowing jellyfish" width="360">
 
@@ -1898,7 +1912,7 @@ A single translucent jellyfish drifting in the deep ocean, its bell pulsing slow
 
 `ocean` `glow` `ambient`
 
-### 130. Paper-cut river valley
+### 131. Paper-cut river valley
 
 <img src="../gifs/papercut-river-boat.gif" alt="Paper-cut river valley" width="360">
 
@@ -1912,7 +1926,7 @@ Layered paper-cut art of a river valley: paper waves slide across, a little pape
 
 `papercut` `craft` `layers`
 
-### 131. Ripples on a dawn lake
+### 132. Ripples on a dawn lake
 
 <img src="../gifs/lake-ripple-dawn.gif" alt="Ripples on a dawn lake" width="360">
 
@@ -1926,7 +1940,7 @@ A calm mountain lake at dawn, everything still except soft ripples spreading acr
 
 `landscape` `water` `cinemagraph`
 
-### 132. Cat stretching on the windowsill
+### 133. Cat stretching on the windowsill
 
 <img src="../gifs/windowsill-cat-stretch.gif" alt="Cat stretching on the windowsill" width="360">
 
@@ -1940,7 +1954,7 @@ An orange tabby cat on a sunny windowsill stretching its front legs, yawning wid
 
 `cat` `cozy` `watercolor`
 
-### 133. Steam over fresh sourdough
+### 134. Steam over fresh sourdough
 
 <img src="../gifs/sourdough-steam.gif" alt="Steam over fresh sourdough" width="360">
 
@@ -1954,7 +1968,7 @@ A freshly baked sourdough loaf on a floured wooden board, still except for thin 
 
 `food` `steam` `cinemagraph`
 
-### 134. Tang court dancer
+### 135. Tang court dancer
 
 <img src="../gifs/tang-court-dancer.gif" alt="Tang court dancer" width="360">
 
@@ -1968,7 +1982,7 @@ A court dancer in flowing red and gold Tang-dynasty robes spinning in place, her
 
 `chinese` `dance` `mural`
 
-### 135. Paper crane takes off from a card
+### 136. Paper crane takes off from a card
 
 <img src="../gifs/origami-crane-takeoff.gif" alt="Paper crane takes off from a card" width="360">
 
@@ -1982,7 +1996,7 @@ A folded white paper crane sitting on an open greeting card flaps its creased pa
 
 `paper` `message` `watercolor`
 
-### 136. Train wind on the platform
+### 137. Train wind on the platform
 
 <img src="../gifs/subway-wind-girl.gif" alt="Train wind on the platform" width="360">
 
@@ -1996,7 +2010,7 @@ A girl with long dark hair and a yellow raincoat standing on a subway platform a
 
 `anime` `wind` `cinemagraph`
 
-### 137. Robot barista pouring coffee
+### 138. Robot barista pouring coffee
 
 <img src="../gifs/robot-barista.gif" alt="Robot barista pouring coffee" width="360">
 
@@ -2010,7 +2024,7 @@ A small white robot barista with one arm pouring steamed milk into a cup of coff
 
 `robot` `coffee` `cafe`
 
-### 138. Clay dough baker mascot
+### 139. Clay dough baker mascot
 
 <img src="../gifs/clay-baker-mascot.gif" alt="Clay dough baker mascot" width="360">
 
@@ -2024,7 +2038,7 @@ A round clay dough mascot in a little white chef hat kneading a piece of dough o
 
 `clay` `mascot` `cooking`
 
-### 139. Paper lantern Jiangnan with koi
+### 140. Paper lantern Jiangnan with koi
 
 <img src="../gifs/lantern-koi-garden.gif" alt="Paper lantern Jiangnan with koi" width="360">
 
@@ -2038,7 +2052,7 @@ A layered paper-cut lantern scene of a southern Chinese water town with a stone 
 
 `paper-cut` `chinese` `lantern`
 
-### 140. Eagle flapping its wings
+### 141. Eagle flapping its wings
 
 <img src="../gifs/eagle-wing-flap.gif" alt="Eagle flapping its wings" width="360">
 
@@ -2052,7 +2066,7 @@ A golden eagle flying in place with powerful wing beats, feathers rippling, isol
 
 `bird` `flight` `animal`
 
-### 141. Glowing beaker vortex
+### 142. Glowing beaker vortex
 
 <img src="../gifs/beaker-glow-vortex.gif" alt="Glowing beaker vortex" width="360">
 
@@ -2066,7 +2080,7 @@ A glass lab beaker on a dark bench with a swirling vortex of glowing teal liquid
 
 `science` `glow` `liquid`
 
-### 142. Glass butterfly with shifting shadows
+### 143. Glass butterfly with shifting shadows
 
 <img src="../gifs/glass-butterfly.gif" alt="Glass butterfly with shifting shadows" width="360">
 
@@ -2080,7 +2094,7 @@ A butterfly made of clear glass perched on a white table, slowly opening and clo
 
 `glass` `butterfly` `light`
 
-### 143. Canyon waterfall mist
+### 144. Canyon waterfall mist
 
 <img src="../gifs/canyon-waterfall.gif" alt="Canyon waterfall mist" width="360">
 
@@ -2094,7 +2108,7 @@ A tall waterfall pouring into a deep green canyon pool, mist rising and ripples 
 
 `nature` `waterfall` `cinemagraph`
 
-### 144. Petting a shiba in the rain
+### 145. Petting a shiba in the rain
 
 <img src="../gifs/rain-shiba-pet.gif" alt="Petting a shiba in the rain" width="360">
 
@@ -2108,7 +2122,7 @@ A girl with a clear umbrella crouching on a wet city street at night to pet a sh
 
 `rain` `dog` `night`
 
-### 145. Chopping wood in winter
+### 146. Chopping wood in winter
 
 <img src="../gifs/woodcutter-winter.gif" alt="Chopping wood in winter" width="360">
 
@@ -2122,7 +2136,7 @@ An old man in a thick wool coat raising an axe and splitting a log on a stump in
 
 `winter` `rural` `work`
 
-### 146. Robot dancing on the street
+### 147. Robot dancing on the street
 
 <img src="../gifs/street-robot-dance.gif" alt="Robot dancing on the street" width="360">
 
@@ -2136,7 +2150,7 @@ A boxy orange robot doing a robotic pop-and-lock dance on a graffiti-covered cit
 
 `robot` `dance` `street`
 
-### 147. Paper boat bobbing on water
+### 148. Paper boat bobbing on water
 
 <img src="../gifs/paper-boat-ripples.gif" alt="Paper boat bobbing on water" width="360">
 
@@ -2150,7 +2164,7 @@ A white folded paper boat bobbing gently on calm water, small ripples spreading 
 
 `water` `paper` `calm`
 
-### 148. Windmill on green hills
+### 149. Windmill on green hills
 
 <img src="../gifs/windmill-hills.gif" alt="Windmill on green hills" width="360">
 
@@ -2164,7 +2178,7 @@ A white wooden windmill on rolling green hills, its four sails turning slowly wh
 
 `landscape` `windmill` `calm`
 
-### 149. Pelican riding a bicycle
+### 150. Pelican riding a bicycle
 
 <img src="../gifs/pelican-bicycle.gif" alt="Pelican riding a bicycle" width="360">
 
@@ -2178,7 +2192,7 @@ A pelican riding a red bicycle along a seaside promenade, legs pedaling and its 
 
 `animal` `bicycle` `classic-test`
 
-### 150. Clay kitten in a ball pit
+### 151. Clay kitten in a ball pit
 
 <img src="../gifs/clay-kitten-ballpit.gif" alt="Clay kitten in a ball pit" width="360">
 
@@ -2192,7 +2206,7 @@ A clay kitten popping its head out of a ball pit full of colorful plastic balls,
 
 `clay` `cat` `playful`
 
-### 151. City in a snow globe
+### 152. City in a snow globe
 
 <img src="../gifs/city-snow-globe.gif" alt="City in a snow globe" width="360">
 
@@ -2206,7 +2220,7 @@ A snow globe holding a miniature city of red-brick apartment blocks and a little
 
 `snow-globe` `city` `winter`
 
-### 152. Husky howling in a snow globe
+### 153. Husky howling in a snow globe
 
 <img src="../gifs/husky-snow-globe.gif" alt="Husky howling in a snow globe" width="360">
 
@@ -2220,7 +2234,7 @@ A tiny husky inside a glass snow globe sitting on a snowy mound and howling up a
 
 `snow-globe` `dog` `winter`
 
-### 153. Teapot steam turns into a heart
+### 154. Teapot steam turns into a heart
 
 <img src="../gifs/teapot-steam-heart.gif" alt="Teapot steam turns into a heart" width="360">
 
@@ -2234,7 +2248,7 @@ A copper teapot on a windowsill on a rainy afternoon, steam rising from the spou
 
 `steam` `cozy` `clay`
 
-### 154. Doodle monster comes alive
+### 155. Doodle monster comes alive
 
 <img src="../gifs/doodle-monster.gif" alt="Doodle monster comes alive" width="360">
 
@@ -2248,7 +2262,7 @@ A crude crayon doodle of a little purple blob monster with two eyes on wobbly st
 
 `loop` `doodle` `cute`
 
-### 155. Ink-wash galloping horse
+### 156. Ink-wash galloping horse
 
 <img src="../gifs/ink-wash-horse.gif" alt="Ink-wash galloping horse" width="360">
 
@@ -2262,7 +2276,7 @@ A racehorse with a jockey galloping to the right in a loose Chinese ink-wash pai
 
 `loop` `ink-wash` `animal`
 
-### 156. Café cinemagraph
+### 157. Café cinemagraph
 
 <img src="../gifs/cafe-cinemagraph.gif" alt="Café cinemagraph" width="360">
 
@@ -2278,7 +2292,7 @@ A cinemagraph of a quiet street café terrace in the morning: everything is perf
 
 `loop` `cinemagraph` `photo`
 
-### 157. Lo-fi study loop
+### 158. Lo-fi study loop
 
 <img src="../gifs/lofi-study-loop.gif" alt="Lo-fi study loop" width="360">
 
@@ -2292,7 +2306,7 @@ A girl with headphones writing in a notebook at a desk at night, her pencil movi
 
 `loop` `lofi` `study`
 
-### 158. Sleepy fox on a mossy rock
+### 159. Sleepy fox on a mossy rock
 
 <img src="../gifs/sleepy-fox-rock.gif" alt="Sleepy fox on a mossy rock" width="360">
 
@@ -2306,7 +2320,7 @@ A small orange fox curled up asleep on a mossy rock, its tail gently swaying and
 
 `loop` `animal` `calm`
 
-### 159. Lantern monkey in the snow
+### 160. Lantern monkey in the snow
 
 <img src="../gifs/lantern-monkey-snow.gif" alt="Lantern monkey in the snow" width="360">
 
@@ -2322,7 +2336,7 @@ A small monkey in an olive-green hooded coat standing in a snowy pine forest at 
 
 `loop` `character` `winter`
 
-### 160. Cat sleeping by the fireplace
+### 161. Cat sleeping by the fireplace
 
 <img src="../gifs/cat-by-fireplace.gif" alt="Cat sleeping by the fireplace" width="360">
 
@@ -2338,7 +2352,7 @@ A ginger cat curled up asleep on a rug in front of a crackling fireplace, its bo
 
 `loop` `cozy` `cat`
 
-### 161. Lighthouse at night
+### 162. Lighthouse at night
 
 <img src="../gifs/lighthouse-night.gif" alt="Lighthouse at night" width="360">
 
@@ -2352,7 +2366,7 @@ A white lighthouse on a rocky shore at night, its beam sweeping slowly across a 
 
 `loop` `seascape` `night`
 
-### 162. Goldfish in a bowl
+### 163. Goldfish in a bowl
 
 <img src="../gifs/goldfish-bowl.gif" alt="Goldfish in a bowl" width="360">
 
@@ -2366,7 +2380,7 @@ A round glass fishbowl on a windowsill with one orange goldfish swimming a slow 
 
 `loop` `pet` `calm`
 
-### 163. Rainy window and plant
+### 164. Rainy window and plant
 
 <img src="../gifs/rain-on-window.gif" alt="Rainy window and plant" width="360">
 
@@ -2380,7 +2394,7 @@ A rainy window at dusk with a small potted plant on the sill, raindrops sliding 
 
 `loop` `lofi` `weather`
 
-### 164. Steaming coffee loop
+### 165. Steaming coffee loop
 
 <img src="../gifs/steaming-coffee.gif" alt="Steaming coffee loop" width="360">
 
@@ -2394,7 +2408,7 @@ A steaming cup of coffee on a small wooden table, steam curling and drifting upw
 
 `loop` `food` `cozy`
 
-### 165. Reading by the window, day to night
+### 166. Reading by the window, day to night
 
 <img src="../gifs/window-day-to-night.gif" alt="Reading by the window, day to night" width="360">
 

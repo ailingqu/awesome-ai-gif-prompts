@@ -7822,5 +7822,115 @@
     "generatedAt": "2026-12-08",
     "seconds": 57,
     "via": "Google Flow"
+  },
+  "arctic-hare-pom-hat-ear-flop-avatar": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 565317,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-10",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "camera-lens-aperture-blades-close": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 572077,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-10",
+    "seconds": 54,
+    "via": "Google Flow"
+  },
+  "gingerbread-house-icing-lights-twinkle": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 566814,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-10",
+    "seconds": 58,
+    "via": "Google Flow"
+  },
+  "heat-convection-pot-explainer": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 398467,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-10",
+    "seconds": 48,
+    "via": "Google Flow"
+  },
+  "ice-cave-light-ripple-loop": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 701869,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-10",
+    "seconds": 56,
+    "via": "Google Flow"
+  },
+  "otter-ice-skate-spin-sticker": {
+    "width": 270,
+    "height": 480,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 1039433,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-10",
+    "seconds": 59,
+    "via": "Google Flow"
+  },
+  "pixel-heater-warmup-meter": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 478530,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-10",
+    "seconds": 53,
+    "via": "Google Flow"
+  },
+  "raccoon-ribbon-tangle-wiggle-sticker": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 797650,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-10",
+    "seconds": 58,
+    "via": "Google Flow"
+  },
+  "roasted-sweet-potato-split-steam": {
+    "width": 360,
+    "height": 202,
+    "frames": 32,
+    "durationMs": 4010,
+    "bytes": 1148351,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-10",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "vinano-neon-sign-flicker-on": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 571214,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-10",
+    "seconds": 53,
+    "via": "Google Flow"
   }
 }

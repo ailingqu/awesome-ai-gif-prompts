@@ -1,8 +1,36 @@
-# Stickers & Reactions · 243 prompts
+# Stickers & Reactions · 245 prompts
 
 [← README](../README.md)
 
-### 1. Walrus Mitten Clap
+### 1. Raccoon Tangled in Gift Ribbon
+
+<img src="../gifs/raccoon-ribbon-tangle-wiggle-sticker.gif" alt="Raccoon Tangled in Gift Ribbon" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-10</sub>
+
+**Prompt**
+
+```text
+Round cartoon raccoon sitting in the center of the frame, wrapped up in a long shiny red gift ribbon with a big bow on its head, wiggling side to side to get free until the ribbon loosens and it gives a sheepish grin. Flat sticker style with a thick white outline, soft cream background, fixed camera, no cuts, no zoom.
+```
+
+`raccoon` `gift` `ribbon` `christmas` `sticker`
+
+### 2. Otter Ice Skate Spin
+
+<img src="../gifs/otter-ice-skate-spin-sticker.gif" alt="Otter Ice Skate Spin" width="360">
+
+<sub>40 frames · 270×480 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-10</sub>
+
+**Prompt**
+
+```text
+Chubby chibi sea otter in a mustard yellow scarf and tiny white ice skates standing in the center of the frame on a small frozen pond, doing one happy spin on the spot with its arms out, scarf ends fluttering, then stopping with a proud little pose. Flat sticker style with a thick white outline, pale icy blue background, fixed camera, no cuts, no zoom.
+```
+
+`otter` `ice skating` `winter` `sticker` `chibi`
+
+### 3. Walrus Mitten Clap
 
 <img src="../gifs/walrus-mitten-clap-sticker.gif" alt="Walrus Mitten Clap" width="360">
 
@@ -16,7 +44,7 @@ Round cartoon walrus with small ivory tusks wearing teal mittens on its flippers
 
 `sticker` `walrus` `applause` `reaction`
 
-### 2. Polar Bear Cub Sled Slide
+### 4. Polar Bear Cub Sled Slide
 
 <img src="../gifs/polar-bear-cub-sled-slide-sticker.gif" alt="Polar Bear Cub Sled Slide" width="360">
 
@@ -30,7 +58,7 @@ Chubby chibi polar bear cub in a red knit hat sitting on a small wooden sled in 
 
 `sticker` `polar-bear` `winter` `cute`
 
-### 3. Octopus Juggling Oranges
+### 5. Octopus Juggling Oranges
 
 <img src="../gifs/octopus-juggling-oranges-sticker.gif" alt="Octopus Juggling Oranges" width="360">
 
@@ -44,7 +72,7 @@ Chibi pink octopus sticker with a thick white outline, juggling three oranges wi
 
 `octopus` `juggling` `sticker` `cute`
 
-### 4. Sleepy Sloth Coffee Sticker
+### 6. Sleepy Sloth Coffee Sticker
 
 <img src="../gifs/sleepy-sloth-coffee-sticker.gif" alt="Sleepy Sloth Coffee Sticker" width="360">
 
@@ -58,7 +86,7 @@ Sticker-style cartoon of a sleepy sloth in pajamas hugging a giant coffee mug on
 
 `sloth` `coffee` `sleepy` `sticker`
 
-### 5. Cat Blanket Burrito
+### 7. Cat Blanket Burrito
 
 <img src="../gifs/cat-blanket-burrito-sticker.gif" alt="Cat Blanket Burrito" width="360">
 
@@ -72,7 +100,7 @@ A chubby gray cat rolled up in a cream blanket like a burrito, sticker style wit
 
 `cat` `blanket` `sleepy` `sticker`
 
-### 6. Surprised Toast Pop-Up
+### 8. Surprised Toast Pop-Up
 
 <img src="../gifs/toast-pops-surprised.gif" alt="Surprised Toast Pop-Up" width="360">
 
@@ -86,7 +114,7 @@ A cheerful retro toaster on a white background; two slices of toast with cartoon
 
 `toast` `breakfast` `sticker` `funny`
 
-### 7. Sloth Hitting Snooze
+### 9. Sloth Hitting Snooze
 
 <img src="../gifs/sloth-alarm-snooze.gif" alt="Sloth Hitting Snooze" width="360">
 
@@ -100,7 +128,7 @@ A chubby cartoon sloth in pajamas lies in bed as a red alarm clock rings and sha
 
 `sloth` `morning` `sticker` `sleepy`
 
-### 8. Cat Typing at Furious Speed
+### 10. Cat Typing at Furious Speed
 
 <img src="../gifs/cat-typing-keyboard-fast.gif" alt="Cat Typing at Furious Speed" width="360">
 
@@ -116,7 +144,7 @@ A chubby cartoon sloth in pajamas lies in bed as a red alarm clock rings and sha
 
 `cat` `keyboard` `work` `meme` `minimal-prompt`
 
-### 9. Dancing Cat in a Flower Costume
+### 11. Dancing Cat in a Flower Costume
 
 <img src="../gifs/flower-costume-cat-dance.gif" alt="Dancing Cat in a Flower Costume" width="360">
 
@@ -132,7 +160,7 @@ A chubby cartoon sloth in pajamas lies in bed as a red alarm clock rings and sha
 
 `cat` `dance` `costume` `minimal-prompt` `japanese`
 
-### 10. Suit Cat Leaving Work with Pop-in Caption
+### 12. Suit Cat Leaving Work with Pop-in Caption
 
 <img src="../gifs/suit-cat-osakini-shitsurei.gif" alt="Suit Cat Leaving Work with Pop-in Caption" width="360">
 
@@ -148,7 +176,7 @@ GIFを作って。スーツを着た白い猫が、鞄を持って、会釈し�
 
 `cat` `office` `caption` `japanese-text` `greeting`
 
-### 11. White Cat "Big Success" Jump
+### 13. White Cat "Big Success" Jump
 
 <img src="../gifs/white-cat-big-success-jump.gif" alt="White Cat "Big Success" Jump" width="360">
 
@@ -164,7 +192,7 @@ GIFを作って。白いふわふわの猫のキャラクターが「大成功�
 
 `cat` `celebration` `squash-and-stretch` `confetti` `japanese`
 
-### 12. Cat Dancing (OpenAI Demo Prompt)
+### 14. Cat Dancing (OpenAI Demo Prompt)
 
 <img src="../gifs/openai-demo-cat-dancing.gif" alt="Cat Dancing (OpenAI Demo Prompt)" width="360">
 
@@ -180,7 +208,7 @@ make a gif of a cat dancing
 
 `cat` `dance` `minimal-prompt`
 
-### 13. Office Pigeon Cries Over a Stock Crash
+### 15. Office Pigeon Cries Over a Stock Crash
 
 <img src="../gifs/office-pigeon-stock-crash-cry.gif" alt="Office Pigeon Cries Over a Stock Crash" width="360">
 
@@ -222,7 +250,7 @@ No captions, no words, no numbers, no logos, no watermark, no speech bubbles, no
 
 `pigeon` `stocks` `crying` `sprite-sheet`
 
-### 14. Bowl-Cut Dog Scrolling on the Toilet
+### 16. Bowl-Cut Dog Scrolling on the Toilet
 
 <img src="../gifs/bowl-cut-dog-toilet-scroll.gif" alt="Bowl-Cut Dog Scrolling on the Toilet" width="360">
 
@@ -238,7 +266,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A photorealis
 
 `dog` `phone` `sprite-sheet` `funny`
 
-### 15. Silverback Gorilla Hip-Shake Dance
+### 17. Silverback Gorilla Hip-Shake Dance
 
 <img src="../gifs/silverback-gorilla-hip-dance.gif" alt="Silverback Gorilla Hip-Shake Dance" width="360">
 
@@ -254,7 +282,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A photorealis
 
 `gorilla` `dance` `sprite-sheet` `photoreal`
 
-### 16. Little Robot Says Good Work
+### 18. Little Robot Says Good Work
 
 <img src="../gifs/robot-otsukaresama-wave.gif" alt="Little Robot Says Good Work" width="360">
 
@@ -272,7 +300,7 @@ GIFを作って。
 
 `robot` `wave` `work`
 
-### 17. Paper-cut Fox Wave
+### 19. Paper-cut Fox Wave
 
 <img src="../gifs/paper-fox-teal-scarf-wave.gif" alt="Paper-cut Fox Wave" width="360">
 
@@ -288,7 +316,7 @@ A cheerful paper-cut fox with a teal scarf sits on a grassy hill, waves one paw,
 
 `fox` `paper-cut` `wave`
 
-### 18. 100 Unread Emails, Laptop Closed
+### 20. 100 Unread Emails, Laptop Closed
 
 <img src="../gifs/office-worker-100-unread-emails.gif" alt="100 Unread Emails, Laptop Closed" width="360">
 
@@ -304,7 +332,7 @@ Create a funny animated GIF of a cartoon office worker opening their laptop, see
 
 `reaction` `office` `email` `meme`
 
-### 19. Tuxedo Cat Playing with a Teaser
+### 21. Tuxedo Cat Playing with a Teaser
 
 <img src="../gifs/hachiware-cat-teaser-toy.gif" alt="Tuxedo Cat Playing with a Teaser" width="360">
 
@@ -320,7 +348,7 @@ Create a funny animated GIF of a cartoon office worker opening their laptop, see
 
 `cat` `anime` `cute` `japanese`
 
-### 20. Coffee Cat: "Requirements Changed Again"
+### 22. Coffee Cat: "Requirements Changed Again"
 
 <img src="../gifs/overalls-cat-spec-changed-again.gif" alt="Coffee Cat: "Requirements Changed Again"" width="360">
 
@@ -336,7 +364,7 @@ Chibi-style animated chat sticker, square 1:1, pure white background. Original c
 
 `sticker` `cat` `office` `chinese-text` `wechat`
 
-### 21. Street Tabby Cat Batting Yarn
+### 23. Street Tabby Cat Batting Yarn
 
 <img src="../gifs/street-tabby-cat-yarn-play.gif" alt="Street Tabby Cat Batting Yarn" width="360">
 
@@ -352,7 +380,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `cat` `yarn` `night-street` `realistic`
 
-### 22. Street Tabby Cat Waving Hello
+### 24. Street Tabby Cat Waving Hello
 
 <img src="../gifs/street-tabby-cat-waving-hello.gif" alt="Street Tabby Cat Waving Hello" width="360">
 
@@ -368,7 +396,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `cat` `greeting` `night-street` `realistic`
 
-### 23. Chibi Kung Fu Girl Routine
+### 25. Chibi Kung Fu Girl Routine
 
 <img src="../gifs/chibi-kungfu-girl.gif" alt="Chibi Kung Fu Girl Routine" width="360">
 
@@ -384,7 +412,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `chibi` `kung-fu` `martial-arts` `short-prompt`
 
-### 24. Courier Cat "Got It" Sticker
+### 26. Courier Cat "Got It" Sticker
 
 <img src="../gifs/courier-cat-got-it-sticker.gif" alt="Courier Cat "Got It" Sticker" width="360">
 
@@ -400,7 +428,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `cat` `courier` `caption` `sticker`
 
-### 25. Spinning Cat
+### 27. Spinning Cat
 
 <img src="../gifs/cat-spinning.gif" alt="Spinning Cat" width="360">
 
@@ -416,7 +444,7 @@ create a gif of a cat spinning
 
 `cat` `spin` `meme` `short-prompt`
 
-### 26. Tabby Cat Catching Snowflakes
+### 28. Tabby Cat Catching Snowflakes
 
 <img src="../gifs/tabby-cat-catching-snowflakes.gif" alt="Tabby Cat Catching Snowflakes" width="360">
 
@@ -432,7 +460,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `cat` `snow` `night-street` `photoreal`
 
-### 27. Tabby Cat Night Street Dance
+### 29. Tabby Cat Night Street Dance
 
 <img src="../gifs/boxing-tabby-cat-dance.gif" alt="Tabby Cat Night Street Dance" width="360">
 
@@ -448,7 +476,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `cat` `dance` `night-street` `photoreal`
 
-### 28. Boxing Tabby Cat Punch
+### 30. Boxing Tabby Cat Punch
 
 <img src="../gifs/boxing-tabby-cat-punch.gif" alt="Boxing Tabby Cat Punch" width="360">
 
@@ -464,7 +492,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `cat` `boxing` `night-street` `photoreal`
 
-### 29. Chibi Stock Rally Cheer
+### 31. Chibi Stock Rally Cheer
 
 <img src="../gifs/chibi-stock-rally-cheer.gif" alt="Chibi Stock Rally Cheer" width="360">
 
@@ -480,7 +508,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A super-cute 
 
 `chibi` `stock-market` `celebration` `office`
 
-### 30. Chibi Stock Crash Tears
+### 32. Chibi Stock Crash Tears
 
 <img src="../gifs/chibi-stock-crash-tears.gif" alt="Chibi Stock Crash Tears" width="360">
 
@@ -496,7 +524,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A super-cute 
 
 `chibi` `stock-market` `crying` `office`
 
-### 31. Sunglasses Cat Dance Meme
+### 33. Sunglasses Cat Dance Meme
 
 <img src="../gifs/sunglasses-cat-dance-meme.gif" alt="Sunglasses Cat Dance Meme" width="360">
 
@@ -512,7 +540,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A super-cute 
 
 `cat` `sunglasses` `dance` `meme`
 
-### 32. Busy Bee Daily Check-In
+### 34. Busy Bee Daily Check-In
 
 <img src="../gifs/busy-bee-daily-checkin.gif" alt="Busy Bee Daily Check-In" width="360">
 
@@ -528,7 +556,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A super-cute 
 
 `bee` `check-in` `social` `cute`
 
-### 33. Top-Hat Frog "Ego Be Gone"
+### 35. Top-Hat Frog "Ego Be Gone"
 
 <img src="../gifs/top-hat-frog-ego-be-gone.gif" alt="Top-Hat Frog "Ego Be Gone"" width="360">
 
@@ -544,7 +572,7 @@ dancing frog with a top hat on, with ego be gone! written at the top
 
 `frog` `dance` `meme` `caption`
 
-### 34. Cozy Bear Sipping Coffee
+### 36. Cozy Bear Sipping Coffee
 
 <img src="../gifs/cozy-bear-sipping-coffee.gif" alt="Cozy Bear Sipping Coffee" width="360">
 
@@ -560,7 +588,7 @@ dancing frog with a top hat on, with ego be gone! written at the top
 
 `bear` `coffee` `cute` `plush` `cozy`
 
-### 35. Orange Cat Cheers Stock Rally
+### 37. Orange Cat Cheers Stock Rally
 
 <img src="../gifs/orange-cat-stock-rally-cheer.gif" alt="Orange Cat Cheers Stock Rally" width="360">
 
@@ -576,7 +604,7 @@ dancing frog with a top hat on, with ego be gone! written at the top
 
 `cat` `reaction` `3d-cartoon` `stock-market` `office`
 
-### 36. Orange Robot Wave and Blink (API)
+### 38. Orange Robot Wave and Blink (API)
 
 <img src="../gifs/orange-robot-wave-blink-flare-api.gif" alt="Orange Robot Wave and Blink (API)" width="360">
 
@@ -592,7 +620,7 @@ A small orange robot waves, blinks, and returns to its starting pose. Plain whit
 
 `robot` `wave` `blink` `seamless-loop`
 
-### 37. Orange Robot Wave (ChatGPT)
+### 39. Orange Robot Wave (ChatGPT)
 
 <img src="../gifs/orange-robot-wave-return-pose-chatgpt.gif" alt="Orange Robot Wave (ChatGPT)" width="360">
 
@@ -608,7 +636,7 @@ Make a GIF of a small orange robot waving, then returning to its starting pose. 
 
 `robot` `wave` `mascot` `loop`
 
-### 38. Friendly Cartoon Shark Waving
+### 40. Friendly Cartoon Shark Waving
 
 <img src="../gifs/cartoon-shark-fin-wave.gif" alt="Friendly Cartoon Shark Waving" width="360">
 
@@ -625,7 +653,7 @@ Flat colors, plain white background, the last frame flows back into the first.
 
 `shark` `wave` `cartoon` `flat`
 
-### 39. Shocked Orange Tabby Reaction
+### 41. Shocked Orange Tabby Reaction
 
 <img src="../gifs/shocked-orange-tabby-reaction.gif" alt="Shocked Orange Tabby Reaction" width="360">
 
@@ -641,7 +669,7 @@ Create a short, seamless looping GIF of a funny orange tabby cat sitting against
 
 `reaction` `cat` `meme` `shocked`
 
-### 40. Monday Cat Sinking Below the Desk
+### 42. Monday Cat Sinking Below the Desk
 
 <img src="../gifs/monday-cat-office-sticker-slide.gif" alt="Monday Cat Sinking Below the Desk" width="360">
 
@@ -665,7 +693,7 @@ Keep the same cat, tie, laptop, chair, desk and lettering in every frame. Fixed 
 
 `sticker` `cat` `monday` `reaction` `line-style`
 
-### 41. Round blue robot mascot waves hello
+### 43. Round blue robot mascot waves hello
 
 <img src="../gifs/blue-robot-mascot-hello.gif" alt="Round blue robot mascot waves hello" width="360">
 
@@ -681,7 +709,7 @@ A round blue robot mascot waves hello. Seamless loop, same framing in every fram
 
 `mascot` `robot` `api`
 
-### 42. Pink heart heartbeat pulse
+### 44. Pink heart heartbeat pulse
 
 <img src="../gifs/pink-heart-heartbeat.gif" alt="Pink heart heartbeat pulse" width="360">
 
@@ -697,7 +725,7 @@ A round blue robot mascot waves hello. Seamless loop, same framing in every fram
 
 `heart` `social` `flat`
 
-### 43. Silver-haired boy in green cloak hops
+### 45. Silver-haired boy in green cloak hops
 
 <img src="../gifs/cloak-boy-forest-jump.gif" alt="Silver-haired boy in green cloak hops" width="360">
 
@@ -713,7 +741,7 @@ A round blue robot mascot waves hello. Seamless loop, same framing in every fram
 
 `anime` `character` `jump`
 
-### 44. 3D bunny in overalls waves
+### 46. 3D bunny in overalls waves
 
 <img src="../gifs/3d-bunny-overalls-wave.gif" alt="3D bunny in overalls waves" width="360">
 
@@ -729,7 +757,7 @@ A round blue robot mascot waves hello. Seamless loop, same framing in every fram
 
 `bunny` `3d` `greeting`
 
-### 45. Clay orange cat in plaid shirt typing
+### 47. Clay orange cat in plaid shirt typing
 
 <img src="../gifs/plaid-shirt-cat-coding-clay.gif" alt="Clay orange cat in plaid shirt typing" width="360">
 
@@ -745,7 +773,7 @@ A round blue robot mascot waves hello. Seamless loop, same framing in every fram
 
 `cat` `3d-clay` `programmer`
 
-### 46. Chibi office worker sees the notification
+### 48. Chibi office worker sees the notification
 
 <img src="../gifs/chibi-worker-notification-flop.gif" alt="Chibi office worker sees the notification" width="360">
 
@@ -761,7 +789,7 @@ A round blue robot mascot waves hello. Seamless loop, same framing in every fram
 
 `office` `reaction` `chibi`
 
-### 47. 3D clay orange cat waves and blinks
+### 49. 3D clay orange cat waves and blinks
 
 <img src="../gifs/clay-orange-cat-wave-blink.gif" alt="3D clay orange cat waves and blinks" width="360">
 
@@ -777,7 +805,7 @@ A round blue robot mascot waves hello. Seamless loop, same framing in every fram
 
 `cat` `3d-clay` `sticker`
 
-### 48. Cassette "SIDE A" sticker with notes
+### 50. Cassette "SIDE A" sticker with notes
 
 <img src="../gifs/cassette-side-a-sticker.gif" alt="Cassette "SIDE A" sticker with notes" width="360">
 
@@ -793,7 +821,7 @@ Locked front-on 1:1 animated die-cut vinyl sticker on a fully transparent backgr
 
 `sticker` `retro` `music`
 
-### 49. Raccoon meme: the 5-minute fix broke prod
+### 51. Raccoon meme: the 5-minute fix broke prod
 
 <img src="../gifs/raccoon-breaks-prod-meme.gif" alt="Raccoon meme: the 5-minute fix broke prod" width="360">
 
@@ -809,7 +837,7 @@ Square internet reaction meme GIF with a solid white top caption bar reading "WH
 
 `meme` `caption` `developer`
 
-### 50. "SHIP IT!" badge sticker wiggle
+### 52. "SHIP IT!" badge sticker wiggle
 
 <img src="../gifs/ship-it-badge-wiggle.gif" alt=""SHIP IT!" badge sticker wiggle" width="360">
 
@@ -825,7 +853,7 @@ Bold street-art die-cut sticker badge with a thick white cutout border on a comp
 
 `sticker` `text` `transparent`
 
-### 51. Die-cut clay star hop
+### 53. Die-cut clay star hop
 
 <img src="../gifs/clay-star-hop-sticker.gif" alt="Die-cut clay star hop" width="360">
 
@@ -841,7 +869,7 @@ Glossy 3D clay-style die-cut sticker with a thick white sticker border on a comp
 
 `sticker` `transparent` `3d-clay`
 
-### 52. Glasses frog typing fast
+### 54. Glasses frog typing fast
 
 <img src="../gifs/glasses-frog-fast-typing.gif" alt="Glasses frog typing fast" width="360">
 
@@ -857,7 +885,7 @@ Flat cel-shaded comic reaction illustration, locked front-on camera. A determine
 
 `reaction` `frog` `work`
 
-### 53. Cat coder runs out of Codex quota
+### 55. Cat coder runs out of Codex quota
 
 <img src="../gifs/cat-codex-quota-out.gif" alt="Cat coder runs out of Codex quota" width="360">
 
@@ -873,7 +901,7 @@ Flat cel-shaded comic reaction illustration, locked front-on camera. A determine
 
 `cat` `coding` `meme`
 
-### 54. "This is fine" dog sipping tea
+### 56. "This is fine" dog sipping tea
 
 <img src="../gifs/this-is-fine-dog-tea.gif" alt=""This is fine" dog sipping tea" width="360">
 
@@ -889,7 +917,7 @@ Flat cel-shaded comic reaction illustration, locked front-on camera. A determine
 
 `dog` `meme` `fire`
 
-### 55. Penguin knitting a scarf
+### 57. Penguin knitting a scarf
 
 <img src="../gifs/penguin-scarf-knit.gif" alt="Penguin knitting a scarf" width="360">
 
@@ -903,7 +931,7 @@ A round penguin sits clicking two knitting needles, a striped red scarf growing 
 
 `penguin` `knitting` `winter`
 
-### 56. Bunny slurps noodles
+### 58. Bunny slurps noodles
 
 <img src="../gifs/bunny-noodle-slurp.gif" alt="Bunny slurps noodles" width="360">
 
@@ -917,7 +945,7 @@ A white bunny with chopsticks slurps a long noodle from a bowl, cheeks puffing, 
 
 `bunny` `noodles` `food`
 
-### 57. Octopus ink oops
+### 59. Octopus ink oops
 
 <img src="../gifs/octopus-ink-oops.gif" alt="Octopus ink oops" width="360">
 
@@ -931,7 +959,7 @@ A small pink octopus gets startled and puffs out a cloud of ink, then peeks out 
 
 `octopus` `oops` `funny`
 
-### 58. Hippo big yawn
+### 60. Hippo big yawn
 
 <img src="../gifs/hippo-big-yawn.gif" alt="Hippo big yawn" width="360">
 
@@ -945,7 +973,7 @@ A sleepy round lavender hippo opens its mouth in an enormous yawn, eyes squeezed
 
 `hippo` `yawn` `sleepy`
 
-### 59. Shiba running late
+### 61. Shiba running late
 
 <img src="../gifs/shiba-late-toast.gif" alt="Shiba running late" width="360">
 
@@ -959,7 +987,7 @@ A shiba inu with a slice of toast in its mouth runs in place in a panic, ears fl
 
 `shiba` `late` `sticker`
 
-### 60. Baby elephant trunk shower
+### 62. Baby elephant trunk shower
 
 <img src="../gifs/elephant-trunk-spray.gif" alt="Baby elephant trunk shower" width="360">
 
@@ -973,7 +1001,7 @@ A chubby baby elephant lifts its trunk and sprays a happy fountain of water over
 
 `elephant` `water` `cute`
 
-### 61. Doodle eye roll
+### 63. Doodle eye roll
 
 <img src="../gifs/doodle-eye-roll.gif" alt="Doodle eye roll" width="360">
 
@@ -987,7 +1015,7 @@ A round hand-drawn doodle face with marker lines rolls its eyes up in exaggerate
 
 `doodle` `eye-roll` `reaction`
 
-### 62. Notebook stick figure dances
+### 64. Notebook stick figure dances
 
 <img src="../gifs/doodle-stick-dance.gif" alt="Notebook stick figure dances" width="360">
 
@@ -1001,7 +1029,7 @@ A hand-drawn ballpoint stick figure on lined notebook paper does a goofy hip-sha
 
 `doodle` `dance` `sketch`
 
-### 63. Fox steps up and waves
+### 65. Fox steps up and waves
 
 <img src="../gifs/fox-hello-steps.gif" alt="Fox steps up and waves" width="360">
 
@@ -1017,7 +1045,7 @@ An orange fox in a little blue scarf takes two small steps toward the viewer, wa
 
 `fox` `wave` `greeting`
 
-### 64. Red panda blinks and smiles
+### 66. Red panda blinks and smiles
 
 <img src="../gifs/red-panda-blink-smile.gif" alt="Red panda blinks and smiles" width="360">
 
@@ -1031,7 +1059,7 @@ A fluffy red panda mascot closes its eyes, opens them again with a small happy s
 
 `red-panda` `blink` `cute`
 
-### 65. Mint robot waves hello
+### 67. Mint robot waves hello
 
 <img src="../gifs/robot-antenna-wave.gif" alt="Mint robot waves hello" width="360">
 
@@ -1045,7 +1073,7 @@ A small mint-green robot with a round screen face and a blinking antenna raises 
 
 `robot` `wave` `hello`
 
-### 66. Kitten fixes a cracked screen
+### 68. Kitten fixes a cracked screen
 
 <img src="../gifs/kitten-screen-repair.gif" alt="Kitten fixes a cracked screen" width="360">
 
@@ -1059,7 +1087,7 @@ A tiny gray kitten in a yellow hard hat stands inside a cracked phone screen and
 
 `kitten` `phone` `repair`
 
-### 67. Penguin pirouette
+### 69. Penguin pirouette
 
 <img src="../gifs/penguin-pirouette.gif" alt="Penguin pirouette" width="360">
 
@@ -1073,7 +1101,7 @@ A chubby penguin in a tiny tutu does one wobbly spin on ice and ends with a prou
 
 `penguin` `dance` `sticker`
 
-### 68. Cat peeks from box
+### 70. Cat peeks from box
 
 <img src="../gifs/cat-box-peek.gif" alt="Cat peeks from box" width="360">
 
@@ -1087,7 +1115,7 @@ A gray tabby slowly rises out of a cardboard box until its eyes clear the edge, 
 
 `cat` `box` `peek`
 
-### 69. Goat yells
+### 71. Goat yells
 
 <img src="../gifs/goat-yell-surprise.gif" alt="Goat yells" width="360">
 
@@ -1101,7 +1129,7 @@ A small white goat opens its mouth wide in a dramatic yell, ears flapping and mo
 
 `goat` `shock` `meme`
 
-### 70. Bee bonks a flower
+### 72. Bee bonks a flower
 
 <img src="../gifs/bee-flower-bump.gif" alt="Bee bonks a flower" width="360">
 
@@ -1115,7 +1143,7 @@ A round bumblebee buzzes forward, bonks into a big daisy, and spins dizzily with
 
 `bee` `oops` `sticker`
 
-### 71. Taking a day off
+### 73. Taking a day off
 
 <img src="../gifs/hamster-day-off.gif" alt="Taking a day off" width="360">
 
@@ -1129,7 +1157,7 @@ A hamster yawns and pulls a tiny quilt over its head, leaving only its ears and 
 
 `hamster` `rest` `sticker`
 
-### 72. Saved, thank you
+### 74. Saved, thank you
 
 <img src="../gifs/duck-lifebuoy-thanks.gif" alt="Saved, thank you" width="360">
 
@@ -1143,7 +1171,7 @@ A yellow duck clinging to a red-white lifebuoy pops up from water and waves grat
 
 `duck` `thanks` `sticker`
 
-### 73. Go ahead and eat
+### 75. Go ahead and eat
 
 <img src="../gifs/bear-eat-first.gif" alt="Go ahead and eat" width="360">
 
@@ -1157,7 +1185,7 @@ A brown bear in an apron sets down a steaming bowl and waves a paw toward it wit
 
 `bear` `dinner` `family`
 
-### 74. Milk on the way home
+### 76. Milk on the way home
 
 <img src="../gifs/cat-milk-please.gif" alt="Milk on the way home" width="360">
 
@@ -1171,7 +1199,7 @@ A round white cat holds up an empty milk carton and gives a hopeful little bow, 
 
 `cat` `family` `sticker`
 
-### 75. Houseplant survives
+### 77. Houseplant survives
 
 <img src="../gifs/plant-will-survive.gif" alt="Houseplant survives" width="360">
 
@@ -1185,7 +1213,7 @@ A droopy potted plant with two leaves sags, then perks straight up and flexes on
 
 `plant` `survive` `sticker`
 
-### 76. Squirrel ready to fight
+### 78. Squirrel ready to fight
 
 <img src="../gifs/squirrel-boxing-nuts.gif" alt="Squirrel ready to fight" width="360">
 
@@ -1199,7 +1227,7 @@ A chubby red squirrel in tiny boxing gloves, cheeks stuffed with nuts, bounces o
 
 `squirrel` `fight` `sticker`
 
-### 77. Snail in a hurry
+### 79. Snail in a hurry
 
 <img src="../gifs/snail-rush-sweat.gif" alt="Snail in a hurry" width="360">
 
@@ -1213,7 +1241,7 @@ A snail with a tiny backpack strains forward with sweat drops and speed lines fl
 
 `snail` `late` `sticker`
 
-### 78. Crab snip dance
+### 80. Crab snip dance
 
 <img src="../gifs/crab-claw-snip-dance.gif" alt="Crab snip dance" width="360">
 
@@ -1227,7 +1255,7 @@ A red crab sidesteps left and right, snipping both claws in rhythm with a proud 
 
 `crab` `dance` `sticker`
 
-### 79. Piglet mud splash
+### 81. Piglet mud splash
 
 <img src="../gifs/piglet-mud-splash.gif" alt="Piglet mud splash" width="360">
 
@@ -1241,7 +1269,7 @@ A pink piglet hops into a mud puddle, brown droplets splash up, and it grins hap
 
 `pig` `happy` `sticker`
 
-### 80. Parrot head bob
+### 82. Parrot head bob
 
 <img src="../gifs/parrot-head-bob.gif" alt="Parrot head bob" width="360">
 
@@ -1255,7 +1283,7 @@ A green parrot on a perch bobs its head to a beat, eyes half closed, as small mu
 
 `parrot` `music` `sticker`
 
-### 81. Mole pops up
+### 83. Mole pops up
 
 <img src="../gifs/mole-pop-hello.gif" alt="Mole pops up" width="360">
 
@@ -1269,7 +1297,7 @@ A little mole pops out of a dirt hole, waves a tiny pink paw, then ducks back do
 
 `mole` `hello` `sticker`
 
-### 82. Duck winks
+### 84. Duck winks
 
 <img src="../gifs/duck-wink-heart.gif" alt="Duck winks" width="360">
 
@@ -1283,7 +1311,7 @@ A white duck with a pink bow winks and a small red heart pops out beside its che
 
 `duck` `love` `sticker`
 
-### 83. Loaf cat dozing
+### 85. Loaf cat dozing
 
 <img src="../gifs/loaf-cat-doze.gif" alt="Loaf cat dozing" width="360">
 
@@ -1297,7 +1325,7 @@ An orange cat tucked into a perfect loaf shape slowly nods off, its head dipping
 
 `cat` `sleepy` `sticker`
 
-### 84. Otters high five
+### 86. Otters high five
 
 <img src="../gifs/otter-high-five.gif" alt="Otters high five" width="360">
 
@@ -1311,7 +1339,7 @@ Two brown otters float on their backs, reach up and slap a high five with a smal
 
 `otter` `high-five` `sticker`
 
-### 85. Angry pufferfish
+### 87. Angry pufferfish
 
 <img src="../gifs/pufferfish-puff-angry.gif" alt="Angry pufferfish" width="360">
 
@@ -1325,7 +1353,7 @@ A small pufferfish frowns, puffs up into a spiky round ball with red cheeks, the
 
 `pufferfish` `angry` `sticker`
 
-### 86. Corgi butt wiggle bye
+### 88. Corgi butt wiggle bye
 
 <img src="../gifs/corgi-butt-bye.gif" alt="Corgi butt wiggle bye" width="360">
 
@@ -1339,7 +1367,7 @@ A corgi walks away from the viewer wiggling its fluffy rear, then looks back ove
 
 `corgi` `bye` `sticker`
 
-### 87. Chick peeks from the egg
+### 89. Chick peeks from the egg
 
 <img src="../gifs/chick-egg-peek.gif" alt="Chick peeks from the egg" width="360">
 
@@ -1353,7 +1381,7 @@ A yellow chick lifts the cracked top of its eggshell like a lid, peeks out, wave
 
 `chick` `hello` `sticker`
 
-### 88. Walrus thinking
+### 90. Walrus thinking
 
 <img src="../gifs/walrus-thinking.gif" alt="Walrus thinking" width="360">
 
@@ -1367,7 +1395,7 @@ A round walrus strokes one tusk with its flipper, eyes rolling up in thought, an
 
 `walrus` `thinking` `sticker`
 
-### 89. Tofu flips the sign
+### 91. Tofu flips the sign
 
 <img src="../gifs/tofu-sign-plot-twist.gif" alt="Tofu flips the sign" width="360">
 
@@ -1381,7 +1409,7 @@ A square tofu character holds up a small sign with a big smiley face, then flips
 
 `tofu` `reversal` `sticker`
 
-### 90. Frazzled cat stare
+### 92. Frazzled cat stare
 
 <img src="../gifs/frazzled-cat-stare.gif" alt="Frazzled cat stare" width="360">
 
@@ -1395,7 +1423,7 @@ A white cat with messy fur and spiral eyes stares blankly ahead while a tiny gra
 
 `cat` `mood` `sticker`
 
-### 91. Kung fu kitten kick
+### 93. Kung fu kitten kick
 
 <img src="../gifs/kungfu-kitten-kick.gif" alt="Kung fu kitten kick" width="360">
 
@@ -1409,7 +1437,7 @@ A chubby gray kitten wearing a red cloth sash holds a martial arts stance, snaps
 
 `cat` `kung-fu` `sticker`
 
-### 92. Chick under an umbrella
+### 94. Chick under an umbrella
 
 <img src="../gifs/chick-umbrella-rain.gif" alt="Chick under an umbrella" width="360">
 
@@ -1423,7 +1451,7 @@ A tiny yellow chick holds a red umbrella and twirls it while raindrops bounce of
 
 `sticker` `rain` `chick`
 
-### 93. Bunny hop with shadow
+### 95. Bunny hop with shadow
 
 <img src="../gifs/bunny-hop-shadow.gif" alt="Bunny hop with shadow" width="360">
 
@@ -1437,7 +1465,7 @@ A white bunny hops in place, ears flopping on each landing while its oval shadow
 
 `sticker` `bunny` `hop`
 
-### 94. Cat refuses to go to work
+### 96. Cat refuses to go to work
 
 <img src="../gifs/cat-refuse-work-bed.gif" alt="Cat refuses to go to work" width="360">
 
@@ -1451,7 +1479,7 @@ A tabby cat clings to a pillow with all four paws and shakes its head no as an a
 
 `sticker` `cat` `monday`
 
-### 95. Cat: that costs extra
+### 97. Cat: that costs extra
 
 <img src="../gifs/cat-pay-me-extra.gif" alt="Cat: that costs extra" width="360">
 
@@ -1465,7 +1493,7 @@ A businesslike white cat in a tiny tie rubs its paw pads together, and small gol
 
 `sticker` `cat` `work`
 
-### 96. Lazy lion in a Santa hat
+### 98. Lazy lion in a Santa hat
 
 <img src="../gifs/lazy-lion-santa-hat.gif" alt="Lazy lion in a Santa hat" width="360">
 
@@ -1479,7 +1507,7 @@ A droopy-eyed chubby lion wearing a Santa hat sighs heavily, its mane flopping, 
 
 `sticker` `christmas` `lion`
 
-### 97. Snowman mitten wave
+### 99. Snowman mitten wave
 
 <img src="../gifs/snowman-mitten-wave.gif" alt="Snowman mitten wave" width="360">
 
@@ -1493,7 +1521,7 @@ A small round snowman with a red knitted scarf and blue mittens waves one arm wh
 
 `sticker` `winter` `snowman`
 
-### 98. Two mice dancing
+### 100. Two mice dancing
 
 <img src="../gifs/two-mice-dance.gif" alt="Two mice dancing" width="360">
 
@@ -1507,7 +1535,7 @@ Two little gray mice hold paws and do a happy hopping dance in a circle, tails s
 
 `sticker` `mouse` `dance`
 
-### 99. Cat full HP revive
+### 101. Cat full HP revive
 
 <img src="../gifs/cat-full-hp-revive.gif" alt="Cat full HP revive" width="360">
 
@@ -1521,7 +1549,7 @@ A limp flattened orange cat lies on the floor, a green health bar above it fills
 
 `sticker` `cat` `energy`
 
-### 100. Panda bamboo thumbs up
+### 102. Panda bamboo thumbs up
 
 <img src="../gifs/panda-bamboo-thumbs.gif" alt="Panda bamboo thumbs up" width="360">
 
@@ -1535,7 +1563,7 @@ A chubby panda chewing a bamboo stalk gives a slow confident thumbs up and nods 
 
 `sticker` `panda` `ok`
 
-### 101. Shy ghost boo
+### 103. Shy ghost boo
 
 <img src="../gifs/ghost-boo-oops.gif" alt="Shy ghost boo" width="360">
 
@@ -1549,7 +1577,7 @@ A tiny white ghost jumps out shouting boo with raised arms, then immediately hid
 
 `sticker` `ghost` `funny`
 
-### 102. Bao bun wiggle dance
+### 104. Bao bun wiggle dance
 
 <img src="../gifs/bao-bun-wiggle.gif" alt="Bao bun wiggle dance" width="360">
 
@@ -1563,7 +1591,7 @@ A soft steamed bao bun with a tiny face wiggles side to side on a bamboo steamer
 
 `sticker` `food` `dance`
 
-### 103. Angry tomato steam
+### 105. Angry tomato steam
 
 <img src="../gifs/tomato-angry-steam.gif" alt="Angry tomato steam" width="360">
 
@@ -1577,7 +1605,7 @@ A cartoon tomato character turns from red to deep crimson, shakes with anger and
 
 `sticker` `food` `angry`
 
-### 104. Owl big yawn
+### 106. Owl big yawn
 
 <img src="../gifs/owl-big-yawn.gif" alt="Owl big yawn" width="360">
 
@@ -1591,7 +1619,7 @@ A round brown owl on a branch stretches its wings and lets out a huge yawn, eyes
 
 `sticker` `owl` `sleepy`
 
-### 105. Puppy zoomies
+### 107. Puppy zoomies
 
 <img src="../gifs/puppy-zoomies-circle.gif" alt="Puppy zoomies" width="360">
 
@@ -1605,7 +1633,7 @@ A fluffy cream puppy spins in fast happy circles chasing its own tail, ears flap
 
 `sticker` `dog` `happy`
 
-### 106. Penguin needs coffee
+### 108. Penguin needs coffee
 
 <img src="../gifs/penguin-coffee-refill.gif" alt="Penguin needs coffee" width="360">
 
@@ -1619,7 +1647,7 @@ A sleepy penguin holds up an empty mug, shakes it upside down, and droops with h
 
 `sticker` `penguin` `coffee`
 
-### 107. Cat keyboard rage
+### 109. Cat keyboard rage
 
 <img src="../gifs/cat-keyboard-rage.gif" alt="Cat keyboard rage" width="360">
 
@@ -1633,7 +1661,7 @@ An angry gray cat with a furrowed brow mashes a tiny keyboard with both paws, li
 
 `sticker` `cat` `work`
 
-### 108. Bunny head pat melt
+### 110. Bunny head pat melt
 
 <img src="../gifs/bunny-headpat-melt.gif" alt="Bunny head pat melt" width="360">
 
@@ -1647,7 +1675,7 @@ A small white bunny receives gentle pats from a hand entering the frame and slow
 
 `sticker` `bunny` `cute`
 
-### 109. Frog noted salute
+### 111. Frog noted salute
 
 <img src="../gifs/frog-noted-salute.gif" alt="Frog noted salute" width="360">
 
@@ -1661,7 +1689,7 @@ A round green frog in a tiny yellow raincoat stands up straight and gives a cris
 
 `sticker` `frog` `ok`
 
-### 110. Hedgehog blush hide
+### 112. Hedgehog blush hide
 
 <img src="../gifs/hedgehog-blush-hide.gif" alt="Hedgehog blush hide" width="360">
 
@@ -1675,7 +1703,7 @@ A tiny brown hedgehog with pink cheeks hears a compliment, blushes bright red an
 
 `sticker` `hedgehog` `shy`
 
-### 111. Cartoon shark fin wave
+### 113. Cartoon shark fin wave
 
 <img src="../gifs/shark-fin-wave.gif" alt="Cartoon shark fin wave" width="360">
 
@@ -1689,7 +1717,7 @@ A chubby light-blue cartoon shark pops halfway out of a tiny wave, waves one fin
 
 `sticker` `shark` `hello`
 
-### 112. Whale spout hello
+### 114. Whale spout hello
 
 <img src="../gifs/whale-spout-hello.gif" alt="Whale spout hello" width="360">
 
@@ -1703,7 +1731,7 @@ a chubby baby blue whale bobs on small waves and puffs a water spout shaped like
 
 `sticker` `whale` `hello`
 
-### 113. Juggling squirrel
+### 115. Juggling squirrel
 
 <img src="../gifs/squirrel-acorn-juggle.gif" alt="Juggling squirrel" width="360">
 
@@ -1717,7 +1745,7 @@ a red cartoon squirrel with a huge fluffy tail juggles three acorns in an arc, t
 
 `sticker` `squirrel` `fun`
 
-### 114. Lamb says sorry
+### 116. Lamb says sorry
 
 <img src="../gifs/lamb-sorry-bow.gif" alt="Lamb says sorry" width="360">
 
@@ -1731,7 +1759,7 @@ a fluffy cartoon lamb with a cloud-like wool coat presses its hooves together an
 
 `sticker` `apology` `lamb`
 
-### 115. Bunny carrot crunch
+### 117. Bunny carrot crunch
 
 <img src="../gifs/bunny-carrot-crunch.gif" alt="Bunny carrot crunch" width="360">
 
@@ -1745,7 +1773,7 @@ a white cartoon bunny with floppy ears holds a big carrot and munches quickly, c
 
 `sticker` `bunny` `food`
 
-### 116. Upside-down bat goodnight
+### 118. Upside-down bat goodnight
 
 <img src="../gifs/bat-upside-goodnight.gif" alt="Upside-down bat goodnight" width="360">
 
@@ -1759,7 +1787,7 @@ a fluffy little purple bat hangs upside down from a branch, wraps its wings arou
 
 `sticker` `goodnight` `bat`
 
-### 117. Slow thumbs up
+### 119. Slow thumbs up
 
 <img src="../gifs/turtle-slow-thumbs-up.gif" alt="Slow thumbs up" width="360">
 
@@ -1773,7 +1801,7 @@ a sleepy green cartoon turtle in a tiny knit cap very slowly raises one flipper 
 
 `sticker` `turtle` `approval`
 
-### 118. Fox spills coffee
+### 120. Fox spills coffee
 
 <img src="../gifs/fox-coffee-oops.gif" alt="Fox spills coffee" width="360">
 
@@ -1787,7 +1815,7 @@ a cartoon orange fox in a green hoodie bumps a coffee cup, the coffee splashes u
 
 `sticker` `fox` `oops`
 
-### 119. Penguin belly slide
+### 121. Penguin belly slide
 
 <img src="../gifs/penguin-belly-slide.gif" alt="Penguin belly slide" width="360">
 
@@ -1801,7 +1829,7 @@ a round cartoon penguin with a tiny red beanie slides on its belly across a patc
 
 `sticker` `penguin` `winter`
 
-### 120. Mood toggle cube
+### 122. Mood toggle cube
 
 <img src="../gifs/cube-mood-toggle.gif" alt="Mood toggle cube" width="360">
 
@@ -1815,7 +1843,7 @@ a cute pastel yellow cube character with stubby legs stands still and switches e
 
 `sticker` `emotion` `reaction`
 
-### 121. Plush bear sipping cocoa
+### 123. Plush bear sipping cocoa
 
 <img src="../gifs/plush-bear-cocoa.gif" alt="Plush bear sipping cocoa" width="360">
 
@@ -1829,7 +1857,7 @@ a soft plush teddy bear with visible fabric texture and stitched seams holds a b
 
 `sticker` `plush` `cozy`
 
-### 122. Avocado OMG jump
+### 124. Avocado OMG jump
 
 <img src="../gifs/avocado-omg-jump.gif" alt="Avocado OMG jump" width="360">
 
@@ -1843,7 +1871,7 @@ a cartoon avocado half with a big seed belly and tiny arms leaps up in surprise,
 
 `sticker` `food` `text`
 
-### 123. Deadline hamster on fire
+### 125. Deadline hamster on fire
 
 <img src="../gifs/hamster-deadline-fire.gif" alt="Deadline hamster on fire" width="360">
 
@@ -1857,7 +1885,7 @@ a tiny golden hamster in round glasses types furiously on a little keyboard whil
 
 `sticker` `deadline` `work`
 
-### 124. Desk stretch break
+### 126. Desk stretch break
 
 <img src="../gifs/desk-stretch-break.gif" alt="Desk stretch break" width="360">
 
@@ -1871,7 +1899,7 @@ a chibi office worker with messy hair types fast on a laptop, then leans back an
 
 `sticker` `office` `work`
 
-### 125. End-screen wave
+### 127. End-screen wave
 
 <img src="../gifs/end-screen-wave.gif" alt="End-screen wave" width="360">
 
@@ -1885,7 +1913,7 @@ a friendly cartoon robot with a round screen face showing a smile stands on the 
 
 `creator` `video` `mascot`
 
-### 126. Red envelope: no, no, yes
+### 128. Red envelope: no, no, yes
 
 <img src="../gifs/red-envelope-pocket.gif" alt="Red envelope: no, no, yes" width="360">
 
@@ -1899,7 +1927,7 @@ a round cartoon panda in a red padded jacket shakes its head and waves one paw i
 
 `sticker` `lunar-new-year` `holiday`
 
-### 127. Asleep at the countdown
+### 129. Asleep at the countdown
 
 <img src="../gifs/countdown-asleep.gif" alt="Asleep at the countdown" width="360">
 
@@ -1913,7 +1941,7 @@ a chibi kid in pajamas and a party hat sits on a sofa holding a tiny noisemaker;
 
 `sticker` `new-year` `holiday`
 
-### 128. Christmas Eve apple unwrap
+### 130. Christmas Eve apple unwrap
 
 <img src="../gifs/christmas-apple-unwrap.gif" alt="Christmas Eve apple unwrap" width="360">
 
@@ -1927,7 +1955,7 @@ a cute cartoon red apple wrapped in a shiny gift wrapper with a green ribbon, on
 
 `sticker` `christmas` `holiday`
 
-### 129. Office bear: clocking out
+### 131. Office bear: clocking out
 
 <img src="../gifs/bear-clock-out-dash.gif" alt="Office bear: clocking out" width="360">
 
@@ -1941,7 +1969,7 @@ a chubby cartoon brown bear office worker in a loose blue tie and a lanyard badg
 
 `sticker` `bear` `series` `office`
 
-### 130. Office bear: payday
+### 132. Office bear: payday
 
 <img src="../gifs/bear-payday-laugh.gif" alt="Office bear: payday" width="360">
 
@@ -1955,7 +1983,7 @@ a chubby cartoon brown bear office worker in a loose blue tie and a lanyard badg
 
 `sticker` `bear` `series` `money`
 
-### 131. Office bear: overtime wail
+### 133. Office bear: overtime wail
 
 <img src="../gifs/bear-overtime-wail.gif" alt="Office bear: overtime wail" width="360">
 
@@ -1969,7 +1997,7 @@ a chubby cartoon brown bear office worker in a loose blue tie and a lanyard badg
 
 `sticker` `bear` `series` `office`
 
-### 132. Office bear: sneaky snack
+### 134. Office bear: sneaky snack
 
 <img src="../gifs/bear-sneaky-snack.gif" alt="Office bear: sneaky snack" width="360">
 
@@ -1983,7 +2011,7 @@ a chubby cartoon brown bear office worker in a loose blue tie and a lanyard badg
 
 `sticker` `bear` `series` `office`
 
-### 133. Office bear: eye roll
+### 135. Office bear: eye roll
 
 <img src="../gifs/bear-read-eye-roll.gif" alt="Office bear: eye roll" width="360">
 
@@ -1997,7 +2025,7 @@ a chubby cartoon brown bear office worker in a loose blue tie and a lanyard badg
 
 `sticker` `bear` `series` `reaction`
 
-### 134. Office bear: Monday sigh
+### 136. Office bear: Monday sigh
 
 <img src="../gifs/bear-monday-sigh.gif" alt="Office bear: Monday sigh" width="360">
 
@@ -2011,7 +2039,7 @@ a chubby cartoon brown bear office worker in a loose blue tie and a lanyard badg
 
 `sticker` `bear` `series` `office`
 
-### 135. Angry goose honks
+### 137. Angry goose honks
 
 <img src="../gifs/goose-honk-flap.gif" alt="Angry goose honks" width="360">
 
@@ -2025,7 +2053,7 @@ A white goose stretches its neck forward, flaps its wings wide, and honks angril
 
 `sticker` `angry` `animal`
 
-### 136. Dumpling hides a blush
+### 138. Dumpling hides a blush
 
 <img src="../gifs/dumpling-blush-hide.gif" alt="Dumpling hides a blush" width="360">
 
@@ -2039,7 +2067,7 @@ A plump steamed dumpling character covers its face with tiny hands, peeks out be
 
 `sticker` `shy` `food`
 
-### 137. Tofu shivers in the cold
+### 139. Tofu shivers in the cold
 
 <img src="../gifs/tofu-shiver-cold.gif" alt="Tofu shivers in the cold" width="360">
 
@@ -2053,7 +2081,7 @@ A soft white tofu block character wrapped in a tiny scarf shivers hard, teeth ch
 
 `sticker` `cold` `food`
 
-### 138. Mushroom nods yes
+### 140. Mushroom nods yes
 
 <img src="../gifs/mushroom-yes-nod.gif" alt="Mushroom nods yes" width="360">
 
@@ -2067,7 +2095,7 @@ A small red-capped mushroom character with white spots nods enthusiastically, it
 
 `sticker` `yes` `cute`
 
-### 139. Duck mic drop
+### 141. Duck mic drop
 
 <img src="../gifs/duck-mic-drop.gif" alt="Duck mic drop" width="360">
 
@@ -2081,7 +2109,7 @@ A white duck in sunglasses holds a tiny microphone out at wing's length, drops i
 
 `sticker` `smug` `reaction`
 
-### 140. Octopus types on four keyboards
+### 142. Octopus types on four keyboards
 
 <img src="../gifs/octopus-four-keyboards.gif" alt="Octopus types on four keyboards" width="360">
 
@@ -2095,7 +2123,7 @@ A purple cartoon octopus wearing glasses types furiously on four keyboards at on
 
 `sticker` `work` `busy`
 
-### 141. Sheep fluffs up and dozes
+### 143. Sheep fluffs up and dozes
 
 <img src="../gifs/sheep-fluff-doze.gif" alt="Sheep fluffs up and dozes" width="360">
 
@@ -2109,7 +2137,7 @@ A round fluffy sheep slowly puffs up its wool like a cloud, its eyes droop close
 
 `sticker` `sleepy` `animal`
 
-### 142. Chick bounce entrance
+### 144. Chick bounce entrance
 
 <img src="../gifs/chick-bounce-entrance.gif" alt="Chick bounce entrance" width="360">
 
@@ -2123,7 +2151,7 @@ A fluffy yellow chick drops in from above, squashes flat on landing, springs bac
 
 `entrance` `sticker` `bounce`
 
-### 143. Young mage levitates a glowing orb
+### 145. Young mage levitates a glowing orb
 
 <img src="../gifs/mage-floating-orb.gif" alt="Young mage levitates a glowing orb" width="360">
 
@@ -2137,7 +2165,7 @@ A young mage in a hooded blue cloak holds both palms apart while a glowing turqu
 
 `magic` `character` `glow`
 
-### 144. Cactus reads the newspaper
+### 146. Cactus reads the newspaper
 
 <img src="../gifs/cactus-newspaper-read.gif" alt="Cactus reads the newspaper" width="360">
 
@@ -2151,7 +2179,7 @@ A green cactus character wearing a wide straw hat sits on a stool reading a news
 
 `sticker` `reading` `plant`
 
-### 145. Horned chibi girl twirls
+### 147. Horned chibi girl twirls
 
 <img src="../gifs/horned-chibi-twirl.gif" alt="Horned chibi girl twirls" width="360">
 
@@ -2165,7 +2193,7 @@ A chibi girl with small curled ivory horns, wearing a ruffled lavender gown, doe
 
 `dance` `chibi` `original-character`
 
-### 146. Bubblegum bubble pops in a neon diner
+### 148. Bubblegum bubble pops in a neon diner
 
 <img src="../gifs/bubblegum-diner-pop.gif" alt="Bubblegum bubble pops in a neon diner" width="360">
 
@@ -2179,7 +2207,7 @@ An illustrated girl in a retro neon diner booth at night slowly blows a big pink
 
 `reaction` `neon` `retro`
 
-### 147. Monkey on roller skates
+### 149. Monkey on roller skates
 
 <img src="../gifs/monkey-roller-skate.gif" alt="Monkey on roller skates" width="360">
 
@@ -2193,7 +2221,7 @@ A cheerful cartoon monkey in red roller skates glides along a sidewalk, arms out
 
 `character` `skate` `animal`
 
-### 148. Round robot hears good news
+### 150. Round robot hears good news
 
 <img src="../gifs/robot-good-news.gif" alt="Round robot hears good news" width="360">
 
@@ -2207,7 +2235,7 @@ A small round white robot with a screen face: its pixel eyes grow wide and spark
 
 `sticker` `celebrate` `robot`
 
-### 149. Pigeon spit-take
+### 151. Pigeon spit-take
 
 <img src="../gifs/pigeon-spit-take.gif" alt="Pigeon spit-take" width="360">
 
@@ -2221,7 +2249,7 @@ A gray city pigeon holding a tiny teacup takes a sip and sprays the tea out in a
 
 `sticker` `reaction` `shock`
 
-### 150. Rabbit comedic fan smack
+### 152. Rabbit comedic fan smack
 
 <img src="../gifs/rabbit-fan-smack.gif" alt="Rabbit comedic fan smack" width="360">
 
@@ -2235,7 +2263,7 @@ A white rabbit in a tiny bow tie swings a folded paper fan sideways in a classic
 
 `sticker` `reaction` `comedy`
 
-### 151. Bear slips on a banana peel
+### 153. Bear slips on a banana peel
 
 <img src="../gifs/bear-banana-slip.gif" alt="Bear slips on a banana peel" width="360">
 
@@ -2249,7 +2277,7 @@ A round brown cartoon bear walks forward, steps on a banana peel, and flips onto
 
 `sticker` `slapstick` `fail`
 
-### 152. Cat-ear hoodie girl nods yes
+### 154. Cat-ear hoodie girl nods yes
 
 <img src="../gifs/cat-ear-hood-nod.gif" alt="Cat-ear hoodie girl nods yes" width="360">
 
@@ -2263,7 +2291,7 @@ A chibi girl in an oversized mint hoodie with cat ears on the hood nods eagerly 
 
 `sticker` `yes` `chibi`
 
-### 153. Cream puff stretch and yawn
+### 155. Cream puff stretch and yawn
 
 <img src="../gifs/cream-puff-yawn.gif" alt="Cream puff stretch and yawn" width="360">
 
@@ -2277,7 +2305,7 @@ A chubby cream puff character with tiny arms stretches upward and lets out a big
 
 `sticker` `sleepy` `food`
 
-### 154. Cherry cake hat sprite waves
+### 156. Cherry cake hat sprite waves
 
 <img src="../gifs/cherry-cake-hat-sprite.gif" alt="Cherry cake hat sprite waves" width="360">
 
@@ -2291,7 +2319,7 @@ A tiny round cream-colored creature wearing a little strawberry shortcake with a
 
 `sticker` `cute` `original-character`
 
-### 155. Alpaca hair flip
+### 157. Alpaca hair flip
 
 <img src="../gifs/alpaca-hair-flip.gif" alt="Alpaca hair flip" width="360">
 
@@ -2305,7 +2333,7 @@ A fluffy white cartoon alpaca with a huge curly fringe tossing its head to flip 
 
 `sticker` `sassy` `alpaca`
 
-### 156. Pug blows out a candle
+### 158. Pug blows out a candle
 
 <img src="../gifs/pug-birthday-blow.gif" alt="Pug blows out a candle" width="360">
 
@@ -2319,7 +2347,7 @@ A pug in a striped party hat puffing its cheeks and blowing out a single candle 
 
 `sticker` `birthday` `dog`
 
-### 157. Cloud sneezes rain
+### 159. Cloud sneezes rain
 
 <img src="../gifs/cloud-sneeze-rain.gif" alt="Cloud sneezes rain" width="360">
 
@@ -2333,7 +2361,7 @@ A small fluffy white cloud character with rosy cheeks scrunching up its face and
 
 `sticker` `weather` `cute`
 
-### 158. Owl side-eye
+### 160. Owl side-eye
 
 <img src="../gifs/owl-side-eye.gif" alt="Owl side-eye" width="360">
 
@@ -2347,7 +2375,7 @@ A round brown cartoon owl perched on a branch, slowly turning its eyes sideways 
 
 `sticker` `side-eye` `reaction`
 
-### 159. Dinosaur tiny-arm clap
+### 161. Dinosaur tiny-arm clap
 
 <img src="../gifs/dino-tiny-clap.gif" alt="Dinosaur tiny-arm clap" width="360">
 
@@ -2361,7 +2389,7 @@ A chubby mint-green cartoon dinosaur trying hard to clap with its very short arm
 
 `sticker` `clap` `dinosaur`
 
-### 160. Raccoon finds a treasure
+### 162. Raccoon finds a treasure
 
 <img src="../gifs/raccoon-box-treasure.gif" alt="Raccoon finds a treasure" width="360">
 
@@ -2375,7 +2403,7 @@ A grey cartoon raccoon popping up out of a cardboard box holding a shiny silver 
 
 `sticker` `proud` `raccoon`
 
-### 161. Tortoise: on my way
+### 163. Tortoise: on my way
 
 <img src="../gifs/tortoise-on-my-way.gif" alt="Tortoise: on my way" width="360">
 
@@ -2389,7 +2417,7 @@ A green cartoon tortoise with a tiny backpack running as fast as it can, legs sp
 
 `sticker` `late` `funny`
 
-### 162. Duckling in big headphones
+### 164. Duckling in big headphones
 
 <img src="../gifs/duckling-headphones-bop.gif" alt="Duckling in big headphones" width="360">
 
@@ -2403,7 +2431,7 @@ A fluffy yellow duckling wearing oversized purple headphones, eyes closed, bobbi
 
 `sticker` `music` `duck`
 
-### 163. Koala jolted awake
+### 165. Koala jolted awake
 
 <img src="../gifs/koala-coffee-jolt.gif" alt="Koala jolted awake" width="360">
 
@@ -2417,7 +2445,7 @@ A sleepy grey cartoon koala hugging a giant mug, nodding off until its nose dips
 
 `sticker` `coffee` `sleepy`
 
-### 164. Capybara: hot spring
+### 166. Capybara: hot spring
 
 <img src="../gifs/capybara-bath.gif" alt="Capybara: hot spring" width="360">
 
@@ -2431,7 +2459,7 @@ a round brown cartoon capybara with a small orange yuzu balanced on its head, sl
 
 `sticker` `capybara` `series`
 
-### 165. Capybara: cheering
+### 167. Capybara: cheering
 
 <img src="../gifs/capybara-cheer.gif" alt="Capybara: cheering" width="360">
 
@@ -2445,7 +2473,7 @@ a round brown cartoon capybara with a small orange yuzu balanced on its head, sl
 
 `sticker` `capybara` `series`
 
-### 166. Capybara: sleepy nod
+### 168. Capybara: sleepy nod
 
 <img src="../gifs/capybara-sleepy-nod.gif" alt="Capybara: sleepy nod" width="360">
 
@@ -2459,7 +2487,7 @@ a round brown cartoon capybara with a small orange yuzu balanced on its head, sl
 
 `sticker` `capybara` `series`
 
-### 167. Capybara: OK
+### 169. Capybara: OK
 
 <img src="../gifs/capybara-ok.gif" alt="Capybara: OK" width="360">
 
@@ -2475,7 +2503,7 @@ a round brown cartoon capybara with a small orange yuzu balanced on its head, sl
 
 `sticker` `capybara` `series`
 
-### 168. Tabby cat double take
+### 170. Tabby cat double take
 
 <img src="../gifs/tabby-double-take.gif" alt="Tabby cat double take" width="360">
 
@@ -2489,7 +2517,7 @@ A calm orange tabby cat sitting sideways, then suddenly turning toward the viewe
 
 `sticker` `cat` `shocked`
 
-### 169. Collapsed souffle tears
+### 171. Collapsed souffle tears
 
 <img src="../gifs/souffle-collapse-cry.gif" alt="Collapsed souffle tears" width="360">
 
@@ -2505,7 +2533,7 @@ A chibi baker girl in a white apron pulling a tall souffle out of the oven, the 
 
 `sticker` `baking` `chibi`
 
-### 170. Monday desk slump
+### 172. Monday desk slump
 
 <img src="../gifs/monday-cat-slump.gif" alt="Monday desk slump" width="360">
 
@@ -2519,7 +2547,7 @@ A chubby orange cat wearing a navy necktie slumping over a laptop, sinking lower
 
 `sticker` `office` `monday` `text`
 
-### 171. Smug raccoon says no thanks
+### 173. Smug raccoon says no thanks
 
 <img src="../gifs/smug-raccoon-no-thanks.gif" alt="Smug raccoon says no thanks" width="360">
 
@@ -2533,7 +2561,7 @@ A smug cartoon raccoon in pink heart-shaped sunglasses lounging in a beach chair
 
 `sticker` `smug` `reaction`
 
-### 172. Too many emails, close laptop
+### 174. Too many emails, close laptop
 
 <img src="../gifs/inbox-close-laptop.gif" alt="Too many emails, close laptop" width="360">
 
@@ -2547,7 +2575,7 @@ A cartoon office worker with round glasses opening a laptop, the screen showing 
 
 `sticker` `office` `email`
 
-### 173. Caveman shrug
+### 175. Caveman shrug
 
 <img src="../gifs/caveman-shrug.gif" alt="Caveman shrug" width="360">
 
@@ -2561,7 +2589,7 @@ A stocky cartoon caveman with a wild orange beard, a bone hair clip and a spotte
 
 `sticker` `shrug` `reaction`
 
-### 174. Hedgehog hugging a sweet potato
+### 176. Hedgehog hugging a sweet potato
 
 <img src="../gifs/hedgehog-sweet-potato.gif" alt="Hedgehog hugging a sweet potato" width="360">
 
@@ -2575,7 +2603,7 @@ A tiny cartoon hedgehog hugging a roasted sweet potato almost as big as itself, 
 
 `sticker` `food` `doodle`
 
-### 175. Panda resting on a cushion
+### 177. Panda resting on a cushion
 
 <img src="../gifs/panda-cushion-rest.gif" alt="Panda resting on a cushion" width="360">
 
@@ -2589,7 +2617,7 @@ A chubby cartoon panda leaning back on a big round yellow cushion, slowly closin
 
 `sticker` `rest` `panda`
 
-### 176. Shrimp saved by a recovered file
+### 178. Shrimp saved by a recovered file
 
 <img src="../gifs/shrimp-file-rescued.gif" alt="Shrimp saved by a recovered file" width="360">
 
@@ -2603,7 +2631,7 @@ A small pink cartoon shrimp in a tiny office lanyard hugging a glowing blue fold
 
 `sticker` `office` `relief`
 
-### 177. Otter holding a thank-you sign
+### 179. Otter holding a thank-you sign
 
 <img src="../gifs/otter-thank-you.gif" alt="Otter holding a thank-you sign" width="360">
 
@@ -2619,7 +2647,7 @@ A small brown cartoon otter holding up a little wooden sign that reads "THANK YO
 
 `sticker` `thanks` `text`
 
-### 178. 90s anime blush
+### 180. 90s anime blush
 
 <img src="../gifs/anime-90s-blush.gif" alt="90s anime blush" width="360">
 
@@ -2633,7 +2661,7 @@ A 1990s cel-animation style boy with messy brown hair and a red scarf blushing: 
 
 `anime` `retro` `reaction`
 
-### 179. 90s anime gasp
+### 181. 90s anime gasp
 
 <img src="../gifs/anime-90s-gasp.gif" alt="90s anime gasp" width="360">
 
@@ -2649,7 +2677,7 @@ A 1990s cel-animation style girl with two long auburn braids, a band of freckles
 
 `anime` `retro` `reaction`
 
-### 180. Bunny rolling on the floor crying
+### 182. Bunny rolling on the floor crying
 
 <img src="../gifs/crying-roll-floor.gif" alt="Bunny rolling on the floor crying" width="360">
 
@@ -2663,7 +2691,7 @@ A chubby cream-colored cartoon bunny lying on its back on the floor, kicking its
 
 `sticker` `crying` `bunny`
 
-### 181. Frog puddle jump
+### 183. Frog puddle jump
 
 <img src="../gifs/frog-puddle-jump.gif" alt="Frog puddle jump" width="360">
 
@@ -2677,7 +2705,7 @@ A small green frog in a red raincoat leaping into a puddle, water splashing up i
 
 `sticker` `rain` `frog`
 
-### 182. Sloth wakes up with coffee
+### 184. Sloth wakes up with coffee
 
 <img src="../gifs/sloth-coffee-wake.gif" alt="Sloth wakes up with coffee" width="360">
 
@@ -2691,7 +2719,7 @@ A sleepy sloth hanging from a branch slowly sipping coffee from a tiny cup, then
 
 `sticker` `coffee` `morning`
 
-### 183. Axolotl blows a bubble
+### 185. Axolotl blows a bubble
 
 <img src="../gifs/axolotl-bubble.gif" alt="Axolotl blows a bubble" width="360">
 
@@ -2705,7 +2733,7 @@ A pink axolotl with frilly gills puffing its cheeks to blow a round bubble that 
 
 `sticker` `water` `cute`
 
-### 184. Cactus wants a hug
+### 186. Cactus wants a hug
 
 <img src="../gifs/cactus-hug-ouch.gif" alt="Cactus wants a hug" width="360">
 
@@ -2719,7 +2747,7 @@ A small potted cactus character opening its spiky arms wide for a hug, then look
 
 `sticker` `hug` `sad`
 
-### 185. Surprised toast pops up
+### 187. Surprised toast pops up
 
 <img src="../gifs/toaster-pop-surprise.gif" alt="Surprised toast pops up" width="360">
 
@@ -2733,7 +2761,7 @@ Two slices of toast with cartoon faces popping out of a chrome toaster, flipping
 
 `sticker` `food` `surprise`
 
-### 186. Snail mail delivery
+### 188. Snail mail delivery
 
 <img src="../gifs/snail-mail-delivery.gif" alt="Snail mail delivery" width="360">
 
@@ -2747,7 +2775,7 @@ A small snail with a tiny leather postbag slowly sliding forward and holding out
 
 `sticker` `mail` `slow`
 
-### 187. Mochi says OK
+### 189. Mochi says OK
 
 <img src="../gifs/mochi-ok-bow.gif" alt="Mochi says OK" width="360">
 
@@ -2761,7 +2789,7 @@ A round white mochi character with tiny arms bowing politely and then popping up
 
 `sticker` `caption` `ok`
 
-### 188. Raincoat kid big jump
+### 190. Raincoat kid big jump
 
 <img src="../gifs/raincoat-kid-jump.gif" alt="Raincoat kid big jump" width="360">
 
@@ -2775,7 +2803,7 @@ A chibi kid in a yellow raincoat crouching down, springing into a high jump with
 
 `sticker` `jump` `character`
 
-### 189. Flower-crown cat dance
+### 191. Flower-crown cat dance
 
 <img src="../gifs/flower-crown-cat-dance.gif" alt="Flower-crown cat dance" width="360">
 
@@ -2789,7 +2817,7 @@ A grey cat wearing a crown of small daisies doing a happy side-step dance on its
 
 `sticker` `cat` `dance`
 
-### 190. White cat and yarn ball
+### 192. White cat and yarn ball
 
 <img src="../gifs/white-cat-yarn.gif" alt="White cat and yarn ball" width="360">
 
@@ -2803,7 +2831,7 @@ A fluffy white kitten batting a red yarn ball, rolling onto its back with the ba
 
 `sticker` `cat` `play`
 
-### 191. Dramatic poodle faint
+### 193. Dramatic poodle faint
 
 <img src="../gifs/poodle-dramatic-faint.gif" alt="Dramatic poodle faint" width="360">
 
@@ -2817,7 +2845,7 @@ A white poodle mascot striking a dramatic pose, pressing a paw to its forehead a
 
 `sticker` `drama` `dog`
 
-### 192. Corgi begs for a snack
+### 194. Corgi begs for a snack
 
 <img src="../gifs/corgi-snack-beg.gif" alt="Corgi begs for a snack" width="360">
 
@@ -2831,7 +2859,7 @@ A fluffy corgi mascot staring up at a treat just above its head, drooling, wiggl
 
 `sticker` `dog` `food`
 
-### 193. Cardboard robot breakdance
+### 195. Cardboard robot breakdance
 
 <img src="../gifs/box-robot-breakdance.gif" alt="Cardboard robot breakdance" width="360">
 
@@ -2845,7 +2873,7 @@ A robot made from cardboard boxes with bottle-cap eyes doing a breakdance toproc
 
 `sticker` `dance` `robot`
 
-### 194. Grandma in her Sunday hat
+### 196. Grandma in her Sunday hat
 
 <img src="../gifs/sunday-hat-grandma.gif" alt="Grandma in her Sunday hat" width="360">
 
@@ -2859,7 +2887,7 @@ A cheerful cartoon grandma in a big floral Sunday hat and a pearl necklace clapp
 
 `sticker` `joy` `character`
 
-### 195. Hamster courier
+### 197. Hamster courier
 
 <img src="../gifs/hamster-courier.gif" alt="Hamster courier" width="360">
 
@@ -2873,7 +2901,7 @@ A small golden hamster in a tiny brown courier cap pushing a cardboard parcel tw
 
 `sticker` `work` `hamster`
 
-### 196. Tuxedo cat vs. foxtail toy
+### 198. Tuxedo cat vs. foxtail toy
 
 <img src="../gifs/tuxedo-cat-foxtail.gif" alt="Tuxedo cat vs. foxtail toy" width="360">
 
@@ -2887,7 +2915,7 @@ A simple black-and-white anime-style tuxedo cat sitting up and swatting at a fox
 
 `sticker` `cat` `monochrome`
 
-### 197. Shiba takes a snowball
+### 199. Shiba takes a snowball
 
 <img src="../gifs/shiba-snowball-face.gif" alt="Shiba takes a snowball" width="360">
 
@@ -2901,7 +2929,7 @@ A shiba inu in a red knitted winter hat standing in the snow gets hit in the fac
 
 `sticker` `winter` `funny`
 
-### 198. Shiba: on it, on it
+### 200. Shiba: on it, on it
 
 <img src="../gifs/shiba-fixing-caption.gif" alt="Shiba: on it, on it" width="360">
 
@@ -2915,7 +2943,7 @@ A cream shiba inu at a desk typing furiously on a keyboard with both paws, sweat
 
 `sticker` `caption` `work`
 
-### 199. Baby seal: sending love
+### 201. Baby seal: sending love
 
 <img src="../gifs/seal-heart.gif" alt="Baby seal: sending love" width="360">
 
@@ -2931,7 +2959,7 @@ a chubby white baby harp seal with big glossy black eyes, pink cheeks and a tiny
 
 `sticker` `seal` `love`
 
-### 200. Baby seal: crying
+### 202. Baby seal: crying
 
 <img src="../gifs/seal-crying.gif" alt="Baby seal: crying" width="360">
 
@@ -2947,7 +2975,7 @@ a chubby white baby harp seal with big glossy black eyes, pink cheeks and a tiny
 
 `sticker` `seal` `cry`
 
-### 201. Baby seal: giving up
+### 203. Baby seal: giving up
 
 <img src="../gifs/seal-melt-slack.gif" alt="Baby seal: giving up" width="360">
 
@@ -2963,7 +2991,7 @@ a chubby white baby harp seal with big glossy black eyes, pink cheeks and a tiny
 
 `sticker` `seal` `lazy`
 
-### 202. Baby seal: sneaky giggle
+### 204. Baby seal: sneaky giggle
 
 <img src="../gifs/seal-giggle.gif" alt="Baby seal: sneaky giggle" width="360">
 
@@ -2979,7 +3007,7 @@ a chubby white baby harp seal with big glossy black eyes, pink cheeks and a tiny
 
 `sticker` `seal` `laugh`
 
-### 203. Baby seal: shocked
+### 205. Baby seal: shocked
 
 <img src="../gifs/seal-shocked.gif" alt="Baby seal: shocked" width="360">
 
@@ -2995,7 +3023,7 @@ a chubby white baby harp seal with big glossy black eyes, pink cheeks and a tiny
 
 `sticker` `seal` `shock`
 
-### 204. Bowl-cut dog scrolling
+### 206. Bowl-cut dog scrolling
 
 <img src="../gifs/bowl-cut-dog-phone.gif" alt="Bowl-cut dog scrolling" width="360">
 
@@ -3009,7 +3037,7 @@ A small dog with a perfectly round bowl-cut hairstyle lying on its belly, scroll
 
 `sticker` `phone` `dog`
 
-### 205. Gorilla shuffle dance
+### 207. Gorilla shuffle dance
 
 <img src="../gifs/gorilla-bowtie-shuffle.gif" alt="Gorilla shuffle dance" width="360">
 
@@ -3023,7 +3051,7 @@ A chunky cartoon gorilla wearing a tiny red bow tie doing a side-to-side shuffle
 
 `sticker` `dance` `animal`
 
-### 206. Mantis shrimp jiggles a flan
+### 208. Mantis shrimp jiggles a flan
 
 <img src="../gifs/mantis-shrimp-flan.gif" alt="Mantis shrimp jiggles a flan" width="360">
 
@@ -3037,7 +3065,7 @@ A rainbow-colored cartoon mantis shrimp poking a caramel flan on a plate with bo
 
 `sticker` `food` `funny`
 
-### 207. Grateful shrimp bows deeply
+### 209. Grateful shrimp bows deeply
 
 <img src="../gifs/grateful-shrimp-bow.gif" alt="Grateful shrimp bows deeply" width="360">
 
@@ -3051,7 +3079,7 @@ A small pink cartoon shrimp pressing its claws together, raising them high over 
 
 `sticker` `caption` `thanks`
 
-### 208. Cat dozing in a VR headset
+### 210. Cat dozing in a VR headset
 
 <img src="../gifs/vr-cat-nap.gif" alt="Cat dozing in a VR headset" width="360">
 
@@ -3065,7 +3093,7 @@ A fluffy grey cat wearing a sleek white VR headset slowly nodding off, its head 
 
 `sticker` `cat` `tech`
 
-### 209. Gym bear doing chest presses
+### 211. Gym bear doing chest presses
 
 <img src="../gifs/gym-chest-press.gif" alt="Gym bear doing chest presses" width="360">
 
@@ -3079,7 +3107,7 @@ A muscular cartoon brown bear in a red tank top lying on a bench and pressing a 
 
 `sticker` `fitness` `bear`
 
-### 210. Duckling with a tiny umbrella
+### 212. Duckling with a tiny umbrella
 
 <img src="../gifs/duck-dance-umbrella.gif" alt="Duckling with a tiny umbrella" width="360">
 
@@ -3093,7 +3121,7 @@ A yellow duckling holding a tiny red umbrella hopping in a small puddle, splashe
 
 `sticker` `duck` `rain`
 
-### 211. Hamster stuffing its cheeks
+### 213. Hamster stuffing its cheeks
 
 <img src="../gifs/hamster-cheek-stuff.gif" alt="Hamster stuffing its cheeks" width="360">
 
@@ -3107,7 +3135,7 @@ A golden hamster sitting up and stuffing sunflower seeds into its cheeks until t
 
 `sticker` `hamster` `food`
 
-### 212. Baby robot wave and hop
+### 214. Baby robot wave and hop
 
 <img src="../gifs/baby-robot-hop.gif" alt="Baby robot wave and hop" width="360">
 
@@ -3121,7 +3149,7 @@ A tiny round white baby robot with a glowing blue face screen and stubby legs wa
 
 `sticker` `robot` `hello`
 
-### 213. Cat flying on a broomstick
+### 215. Cat flying on a broomstick
 
 <img src="../gifs/cat-on-broom.gif" alt="Cat flying on a broomstick" width="360">
 
@@ -3135,7 +3163,7 @@ A black cat with a tiny red scarf riding a wooden broomstick across a night sky,
 
 `sticker` `cat` `magic`
 
-### 214. Office worker: received!
+### 216. Office worker: received!
 
 <img src="../gifs/office-worker-received.gif" alt="Office worker: received!" width="360">
 
@@ -3149,7 +3177,7 @@ A chibi office worker with a tidy bob and a lanyard snapping to attention and gi
 
 `sticker` `office` `reply`
 
-### 215. Otter in a teal scarf waving
+### 217. Otter in a teal scarf waving
 
 <img src="../gifs/otter-scarf-wave.gif" alt="Otter in a teal scarf waving" width="360">
 
@@ -3163,7 +3191,7 @@ A small brown sea otter with a cream muzzle and a teal knitted scarf turning tow
 
 `sticker` `otter` `hello`
 
-### 216. Penguin panics after hitting send
+### 218. Penguin panics after hitting send
 
 <img src="../gifs/penguin-send-panic.gif" alt="Penguin panics after hitting send" width="360">
 
@@ -3177,7 +3205,7 @@ A small cartoon penguin slapping a big round red button labeled "SEND", then fre
 
 `sticker` `penguin` `reaction`
 
-### 217. Lobster working overtime
+### 219. Lobster working overtime
 
 <img src="../gifs/lobster-overtime.gif" alt="Lobster working overtime" width="360">
 
@@ -3191,7 +3219,7 @@ A red cartoon lobster wearing round glasses typing furiously on a keyboard with 
 
 `sticker` `work` `funny`
 
-### 218. Cat baker sneezes flour
+### 220. Cat baker sneezes flour
 
 <img src="../gifs/cat-baker-sneeze.gif" alt="Cat baker sneezes flour" width="360">
 
@@ -3205,7 +3233,7 @@ An anthropomorphic orange cat in an apron kneading dough on a wooden counter, th
 
 `sticker` `cat` `cooking`
 
-### 219. Apprentice spell backfires
+### 221. Apprentice spell backfires
 
 <img src="../gifs/wizard-spell-backfire.gif" alt="Apprentice spell backfires" width="360">
 
@@ -3219,7 +3247,7 @@ A chibi wizard apprentice in an oversized purple hat waves a wand, a small puff 
 
 `sticker` `magic` `fail`
 
-### 220. Laughing so hard it cries
+### 222. Laughing so hard it cries
 
 <img src="../gifs/laughing-tears-blob.gif" alt="Laughing so hard it cries" width="360">
 
@@ -3233,7 +3261,7 @@ A round pink mochi blob character throwing its head back and laughing hysterical
 
 `sticker` `laugh` `reaction`
 
-### 221. Orange cat pouncing at the camera
+### 223. Orange cat pouncing at the camera
 
 <img src="../gifs/orange-cat-pounce-lens.gif" alt="Orange cat pouncing at the camera" width="360">
 
@@ -3247,7 +3275,7 @@ A chubby orange cat crouching, wiggling its rear, then leaping straight toward t
 
 `sticker` `cat` `funny`
 
-### 222. Goodnight kitty
+### 224. Goodnight kitty
 
 <img src="../gifs/goodnight-cat.gif" alt="Goodnight kitty" width="360">
 
@@ -3261,7 +3289,7 @@ A sleepy white kitten in a blue nightcap hugging a small pillow, slowly yawning 
 
 `sticker` `cat` `goodnight`
 
-### 223. Puppy swaying with hearts
+### 225. Puppy swaying with hearts
 
 <img src="../gifs/puppy-heart-sway.gif" alt="Puppy swaying with hearts" width="360">
 
@@ -3275,7 +3303,7 @@ A fluffy cream-colored puppy sitting and swaying its head left and right with it
 
 `sticker` `dog` `love`
 
-### 224. Busy bee clocking in
+### 226. Busy bee clocking in
 
 <img src="../gifs/busy-bee-clock-in.gif" alt="Busy bee clocking in" width="360">
 
@@ -3289,7 +3317,7 @@ A round fuzzy cartoon bee with a tiny lanyard badge buzzing in place, wings flut
 
 `sticker` `bee` `work`
 
-### 225. Top-hat frog shooing bad vibes
+### 227. Top-hat frog shooing bad vibes
 
 <img src="../gifs/top-hat-frog-shoo.gif" alt="Top-hat frog shooing bad vibes" width="360">
 
@@ -3303,7 +3331,7 @@ A small green frog in a tall black top hat and a monocle waving a tiny cane in c
 
 `sticker` `frog` `reaction`
 
-### 226. Cat in sunglasses dancing
+### 228. Cat in sunglasses dancing
 
 <img src="../gifs/sunglasses-cat-dance.gif" alt="Cat in sunglasses dancing" width="360">
 
@@ -3317,7 +3345,7 @@ A cool grey cat wearing tiny black sunglasses doing a side-to-side groove dance,
 
 `sticker` `cat` `dance`
 
-### 227. Chibi trader celebrating a rally
+### 229. Chibi trader celebrating a rally
 
 <img src="../gifs/chibi-trader-moon.gif" alt="Chibi trader celebrating a rally" width="360">
 
@@ -3331,7 +3359,7 @@ A chibi office worker in a white shirt and loose tie jumping up from his chair a
 
 `sticker` `office` `finance`
 
-### 228. Chibi trader watching stocks crash
+### 230. Chibi trader watching stocks crash
 
 <img src="../gifs/chibi-trader-crash.gif" alt="Chibi trader watching stocks crash" width="360">
 
@@ -3345,7 +3373,7 @@ A chibi office worker in a white shirt and loose tie staring at a laptop where a
 
 `sticker` `office` `finance`
 
-### 229. Roaring duck
+### 231. Roaring duck
 
 <img src="../gifs/roaring-duck.gif" alt="Roaring duck" width="360">
 
@@ -3359,7 +3387,7 @@ A small round yellow duck suddenly opening its beak wide and roaring like a lion
 
 `sticker` `reaction` `funny`
 
-### 230. Office cat: clocking out
+### 232. Office cat: clocking out
 
 <img src="../gifs/office-cat-clock-out.gif" alt="Office cat: clocking out" width="360">
 
@@ -3373,7 +3401,7 @@ A chubby orange tabby cat office worker with a tiny blue tie and an employee bad
 
 `sticker` `work` `sticker-pack`
 
-### 231. Office cat: exhausted
+### 233. Office cat: exhausted
 
 <img src="../gifs/office-cat-exhausted.gif" alt="Office cat: exhausted" width="360">
 
@@ -3389,7 +3417,7 @@ A chubby orange tabby cat office worker with a tiny blue tie and an employee bad
 
 `sticker` `work` `sticker-pack`
 
-### 232. Black cat punch
+### 234. Black cat punch
 
 <img src="../gifs/black-cat-punch.gif" alt="Black cat punch" width="360">
 
@@ -3403,7 +3431,7 @@ A round black cat with big yellow eyes throwing a quick one-two punch toward the
 
 `sticker` `reaction` `cat`
 
-### 233. Cat chef tossing fried rice
+### 235. Cat chef tossing fried rice
 
 <img src="../gifs/cat-chef-fried-rice.gif" alt="Cat chef tossing fried rice" width="360">
 
@@ -3417,7 +3445,7 @@ A white cat chef in a tall chef hat tossing fried rice in a wok, the rice flies 
 
 `sticker` `food` `cat`
 
-### 234. Basketball shot celebration
+### 236. Basketball shot celebration
 
 <img src="../gifs/basketball-shot-sticker.gif" alt="Basketball shot celebration" width="360">
 
@@ -3433,7 +3461,7 @@ A chibi kid in a red jersey jumps and shoots a basketball, the ball swishes thro
 
 `sticker` `sports` `celebration`
 
-### 235. Penguin facepalm
+### 237. Penguin facepalm
 
 <img src="../gifs/penguin-facepalm.gif" alt="Penguin facepalm" width="360">
 
@@ -3447,7 +3475,7 @@ A chubby cartoon penguin slowly raising one flipper and slapping it onto its for
 
 `sticker` `reaction` `facepalm`
 
-### 236. Frog blowing a heart
+### 238. Frog blowing a heart
 
 <img src="../gifs/frog-heart-bubble.gif" alt="Frog blowing a heart" width="360">
 
@@ -3461,7 +3489,7 @@ A round green cartoon frog puffing its cheeks and blowing a pink heart-shaped bu
 
 `sticker` `love` `cute`
 
-### 237. Cat typing furiously
+### 239. Cat typing furiously
 
 <img src="../gifs/cat-typing-laptop.gif" alt="Cat typing furiously" width="360">
 
@@ -3477,7 +3505,7 @@ A grey tabby cat sitting at a tiny laptop and typing furiously with both front p
 
 `sticker` `work` `cat`
 
-### 238. Confused shiba head tilt
+### 240. Confused shiba head tilt
 
 <img src="../gifs/shiba-head-tilt.gif" alt="Confused shiba head tilt" width="360">
 
@@ -3491,7 +3519,7 @@ A fluffy orange shiba inu puppy tilting its head to one side and back again, ear
 
 `sticker` `reaction` `dog`
 
-### 239. Cartoon cat waving hello
+### 241. Cartoon cat waving hello
 
 <img src="../gifs/cat-waving-hello.gif" alt="Cartoon cat waving hello" width="360">
 
@@ -3507,7 +3535,7 @@ A cheerful cartoon cat waving hello.
 
 `sticker` `greeting` `minimal-prompt`
 
-### 240. Sleepy bunny
+### 242. Sleepy bunny
 
 <img src="../gifs/bunny-sleepy.gif" alt="Sleepy bunny" width="360">
 
@@ -3521,7 +3549,7 @@ A small white cartoon bunny with long floppy ears and a pink nose, sitting and n
 
 `sticker` `reaction` `sticker-pack`
 
-### 241. Bunny laughing to tears
+### 243. Bunny laughing to tears
 
 <img src="../gifs/bunny-laughing.gif" alt="Bunny laughing to tears" width="360">
 
@@ -3535,7 +3563,7 @@ A small white cartoon bunny with long floppy ears and a pink nose, laughing so h
 
 `sticker` `reaction` `sticker-pack`
 
-### 242. Bunny thumbs-up
+### 244. Bunny thumbs-up
 
 <img src="../gifs/bunny-thumbs-up.gif" alt="Bunny thumbs-up" width="360">
 
@@ -3551,7 +3579,7 @@ A small white cartoon bunny with long floppy ears and a pink nose, giving an ent
 
 `sticker` `reaction` `sticker-pack`
 
-### 243. Jelly bear wobble
+### 245. Jelly bear wobble
 
 <img src="../gifs/jelly-bear-wobble.gif" alt="Jelly bear wobble" width="360">
 
