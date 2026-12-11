@@ -10118,6 +10118,148 @@
         "logo reveal",
         "night"
       ]
+    },
+    {
+      "id": "seal-pup-snow-roll-sticker",
+      "category": "stickers",
+      "title": "Seal Pup Rolls in the Snow",
+      "title_zh": "小海豹雪地打滚",
+      "prompt": "A chubby white seal pup sticker with a thick white outline, lying on a patch of snow against a flat pale blue background, it rolls over onto its back, wiggles its flippers happily, then rolls back onto its belly. Cute flat chibi illustration, subject centered, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "seal",
+        "sticker",
+        "chibi",
+        "snow",
+        "cute"
+      ]
+    },
+    {
+      "id": "capybara-yuzu-bath-sticker",
+      "category": "stickers",
+      "title": "Capybara Soaks in a Yuzu Bath",
+      "title_zh": "水豚泡柚子浴",
+      "prompt": "A relaxed capybara sticker with a thick white outline sitting in a round wooden tub of steaming water, three yellow yuzu fruits bob slowly on the surface while the capybara closes its eyes and one yuzu balances on its head, wobbling gently. Soft flat illustration on a plain warm beige background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "capybara",
+        "sticker",
+        "bath",
+        "yuzu",
+        "winter"
+      ]
+    },
+    {
+      "id": "stocking-mantel-sway-firelight",
+      "category": "holidays",
+      "title": "Stockings Sway Above the Fireplace",
+      "title_zh": "壁炉上的圣诞袜轻摆",
+      "prompt": "Three knitted holiday stockings in red, green and cream hanging in a row from a wooden mantel, swaying slightly from side to side while warm firelight from below flickers across them and a string of small warm lights along the mantel twinkles. Cozy flat illustration, wide frame, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "christmas",
+        "stockings",
+        "fireplace",
+        "cozy",
+        "holiday"
+      ]
+    },
+    {
+      "id": "volcano-magma-chamber-explainer",
+      "category": "explainers",
+      "title": "Volcano Cutaway: Magma Rises",
+      "title_zh": "火山剖面：岩浆上升",
+      "prompt": "A clean flat cutaway diagram of a volcano on a light background: an orange magma chamber deep underground glows and pulses, magma rises steadily up the central vent, and small puffs of grey ash drift out of the crater at the top. Simple educational infographic style with no text labels, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "volcano",
+        "diagram",
+        "science",
+        "cutaway",
+        "education"
+      ],
+      "tips": "Asking for \"no text labels\" keeps the video model from inventing garbled captions on diagrams.",
+      "tips_zh": "图解类写明“不要文字标注”，可以避免视频模型生成乱码文字。"
+    },
+    {
+      "id": "mechanical-watch-gears-tick-macro",
+      "category": "product",
+      "title": "Mechanical Watch Movement Macro",
+      "title_zh": "机械表机芯微距",
+      "prompt": "A macro product shot of an open mechanical watch movement on a dark slate surface, brass gears turning slowly, the balance wheel swinging back and forth in a steady rhythm, and a small highlight gliding across the polished steel bridges. Studio lighting, shallow depth of field, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "watch",
+        "gears",
+        "macro",
+        "product",
+        "luxury"
+      ]
+    },
+    {
+      "id": "creme-brulee-spoon-crack",
+      "category": "food",
+      "title": "Crème Brûlée Spoon Crack",
+      "title_zh": "敲开焦糖布蕾",
+      "prompt": "A close-up of a crème brûlée in a white ramekin on a wooden table, a silver spoon taps the caramelized sugar top and it cracks into glossy amber shards, revealing the pale creamy custard underneath. Warm soft light, shallow depth of field, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "dessert",
+        "creme brulee",
+        "food",
+        "close-up",
+        "crack"
+      ]
+    },
+    {
+      "id": "snowy-owl-scarf-head-turn-avatar",
+      "category": "avatars",
+      "title": "Snowy Owl in a Scarf Avatar",
+      "title_zh": "围巾雪鸮头像",
+      "prompt": "A round avatar-style portrait of a fluffy snowy owl wearing a mustard yellow knitted scarf, centered on a soft teal background, it slowly tilts its head to one side, blinks its big amber eyes, then tilts back upright while a few snowflakes drift past. Flat vector illustration, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "owl",
+        "avatar",
+        "scarf",
+        "winter",
+        "blink"
+      ]
+    },
+    {
+      "id": "aurora-frozen-lake-tent-loop",
+      "category": "loops",
+      "title": "Aurora Over a Frozen Lake Camp",
+      "title_zh": "冰湖营地上空的极光",
+      "prompt": "A wide night scene of a small glowing orange tent on a frozen lake, with green and violet aurora ribbons slowly waving across a starry sky and their reflection shimmering faintly on the ice. Calm stylized digital painting, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "aurora",
+        "night",
+        "tent",
+        "winter",
+        "cinemagraph"
+      ]
+    },
+    {
+      "id": "pixel-campfire-marshmallow-roast",
+      "category": "pixel-ui",
+      "title": "Pixel Campfire Marshmallow Roast",
+      "title_zh": "像素篝火烤棉花糖",
+      "prompt": "A 16-bit pixel art scene of a small fox sitting by a crackling campfire in a snowy forest at night, holding a marshmallow on a stick over the flames; the fire flickers, sparks float upward, and the marshmallow slowly turns golden brown. Limited color palette, crisp pixels, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "pixel art",
+        "campfire",
+        "fox",
+        "16-bit",
+        "cozy"
+      ]
+    },
+    {
+      "id": "vinano-snow-brush-reveal",
+      "category": "flash",
+      "title": "ViNano Revealed Under Snow",
+      "title_zh": "扫雪露出 ViNano",
+      "prompt": "A top-down view of a smooth layer of fresh white snow covering a dark wooden board, a gloved hand sweeps across from left to right and brushes the snow away, revealing the word \"ViNano\" carved in clean bold letters underneath. Crisp winter daylight, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "brand",
+        "logo reveal",
+        "snow",
+        "text",
+        "winter"
+      ]
     }
   ]
 }
