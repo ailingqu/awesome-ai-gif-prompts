@@ -1,8 +1,22 @@
-# Pixel Art & UI Motion · 106 prompts
+# Pixel Art & UI Motion · 107 prompts
 
 [← README](../README.md)
 
-### 1. Pixel Heater Warm-Up Meter
+### 1. Pixel Campfire Marshmallow Roast
+
+<img src="../gifs/pixel-campfire-marshmallow-roast.gif" alt="Pixel Campfire Marshmallow Roast" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-11</sub>
+
+**Prompt**
+
+```text
+A 16-bit pixel art scene of a small fox sitting by a crackling campfire in a snowy forest at night, holding a marshmallow on a stick over the flames; the fire flickers, sparks float upward, and the marshmallow slowly turns golden brown. Limited color palette, crisp pixels, fixed camera, no cuts, no zoom.
+```
+
+`pixel art` `campfire` `fox` `16-bit` `cozy`
+
+### 2. Pixel Heater Warm-Up Meter
 
 <img src="../gifs/pixel-heater-warmup-meter.gif" alt="Pixel Heater Warm-Up Meter" width="360">
 
@@ -16,7 +30,7 @@ Pixel art scene of a small retro space heater on a wooden floor beside a shiveri
 
 `pixel art` `heater` `progress bar` `cat` `winter`
 
-### 2. Pixel Snowball Loading Bar
+### 3. Pixel Snowball Loading Bar
 
 <img src="../gifs/pixel-snowball-loading-bar.gif" alt="Pixel Snowball Loading Bar" width="360">
 
@@ -30,7 +44,7 @@ Pixel art loading screen: a tiny yeti kid in a blue scarf stands on the left, ro
 
 `pixel-art` `loading` `ui` `winter`
 
-### 3. Pixel Ice Skating Pond
+### 4. Pixel Ice Skating Pond
 
 <img src="../gifs/pixel-ice-skating-pond-loop.gif" alt="Pixel Ice Skating Pond" width="360">
 
@@ -44,7 +58,7 @@ Pixel art loading screen: a tiny yeti kid in a blue scarf stands on the left, ro
 
 `pixel-art` `winter` `skating` `night`
 
-### 4. Pixel Campfire with a Sleeping Fox
+### 5. Pixel Campfire with a Sleeping Fox
 
 <img src="../gifs/pixel-campfire-sleeping-fox.gif" alt="Pixel Campfire with a Sleeping Fox" width="360">
 
@@ -60,7 +74,7 @@ Looping pixel-art animation of a cozy campfire at night under a starry sky, flam
 
 `pixel-art` `campfire` `fox` `night` `cozy`
 
-### 5. Pixel Japanese Fantasy City
+### 6. Pixel Japanese Fantasy City
 
 <img src="../gifs/pixel-japanese-fantasy-city.gif" alt="Pixel Japanese Fantasy City" width="360">
 
@@ -76,7 +90,7 @@ Looping pixel-art animation of a cozy campfire at night under a starry sky, flam
 
 `pixel-art` `city` `japanese` `fantasy` `minimal-prompt`
 
-### 6. Obsidian Flame Sword Cursor
+### 7. Obsidian Flame Sword Cursor
 
 <img src="../gifs/obsidian-sword-flame-cursor.gif" alt="Obsidian Flame Sword Cursor" width="360">
 
@@ -92,7 +106,7 @@ An animation sprite sheet for a fantasy desktop cursor, inspired by a flaming-sw
 
 `cursor` `game-ui` `sprite-sheet`
 
-### 7. Pixel Cat Typing in a Rainy Café
+### 8. Pixel Cat Typing in a Rainy Café
 
 <img src="../gifs/pixel-headphone-cat-rainy-cafe.gif" alt="Pixel Cat Typing in a Rainy Café" width="360">
 
@@ -108,7 +122,7 @@ An animation sprite sheet for a fantasy desktop cursor, inspired by a flaming-sw
 
 `pixel-art` `cat` `lofi` `rain` `cafe`
 
-### 8. 8-bit Ox Walk Cycle Sprite
+### 9. 8-bit Ox Walk Cycle Sprite
 
 <img src="../gifs/pixel-ox-walk-cycle.gif" alt="8-bit Ox Walk Cycle Sprite" width="360">
 
@@ -126,7 +140,7 @@ cycle, flat sky blue background, crisp pixels, no blur.
 
 `pixel-art` `sprite` `walk-cycle` `game`
 
-### 9. Pixel Hero Sword Slash
+### 10. Pixel Hero Sword Slash
 
 <img src="../gifs/pixel-hero-sword-slash.gif" alt="Pixel Hero Sword Slash" width="360">
 
@@ -143,7 +157,7 @@ GIFを作成。ドット絵の勇者。
 
 `pixel-art` `hero` `sword` `fx`
 
-### 10. Green CTA button with light sweep
+### 11. Green CTA button with light sweep
 
 <img src="../gifs/green-quote-button-shine.gif" alt="Green CTA button with light sweep" width="360">
 
@@ -159,7 +173,7 @@ GIFを作成。ドット絵の勇者。
 
 `button` `ui` `japanese`
 
-### 11. Lightbulb icon glows on
+### 12. Lightbulb icon glows on
 
 <img src="../gifs/lightbulb-icon-glow.gif" alt="Lightbulb icon glows on" width="360">
 
@@ -175,7 +189,7 @@ GIFを作成。ドット絵の勇者。
 
 `icon` `flat` `education`
 
-### 12. Pixel-art lightning strike
+### 13. Pixel-art lightning strike
 
 <img src="../gifs/pixel-lightning-strike.gif" alt="Pixel-art lightning strike" width="360">
 
@@ -191,7 +205,7 @@ Make an animated GIF of a pixel-art lightning strike for a 2D side-view game, re
 
 `pixel-art` `game-fx` `lightning`
 
-### 13. Pixel-art fire pillar
+### 14. Pixel-art fire pillar
 
 <img src="../gifs/pixel-fire-pillar-burst.gif" alt="Pixel-art fire pillar" width="360">
 
@@ -207,7 +221,7 @@ Make an animated GIF of a pixel-art fire pillar erupting from the ground, for a 
 
 `pixel-art` `game-fx` `fire-pillar`
 
-### 14. Pixel-art volcano eruption
+### 15. Pixel-art volcano eruption
 
 <img src="../gifs/pixel-volcano-eruption.gif" alt="Pixel-art volcano eruption" width="360">
 
@@ -223,7 +237,7 @@ Make an animated GIF of a pixel-art volcano eruption seen from far away, for the
 
 `pixel-art` `game-fx` `eruption`
 
-### 15. Pixel-art energy beam
+### 16. Pixel-art energy beam
 
 <img src="../gifs/pixel-energy-beam-blast.gif" alt="Pixel-art energy beam" width="360">
 
@@ -239,7 +253,7 @@ Make an animated GIF of a pixel-art energy beam for a 2D side-view game, in a wi
 
 `pixel-art` `game-fx` `beam`
 
-### 16. Pixel-art explosion with mushroom cloud
+### 17. Pixel-art explosion with mushroom cloud
 
 <img src="../gifs/pixel-explosion-mushroom-cloud.gif" alt="Pixel-art explosion with mushroom cloud" width="360">
 
@@ -255,7 +269,7 @@ Make an animated GIF of a pixel-art explosion for a 2D side-view game, rendered 
 
 `pixel-art` `game-fx` `explosion`
 
-### 17. Three orange dots bounce loader
+### 18. Three orange dots bounce loader
 
 <img src="../gifs/orange-dots-bounce-loader.gif" alt="Three orange dots bounce loader" width="360">
 
@@ -271,7 +285,7 @@ Make an animated GIF of a pixel-art explosion for a 2D side-view game, rendered 
 
 `loader` `ui` `flat`
 
-### 18. Compass app icon needle swing
+### 19. Compass app icon needle swing
 
 <img src="../gifs/compass-app-icon-settle.gif" alt="Compass app icon needle swing" width="360">
 
@@ -287,7 +301,7 @@ Minimalist flat-vector rounded-square app icon on a completely transparent backg
 
 `icon` `app` `transparent`
 
-### 19. Paper airplane empty-state loader
+### 20. Paper airplane empty-state loader
 
 <img src="../gifs/paper-plane-empty-state.gif" alt="Paper airplane empty-state loader" width="360">
 
@@ -303,7 +317,7 @@ Clean flat vector empty-state loading illustration, locked front-on view. Inside
 
 `loader` `ui` `flat`
 
-### 20. Three-pill wave loader
+### 21. Three-pill wave loader
 
 <img src="../gifs/three-pill-wave-loader.gif" alt="Three-pill wave loader" width="360">
 
@@ -319,7 +333,7 @@ Minimalist flat-vector UI loading indicator on a completely transparent backgrou
 
 `loader` `ui` `transparent`
 
-### 21. 16-bit golden retriever thumbs-up
+### 22. 16-bit golden retriever thumbs-up
 
 <img src="../gifs/pixel-retriever-thumbs-up.gif" alt="16-bit golden retriever thumbs-up" width="360">
 
@@ -335,7 +349,7 @@ Crisp 16-bit pixel art reaction icon, locked front-on camera. A cheerful golden 
 
 `pixel-art` `dog` `reaction`
 
-### 22. Pixel letters bounce: B-ROLL
+### 23. Pixel letters bounce: B-ROLL
 
 <img src="../gifs/pixel-word-bounce-broll.gif" alt="Pixel letters bounce: B-ROLL" width="360">
 
@@ -351,7 +365,7 @@ Crisp 16-bit pixel art reaction icon, locked front-on camera. A cheerful golden 
 
 `pixel font` `text` `title`
 
-### 23. Success toast slides in
+### 24. Success toast slides in
 
 <img src="../gifs/toast-success-slide.gif" alt="Success toast slides in" width="360">
 
@@ -365,7 +379,7 @@ A green rounded notification toast slides in from the top with a white check mar
 
 `ui` `toast` `notification`
 
-### 24. Emoji reactions pop
+### 25. Emoji reactions pop
 
 <img src="../gifs/emoji-reaction-pop.gif" alt="Emoji reactions pop" width="360">
 
@@ -379,7 +393,7 @@ A rounded white reaction bar where five round emoji faces, smile, laugh, heart e
 
 `ui` `emoji` `reaction`
 
-### 25. Pixel train on a bridge
+### 26. Pixel train on a bridge
 
 <img src="../gifs/pixel-train-bridge.gif" alt="Pixel train on a bridge" width="360">
 
@@ -393,7 +407,7 @@ A small pixel art steam train crosses a stone arch bridge over a river, puffing 
 
 `pixel` `train` `landscape`
 
-### 26. Pixel bee garden
+### 27. Pixel bee garden
 
 <img src="../gifs/pixel-bee-garden.gif" alt="Pixel bee garden" width="360">
 
@@ -407,7 +421,7 @@ A pixel art bee buzzes in a figure eight between three pixel flowers that sway s
 
 `pixel` `bee` `garden`
 
-### 27. Bookmark saved
+### 28. Bookmark saved
 
 <img src="../gifs/bookmark-ribbon-save.gif" alt="Bookmark saved" width="360">
 
@@ -421,7 +435,7 @@ An outlined bookmark icon fills with solid gold from top to bottom and gives a s
 
 `ui` `bookmark` `save`
 
-### 28. Add to cart
+### 29. Add to cart
 
 <img src="../gifs/cart-add-badge.gif" alt="Add to cart" width="360">
 
@@ -435,7 +449,7 @@ A flat shopping cart icon; a small box drops into it, the cart wiggles, and a re
 
 `ui` `cart` `ecommerce`
 
-### 29. Pixel dino stomps and roars
+### 30. Pixel dino stomps and roars
 
 <img src="../gifs/pixel-dino-stomp.gif" alt="Pixel dino stomps and roars" width="360">
 
@@ -449,7 +463,7 @@ A small green pixel art dinosaur stomps one foot, opens its mouth in a tiny roar
 
 `pixel` `dinosaur` `sprite`
 
-### 30. Low-poly hero jog
+### 31. Low-poly hero jog
 
 <img src="../gifs/lowpoly-hero-jog.gif" alt="Low-poly hero jog" width="360">
 
@@ -463,7 +477,7 @@ A blocky low-poly game hero in a red jacket jogs along a dirt path in a side vie
 
 `low-poly` `retro-game` `run`
 
-### 31. Pixel astronaut run cycle
+### 32. Pixel astronaut run cycle
 
 <img src="../gifs/pixel-astronaut-run.gif" alt="Pixel astronaut run cycle" width="360">
 
@@ -479,7 +493,7 @@ A pixel art astronaut in a white suit with an orange visor runs in place in a sm
 
 `pixel` `astronaut` `run-cycle`
 
-### 32. Donut chart fills
+### 33. Donut chart fills
 
 <img src="../gifs/donut-chart-fill.gif" alt="Donut chart fills" width="360">
 
@@ -493,7 +507,7 @@ A donut chart fills segment by segment in teal, coral and yellow while the perce
 
 `ui` `chart` `data`
 
-### 33. Map pin drops
+### 34. Map pin drops
 
 <img src="../gifs/map-pin-drop.gif" alt="Map pin drops" width="360">
 
@@ -507,7 +521,7 @@ A red location pin drops onto a simple folded map, bounces once and sends out a 
 
 `ui` `map` `location`
 
-### 34. Copied to clipboard
+### 35. Copied to clipboard
 
 <img src="../gifs/clipboard-copy-check.gif" alt="Copied to clipboard" width="360">
 
@@ -521,7 +535,7 @@ Two stacked rounded squares slide together into a clipboard icon, then a green c
 
 `ui` `copy` `icon`
 
-### 35. Volume slider
+### 36. Volume slider
 
 <img src="../gifs/volume-slider-waves.gif" alt="Volume slider" width="360">
 
@@ -535,7 +549,7 @@ A rounded volume slider knob glides from left to right while sound wave arcs gro
 
 `ui` `volume` `icon`
 
-### 36. Pixel kettle boils
+### 37. Pixel kettle boils
 
 <img src="../gifs/pixel-kettle-whistle.gif" alt="Pixel kettle boils" width="360">
 
@@ -549,7 +563,7 @@ A pixel art red kettle on a tiny stove rattles its lid and puffs steam clouds as
 
 `pixel` `kettle` `cozy`
 
-### 37. Pixel shield block
+### 38. Pixel shield block
 
 <img src="../gifs/pixel-shield-block.gif" alt="Pixel shield block" width="360">
 
@@ -563,7 +577,7 @@ A pixel art armored hedgehog raises a round shield and a fireball bursts into sp
 
 `pixel` `shield` `game`
 
-### 38. Pixel dungeon door
+### 39. Pixel dungeon door
 
 <img src="../gifs/pixel-key-door.gif" alt="Pixel dungeon door" width="360">
 
@@ -577,7 +591,7 @@ A pixel art golden key turns in a heavy wooden dungeon door, which creaks open t
 
 `pixel` `door` `game`
 
-### 39. Pull to refresh
+### 40. Pull to refresh
 
 <img src="../gifs/pull-to-refresh-arrow.gif" alt="Pull to refresh" width="360">
 
@@ -591,7 +605,7 @@ A circular arrow icon is pulled down, stretches slightly, then spins and snaps b
 
 `refresh` `ui` `mobile`
 
-### 40. Checkbox tick
+### 41. Checkbox tick
 
 <img src="../gifs/checkbox-tick-draw.gif" alt="Checkbox tick" width="360">
 
@@ -605,7 +619,7 @@ An empty rounded checkbox fills with green and a white checkmark draws itself in
 
 `checkbox` `ui` `icon`
 
-### 41. Paw print loader
+### 42. Paw print loader
 
 <img src="../gifs/paw-print-loader.gif" alt="Paw print loader" width="360">
 
@@ -619,7 +633,7 @@ Six small paw prints appear one after another in a circle and fade, like a loadi
 
 `loader` `ui` `paw`
 
-### 42. Pixel sailboat
+### 43. Pixel sailboat
 
 <img src="../gifs/pixel-sailboat-sea.gif" alt="Pixel sailboat" width="360">
 
@@ -633,7 +647,7 @@ A small pixel art sailboat bobs on rolling waves with seagulls flapping overhead
 
 `pixel` `sea` `boat`
 
-### 43. Pixel UFO beam
+### 44. Pixel UFO beam
 
 <img src="../gifs/pixel-ufo-beam.gif" alt="Pixel UFO beam" width="360">
 
@@ -647,7 +661,7 @@ A pixel art flying saucer hovers over a farm at night and a green tractor beam l
 
 `pixel` `ufo` `cow`
 
-### 44. Pixel blacksmith
+### 45. Pixel blacksmith
 
 <img src="../gifs/pixel-blacksmith-anvil.gif" alt="Pixel blacksmith" width="360">
 
@@ -661,7 +675,7 @@ A pixel art blacksmith in a leather apron hammers a glowing sword on an anvil, s
 
 `pixel` `blacksmith` `rpg`
 
-### 45. Pixel cave waterfall
+### 46. Pixel cave waterfall
 
 <img src="../gifs/pixel-cave-waterfall.gif" alt="Pixel cave waterfall" width="360">
 
@@ -675,7 +689,7 @@ A pixel art cave with a waterfall pouring into a pool, glowing crystals blinking
 
 `pixel` `cave` `waterfall`
 
-### 46. Wallet top-up
+### 47. Wallet top-up
 
 <img src="../gifs/wallet-top-up-coins.gif" alt="Wallet top-up" width="360">
 
@@ -689,7 +703,7 @@ A flat app icon of a teal wallet; three gold coins drop in one by one and a smal
 
 `wallet` `ui` `icon`
 
-### 47. ASCII star logo assembles
+### 48. ASCII star logo assembles
 
 <img src="../gifs/ascii-star-logo.gif" alt="ASCII star logo assembles" width="360">
 
@@ -703,7 +717,7 @@ Scattered green ASCII characters on a black terminal screen drift into place and
 
 `ascii` `logo` `terminal`
 
-### 48. Pixel rocket launch
+### 49. Pixel rocket launch
 
 <img src="../gifs/pixel-rocket-launch.gif" alt="Pixel rocket launch" width="360">
 
@@ -717,7 +731,7 @@ A pixel-art rocket on a launch pad rumbles, flames burst from its base and it li
 
 `pixel` `space` `rocket`
 
-### 49. Pixel fox dash
+### 50. Pixel fox dash
 
 <img src="../gifs/pixel-fox-dash.gif" alt="Pixel fox dash" width="360">
 
@@ -731,7 +745,7 @@ A pixel-art orange fox crouches then dashes forward with a burst of dust and a s
 
 `pixel` `sprite` `fox`
 
-### 50. Pixel mailbox letter
+### 51. Pixel mailbox letter
 
 <img src="../gifs/pixel-mailbox-letter.gif" alt="Pixel mailbox letter" width="360">
 
@@ -745,7 +759,7 @@ A pixel-art red mailbox flips its flag up and a letter pops out with a small spa
 
 `pixel` `ui` `mail`
 
-### 51. Level up badge
+### 52. Level up badge
 
 <img src="../gifs/level-up-badge.gif" alt="Level up badge" width="360">
 
@@ -759,7 +773,7 @@ A shiny gold badge with a star flips in, flashes, and small sparkles burst aroun
 
 `ui` `game` `icon`
 
-### 52. Pixel ninja frog dash
+### 53. Pixel ninja frog dash
 
 <img src="../gifs/pixel-ninja-frog.gif" alt="Pixel ninja frog dash" width="360">
 
@@ -773,7 +787,7 @@ A pixel-art frog in a red ninja headband dashes forward and leaves a short speed
 
 `pixel` `game` `sprite`
 
-### 53. Pixel potion shop
+### 54. Pixel potion shop
 
 <img src="../gifs/pixel-potion-shop.gif" alt="Pixel potion shop" width="360">
 
@@ -787,7 +801,7 @@ A pixel-art potion shop counter with bubbling colorful bottles and a shopkeeper 
 
 `pixel` `game` `shop`
 
-### 54. Pixel snowy cabin
+### 55. Pixel snowy cabin
 
 <img src="../gifs/pixel-snow-cabin.gif" alt="Pixel snowy cabin" width="360">
 
@@ -801,7 +815,7 @@ A pixel-art log cabin in a snowy forest, smoke rising from the chimney, windows 
 
 `pixel` `winter` `ambient`
 
-### 55. Pixel dragon egg hatch
+### 56. Pixel dragon egg hatch
 
 <img src="../gifs/pixel-dragon-egg-hatch.gif" alt="Pixel dragon egg hatch" width="360">
 
@@ -815,7 +829,7 @@ A speckled pixel-art dragon egg wobbles in a straw nest, cracks appear, and a ti
 
 `pixel` `game` `dragon`
 
-### 56. Calendar page flip
+### 57. Calendar page flip
 
 <img src="../gifs/calendar-page-flip.gif" alt="Calendar page flip" width="360">
 
@@ -829,7 +843,7 @@ A flat desk calendar icon with a red header; the top page curls up and flips ove
 
 `ui` `icon` `calendar`
 
-### 57. Pixel coin collect
+### 58. Pixel coin collect
 
 <img src="../gifs/pixel-coin-collect.gif" alt="Pixel coin collect" width="360">
 
@@ -843,7 +857,7 @@ A spinning pixel-art gold coin pops up above a brick block, flips in the air, th
 
 `pixel` `game` `coin`
 
-### 58. Pixel health hearts
+### 59. Pixel health hearts
 
 <img src="../gifs/pixel-heart-health.gif" alt="Pixel health hearts" width="360">
 
@@ -857,7 +871,7 @@ A row of five pixel-art red hearts as a game health bar; one empty heart refills
 
 `pixel` `game` `ui`
 
-### 59. Toggle switch
+### 60. Toggle switch
 
 <img src="../gifs/toggle-switch-on.gif" alt="Toggle switch" width="360">
 
@@ -871,7 +885,7 @@ A large rounded toggle switch slides from gray off to bright green on, the knob 
 
 `ui` `toggle` `micro-interaction`
 
-### 60. Hovering potion bottle
+### 61. Hovering potion bottle
 
 <img src="../gifs/potion-bottle-hover.gif" alt="Hovering potion bottle" width="360">
 
@@ -885,7 +899,7 @@ A round glass potion bottle with a cork stopper hovers and bobs gently; the glow
 
 `game` `item` `icon`
 
-### 61. RPG stats card
+### 62. RPG stats card
 
 <img src="../gifs/rpg-stats-card.gif" alt="RPG stats card" width="360">
 
@@ -899,7 +913,7 @@ A fantasy RPG character stat card with a cartoon fox ranger portrait; five horiz
 
 `ui` `game` `stats`
 
-### 62. Pixel chameleon run cycle
+### 63. Pixel chameleon run cycle
 
 <img src="../gifs/pixel-chameleon-run.gif" alt="Pixel chameleon run cycle" width="360">
 
@@ -913,7 +927,7 @@ A side-view pixel-art run cycle of a small green chameleon with a curled tail an
 
 `pixel` `sprite` `game`
 
-### 63. Equalizer bars bounce
+### 64. Equalizer bars bounce
 
 <img src="../gifs/equalizer-bars-bounce.gif" alt="Equalizer bars bounce" width="360">
 
@@ -927,7 +941,7 @@ Seven rounded equalizer bars in a purple-to-pink gradient bounce up and down to 
 
 `ui` `music` `audio`
 
-### 64. Upload arrow rises into a cloud
+### 65. Upload arrow rises into a cloud
 
 <img src="../gifs/cloud-upload-arrow.gif" alt="Upload arrow rises into a cloud" width="360">
 
@@ -941,7 +955,7 @@ A white arrow rises from the bottom into a soft blue cloud icon, the cloud puffs
 
 `ui` `upload` `icon`
 
-### 65. Magnifier scans a document
+### 66. Magnifier scans a document
 
 <img src="../gifs/magnifier-doc-scan.gif" alt="Magnifier scans a document" width="360">
 
@@ -955,7 +969,7 @@ A flat UI document icon with gray text lines; a magnifying glass sweeps across i
 
 `ui` `search` `icon`
 
-### 66. Padlock unlocks
+### 67. Padlock unlocks
 
 <img src="../gifs/padlock-unlock.gif" alt="Padlock unlocks" width="360">
 
@@ -969,7 +983,7 @@ A flat gray padlock icon wiggles, its shackle pops open, and the body turns gree
 
 `ui` `icon` `security`
 
-### 67. Send button becomes a paper plane
+### 68. Send button becomes a paper plane
 
 <img src="../gifs/send-button-plane.gif" alt="Send button becomes a paper plane" width="360">
 
@@ -983,7 +997,7 @@ A rounded blue Send button squeezes inward and folds into a white paper plane th
 
 `ui` `button` `send`
 
-### 68. Star rating fills
+### 69. Star rating fills
 
 <img src="../gifs/star-rating-fill.gif" alt="Star rating fills" width="360">
 
@@ -997,7 +1011,7 @@ Five outlined stars in a row fill with gold one after another, each popping slig
 
 `ui` `rating` `icon`
 
-### 69. Crumpled paper into the trash
+### 70. Crumpled paper into the trash
 
 <img src="../gifs/trash-crumple-toss.gif" alt="Crumpled paper into the trash" width="360">
 
@@ -1011,7 +1025,7 @@ Flat UI animation: a sheet of paper crumples into a ball, arcs into a gray trash
 
 `ui` `icon` `delete`
 
-### 70. Wi-Fi bars fill up
+### 71. Wi-Fi bars fill up
 
 <img src="../gifs/wifi-bars-fill.gif" alt="Wi-Fi bars fill up" width="360">
 
@@ -1025,7 +1039,7 @@ A flat UI Wi-Fi icon whose arcs light up one by one from the center dot outward 
 
 `ui` `icon` `signal`
 
-### 71. Pixel cauldron brews
+### 72. Pixel cauldron brews
 
 <img src="../gifs/pixel-cauldron-brew.gif" alt="Pixel cauldron brews" width="360">
 
@@ -1039,7 +1053,7 @@ A pixel art black cauldron over a small fire bubbles with green potion, bubbles 
 
 `pixel` `potion` `item`
 
-### 72. Pixel mushroom dances
+### 73. Pixel mushroom dances
 
 <img src="../gifs/pixel-mushroom-dance.gif" alt="Pixel mushroom dances" width="360">
 
@@ -1053,7 +1067,7 @@ A pixel art mushroom character with a teal cap striped in orange and a stubby la
 
 `pixel` `dance` `sprite`
 
-### 73. Pixel owl wizard casts
+### 74. Pixel owl wizard casts
 
 <img src="../gifs/pixel-owl-wizard.gif" alt="Pixel owl wizard casts" width="360">
 
@@ -1067,7 +1081,7 @@ A pixel art owl in a starry purple wizard hat raises a wooden wand and releases 
 
 `pixel` `magic` `sprite`
 
-### 74. Pixel bucket-helmet frog jump attack
+### 75. Pixel bucket-helmet frog jump attack
 
 <img src="../gifs/pixel-frog-jump-attack.gif" alt="Pixel bucket-helmet frog jump attack" width="360">
 
@@ -1081,7 +1095,7 @@ A chunky orange pixel art frog wearing a dented tin bucket as a helmet and holdi
 
 `pixel` `game` `sprite`
 
-### 75. Pixel letters hop
+### 76. Pixel letters hop
 
 <img src="../gifs/pixel-text-broll.gif" alt="Pixel letters hop" width="360">
 
@@ -1095,7 +1109,7 @@ Cream pixel-font letters spelling B-ROLL on a deep teal background hop up one by
 
 `pixel` `text` `title`
 
-### 76. Pixel bus pulls into the stop
+### 77. Pixel bus pulls into the stop
 
 <img src="../gifs/pixel-bus-arrive.gif" alt="Pixel bus pulls into the stop" width="360">
 
@@ -1109,7 +1123,7 @@ Top-down pixel art street at morning rush hour: a yellow bus pulls into a stop w
 
 `pixel` `city` `bus`
 
-### 77. Download arrow turns into a check
+### 78. Download arrow turns into a check
 
 <img src="../gifs/download-arrow-check.gif" alt="Download arrow turns into a check" width="360">
 
@@ -1123,7 +1137,7 @@ A flat UI animation: a blue down arrow drops into a rounded tray, the tray fills
 
 `ui` `icon` `download`
 
-### 78. Battery charging icon
+### 79. Battery charging icon
 
 <img src="../gifs/battery-charging-icon.gif" alt="Battery charging icon" width="360">
 
@@ -1137,7 +1151,7 @@ A flat rounded battery icon filling up segment by segment from red to green, a w
 
 `ui` `icon` `loading`
 
-### 79. Notification bell ringing
+### 80. Notification bell ringing
 
 <img src="../gifs/notification-bell-ring.gif" alt="Notification bell ringing" width="360">
 
@@ -1151,7 +1165,7 @@ A flat rounded yellow notification bell icon swinging side to side as if ringing
 
 `ui` `icon` `notification`
 
-### 80. Pixel crops sprouting
+### 81. Pixel crops sprouting
 
 <img src="../gifs/pixel-farm-sprout.gif" alt="Pixel crops sprouting" width="360">
 
@@ -1165,7 +1179,7 @@ A flat rounded yellow notification bell icon swinging side to side as if ringing
 
 `pixel` `farm` `game`
 
-### 81. Pixel town in the rain
+### 82. Pixel town in the rain
 
 <img src="../gifs/pixel-rain-town.gif" alt="Pixel town in the rain" width="360">
 
@@ -1179,7 +1193,7 @@ Pixel art of a small town street at night in the rain, raindrops falling, warm w
 
 `pixel` `rain` `night`
 
-### 82. Pixel fishing catch
+### 83. Pixel fishing catch
 
 <img src="../gifs/pixel-fishing-catch.gif" alt="Pixel fishing catch" width="360">
 
@@ -1193,7 +1207,7 @@ Pixel art of a small town street at night in the rain, raindrops falling, warm w
 
 `pixel` `game` `fishing`
 
-### 83. Earth Online: morning commute
+### 84. Earth Online: morning commute
 
 <img src="../gifs/earth-online-commute.gif" alt="Earth Online: morning commute" width="360">
 
@@ -1209,7 +1223,7 @@ A 16-bit pixel art RPG scene of a tired office worker character walking to a bus
 
 `pixel` `rpg` `daily-life` `text`
 
-### 84. Sun / moon theme toggle
+### 85. Sun / moon theme toggle
 
 <img src="../gifs/sun-moon-toggle.gif" alt="Sun / moon theme toggle" width="360">
 
@@ -1223,7 +1237,7 @@ A rounded toggle switch sliding from a sunny yellow side with a sun icon to a da
 
 `ui` `toggle` `dark-mode`
 
-### 85. Rocket progress bar
+### 86. Rocket progress bar
 
 <img src="../gifs/rocket-progress-bar.gif" alt="Rocket progress bar" width="360">
 
@@ -1237,7 +1251,7 @@ A flat UI progress bar filling from left to right as a tiny cartoon rocket flies
 
 `ui` `loader` `rocket`
 
-### 86. Pixel treasure chest
+### 87. Pixel treasure chest
 
 <img src="../gifs/pixel-treasure-chest.gif" alt="Pixel treasure chest" width="360">
 
@@ -1251,7 +1265,7 @@ A flat UI progress bar filling from left to right as a tiny cartoon rocket flies
 
 `pixel` `game` `reward`
 
-### 87. Gem merge game ad
+### 88. Gem merge game ad
 
 <img src="../gifs/gem-merge-ad.gif" alt="Gem merge game ad" width="360">
 
@@ -1265,7 +1279,7 @@ A mobile puzzle game ad shot: two identical glowing blue gems slide together on 
 
 `game` `ad` `mobile`
 
-### 88. Pixel lantern scares ghosts
+### 89. Pixel lantern scares ghosts
 
 <img src="../gifs/pixel-lantern-ghosts.gif" alt="Pixel lantern scares ghosts" width="360">
 
@@ -1279,7 +1293,7 @@ A mobile puzzle game ad shot: two identical glowing blue gems slide together on 
 
 `pixel` `game` `halloween`
 
-### 89. Scroll-down arrow hint
+### 90. Scroll-down arrow hint
 
 <img src="../gifs/scroll-arrow-hint.gif" alt="Scroll-down arrow hint" width="360">
 
@@ -1293,7 +1307,7 @@ A minimalist rounded chevron arrow pointing down, bouncing gently up and down wi
 
 `ui` `arrow` `minimal`
 
-### 90. Pixel coffee cup
+### 91. Pixel coffee cup
 
 <img src="../gifs/pixel-coffee-steam.gif" alt="Pixel coffee cup" width="360">
 
@@ -1307,7 +1321,7 @@ A pixel-art coffee cup on a saucer with three wisps of steam rising and curling 
 
 `pixel` `coffee` `icon`
 
-### 91. 8-bit raver alien
+### 92. 8-bit raver alien
 
 <img src="../gifs/pixel-raver-alien.gif" alt="8-bit raver alien" width="360">
 
@@ -1321,7 +1335,7 @@ A pixel-art coffee cup on a saucer with three wisps of steam rising and curling 
 
 `pixel` `dance` `retro`
 
-### 92. Bodyweight squat guide
+### 93. Bodyweight squat guide
 
 <img src="../gifs/squat-form-guide.gif" alt="Bodyweight squat guide" width="360">
 
@@ -1335,7 +1349,7 @@ A clean flat infographic of a faceless fitness figure in a teal tank top doing a
 
 `fitness` `infographic` `tutorial`
 
-### 93. 16-bit fighter punch combo
+### 94. 16-bit fighter punch combo
 
 <img src="../gifs/arcade-fighter-punch.gif" alt="16-bit fighter punch combo" width="360">
 
@@ -1349,7 +1363,7 @@ A 16-bit arcade fighter, a stocky red panda in a blue gi, throwing a jab and a s
 
 `pixel-art` `fighting` `sprite`
 
-### 94. AI assistant typing indicator
+### 95. AI assistant typing indicator
 
 <img src="../gifs/ai-typing-indicator.gif" alt="AI assistant typing indicator" width="360">
 
@@ -1363,7 +1377,7 @@ A chat interface where a small rounded robot avatar sits beside a grey bubble wi
 
 `ui` `chat` `loader`
 
-### 95. Squash and stretch bouncing ball
+### 96. Squash and stretch bouncing ball
 
 <img src="../gifs/bouncing-ball-squash.gif" alt="Squash and stretch bouncing ball" width="360">
 
@@ -1377,7 +1391,7 @@ A red rubber ball bouncing on a flat floor with classic squash and stretch, a so
 
 `animation-basics` `ball` `loop`
 
-### 96. Handheld-style castle run
+### 97. Handheld-style castle run
 
 <img src="../gifs/pixel-castle-scroller.gif" alt="Handheld-style castle run" width="360">
 
@@ -1391,7 +1405,7 @@ A 32-bit handheld-style side-scrolling level: a small round armadillo knight in 
 
 `pixel-art` `platformer` `game`
 
-### 97. Pixel hero sword slash
+### 98. Pixel hero sword slash
 
 <img src="../gifs/pixel-hero-slash.gif" alt="Pixel hero sword slash" width="360">
 
@@ -1405,7 +1419,7 @@ A pixel art hero with spiky red hair swinging a sword in a wide arc, leaving a b
 
 `pixel-art` `sprite` `attack`
 
-### 98. Junkyard robot walk cycle
+### 99. Junkyard robot walk cycle
 
 <img src="../gifs/junkyard-robot-walk.gif" alt="Junkyard robot walk cycle" width="360">
 
@@ -1419,7 +1433,7 @@ A rusty little scrap-metal robot with one antenna and a mismatched arm walking t
 
 `pixel-art` `sprite` `game`
 
-### 99. Love-burst skill animation
+### 100. Love-burst skill animation
 
 <img src="../gifs/love-burst-skill.gif" alt="Love-burst skill animation" width="360">
 
@@ -1433,7 +1447,7 @@ A chibi magical girl with a pink bob raises her wand and casts a "love burst" sk
 
 `game` `skill` `effects`
 
-### 100. 8-bit slime boss battle
+### 101. 8-bit slime boss battle
 
 <img src="../gifs/pixel-slime-boss.gif" alt="8-bit slime boss battle" width="360">
 
@@ -1447,7 +1461,7 @@ An 8-bit boss battle: a giant green slime boss with a tiny crown bounces and squ
 
 `pixel-art` `game` `boss`
 
-### 101. Arcade VS screen
+### 102. Arcade VS screen
 
 <img src="../gifs/arcade-vs-screen.gif" alt="Arcade VS screen" width="360">
 
@@ -1463,7 +1477,7 @@ A retro arcade versus screen: on the left a chubby panda wrestler in a yellow ca
 
 `pixel-art` `game` `versus`
 
-### 102. Hourglass loading
+### 103. Hourglass loading
 
 <img src="../gifs/hourglass-flip.gif" alt="Hourglass loading" width="360">
 
@@ -1477,7 +1491,7 @@ A simple flat hourglass icon with sand pouring from the top to the bottom, then 
 
 `ui` `loader` `icon`
 
-### 103. Like button heart burst
+### 104. Like button heart burst
 
 <img src="../gifs/like-heart-burst.gif" alt="Like button heart burst" width="360">
 
@@ -1491,7 +1505,7 @@ A rounded outline heart icon that fills with red, pops bigger with a bounce and 
 
 `ui` `icon` `micro-interaction`
 
-### 104. Pixel knight run cycle
+### 105. Pixel knight run cycle
 
 <img src="../gifs/pixel-knight-run.gif" alt="Pixel knight run cycle" width="360">
 
@@ -1507,7 +1521,7 @@ A pixel art knight with a blue cape and a small sword running to the right in a 
 
 `pixel-art` `sprite` `game`
 
-### 105. Bouncing dots loader
+### 106. Bouncing dots loader
 
 <img src="../gifs/bouncing-dots-loader.gif" alt="Bouncing dots loader" width="360">
 
@@ -1523,7 +1537,7 @@ A minimal loading animation: three rounded dots in coral, violet and teal bounci
 
 `ui` `loader` `minimal`
 
-### 106. Pixel art campfire
+### 107. Pixel art campfire
 
 <img src="../gifs/pixel-campfire.gif" alt="Pixel art campfire" width="360">
 
