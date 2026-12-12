@@ -1,8 +1,22 @@
-# 科普讲解动图 · 27 条提示词
+# 科普讲解动图 · 28 条提示词
 
 [← README](../README_zh.md)
 
-### 1. 火山剖面：岩浆上升
+### 1. 地球昼夜交替科普
+
+<img src="../gifs/earth-day-night-terminator-explainer.gif" alt="地球昼夜交替科普" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-12</sub>
+
+**提示词**
+
+```text
+A clean flat educational animation of the Earth rotating slowly in space with the sunlit half bright and the night half dark, a small pin marker on the surface moving from day into night, simple labels "Day" and "Night", fixed camera, no cuts, no zoom.
+```
+
+`earth` `rotation` `day night` `science`
+
+### 2. 火山剖面：岩浆上升
 
 <img src="../gifs/volcano-magma-chamber-explainer.gif" alt="火山剖面：岩浆上升" width="360">
 
@@ -18,7 +32,7 @@ A clean flat cutaway diagram of a volcano on a light background: an orange magma
 
 `volcano` `diagram` `science` `cutaway` `education`
 
-### 2. 锅中水的热对流
+### 3. 锅中水的热对流
 
 <img src="../gifs/heat-convection-pot-explainer.gif" alt="锅中水的热对流" width="360">
 
@@ -32,7 +46,7 @@ Clean flat science explainer illustration of a cutaway glass pot of water on a s
 
 `convection` `heat` `physics` `science` `explainer`
 
-### 3. 柠檬电池点亮小灯
+### 4. 柠檬电池点亮小灯
 
 <img src="../gifs/lemon-battery-led-explainer.gif" alt="柠檬电池点亮小灯" width="360">
 
@@ -46,7 +60,7 @@ Clean science explainer illustration of a halved lemon on a white desk with a co
 
 `explainer` `science` `electricity` `lemon`
 
-### 4. 蜜蜂传粉
+### 5. 蜜蜂传粉
 
 <img src="../gifs/bee-pollination-flower-explainer.gif" alt="蜜蜂传粉" width="360">
 
@@ -60,7 +74,7 @@ Flat educational illustration of a honeybee landing on a large yellow flower in 
 
 `science` `bee` `pollination` `explainer`
 
-### 5. 雪花的六角生长
+### 6. 雪花的六角生长
 
 <img src="../gifs/snowflake-hexagon-growth-explainer.gif" alt="雪花的六角生长" width="360">
 
@@ -74,7 +88,7 @@ Flat vector science illustration on a dark navy background: a tiny ice dot in th
 
 `science` `snowflake` `crystal` `explainer`
 
-### 6. 地轴倾斜与四季
+### 7. 地轴倾斜与四季
 
 <img src="../gifs/earth-axial-tilt-seasons.gif" alt="地轴倾斜与四季" width="360">
 
@@ -88,7 +102,7 @@ Simple flat diagram on a dark navy background: a glowing yellow Sun in the cente
 
 `earth` `seasons` `astronomy` `diagram`
 
-### 7. 月相变化科普
+### 8. 月相变化科普
 
 <img src="../gifs/moon-phases-orbit-explainer.gif" alt="月相变化科普" width="360">
 
@@ -102,7 +116,7 @@ Simple flat diagram on a navy background with the Earth in the center and the Mo
 
 `moon` `astronomy` `diagram` `science`
 
-### 8. 磁感线形成过程
+### 9. 磁感线形成过程
 
 <img src="../gifs/magnet-field-lines.gif" alt="磁感线形成过程" width="360">
 
@@ -116,7 +130,7 @@ Simple science diagram of a red and blue bar magnet on white paper: scattered ir
 
 `physics` `magnet` `science` `diagram`
 
-### 9. 潜水艇上浮与下沉原理动画
+### 10. 潜水艇上浮与下沉原理动画
 
 <img src="../gifs/submarine-dive-surface-explainer.gif" alt="潜水艇上浮与下沉原理动画" width="360">
 
@@ -132,7 +146,7 @@ Simple science diagram of a red and blue bar magnet on white paper: scattered ir
 
 `science` `submarine` `buoyancy` `diagram` `chinese`
 
-### 10. 灯泡光晕明暗呼吸
+### 11. 灯泡光晕明暗呼吸
 
 <img src="../gifs/light-bulb-halo-pulse.gif" alt="灯泡光晕明暗呼吸" width="360">
 
@@ -148,7 +162,7 @@ A single centered minimalist light bulb, its soft golden halo gently pulsing bri
 
 `explainer` `light-bulb` `minimal`
 
-### 11. 烧杯漩涡鲁米诺化学发光
+### 12. 烧杯漩涡鲁米诺化学发光
 
 <img src="../gifs/luminol-beaker-vortex.gif" alt="烧杯漩涡鲁米诺化学发光" width="360">
 
@@ -168,7 +182,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `chemistry` `luminol` `experiment` `science`
 
-### 12. 大阪城建造过程
+### 13. 大阪城建造过程
 
 <img src="../gifs/osaka-castle-construction.gif" alt="大阪城建造过程" width="360">
 
@@ -184,7 +198,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `castle` `construction` `history` `process`
 
-### 13. 水循环科普示意动图
+### 14. 水循环科普示意动图
 
 <img src="../gifs/water-cycle-classroom-diagram.gif" alt="水循环科普示意动图" width="360">
 
@@ -202,7 +216,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `water-cycle` `education` `flat-design` `diagram` `chinese-labels`
 
-### 14. 纸质发票经 AI 识别入表（四格流程）
+### 15. 纸质发票经 AI 识别入表（四格流程）
 
 <img src="../gifs/invoice-ai-scan-flow.gif" alt="纸质发票经 AI 识别入表（四格流程）" width="360">
 
@@ -218,7 +232,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `workflow` `business` `japanese`
 
-### 15. 土壤剖面里种子发芽
+### 16. 土壤剖面里种子发芽
 
 <img src="../gifs/seed-sprout-soil-cutaway.gif" alt="土壤剖面里种子发芽" width="360">
 
@@ -234,7 +248,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `science` `plant` `education`
 
-### 16. 年度营收柱状图逐年增长
+### 17. 年度营收柱状图逐年增长
 
 <img src="../gifs/revenue-bar-chart-grow.gif" alt="年度营收柱状图逐年增长" width="360">
 
@@ -250,7 +264,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `chart` `business` `data`
 
-### 17. 西西里防御开局动画
+### 18. 西西里防御开局动画
 
 <img src="../gifs/sicilian-defense-chess.gif" alt="西西里防御开局动画" width="360">
 
@@ -266,7 +280,7 @@ A simple animation of the Sicilian Defense opening on a chess board, flat vector
 
 `chess` `opening` `diagram`
 
-### 18. 扬声器声波传播
+### 19. 扬声器声波传播
 
 <img src="../gifs/sound-wave-speaker.gif" alt="扬声器声波传播" width="360">
 
@@ -280,7 +294,7 @@ Side view diagram of a loudspeaker whose cone pushes in and out, sending evenly 
 
 `sound` `physics` `waves`
 
-### 19. 叶片光合作用示意
+### 20. 叶片光合作用示意
 
 <img src="../gifs/photosynthesis-leaf-flow.gif" alt="叶片光合作用示意" width="360">
 
@@ -294,7 +308,7 @@ Simple science diagram of a green leaf: yellow sun rays enter from the top, blue
 
 `photosynthesis` `biology` `diagram`
 
-### 20. 跷跷板杠杆平衡
+### 21. 跷跷板杠杆平衡
 
 <img src="../gifs/seesaw-lever-balance.gif" alt="跷跷板杠杆平衡" width="360">
 
@@ -308,7 +322,7 @@ A simple wooden seesaw on a triangle pivot tips one way as a heavy block drops o
 
 `lever` `physics` `simple-machines`
 
-### 21. 三棱镜分光
+### 22. 三棱镜分光
 
 <img src="../gifs/prism-rainbow-split.gif" alt="三棱镜分光" width="360">
 
@@ -322,7 +336,7 @@ A white beam of light enters a glass triangular prism and fans out into a rainbo
 
 `light` `prism` `physics`
 
-### 22. 行星绕日运行
+### 23. 行星绕日运行
 
 <img src="../gifs/solar-system-orbit.gif" alt="行星绕日运行" width="360">
 
@@ -336,7 +350,7 @@ A flat top-down diagram of a glowing sun with four colorful planets moving along
 
 `solar-system` `astronomy` `diagram`
 
-### 23. 心脏跳动示意
+### 24. 心脏跳动示意
 
 <img src="../gifs/heart-pump-diagram.gif" alt="心脏跳动示意" width="360">
 
@@ -350,7 +364,7 @@ A friendly simplified anatomical heart in red and blue squeezes and relaxes in a
 
 `heart` `biology` `infographic`
 
-### 24. 豆子发芽地下剖面
+### 25. 豆子发芽地下剖面
 
 <img src="../gifs/bean-roots-cutaway.gif" alt="豆子发芽地下剖面" width="360">
 
@@ -364,7 +378,7 @@ A cutaway of a soil pot shows a bean seed splitting open, a root reaching down a
 
 `plant` `germination` `biology`
 
-### 25. 月相变化
+### 26. 月相变化
 
 <img src="../gifs/moon-phases-cycle.gif" alt="月相变化" width="360">
 
@@ -378,7 +392,7 @@ A single moon centered in a square frame of dark starry sky goes through its pha
 
 `moon` `astronomy` `science`
 
-### 26. 水循环示意
+### 27. 水循环示意
 
 <img src="../gifs/water-cycle-loop.gif" alt="水循环示意" width="360">
 
@@ -392,7 +406,7 @@ A friendly cutaway landscape showing the water cycle: vapor rises from a lake, g
 
 `water-cycle` `science` `diagram`
 
-### 27. 单摆来回摆动
+### 28. 单摆来回摆动
 
 <img src="../gifs/pendulum-swing-trace.gif" alt="单摆来回摆动" width="360">
 

@@ -10260,6 +10260,137 @@
         "text",
         "winter"
       ]
+    },
+    {
+      "id": "penguin-hot-cocoa-shiver-sticker",
+      "category": "stickers",
+      "title": "Shivering Penguin With Cocoa",
+      "title_zh": "发抖捧着热可可的企鹅",
+      "prompt": "A chibi sticker-style penguin in a red knitted hat holds a steaming mug of hot cocoa with both flippers, shivering side to side and puffing a little cloud of breath, flat pastel illustration on a soft pale blue background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "penguin",
+        "cocoa",
+        "winter",
+        "sticker"
+      ]
+    },
+    {
+      "id": "fox-lantern-snow-walk-loop",
+      "category": "loops",
+      "title": "Fox With Lantern in Snowfall",
+      "title_zh": "提灯狐狸雪夜漫步",
+      "prompt": "A small orange fox carrying a glowing paper lantern trots in place at the center of a quiet snowy forest at night while soft snowflakes drift down, flat storybook illustration, warm lantern glow against deep blue trees, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "fox",
+        "lantern",
+        "snow",
+        "night",
+        "loop"
+      ]
+    },
+    {
+      "id": "pixel-christmas-tree-lights-blink",
+      "category": "pixel-ui",
+      "title": "Pixel Christmas Tree Blinking",
+      "title_zh": "像素圣诞树闪灯",
+      "prompt": "A 16-bit pixel art Christmas tree with red, yellow and blue string lights that blink in alternating patterns, a star on top twinkling, small pixel snow falling on a dark navy background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "pixel art",
+        "christmas",
+        "lights",
+        "8-bit"
+      ]
+    },
+    {
+      "id": "ramen-bowl-steam-noodle-lift",
+      "category": "food",
+      "title": "Ramen Noodles Lifted With Chopsticks",
+      "title_zh": "筷子挑起拉面",
+      "prompt": "A close-up of a steaming bowl of ramen with a soft egg and green onions, chopsticks lift a bundle of noodles slowly upward while steam curls off the broth, warm moody lighting on a wooden counter, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "ramen",
+        "noodles",
+        "steam",
+        "food"
+      ]
+    },
+    {
+      "id": "earth-day-night-terminator-explainer",
+      "category": "explainers",
+      "title": "Day and Night on Earth",
+      "title_zh": "地球昼夜交替科普",
+      "prompt": "A clean flat educational animation of the Earth rotating slowly in space with the sunlit half bright and the night half dark, a small pin marker on the surface moving from day into night, simple labels \"Day\" and \"Night\", fixed camera, no cuts, no zoom.",
+      "tags": [
+        "earth",
+        "rotation",
+        "day night",
+        "science"
+      ]
+    },
+    {
+      "id": "sneaker-sole-spin-product-shot",
+      "category": "product",
+      "title": "Sneaker Slow Turntable",
+      "title_zh": "运动鞋旋转展示",
+      "prompt": "A single white-and-mint running sneaker floats centered on a seamless light gray studio background and rotates slowly on its vertical axis, soft shadow beneath, clean commercial product lighting, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "sneaker",
+        "product",
+        "turntable",
+        "studio"
+      ]
+    },
+    {
+      "id": "gingerbread-man-wave-greeting",
+      "category": "holidays",
+      "title": "Gingerbread Man Waving",
+      "title_zh": "姜饼人挥手祝福",
+      "prompt": "A smiling gingerbread man with white icing details waves one arm cheerfully and bounces slightly, a small red scarf fluttering, with the words \"Happy Holidays\" in simple icing-style letters below, flat festive illustration on a warm red background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "gingerbread",
+        "holiday",
+        "greeting",
+        "christmas"
+      ]
+    },
+    {
+      "id": "red-panda-blink-head-tilt-avatar",
+      "category": "avatars",
+      "title": "Red Panda Head Tilt Avatar",
+      "title_zh": "小熊猫歪头眨眼头像",
+      "prompt": "A round avatar portrait of a fluffy red panda facing the viewer, it blinks slowly and tilts its head gently from side to side with ears twitching, soft pastel flat illustration, centered on a plain mint background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "red panda",
+        "avatar",
+        "blink",
+        "cute"
+      ]
+    },
+    {
+      "id": "jellyfish-lamp-glow-pulse-loop",
+      "category": "loops",
+      "title": "Glowing Jellyfish Pulse",
+      "title_zh": "发光水母脉动",
+      "prompt": "A translucent jellyfish with long trailing tentacles pulses gently up and down in the dark ocean, its bell glowing soft violet and cyan in rhythm, tiny plankton specks drifting, minimal elegant illustration, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "jellyfish",
+        "ocean",
+        "glow",
+        "loop"
+      ]
+    },
+    {
+      "id": "cat-paw-keyboard-typing-sticker",
+      "category": "stickers",
+      "title": "Cat Typing Furiously",
+      "title_zh": "猫咪疯狂敲键盘",
+      "prompt": "A chibi sticker of a round gray cat sitting at a tiny laptop, both front paws hammering the keyboard rapidly with tiny sparks and a sweat drop flying off, flat bold outline illustration on a pale yellow background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "cat",
+        "typing",
+        "funny",
+        "sticker"
+      ]
     }
   ]
 }

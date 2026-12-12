@@ -8042,5 +8042,115 @@
     "generatedAt": "2026-12-11",
     "seconds": 54,
     "via": "Google Flow"
+  },
+  "cat-paw-keyboard-typing-sticker": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 651585,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-12",
+    "seconds": 57,
+    "via": "Google Flow"
+  },
+  "earth-day-night-terminator-explainer": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 546874,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-12",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "fox-lantern-snow-walk-loop": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 995436,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-12",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "gingerbread-man-wave-greeting": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 934279,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-12",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "jellyfish-lamp-glow-pulse-loop": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 418000,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-12",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "penguin-hot-cocoa-shiver-sticker": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 502164,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-12",
+    "seconds": 60,
+    "via": "Google Flow"
+  },
+  "pixel-christmas-tree-lights-blink": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 406822,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-12",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "ramen-bowl-steam-noodle-lift": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 779102,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-12",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "red-panda-blink-head-tilt-avatar": {
+    "width": 270,
+    "height": 480,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 974647,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-12",
+    "seconds": 47,
+    "via": "Google Flow"
+  },
+  "sneaker-sole-spin-product-shot": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 852430,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-12",
+    "seconds": 54,
+    "via": "Google Flow"
   }
 }
