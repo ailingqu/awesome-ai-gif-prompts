@@ -8152,5 +8152,115 @@
     "generatedAt": "2026-12-12",
     "seconds": 54,
     "via": "Google Flow"
+  },
+  "cable-car-snow-peaks-loop": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 992667,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-14",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "christmas-cracker-pull-pop": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 798485,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-13",
+    "seconds": 56,
+    "via": "Google Flow"
+  },
+  "duckling-sneeze-scarf-fly-sticker": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 605255,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-13",
+    "seconds": 50,
+    "via": "Google Flow"
+  },
+  "greenhouse-effect-heat-trap-explainer": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 453482,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-13",
+    "seconds": null,
+    "via": "Google Flow"
+  },
+  "hedgehog-snowball-roll-grow-sticker": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 663539,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-13",
+    "seconds": 59,
+    "via": "Google Flow"
+  },
+  "pixel-gift-box-loot-open": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 407796,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-14",
+    "seconds": 45,
+    "via": "Google Flow"
+  },
+  "puffin-bobble-hat-blink-avatar": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 619843,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-14",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "ski-goggles-lens-reflection-product": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 470625,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-14",
+    "seconds": 54,
+    "via": "Google Flow"
+  },
+  "takoyaki-pan-pick-flip": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 990870,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-14",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "vinano-frost-wipe-window-reveal": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 931229,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-14",
+    "seconds": 44,
+    "via": "Google Flow"
   }
 }

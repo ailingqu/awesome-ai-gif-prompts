@@ -10391,6 +10391,136 @@
         "funny",
         "sticker"
       ]
+    },
+    {
+      "id": "duckling-sneeze-scarf-fly-sticker",
+      "category": "stickers",
+      "title": "Sneezing Duckling",
+      "title_zh": "打喷嚏的小鸭",
+      "prompt": "A chibi sticker of a fluffy yellow duckling in an oversized red scarf, it scrunches its face, sneezes hard so the scarf flips up over its head, then shakes it back down, bold outline flat illustration on a pale blue background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "duckling",
+        "sneeze",
+        "winter",
+        "sticker"
+      ]
+    },
+    {
+      "id": "hedgehog-snowball-roll-grow-sticker",
+      "category": "stickers",
+      "title": "Hedgehog Rolling a Snowball",
+      "title_zh": "刺猬滚雪球",
+      "prompt": "A chibi sticker of a tiny hedgehog in green mittens pushing a snowball across the frame, the snowball grows bigger until it gently bumps back and the hedgehog peeks around it, flat bold outline illustration on a soft lavender background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "hedgehog",
+        "snowball",
+        "funny",
+        "sticker"
+      ]
+    },
+    {
+      "id": "christmas-cracker-pull-pop",
+      "category": "holidays",
+      "title": "Christmas Cracker Pop",
+      "title_zh": "圣诞拉炮拉开",
+      "prompt": "Two mittened hands pull a striped red and gold Christmas cracker from both ends until it pops open, sending out a paper crown, tiny stars and confetti over a wooden table, warm flat illustration, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "christmas",
+        "cracker",
+        "confetti",
+        "holiday"
+      ]
+    },
+    {
+      "id": "greenhouse-effect-heat-trap-explainer",
+      "category": "explainers",
+      "title": "Greenhouse Effect",
+      "title_zh": "温室效应示意",
+      "prompt": "A clean flat science diagram of the Earth's surface under a thin atmosphere layer, yellow sunlight arrows pass down through it, red heat arrows rise from the ground and some bounce back down off the layer while the ground glows warmer, no text, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "science",
+        "climate",
+        "diagram",
+        "explainer"
+      ]
+    },
+    {
+      "id": "ski-goggles-lens-reflection-product",
+      "category": "product",
+      "title": "Ski Goggles Lens Shine",
+      "title_zh": "滑雪镜镜面流光",
+      "prompt": "A pair of unbranded ski goggles with a mirrored orange lens rests on fresh snow, the reflection of a blue mountain ridge slides across the lens while a few snowflakes drift down, crisp studio product shot, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "product",
+        "ski goggles",
+        "winter",
+        "reflection"
+      ]
+    },
+    {
+      "id": "takoyaki-pan-pick-flip",
+      "category": "food",
+      "title": "Takoyaki Flip",
+      "title_zh": "章鱼小丸子翻面",
+      "prompt": "Close-up of a round cast iron takoyaki pan where two thin picks flip the golden batter balls one after another, steam rising and batter sizzling, appetizing flat illustration, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "takoyaki",
+        "street food",
+        "sizzle",
+        "cooking"
+      ]
+    },
+    {
+      "id": "puffin-bobble-hat-blink-avatar",
+      "category": "avatars",
+      "title": "Puffin in a Bobble Hat",
+      "title_zh": "毛球帽海鹦头像",
+      "prompt": "A round avatar portrait of a cheerful puffin wearing a teal knitted bobble hat facing the viewer, it blinks twice and tilts its head so the pom-pom swings, soft flat illustration, centered on a plain peach background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "puffin",
+        "avatar",
+        "blink",
+        "cute"
+      ]
+    },
+    {
+      "id": "cable-car-snow-peaks-loop",
+      "category": "loops",
+      "title": "Cable Car over Snowy Peaks",
+      "title_zh": "雪山缆车",
+      "prompt": "A small red cable car glides slowly along its wire above snowy pine slopes, its window lights glowing and light snow falling, distant blue peaks behind, calm flat illustration, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "cable car",
+        "mountain",
+        "snow",
+        "loop"
+      ]
+    },
+    {
+      "id": "pixel-gift-box-loot-open",
+      "category": "pixel-ui",
+      "title": "Pixel Loot Gift Box",
+      "title_zh": "像素礼盒开奖",
+      "prompt": "Pixel art game reward screen, a wrapped gift box shakes twice, its lid bursts open and a golden star and three coins fly upward with sparkles, dark navy background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "pixel art",
+        "gift",
+        "reward",
+        "game ui"
+      ]
+    },
+    {
+      "id": "vinano-frost-wipe-window-reveal",
+      "category": "flash",
+      "title": "ViNano Frost Wipe Reveal",
+      "title_zh": "ViNano 擦霜显字",
+      "prompt": "A frosted window glass fills the frame, a mittened hand wipes across it once, revealing the word \"ViNano\" glowing in warm golden light behind the glass, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "vinano",
+        "text reveal",
+        "frost",
+        "winter"
+      ]
     }
   ]
 }

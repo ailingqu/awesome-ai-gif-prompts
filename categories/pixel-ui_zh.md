@@ -1,8 +1,22 @@
-# 像素风与界面动效 · 108 条提示词
+# 像素风与界面动效 · 109 条提示词
 
 [← README](../README_zh.md)
 
-### 1. 像素圣诞树闪灯
+### 1. 像素礼盒开奖
+
+<img src="../gifs/pixel-gift-box-loot-open.gif" alt="像素礼盒开奖" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-14</sub>
+
+**提示词**
+
+```text
+Pixel art game reward screen, a wrapped gift box shakes twice, its lid bursts open and a golden star and three coins fly upward with sparkles, dark navy background, fixed camera, no cuts, no zoom.
+```
+
+`pixel art` `gift` `reward` `game ui`
+
+### 2. 像素圣诞树闪灯
 
 <img src="../gifs/pixel-christmas-tree-lights-blink.gif" alt="像素圣诞树闪灯" width="360">
 
@@ -16,7 +30,7 @@ A 16-bit pixel art Christmas tree with red, yellow and blue string lights that b
 
 `pixel art` `christmas` `lights` `8-bit`
 
-### 2. 像素篝火烤棉花糖
+### 3. 像素篝火烤棉花糖
 
 <img src="../gifs/pixel-campfire-marshmallow-roast.gif" alt="像素篝火烤棉花糖" width="360">
 
@@ -30,7 +44,7 @@ A 16-bit pixel art scene of a small fox sitting by a crackling campfire in a sno
 
 `pixel art` `campfire` `fox` `16-bit` `cozy`
 
-### 3. 像素暖风机升温进度
+### 4. 像素暖风机升温进度
 
 <img src="../gifs/pixel-heater-warmup-meter.gif" alt="像素暖风机升温进度" width="360">
 
@@ -44,7 +58,7 @@ Pixel art scene of a small retro space heater on a wooden floor beside a shiveri
 
 `pixel art` `heater` `progress bar` `cat` `winter`
 
-### 4. 像素雪球加载条
+### 5. 像素雪球加载条
 
 <img src="../gifs/pixel-snowball-loading-bar.gif" alt="像素雪球加载条" width="360">
 
@@ -58,7 +72,7 @@ Pixel art loading screen: a tiny yeti kid in a blue scarf stands on the left, ro
 
 `pixel-art` `loading` `ui` `winter`
 
-### 5. 像素风冰湖滑冰
+### 6. 像素风冰湖滑冰
 
 <img src="../gifs/pixel-ice-skating-pond-loop.gif" alt="像素风冰湖滑冰" width="360">
 
@@ -72,7 +86,7 @@ Pixel art loading screen: a tiny yeti kid in a blue scarf stands on the left, ro
 
 `pixel-art` `winter` `skating` `night`
 
-### 6. 像素篝火旁熟睡的狐狸
+### 7. 像素篝火旁熟睡的狐狸
 
 <img src="../gifs/pixel-campfire-sleeping-fox.gif" alt="像素篝火旁熟睡的狐狸" width="360">
 
@@ -88,7 +102,7 @@ Looping pixel-art animation of a cozy campfire at night under a starry sky, flam
 
 `pixel-art` `campfire` `fox` `night` `cozy`
 
-### 7. 像素风日式奇幻城市
+### 8. 像素风日式奇幻城市
 
 <img src="../gifs/pixel-japanese-fantasy-city.gif" alt="像素风日式奇幻城市" width="360">
 
@@ -104,7 +118,7 @@ Looping pixel-art animation of a cozy campfire at night under a starry sky, flam
 
 `pixel-art` `city` `japanese` `fantasy` `minimal-prompt`
 
-### 8. 黑曜石火焰剑光标
+### 9. 黑曜石火焰剑光标
 
 <img src="../gifs/obsidian-sword-flame-cursor.gif" alt="黑曜石火焰剑光标" width="360">
 
@@ -120,7 +134,7 @@ An animation sprite sheet for a fantasy desktop cursor, inspired by a flaming-sw
 
 `cursor` `game-ui` `sprite-sheet`
 
-### 9. 雨天咖啡馆里敲键盘的像素橘猫
+### 10. 雨天咖啡馆里敲键盘的像素橘猫
 
 <img src="../gifs/pixel-headphone-cat-rainy-cafe.gif" alt="雨天咖啡馆里敲键盘的像素橘猫" width="360">
 
@@ -136,7 +150,7 @@ An animation sprite sheet for a fantasy desktop cursor, inspired by a flaming-sw
 
 `pixel-art` `cat` `lofi` `rain` `cafe`
 
-### 10. 8 位像素小牛行走循环
+### 11. 8 位像素小牛行走循环
 
 <img src="../gifs/pixel-ox-walk-cycle.gif" alt="8 位像素小牛行走循环" width="360">
 
@@ -154,7 +168,7 @@ cycle, flat sky blue background, crisp pixels, no blur.
 
 `pixel-art` `sprite` `walk-cycle` `game`
 
-### 11. 像素勇者挥剑特效
+### 12. 像素勇者挥剑特效
 
 <img src="../gifs/pixel-hero-sword-slash.gif" alt="像素勇者挥剑特效" width="360">
 
@@ -171,7 +185,7 @@ GIFを作成。ドット絵の勇者。
 
 `pixel-art` `hero` `sword` `fx`
 
-### 12. 绿色询价按钮流光
+### 13. 绿色询价按钮流光
 
 <img src="../gifs/green-quote-button-shine.gif" alt="绿色询价按钮流光" width="360">
 
@@ -187,7 +201,7 @@ GIFを作成。ドット絵の勇者。
 
 `button` `ui` `japanese`
 
-### 13. 灯泡图标慢慢亮起
+### 14. 灯泡图标慢慢亮起
 
 <img src="../gifs/lightbulb-icon-glow.gif" alt="灯泡图标慢慢亮起" width="360">
 
@@ -203,7 +217,7 @@ GIFを作成。ドット絵の勇者。
 
 `icon` `flat` `education`
 
-### 14. 像素闪电劈落特效
+### 15. 像素闪电劈落特效
 
 <img src="../gifs/pixel-lightning-strike.gif" alt="像素闪电劈落特效" width="360">
 
@@ -219,7 +233,7 @@ Make an animated GIF of a pixel-art lightning strike for a 2D side-view game, re
 
 `pixel-art` `game-fx` `lightning`
 
-### 15. 像素火柱喷发特效
+### 16. 像素火柱喷发特效
 
 <img src="../gifs/pixel-fire-pillar-burst.gif" alt="像素火柱喷发特效" width="360">
 
@@ -235,7 +249,7 @@ Make an animated GIF of a pixel-art fire pillar erupting from the ground, for a 
 
 `pixel-art` `game-fx` `fire-pillar`
 
-### 16. 像素火山喷发特效
+### 17. 像素火山喷发特效
 
 <img src="../gifs/pixel-volcano-eruption.gif" alt="像素火山喷发特效" width="360">
 
@@ -251,7 +265,7 @@ Make an animated GIF of a pixel-art volcano eruption seen from far away, for the
 
 `pixel-art` `game-fx` `eruption`
 
-### 17. 像素能量光束特效
+### 18. 像素能量光束特效
 
 <img src="../gifs/pixel-energy-beam-blast.gif" alt="像素能量光束特效" width="360">
 
@@ -267,7 +281,7 @@ Make an animated GIF of a pixel-art energy beam for a 2D side-view game, in a wi
 
 `pixel-art` `game-fx` `beam`
 
-### 18. 像素爆炸与蘑菇云特效
+### 19. 像素爆炸与蘑菇云特效
 
 <img src="../gifs/pixel-explosion-mushroom-cloud.gif" alt="像素爆炸与蘑菇云特效" width="360">
 
@@ -283,7 +297,7 @@ Make an animated GIF of a pixel-art explosion for a 2D side-view game, rendered 
 
 `pixel-art` `game-fx` `explosion`
 
-### 19. 三颗橘色圆点跳动加载
+### 20. 三颗橘色圆点跳动加载
 
 <img src="../gifs/orange-dots-bounce-loader.gif" alt="三颗橘色圆点跳动加载" width="360">
 
@@ -299,7 +313,7 @@ Make an animated GIF of a pixel-art explosion for a 2D side-view game, rendered 
 
 `loader` `ui` `flat`
 
-### 20. 指南针 App 图标指针摆动
+### 21. 指南针 App 图标指针摆动
 
 <img src="../gifs/compass-app-icon-settle.gif" alt="指南针 App 图标指针摆动" width="360">
 
@@ -315,7 +329,7 @@ Minimalist flat-vector rounded-square app icon on a completely transparent backg
 
 `icon` `app` `transparent`
 
-### 21. 纸飞机空状态加载图
+### 22. 纸飞机空状态加载图
 
 <img src="../gifs/paper-plane-empty-state.gif" alt="纸飞机空状态加载图" width="360">
 
@@ -331,7 +345,7 @@ Clean flat vector empty-state loading illustration, locked front-on view. Inside
 
 `loader` `ui` `flat`
 
-### 22. 三颗胶囊波浪加载动画
+### 23. 三颗胶囊波浪加载动画
 
 <img src="../gifs/three-pill-wave-loader.gif" alt="三颗胶囊波浪加载动画" width="360">
 
@@ -347,7 +361,7 @@ Minimalist flat-vector UI loading indicator on a completely transparent backgrou
 
 `loader` `ui` `transparent`
 
-### 23. 16 位像素金毛点赞
+### 24. 16 位像素金毛点赞
 
 <img src="../gifs/pixel-retriever-thumbs-up.gif" alt="16 位像素金毛点赞" width="360">
 
@@ -363,7 +377,7 @@ Crisp 16-bit pixel art reaction icon, locked front-on camera. A cheerful golden 
 
 `pixel-art` `dog` `reaction`
 
-### 24. 像素字母依次跳动 B-ROLL
+### 25. 像素字母依次跳动 B-ROLL
 
 <img src="../gifs/pixel-word-bounce-broll.gif" alt="像素字母依次跳动 B-ROLL" width="360">
 
@@ -379,7 +393,7 @@ Crisp 16-bit pixel art reaction icon, locked front-on camera. A cheerful golden 
 
 `pixel font` `text` `title`
 
-### 25. 成功提示条滑入
+### 26. 成功提示条滑入
 
 <img src="../gifs/toast-success-slide.gif" alt="成功提示条滑入" width="360">
 
@@ -393,7 +407,7 @@ A green rounded notification toast slides in from the top with a white check mar
 
 `ui` `toast` `notification`
 
-### 26. 表情回应依次弹出
+### 27. 表情回应依次弹出
 
 <img src="../gifs/emoji-reaction-pop.gif" alt="表情回应依次弹出" width="360">
 
@@ -407,7 +421,7 @@ A rounded white reaction bar where five round emoji faces, smile, laugh, heart e
 
 `ui` `emoji` `reaction`
 
-### 27. 像素火车过桥
+### 28. 像素火车过桥
 
 <img src="../gifs/pixel-train-bridge.gif" alt="像素火车过桥" width="360">
 
@@ -421,7 +435,7 @@ A small pixel art steam train crosses a stone arch bridge over a river, puffing 
 
 `pixel` `train` `landscape`
 
-### 28. 像素蜜蜂花园
+### 29. 像素蜜蜂花园
 
 <img src="../gifs/pixel-bee-garden.gif" alt="像素蜜蜂花园" width="360">
 
@@ -435,7 +449,7 @@ A pixel art bee buzzes in a figure eight between three pixel flowers that sway s
 
 `pixel` `bee` `garden`
 
-### 29. 书签收藏
+### 30. 书签收藏
 
 <img src="../gifs/bookmark-ribbon-save.gif" alt="书签收藏" width="360">
 
@@ -449,7 +463,7 @@ An outlined bookmark icon fills with solid gold from top to bottom and gives a s
 
 `ui` `bookmark` `save`
 
-### 30. 加入购物车
+### 31. 加入购物车
 
 <img src="../gifs/cart-add-badge.gif" alt="加入购物车" width="360">
 
@@ -463,7 +477,7 @@ A flat shopping cart icon; a small box drops into it, the cart wiggles, and a re
 
 `ui` `cart` `ecommerce`
 
-### 31. 像素小恐龙跺脚吼叫
+### 32. 像素小恐龙跺脚吼叫
 
 <img src="../gifs/pixel-dino-stomp.gif" alt="像素小恐龙跺脚吼叫" width="360">
 
@@ -477,7 +491,7 @@ A small green pixel art dinosaur stomps one foot, opens its mouth in a tiny roar
 
 `pixel` `dinosaur` `sprite`
 
-### 32. 低多边形主角慢跑
+### 33. 低多边形主角慢跑
 
 <img src="../gifs/lowpoly-hero-jog.gif" alt="低多边形主角慢跑" width="360">
 
@@ -491,7 +505,7 @@ A blocky low-poly game hero in a red jacket jogs along a dirt path in a side vie
 
 `low-poly` `retro-game` `run`
 
-### 33. 像素宇航员跑步
+### 34. 像素宇航员跑步
 
 <img src="../gifs/pixel-astronaut-run.gif" alt="像素宇航员跑步" width="360">
 
@@ -507,7 +521,7 @@ A pixel art astronaut in a white suit with an orange visor runs in place in a sm
 
 `pixel` `astronaut` `run-cycle`
 
-### 34. 环形图填充
+### 35. 环形图填充
 
 <img src="../gifs/donut-chart-fill.gif" alt="环形图填充" width="360">
 
@@ -521,7 +535,7 @@ A donut chart fills segment by segment in teal, coral and yellow while the perce
 
 `ui` `chart` `data`
 
-### 35. 地图图钉落下
+### 36. 地图图钉落下
 
 <img src="../gifs/map-pin-drop.gif" alt="地图图钉落下" width="360">
 
@@ -535,7 +549,7 @@ A red location pin drops onto a simple folded map, bounces once and sends out a 
 
 `ui` `map` `location`
 
-### 36. 复制成功
+### 37. 复制成功
 
 <img src="../gifs/clipboard-copy-check.gif" alt="复制成功" width="360">
 
@@ -549,7 +563,7 @@ Two stacked rounded squares slide together into a clipboard icon, then a green c
 
 `ui` `copy` `icon`
 
-### 37. 音量滑块
+### 38. 音量滑块
 
 <img src="../gifs/volume-slider-waves.gif" alt="音量滑块" width="360">
 
@@ -563,7 +577,7 @@ A rounded volume slider knob glides from left to right while sound wave arcs gro
 
 `ui` `volume` `icon`
 
-### 38. 像素水壶烧开
+### 39. 像素水壶烧开
 
 <img src="../gifs/pixel-kettle-whistle.gif" alt="像素水壶烧开" width="360">
 
@@ -577,7 +591,7 @@ A pixel art red kettle on a tiny stove rattles its lid and puffs steam clouds as
 
 `pixel` `kettle` `cozy`
 
-### 39. 像素举盾格挡
+### 40. 像素举盾格挡
 
 <img src="../gifs/pixel-shield-block.gif" alt="像素举盾格挡" width="360">
 
@@ -591,7 +605,7 @@ A pixel art armored hedgehog raises a round shield and a fireball bursts into sp
 
 `pixel` `shield` `game`
 
-### 40. 像素地牢开门
+### 41. 像素地牢开门
 
 <img src="../gifs/pixel-key-door.gif" alt="像素地牢开门" width="360">
 
@@ -605,7 +619,7 @@ A pixel art golden key turns in a heavy wooden dungeon door, which creaks open t
 
 `pixel` `door` `game`
 
-### 41. 下拉刷新
+### 42. 下拉刷新
 
 <img src="../gifs/pull-to-refresh-arrow.gif" alt="下拉刷新" width="360">
 
@@ -619,7 +633,7 @@ A circular arrow icon is pulled down, stretches slightly, then spins and snaps b
 
 `refresh` `ui` `mobile`
 
-### 42. 复选框打勾
+### 43. 复选框打勾
 
 <img src="../gifs/checkbox-tick-draw.gif" alt="复选框打勾" width="360">
 
@@ -633,7 +647,7 @@ An empty rounded checkbox fills with green and a white checkmark draws itself in
 
 `checkbox` `ui` `icon`
 
-### 43. 爪印加载动画
+### 44. 爪印加载动画
 
 <img src="../gifs/paw-print-loader.gif" alt="爪印加载动画" width="360">
 
@@ -647,7 +661,7 @@ Six small paw prints appear one after another in a circle and fade, like a loadi
 
 `loader` `ui` `paw`
 
-### 44. 像素帆船
+### 45. 像素帆船
 
 <img src="../gifs/pixel-sailboat-sea.gif" alt="像素帆船" width="360">
 
@@ -661,7 +675,7 @@ A small pixel art sailboat bobs on rolling waves with seagulls flapping overhead
 
 `pixel` `sea` `boat`
 
-### 45. 像素飞碟吸牛
+### 46. 像素飞碟吸牛
 
 <img src="../gifs/pixel-ufo-beam.gif" alt="像素飞碟吸牛" width="360">
 
@@ -675,7 +689,7 @@ A pixel art flying saucer hovers over a farm at night and a green tractor beam l
 
 `pixel` `ufo` `cow`
 
-### 46. 像素铁匠打铁
+### 47. 像素铁匠打铁
 
 <img src="../gifs/pixel-blacksmith-anvil.gif" alt="像素铁匠打铁" width="360">
 
@@ -689,7 +703,7 @@ A pixel art blacksmith in a leather apron hammers a glowing sword on an anvil, s
 
 `pixel` `blacksmith` `rpg`
 
-### 47. 像素洞穴瀑布
+### 48. 像素洞穴瀑布
 
 <img src="../gifs/pixel-cave-waterfall.gif" alt="像素洞穴瀑布" width="360">
 
@@ -703,7 +717,7 @@ A pixel art cave with a waterfall pouring into a pool, glowing crystals blinking
 
 `pixel` `cave` `waterfall`
 
-### 48. 钱包充值动效
+### 49. 钱包充值动效
 
 <img src="../gifs/wallet-top-up-coins.gif" alt="钱包充值动效" width="360">
 
@@ -717,7 +731,7 @@ A flat app icon of a teal wallet; three gold coins drop in one by one and a smal
 
 `wallet` `ui` `icon`
 
-### 49. ASCII 字符拼出星形标志
+### 50. ASCII 字符拼出星形标志
 
 <img src="../gifs/ascii-star-logo.gif" alt="ASCII 字符拼出星形标志" width="360">
 
@@ -731,7 +745,7 @@ Scattered green ASCII characters on a black terminal screen drift into place and
 
 `ascii` `logo` `terminal`
 
-### 50. 像素火箭发射
+### 51. 像素火箭发射
 
 <img src="../gifs/pixel-rocket-launch.gif" alt="像素火箭发射" width="360">
 
@@ -745,7 +759,7 @@ A pixel-art rocket on a launch pad rumbles, flames burst from its base and it li
 
 `pixel` `space` `rocket`
 
-### 51. 像素狐狸冲刺
+### 52. 像素狐狸冲刺
 
 <img src="../gifs/pixel-fox-dash.gif" alt="像素狐狸冲刺" width="360">
 
@@ -759,7 +773,7 @@ A pixel-art orange fox crouches then dashes forward with a burst of dust and a s
 
 `pixel` `sprite` `fox`
 
-### 52. 像素邮箱来信
+### 53. 像素邮箱来信
 
 <img src="../gifs/pixel-mailbox-letter.gif" alt="像素邮箱来信" width="360">
 
@@ -773,7 +787,7 @@ A pixel-art red mailbox flips its flag up and a letter pops out with a small spa
 
 `pixel` `ui` `mail`
 
-### 53. 升级徽章
+### 54. 升级徽章
 
 <img src="../gifs/level-up-badge.gif" alt="升级徽章" width="360">
 
@@ -787,7 +801,7 @@ A shiny gold badge with a star flips in, flashes, and small sparkles burst aroun
 
 `ui` `game` `icon`
 
-### 54. 像素忍者蛙冲刺
+### 55. 像素忍者蛙冲刺
 
 <img src="../gifs/pixel-ninja-frog.gif" alt="像素忍者蛙冲刺" width="360">
 
@@ -801,7 +815,7 @@ A pixel-art frog in a red ninja headband dashes forward and leaves a short speed
 
 `pixel` `game` `sprite`
 
-### 55. 像素药水店
+### 56. 像素药水店
 
 <img src="../gifs/pixel-potion-shop.gif" alt="像素药水店" width="360">
 
@@ -815,7 +829,7 @@ A pixel-art potion shop counter with bubbling colorful bottles and a shopkeeper 
 
 `pixel` `game` `shop`
 
-### 56. 像素雪夜小屋
+### 57. 像素雪夜小屋
 
 <img src="../gifs/pixel-snow-cabin.gif" alt="像素雪夜小屋" width="360">
 
@@ -829,7 +843,7 @@ A pixel-art log cabin in a snowy forest, smoke rising from the chimney, windows 
 
 `pixel` `winter` `ambient`
 
-### 57. 像素龙蛋孵化
+### 58. 像素龙蛋孵化
 
 <img src="../gifs/pixel-dragon-egg-hatch.gif" alt="像素龙蛋孵化" width="360">
 
@@ -843,7 +857,7 @@ A speckled pixel-art dragon egg wobbles in a straw nest, cracks appear, and a ti
 
 `pixel` `game` `dragon`
 
-### 58. 日历翻页
+### 59. 日历翻页
 
 <img src="../gifs/calendar-page-flip.gif" alt="日历翻页" width="360">
 
@@ -857,7 +871,7 @@ A flat desk calendar icon with a red header; the top page curls up and flips ove
 
 `ui` `icon` `calendar`
 
-### 59. 像素金币收集
+### 60. 像素金币收集
 
 <img src="../gifs/pixel-coin-collect.gif" alt="像素金币收集" width="360">
 
@@ -871,7 +885,7 @@ A spinning pixel-art gold coin pops up above a brick block, flips in the air, th
 
 `pixel` `game` `coin`
 
-### 60. 像素生命值爱心
+### 61. 像素生命值爱心
 
 <img src="../gifs/pixel-heart-health.gif" alt="像素生命值爱心" width="360">
 
@@ -885,7 +899,7 @@ A row of five pixel-art red hearts as a game health bar; one empty heart refills
 
 `pixel` `game` `ui`
 
-### 61. 开关切换
+### 62. 开关切换
 
 <img src="../gifs/toggle-switch-on.gif" alt="开关切换" width="360">
 
@@ -899,7 +913,7 @@ A large rounded toggle switch slides from gray off to bright green on, the knob 
 
 `ui` `toggle` `micro-interaction`
 
-### 62. 悬浮药水瓶
+### 63. 悬浮药水瓶
 
 <img src="../gifs/potion-bottle-hover.gif" alt="悬浮药水瓶" width="360">
 
@@ -913,7 +927,7 @@ A round glass potion bottle with a cork stopper hovers and bobs gently; the glow
 
 `game` `item` `icon`
 
-### 63. 角色属性卡
+### 64. 角色属性卡
 
 <img src="../gifs/rpg-stats-card.gif" alt="角色属性卡" width="360">
 
@@ -927,7 +941,7 @@ A fantasy RPG character stat card with a cartoon fox ranger portrait; five horiz
 
 `ui` `game` `stats`
 
-### 64. 像素变色龙奔跑
+### 65. 像素变色龙奔跑
 
 <img src="../gifs/pixel-chameleon-run.gif" alt="像素变色龙奔跑" width="360">
 
@@ -941,7 +955,7 @@ A side-view pixel-art run cycle of a small green chameleon with a curled tail an
 
 `pixel` `sprite` `game`
 
-### 65. 音乐均衡器跳动
+### 66. 音乐均衡器跳动
 
 <img src="../gifs/equalizer-bars-bounce.gif" alt="音乐均衡器跳动" width="360">
 
@@ -955,7 +969,7 @@ Seven rounded equalizer bars in a purple-to-pink gradient bounce up and down to 
 
 `ui` `music` `audio`
 
-### 66. 上传箭头飞进云朵
+### 67. 上传箭头飞进云朵
 
 <img src="../gifs/cloud-upload-arrow.gif" alt="上传箭头飞进云朵" width="360">
 
@@ -969,7 +983,7 @@ A white arrow rises from the bottom into a soft blue cloud icon, the cloud puffs
 
 `ui` `upload` `icon`
 
-### 67. 放大镜扫描文档
+### 68. 放大镜扫描文档
 
 <img src="../gifs/magnifier-doc-scan.gif" alt="放大镜扫描文档" width="360">
 
@@ -983,7 +997,7 @@ A flat UI document icon with gray text lines; a magnifying glass sweeps across i
 
 `ui` `search` `icon`
 
-### 68. 挂锁解锁变绿
+### 69. 挂锁解锁变绿
 
 <img src="../gifs/padlock-unlock.gif" alt="挂锁解锁变绿" width="360">
 
@@ -997,7 +1011,7 @@ A flat gray padlock icon wiggles, its shackle pops open, and the body turns gree
 
 `ui` `icon` `security`
 
-### 69. 发送按钮变纸飞机
+### 70. 发送按钮变纸飞机
 
 <img src="../gifs/send-button-plane.gif" alt="发送按钮变纸飞机" width="360">
 
@@ -1011,7 +1025,7 @@ A rounded blue Send button squeezes inward and folds into a white paper plane th
 
 `ui` `button` `send`
 
-### 70. 五星评分逐个点亮
+### 71. 五星评分逐个点亮
 
 <img src="../gifs/star-rating-fill.gif" alt="五星评分逐个点亮" width="360">
 
@@ -1025,7 +1039,7 @@ Five outlined stars in a row fill with gold one after another, each popping slig
 
 `ui` `rating` `icon`
 
-### 71. 纸团扔进垃圾桶
+### 72. 纸团扔进垃圾桶
 
 <img src="../gifs/trash-crumple-toss.gif" alt="纸团扔进垃圾桶" width="360">
 
@@ -1039,7 +1053,7 @@ Flat UI animation: a sheet of paper crumples into a ball, arcs into a gray trash
 
 `ui` `icon` `delete`
 
-### 72. Wi-Fi 信号格逐个点亮
+### 73. Wi-Fi 信号格逐个点亮
 
 <img src="../gifs/wifi-bars-fill.gif" alt="Wi-Fi 信号格逐个点亮" width="360">
 
@@ -1053,7 +1067,7 @@ A flat UI Wi-Fi icon whose arcs light up one by one from the center dot outward 
 
 `ui` `icon` `signal`
 
-### 73. 像素坩埚冒泡
+### 74. 像素坩埚冒泡
 
 <img src="../gifs/pixel-cauldron-brew.gif" alt="像素坩埚冒泡" width="360">
 
@@ -1067,7 +1081,7 @@ A pixel art black cauldron over a small fire bubbles with green potion, bubbles 
 
 `pixel` `potion` `item`
 
-### 74. 像素蘑菇跳舞
+### 75. 像素蘑菇跳舞
 
 <img src="../gifs/pixel-mushroom-dance.gif" alt="像素蘑菇跳舞" width="360">
 
@@ -1081,7 +1095,7 @@ A pixel art mushroom character with a teal cap striped in orange and a stubby la
 
 `pixel` `dance` `sprite`
 
-### 75. 像素猫头鹰法师施法
+### 76. 像素猫头鹰法师施法
 
 <img src="../gifs/pixel-owl-wizard.gif" alt="像素猫头鹰法师施法" width="360">
 
@@ -1095,7 +1109,7 @@ A pixel art owl in a starry purple wizard hat raises a wooden wand and releases 
 
 `pixel` `magic` `sprite`
 
-### 76. 像素水桶头盔青蛙跳劈
+### 77. 像素水桶头盔青蛙跳劈
 
 <img src="../gifs/pixel-frog-jump-attack.gif" alt="像素水桶头盔青蛙跳劈" width="360">
 
@@ -1109,7 +1123,7 @@ A chunky orange pixel art frog wearing a dented tin bucket as a helmet and holdi
 
 `pixel` `game` `sprite`
 
-### 77. 像素字母跳动
+### 78. 像素字母跳动
 
 <img src="../gifs/pixel-text-broll.gif" alt="像素字母跳动" width="360">
 
@@ -1123,7 +1137,7 @@ Cream pixel-font letters spelling B-ROLL on a deep teal background hop up one by
 
 `pixel` `text` `title`
 
-### 78. 像素巴士进站
+### 79. 像素巴士进站
 
 <img src="../gifs/pixel-bus-arrive.gif" alt="像素巴士进站" width="360">
 
@@ -1137,7 +1151,7 @@ Top-down pixel art street at morning rush hour: a yellow bus pulls into a stop w
 
 `pixel` `city` `bus`
 
-### 79. 下载箭头变成对勾
+### 80. 下载箭头变成对勾
 
 <img src="../gifs/download-arrow-check.gif" alt="下载箭头变成对勾" width="360">
 
@@ -1151,7 +1165,7 @@ A flat UI animation: a blue down arrow drops into a rounded tray, the tray fills
 
 `ui` `icon` `download`
 
-### 80. 电池充电图标
+### 81. 电池充电图标
 
 <img src="../gifs/battery-charging-icon.gif" alt="电池充电图标" width="360">
 
@@ -1165,7 +1179,7 @@ A flat rounded battery icon filling up segment by segment from red to green, a w
 
 `ui` `icon` `loading`
 
-### 81. 通知铃铛摇晃
+### 82. 通知铃铛摇晃
 
 <img src="../gifs/notification-bell-ring.gif" alt="通知铃铛摇晃" width="360">
 
@@ -1179,7 +1193,7 @@ A flat rounded yellow notification bell icon swinging side to side as if ringing
 
 `ui` `icon` `notification`
 
-### 82. 像素农田发芽
+### 83. 像素农田发芽
 
 <img src="../gifs/pixel-farm-sprout.gif" alt="像素农田发芽" width="360">
 
@@ -1193,7 +1207,7 @@ A flat rounded yellow notification bell icon swinging side to side as if ringing
 
 `pixel` `farm` `game`
 
-### 83. 雨夜像素小镇
+### 84. 雨夜像素小镇
 
 <img src="../gifs/pixel-rain-town.gif" alt="雨夜像素小镇" width="360">
 
@@ -1207,7 +1221,7 @@ Pixel art of a small town street at night in the rain, raindrops falling, warm w
 
 `pixel` `rain` `night`
 
-### 84. 像素钓鱼上钩
+### 85. 像素钓鱼上钩
 
 <img src="../gifs/pixel-fishing-catch.gif" alt="像素钓鱼上钩" width="360">
 
@@ -1221,7 +1235,7 @@ Pixel art of a small town street at night in the rain, raindrops falling, warm w
 
 `pixel` `game` `fishing`
 
-### 85. 地球 Online：早高峰通勤
+### 86. 地球 Online：早高峰通勤
 
 <img src="../gifs/earth-online-commute.gif" alt="地球 Online：早高峰通勤" width="360">
 
@@ -1237,7 +1251,7 @@ A 16-bit pixel art RPG scene of a tired office worker character walking to a bus
 
 `pixel` `rpg` `daily-life` `text`
 
-### 86. 日夜模式切换开关
+### 87. 日夜模式切换开关
 
 <img src="../gifs/sun-moon-toggle.gif" alt="日夜模式切换开关" width="360">
 
@@ -1251,7 +1265,7 @@ A rounded toggle switch sliding from a sunny yellow side with a sun icon to a da
 
 `ui` `toggle` `dark-mode`
 
-### 87. 火箭进度条
+### 88. 火箭进度条
 
 <img src="../gifs/rocket-progress-bar.gif" alt="火箭进度条" width="360">
 
@@ -1265,7 +1279,7 @@ A flat UI progress bar filling from left to right as a tiny cartoon rocket flies
 
 `ui` `loader` `rocket`
 
-### 88. 像素宝箱开启
+### 89. 像素宝箱开启
 
 <img src="../gifs/pixel-treasure-chest.gif" alt="像素宝箱开启" width="360">
 
@@ -1279,7 +1293,7 @@ A flat UI progress bar filling from left to right as a tiny cartoon rocket flies
 
 `pixel` `game` `reward`
 
-### 89. 宝石合成游戏广告
+### 90. 宝石合成游戏广告
 
 <img src="../gifs/gem-merge-ad.gif" alt="宝石合成游戏广告" width="360">
 
@@ -1293,7 +1307,7 @@ A mobile puzzle game ad shot: two identical glowing blue gems slide together on 
 
 `game` `ad` `mobile`
 
-### 90. 像素提灯驱鬼
+### 91. 像素提灯驱鬼
 
 <img src="../gifs/pixel-lantern-ghosts.gif" alt="像素提灯驱鬼" width="360">
 
@@ -1307,7 +1321,7 @@ A mobile puzzle game ad shot: two identical glowing blue gems slide together on 
 
 `pixel` `game` `halloween`
 
-### 91. 向下滑动提示箭头
+### 92. 向下滑动提示箭头
 
 <img src="../gifs/scroll-arrow-hint.gif" alt="向下滑动提示箭头" width="360">
 
@@ -1321,7 +1335,7 @@ A minimalist rounded chevron arrow pointing down, bouncing gently up and down wi
 
 `ui` `arrow` `minimal`
 
-### 92. 像素咖啡杯
+### 93. 像素咖啡杯
 
 <img src="../gifs/pixel-coffee-steam.gif" alt="像素咖啡杯" width="360">
 
@@ -1335,7 +1349,7 @@ A pixel-art coffee cup on a saucer with three wisps of steam rising and curling 
 
 `pixel` `coffee` `icon`
 
-### 93. 8 位像素外星人蹦迪
+### 94. 8 位像素外星人蹦迪
 
 <img src="../gifs/pixel-raver-alien.gif" alt="8 位像素外星人蹦迪" width="360">
 
@@ -1349,7 +1363,7 @@ A pixel-art coffee cup on a saucer with three wisps of steam rising and curling 
 
 `pixel` `dance` `retro`
 
-### 94. 徒手深蹲示范
+### 95. 徒手深蹲示范
 
 <img src="../gifs/squat-form-guide.gif" alt="徒手深蹲示范" width="360">
 
@@ -1363,7 +1377,7 @@ A clean flat infographic of a faceless fitness figure in a teal tank top doing a
 
 `fitness` `infographic` `tutorial`
 
-### 95. 16 位格斗角色出拳
+### 96. 16 位格斗角色出拳
 
 <img src="../gifs/arcade-fighter-punch.gif" alt="16 位格斗角色出拳" width="360">
 
@@ -1377,7 +1391,7 @@ A 16-bit arcade fighter, a stocky red panda in a blue gi, throwing a jab and a s
 
 `pixel-art` `fighting` `sprite`
 
-### 96. AI 助手正在输入
+### 97. AI 助手正在输入
 
 <img src="../gifs/ai-typing-indicator.gif" alt="AI 助手正在输入" width="360">
 
@@ -1391,7 +1405,7 @@ A chat interface where a small rounded robot avatar sits beside a grey bubble wi
 
 `ui` `chat` `loader`
 
-### 97. 弹跳球挤压拉伸
+### 98. 弹跳球挤压拉伸
 
 <img src="../gifs/bouncing-ball-squash.gif" alt="弹跳球挤压拉伸" width="360">
 
@@ -1405,7 +1419,7 @@ A red rubber ball bouncing on a flat floor with classic squash and stretch, a so
 
 `animation-basics` `ball` `loop`
 
-### 98. 掌机风城堡横版关卡
+### 99. 掌机风城堡横版关卡
 
 <img src="../gifs/pixel-castle-scroller.gif" alt="掌机风城堡横版关卡" width="360">
 
@@ -1419,7 +1433,7 @@ A 32-bit handheld-style side-scrolling level: a small round armadillo knight in 
 
 `pixel-art` `platformer` `game`
 
-### 99. 像素勇者挥剑
+### 100. 像素勇者挥剑
 
 <img src="../gifs/pixel-hero-slash.gif" alt="像素勇者挥剑" width="360">
 
@@ -1433,7 +1447,7 @@ A pixel art hero with spiky red hair swinging a sword in a wide arc, leaving a b
 
 `pixel-art` `sprite` `attack`
 
-### 100. 废品场机器人行走
+### 101. 废品场机器人行走
 
 <img src="../gifs/junkyard-robot-walk.gif" alt="废品场机器人行走" width="360">
 
@@ -1447,7 +1461,7 @@ A rusty little scrap-metal robot with one antenna and a mismatched arm walking t
 
 `pixel-art` `sprite` `game`
 
-### 101. 爱心爆发技能动画
+### 102. 爱心爆发技能动画
 
 <img src="../gifs/love-burst-skill.gif" alt="爱心爆发技能动画" width="360">
 
@@ -1461,7 +1475,7 @@ A chibi magical girl with a pink bob raises her wand and casts a "love burst" sk
 
 `game` `skill` `effects`
 
-### 102. 8-bit 史莱姆 Boss 战
+### 103. 8-bit 史莱姆 Boss 战
 
 <img src="../gifs/pixel-slime-boss.gif" alt="8-bit 史莱姆 Boss 战" width="360">
 
@@ -1475,7 +1489,7 @@ An 8-bit boss battle: a giant green slime boss with a tiny crown bounces and squ
 
 `pixel-art` `game` `boss`
 
-### 103. 街机对战 VS 画面
+### 104. 街机对战 VS 画面
 
 <img src="../gifs/arcade-vs-screen.gif" alt="街机对战 VS 画面" width="360">
 
@@ -1491,7 +1505,7 @@ A retro arcade versus screen: on the left a chubby panda wrestler in a yellow ca
 
 `pixel-art` `game` `versus`
 
-### 104. 沙漏加载
+### 105. 沙漏加载
 
 <img src="../gifs/hourglass-flip.gif" alt="沙漏加载" width="360">
 
@@ -1505,7 +1519,7 @@ A simple flat hourglass icon with sand pouring from the top to the bottom, then 
 
 `ui` `loader` `icon`
 
-### 105. 点赞爱心爆开
+### 106. 点赞爱心爆开
 
 <img src="../gifs/like-heart-burst.gif" alt="点赞爱心爆开" width="360">
 
@@ -1519,7 +1533,7 @@ A rounded outline heart icon that fills with red, pops bigger with a bounce and 
 
 `ui` `icon` `micro-interaction`
 
-### 106. 像素骑士跑步循环
+### 107. 像素骑士跑步循环
 
 <img src="../gifs/pixel-knight-run.gif" alt="像素骑士跑步循环" width="360">
 
@@ -1535,7 +1549,7 @@ A pixel art knight with a blue cape and a small sword running to the right in a 
 
 `pixel-art` `sprite` `game`
 
-### 107. 弹跳圆点加载动画
+### 108. 弹跳圆点加载动画
 
 <img src="../gifs/bouncing-dots-loader.gif" alt="弹跳圆点加载动画" width="360">
 
@@ -1551,7 +1565,7 @@ A minimal loading animation: three rounded dots in coral, violet and teal bounci
 
 `ui` `loader` `minimal`
 
-### 108. 像素风篝火
+### 109. 像素风篝火
 
 <img src="../gifs/pixel-campfire.gif" alt="像素风篝火" width="360">
 
