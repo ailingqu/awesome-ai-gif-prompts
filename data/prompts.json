@@ -10521,6 +10521,136 @@
         "frost",
         "winter"
       ]
+    },
+    {
+      "id": "snow-angel-bunny-sticker",
+      "category": "stickers",
+      "title": "Snow Angel Bunny",
+      "title_zh": "雪地天使小兔贴纸",
+      "prompt": "A chubby white bunny lies on its back in fresh snow and sweeps its arms and legs up and down, leaving a snow-angel shape, then giggles, cute chibi sticker style with a thick white outline on a pale blue background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "bunny",
+        "snow",
+        "sticker",
+        "winter"
+      ]
+    },
+    {
+      "id": "tea-leaves-unfurl-glass-pot",
+      "category": "food",
+      "title": "Tea Leaves Unfurling",
+      "title_zh": "玻璃壶茶叶舒展",
+      "prompt": "Close-up of a clear glass teapot on a wooden table, hot water swirls inside as rolled green tea leaves slowly unfurl and drift down while the water turns pale gold, soft window light, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "tea",
+        "glass",
+        "food",
+        "macro"
+      ]
+    },
+    {
+      "id": "pixel-snow-day-weather-icon",
+      "category": "pixel-ui",
+      "title": "Pixel Snow Day Weather Icon",
+      "title_zh": "像素降雪天气图标",
+      "prompt": "Pixel art weather app icon, a puffy white cloud bobs gently while small square snowflakes fall beneath it and a temperature number blinks, dark blue rounded-square background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "pixel art",
+        "weather",
+        "icon",
+        "snow"
+      ]
+    },
+    {
+      "id": "music-box-lid-open-gears-product",
+      "category": "product",
+      "title": "Wooden Music Box Opening",
+      "title_zh": "木质八音盒开盖",
+      "prompt": "Product shot of a polished walnut music box on a cream backdrop, its lid slowly lifts open and a small brass cylinder inside starts turning while tiny gold music notes float up, soft studio light, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "music box",
+        "product",
+        "wood",
+        "gift"
+      ]
+    },
+    {
+      "id": "moon-tides-pull-explainer",
+      "category": "explainers",
+      "title": "How the Moon Makes Tides",
+      "title_zh": "月球引力与潮汐",
+      "prompt": "Simple flat science diagram, the Moon slowly circles a blue Earth and a light blue ocean bulge stretches toward the Moon and follows it around, small arrows show the pull, clean white background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "tides",
+        "moon",
+        "science",
+        "diagram"
+      ]
+    },
+    {
+      "id": "holiday-popup-card-tree-open",
+      "category": "holidays",
+      "title": "Pop-up Holiday Card",
+      "title_zh": "立体圣诞贺卡展开",
+      "prompt": "A red paper greeting card on a wooden table opens by itself and a paper pine tree pops up from the fold, little paper stars spring out around it, warm cozy light, papercraft style, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "holiday card",
+        "pop-up",
+        "christmas",
+        "papercraft"
+      ]
+    },
+    {
+      "id": "alpaca-scarf-chew-blink-avatar",
+      "category": "avatars",
+      "title": "Alpaca in a Scarf",
+      "title_zh": "围巾羊驼头像",
+      "prompt": "A round avatar portrait of a fluffy cream alpaca wearing a striped red scarf, facing the viewer, it chews slowly, blinks once and wiggles its ears, soft flat illustration, centered on a plain mint background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "alpaca",
+        "avatar",
+        "blink",
+        "cute"
+      ]
+    },
+    {
+      "id": "ice-fishing-hut-smoke-loop",
+      "category": "loops",
+      "title": "Ice Fishing Hut at Dusk",
+      "title_zh": "冰湖钓鱼小屋",
+      "prompt": "A small orange ice fishing hut stands on a frozen lake at dusk, thin smoke curls from its chimney and its window glows, light snow drifts down, pine shoreline in the distance, calm flat illustration, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "ice fishing",
+        "lake",
+        "winter",
+        "loop"
+      ]
+    },
+    {
+      "id": "vinano-cocoa-foam-letters",
+      "category": "flash",
+      "title": "ViNano in Cocoa Foam",
+      "title_zh": "可可奶泡 ViNano",
+      "prompt": "Top-down view of a mug of hot cocoa, marshmallows drift aside and the word \"ViNano\" gently forms in white foam on the surface while steam rises, warm cafe light, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "vinano",
+        "text reveal",
+        "cocoa",
+        "winter"
+      ]
+    },
+    {
+      "id": "chocolate-lava-cake-spoon-ooze",
+      "category": "food",
+      "title": "Chocolate Lava Cake",
+      "title_zh": "熔岩巧克力蛋糕",
+      "prompt": "Close-up of a chocolate lava cake on a white plate dusted with powdered sugar, a spoon presses into it and warm molten chocolate slowly oozes out onto the plate, soft restaurant light, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "chocolate",
+        "dessert",
+        "food",
+        "lava cake"
+      ]
     }
   ]
 }

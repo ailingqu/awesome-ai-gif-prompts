@@ -8262,5 +8262,115 @@
     "generatedAt": "2026-12-14",
     "seconds": 44,
     "via": "Google Flow"
+  },
+  "alpaca-scarf-chew-blink-avatar": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 514677,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-17",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "chocolate-lava-cake-spoon-ooze": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 972524,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-17",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "holiday-popup-card-tree-open": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 608638,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-17",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "ice-fishing-hut-smoke-loop": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 743900,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-17",
+    "seconds": 53,
+    "via": "Google Flow"
+  },
+  "moon-tides-pull-explainer": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 398714,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-17",
+    "seconds": 45,
+    "via": "Google Flow"
+  },
+  "music-box-lid-open-gears-product": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 725174,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-17",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "pixel-snow-day-weather-icon": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 295189,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-17",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "snow-angel-bunny-sticker": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 763192,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-16",
+    "seconds": 58,
+    "via": "Google Flow"
+  },
+  "tea-leaves-unfurl-glass-pot": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 719893,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-17",
+    "seconds": 51,
+    "via": "Google Flow"
+  },
+  "vinano-cocoa-foam-letters": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 786524,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-17",
+    "seconds": 43,
+    "via": "Google Flow"
   }
 }
