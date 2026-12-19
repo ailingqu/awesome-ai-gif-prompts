@@ -10651,6 +10651,346 @@
         "food",
         "lava cake"
       ]
+    },
+    {
+      "id": "miniature-christmas-tree-twinkle",
+      "category": "holidays",
+      "title": "Miniature Christmas Tree Twinkle",
+      "title_zh": "迷你 3D 圣诞树彩灯飘雪",
+      "prompt": "Create a seamlessly looping Christmas greeting GIF of a miniature Christmas tree decorated with red ribbons, golden ornaments, warm string lights, and a gold star on top. Place neatly wrapped red and cream gift boxes around its base on a snowy circular platform. Use a charming handcrafted 3D style, a pure white background, and cozy golden lighting. Keep the camera, tree, ornaments, star, gift boxes, and platform completely still. Animate only the string lights gently twinkling and a few delicate snowflakes drifting down in a repeating pattern. Preserve every decoration's shape and position throughout. Leave clean space above and beside the tree for a greeting to be added later. Make the first and last frames connect smoothly. Keep the image text-free.",
+      "tags": [
+        "christmas",
+        "tree",
+        "twinkle",
+        "snow",
+        "3d"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/SurgePix/gpt-image-2-6-gif-prompts#christmas-tree-gif-with-twinkling-lights",
+        "author": "SurgePix",
+        "profile_url": "https://github.com/SurgePix"
+      }
+    },
+    {
+      "id": "observatory-four-skies-loop",
+      "category": "loops",
+      "title": "Observatory Through Four Skies",
+      "title_zh": "红顶天文台四种天色循环",
+      "prompt": "A small red-domed observatory on a rocky bluff against a locked circular composition, illustrated as colored pencil over paper. Clouds give way to a shower, dawn rainbow, clear starry sky and then back to drifting clouds. Preserve the building and horizon in every frame. Soft weather transitions in a short square loop.",
+      "tags": [
+        "observatory",
+        "weather",
+        "colored pencil",
+        "loop"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-observatory-weather-cycle/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "desert-greenhouse-day-night",
+      "category": "loops",
+      "title": "Desert Greenhouse Dawn to Night",
+      "title_zh": "沙漠玻璃温室昼夜光影循环",
+      "prompt": "Seen from outside, a tiny steel-framed desert greenhouse holds several tall cacti. Pink dawn sweeps into turquoise afternoon glass, then deep violet night with a single interior grow lamp and back to dawn. Fixed wide composition and architecture, softly textured gouache, smooth light changes in a brief ambient loop, no text.",
+      "tags": [
+        "greenhouse",
+        "desert",
+        "day to night",
+        "gouache",
+        "loop"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-greenhouse-day-to-night/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "sketchbook-bicycle-doodle-ride",
+      "category": "loops",
+      "title": "Sketchbook Bicycle Comes Alive",
+      "title_zh": "素描本蓝笔涂鸦自行车绕圈",
+      "prompt": "A sketchbook close-up with a simple cobalt pen doodle of a tiny bicycle. The wheels start spinning and a pennant flutters, then the bicycle rides in one small circle on the page and returns to its original outline. Keep the paper and camera fixed, no hands or text, whimsical looping animation.",
+      "tags": [
+        "sketchbook",
+        "doodle",
+        "bicycle",
+        "pen",
+        "loop"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-sketchbook-bicycle/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "pixel-greenhouse-sprinkler",
+      "category": "pixel-ui",
+      "title": "Pixel Greenhouse Sprinkler",
+      "title_zh": "像素黄昏温室旋转洒水器",
+      "prompt": "A cozy pixel-art greenhouse at dusk: mint roof panes, terra-cotta pots and a tiny sprinkler rotating above a shelf of seedlings. The sprinkler sprays a few bright pixels in two directions and returns to its first angle. Stable scene, limited 16-bit palette, crisp square pixels, no text, seamless loop.",
+      "tags": [
+        "pixel art",
+        "greenhouse",
+        "sprinkler",
+        "16-bit",
+        "loop"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-pixel-greenhouse-sprinkler/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "meerkat-burrow-double-take",
+      "category": "stickers",
+      "title": "Felted Meerkat Double Take",
+      "title_zh": "羊毛毡狐獴回头瞪眼反应图",
+      "prompt": "A felted meerkat with a turquoise scarf peers from a terracotta burrow against a peach studio background. Its ears perk, it glances right, then snaps its gaze back with wide eyes before relaxing into the opening pose. Handcrafted wool fibers, medium close-up, no question marks or captions, short looping reaction GIF.",
+      "tags": [
+        "meerkat",
+        "felt",
+        "reaction",
+        "double take",
+        "sticker"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-meerkat-double-take/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "raccoon-retro-radio-repair",
+      "category": "stickers",
+      "title": "Raccoon Fixes the Radio",
+      "title_zh": "浣熊修复古收音机弹弹簧",
+      "prompt": "A tiny raccoon mechanic in red overalls flips two toggles on a retro tabletop radio; the amber dial flickers, a spring pops up, and the raccoon catches it and resets. Risograph grain with violet shadows and acid-yellow highlights. Static square framing, one readable burst of activity, no lettering, short looping GIF.",
+      "tags": [
+        "raccoon",
+        "radio",
+        "risograph",
+        "retro",
+        "sticker"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-raccoon-radio-repair/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "sea-salt-soap-plinth-cuts",
+      "category": "product",
+      "title": "Sea Salt Soap Launch Loop",
+      "title_zh": "海盐手工皂三场景旋转切镜",
+      "prompt": "A pale blue rectangular bar of unbranded sea-salt soap turns slowly on a sand-colored terrazzo plinth. Cut on the rotation through three matching views: wet blue tiles, frosted glass, then the original terrazzo. Hard directional light brings out salt crystals, tactile premium product styling, clean geometry, no lettering or logos, rhythmically looped.",
+      "tags": [
+        "product",
+        "soap",
+        "turntable",
+        "match cut",
+        "minimal"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-soap-launch-loop/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "trail-bottle-colorway-flash",
+      "category": "product",
+      "title": "Trail Bottle Colorways Flash",
+      "title_zh": "户外水壶四配色快闪展示",
+      "prompt": "A compact ribbed aluminum trail bottle centered on a stationary plinth. Flash from persimmon to ultramarine to chalk to moss while each background shifts to a complementary flat tone. Keep cap, bottle silhouette, camera, scale and shadows aligned across all cuts. Editorial product GIF, no labels or text, cycle to orange.",
+      "tags": [
+        "product",
+        "bottle",
+        "colorways",
+        "flash",
+        "editorial"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-trail-bottle-colorways/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "bunny-ears-toss-not-listening",
+      "category": "stickers",
+      "title": "Bunny Tossing Its Ears (Not Listening)",
+      "title_zh": "白兔摘耳扔掉「我不想听」",
+      "prompt": "実際に動くリアクションGIFを制作してください。短く、インパクトがあり、繰り返し楽しめるループ形式のミームにしてください。\n\n登場するキャラクターは【好きな動物を入力】の赤ちゃん1匹だけ。その動物らしい顔立ち、鼻、目、毛色、左右2つの耳を自然に再現してください。ふわふわで柔らかく、細部まで写実的に描写された毛並みと、丸みのある愛らしい体型。背景は継ぎ目のない、淡いオフホワイトのスタジオ背景。柔らかな拡散光を使い、構図は極めてシンプルにしてください。\n\n正面向きのバストアップで、左右の前足が両方見えるようにしてください。耳が飛んでいくための余白を、頭上と画面左側に十分に確保してください。カメラは固定し、動物の顔立ちや体型を一貫させてください。服、文字、透かし、場面転換は不要です。\n\nギャグのテーマは「聞きたくない」。動物が、取り外し可能なぬいぐるみのパーツのように、両耳を落ち着いて取り外し、ポイッと放り投げます。現実にはありえない、遊び心のある漫画的なギャグとして表現してください。けが、痛み、傷口、出血は一切描写しないでください。\n\n全16フレームで、以下の順序を明確に表現してください。\n\nフレーム1〜3：\n両耳が付いた状態で正面を向き、無表情で少し冷めた表情を見せます。片方の前足を頭に向かって上げます。\n\nフレーム4〜6：\n上げた前足で両耳をまとめてつかみ、同時に持ち上げて取り外します。耳を外した頭は、全面が毛で覆われた、なめらかで丸い形になります。耳や耳の付け根は一切残さないでください。\n\nフレーム7〜10：\n前足を外側へ勢いよく振り、取り外した2つの耳パーツを画面左上へ放り投げます。2つの耳はそれぞれ別々に回転しながら宙を飛びます。耳の周囲に、黒い手描き風の短い曲線の動線を2〜3本添えてください。\n\nフレーム11〜14：\n耳パーツが画面の外へ消え、前足を下ろします。動物は耳のない丸い頭のまま、落ち着いた満足げな表情を見せます。\n\nフレーム15〜16：\n耳のない、コミカルな姿をそのままキープします。\n\nループの再開時は、最初の「耳が付いた状態」へ直接切り替え、テンポよく繰り返すミームにしてください。\n\n取り外した耳は、元の動物の耳と形、毛並み、色を一致させてください。もう片方の前足は胸元に置いたままにしてください。\n\n耳の動きがはっきり読み取れ、頭から完全に離れたことがわかるようにしてください。耳を折りたたむだけの表現、耳が飛んでいる間に新しい耳が生える表現、人間の手の追加、別の動物への変形は禁止です。\n\n写実的で愛らしい毛並みに、最小限の漫画的な動線を組み合わせてください。全フレームを通して、明るさとオフホワイトの背景を一定に保ってください。",
+      "tags": [
+        "reaction",
+        "bunny",
+        "not listening",
+        "meme",
+        "16 frames"
+      ],
+      "source": {
+        "platform": "X",
+        "url": "https://x.com/PixVerse_JP/status/2129093459827126292",
+        "author": "PixVerse Japan",
+        "handle": "@PixVerse_JP",
+        "profile_url": "https://x.com/PixVerse_JP"
+      }
+    },
+    {
+      "id": "badger-sweater-tea-blow-sticker",
+      "category": "stickers",
+      "title": "Badger Blowing on Hot Tea",
+      "title_zh": "毛衣小獾吹热茶贴纸",
+      "prompt": "A cute flat-illustrated badger wearing round glasses and a knitted red sweater holds a warm ceramic mug with both paws, gently blowing steam away and squinting with a happy smile, centered on a plain warm cream background, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "badger",
+        "tea",
+        "sticker",
+        "cozy",
+        "cute"
+      ]
+    },
+    {
+      "id": "crepe-pan-batter-swirl-food",
+      "category": "food",
+      "title": "Crepe Batter Swirl on Griddle",
+      "title_zh": "铁盘摊可丽饼面糊",
+      "prompt": "Close-up angled view of a dark cast-iron griddle where a wooden T-shaped spreader smoothly circles to swirl golden crepe batter into a thin even round, light wisps of steam rising, warm bistro lighting, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "crepe",
+        "cooking",
+        "food",
+        "steam",
+        "breakfast"
+      ]
+    },
+    {
+      "id": "manual-coffee-grinder-crank-product",
+      "category": "product",
+      "title": "Manual Coffee Grinder Crank",
+      "title_zh": "手摇咖啡磨豆机旋转",
+      "prompt": "Minimalist product shot of a matte black and walnut manual coffee grinder centered on a pale stone counter, its top wooden crank handle turning smoothly in steady circles, soft studio side light, no logos or text, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "coffee grinder",
+        "product",
+        "minimal",
+        "studio",
+        "walnut"
+      ]
+    },
+    {
+      "id": "tuning-fork-sound-wave-explainer",
+      "category": "explainers",
+      "title": "Tuning Fork Sound Waves",
+      "title_zh": "音叉振动与声波扩散",
+      "prompt": "Clean flat vector science diagram on a soft off-white background showing a silver tuning fork centered horizontally; its prongs vibrate rapidly while neat blue-gray concentric compression wave rings ripple outward to both sides, no text labels, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "sound waves",
+        "physics",
+        "explainer",
+        "diagram",
+        "vector"
+      ]
+    },
+    {
+      "id": "pinecone-ribbon-snow-holiday",
+      "category": "holidays",
+      "title": "Frosted Pinecone Holiday Ornament",
+      "title_zh": "红丝带雪松果节日挂件",
+      "prompt": "A frosted golden-brown pinecone ornament tied with a red velvet bow hangs from a spruce twig, gently swaying side to side as soft white snowflakes drift across a deep twilight blue background and tiny warm sparkles glint, cozy storybook illustration, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "pinecone",
+        "ornament",
+        "winter",
+        "holiday",
+        "snow"
+      ]
+    },
+    {
+      "id": "ferret-earmuffs-nose-twitch-avatar",
+      "category": "avatars",
+      "title": "Snowy Ferret in Earmuffs",
+      "title_zh": "耳罩雪貂动态头像",
+      "prompt": "A round avatar portrait of a fluffy white ferret wearing burgundy plush earmuffs, facing forward against a plain soft slate-blue background; it tilts its head slightly, twitches its pink nose twice, and gives a cheerful blink, clean flat illustration, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "ferret",
+        "avatar",
+        "earmuffs",
+        "blink",
+        "cute"
+      ]
+    },
+    {
+      "id": "onsen-wooden-bucket-steam-loop",
+      "category": "loops",
+      "title": "Snowy Onsen Wooden Bucket",
+      "title_zh": "雪夜温泉漂浮木桶",
+      "prompt": "An outdoor stone hot spring pool at winter dusk where a small hinoki wooden bucket bobs gently on the dark rippling water, soft white steam curls upward and light snowflakes drift down past snowy rocks, calm painterly illustration, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "onsen",
+        "hot spring",
+        "winter",
+        "steam",
+        "loop"
+      ]
+    },
+    {
+      "id": "pixel-radar-sweep-blip-icon",
+      "category": "pixel-ui",
+      "title": "Pixel Radar Sweep Icon",
+      "title_zh": "像素雷达扫描 UI 图标",
+      "prompt": "Retro 16-bit pixel art UI icon of a round dark-green radar screen centered on a deep navy background; a bright neon-green sweep line rotates steadily clockwise over the grid, lighting up two tiny glowing target blips that softly fade, crisp square pixels, no text, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "pixel art",
+        "radar",
+        "ui",
+        "icon",
+        "retro"
+      ]
+    },
+    {
+      "id": "vinano-snowglobe-shimmer-reveal",
+      "category": "flash",
+      "title": "ViNano Snow Globe Reveal",
+      "title_zh": "雪花球微光显现 ViNano",
+      "prompt": "A clear glass snow globe resting on a polished walnut base against a dark cozy backdrop; swirling white snowflakes part gently inside the dome to reveal the clean warm-gold 3D word \"ViNano\" floating centered inside, soft bokeh lights behind, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "vinano",
+        "snow globe",
+        "text reveal",
+        "winter",
+        "brand"
+      ]
+    },
+    {
+      "id": "pretzel-salt-sprinkle-bake-food",
+      "category": "food",
+      "title": "Warm Pretzel Sea Salt Sprinkle",
+      "title_zh": "热扭结面包撒海盐",
+      "prompt": "Close-up of a freshly baked glossy golden-brown soft pretzel resting on a rustic wooden board, coarse white sea salt flakes gently sprinkle down onto its crust while thin wisps of warm steam drift upward, cozy bakery light, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "pretzel",
+        "bakery",
+        "food",
+        "salt",
+        "steam"
+      ]
     }
   ]
 }

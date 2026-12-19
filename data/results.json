@@ -8372,5 +8372,215 @@
     "generatedAt": "2026-12-17",
     "seconds": 43,
     "via": "Google Flow"
+  },
+  "miniature-christmas-tree-twinkle": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1830,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-19",
+    "via": "source",
+    "bytes": 639243
+  },
+  "observatory-four-skies-loop": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-19",
+    "via": "source",
+    "bytes": 1559590
+  },
+  "desert-greenhouse-day-night": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-19",
+    "via": "source",
+    "bytes": 927678
+  },
+  "sketchbook-bicycle-doodle-ride": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-19",
+    "via": "source",
+    "bytes": 1304024
+  },
+  "pixel-greenhouse-sprinkler": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-19",
+    "via": "source",
+    "bytes": 975930
+  },
+  "meerkat-burrow-double-take": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-19",
+    "via": "source",
+    "bytes": 1144908
+  },
+  "raccoon-retro-radio-repair": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-19",
+    "via": "source",
+    "bytes": 1724855
+  },
+  "sea-salt-soap-plinth-cuts": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-19",
+    "via": "source",
+    "bytes": 1063726
+  },
+  "trail-bottle-colorway-flash": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-19",
+    "via": "source",
+    "bytes": 424509
+  },
+  "bunny-ears-toss-not-listening": {
+    "width": 384,
+    "height": 384,
+    "frames": 16,
+    "durationMs": 1580,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-19",
+    "via": "source",
+    "bytes": 785832
+  },
+  "badger-sweater-tea-blow-sticker": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 853843,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-19",
+    "seconds": 60,
+    "via": "Google Flow"
+  },
+  "crepe-pan-batter-swirl-food": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 754168,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-19",
+    "seconds": 45,
+    "via": "Google Flow"
+  },
+  "ferret-earmuffs-nose-twitch-avatar": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 549066,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-19",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "manual-coffee-grinder-crank-product": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 516028,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-19",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "onsen-wooden-bucket-steam-loop": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 919960,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-19",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "pinecone-ribbon-snow-holiday": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 1109928,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-19",
+    "seconds": 54,
+    "via": "Google Flow"
+  },
+  "pixel-radar-sweep-blip-icon": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 431356,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-19",
+    "seconds": 54,
+    "via": "Google Flow"
+  },
+  "pretzel-salt-sprinkle-bake-food": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 730385,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-19",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "tuning-fork-sound-wave-explainer": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 781266,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-19",
+    "seconds": 55,
+    "via": "Google Flow"
+  },
+  "vinano-snowglobe-shimmer-reveal": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 786413,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-19",
+    "seconds": null,
+    "via": "Google Flow"
   }
 }
