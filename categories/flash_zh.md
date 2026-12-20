@@ -1,8 +1,22 @@
-# 快闪与品牌动效 · 100 条提示词
+# 快闪与品牌动效 · 101 条提示词
 
 [← README](../README_zh.md)
 
-### 1. 雪花球微光显现 ViNano
+### 1. 火漆印章压出 ViNano 徽章
+
+<img src="../gifs/vinano-wax-seal-stamp-reveal.gif" alt="火漆印章压出 ViNano 徽章" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-20</sub>
+
+**提示词**
+
+```text
+Clean studio macro motion graphic on warm cream cotton paper: a glossy crimson round wax seal sits centered with crisp gold embossed lettering "ViNano" in the middle; a soft diagonal beam of warm golden light sweeps smoothly across the glossy wax surface and makes the embossed letters gleam softly before fading back to start. Fixed overhead camera, no cuts, no zoom.
+```
+
+`vinano` `wax seal` `brand` `reveal` `flash`
+
+### 2. 雪花球微光显现 ViNano
 
 <img src="../gifs/vinano-snowglobe-shimmer-reveal.gif" alt="雪花球微光显现 ViNano" width="360">
 
@@ -16,7 +30,7 @@ A clear glass snow globe resting on a polished walnut base against a dark cozy b
 
 `vinano` `snow globe` `text reveal` `winter` `brand`
 
-### 2. 可可奶泡 ViNano
+### 3. 可可奶泡 ViNano
 
 <img src="../gifs/vinano-cocoa-foam-letters.gif" alt="可可奶泡 ViNano" width="360">
 
@@ -30,7 +44,7 @@ Top-down view of a mug of hot cocoa, marshmallows drift aside and the word "ViNa
 
 `vinano` `text reveal` `cocoa` `winter`
 
-### 3. ViNano 擦霜显字
+### 4. ViNano 擦霜显字
 
 <img src="../gifs/vinano-frost-wipe-window-reveal.gif" alt="ViNano 擦霜显字" width="360">
 
@@ -44,7 +58,7 @@ A frosted window glass fills the frame, a mittened hand wipes across it once, re
 
 `vinano` `text reveal` `frost` `winter`
 
-### 4. 扫雪露出 ViNano
+### 5. 扫雪露出 ViNano
 
 <img src="../gifs/vinano-snow-brush-reveal.gif" alt="扫雪露出 ViNano" width="360">
 
@@ -58,7 +72,7 @@ A top-down view of a smooth layer of fresh white snow covering a dark wooden boa
 
 `brand` `logo reveal` `snow` `text` `winter`
 
-### 5. ViNano 霓虹招牌亮起
+### 6. ViNano 霓虹招牌亮起
 
 <img src="../gifs/vinano-neon-sign-flicker-on.gif" alt="ViNano 霓虹招牌亮起" width="360">
 
@@ -72,7 +86,7 @@ A dark red brick wall at night with an unlit neon sign spelling the word "ViNano
 
 `neon` `sign` `brand` `logo reveal` `night`
 
-### 6. 纸张折叠揭示 ViNano
+### 7. 纸张折叠揭示 ViNano
 
 <img src="../gifs/vinano-paper-fold-reveal.gif" alt="纸张折叠揭示 ViNano" width="360">
 
@@ -86,7 +100,7 @@ A square sheet of coral paper on a soft cream background folds open in two quick
 
 `brand` `logo-reveal` `paper` `motion-graphics`
 
-### 7. 银色气球字感谢观看
+### 8. 银色气球字感谢观看
 
 <img src="../gifs/silver-balloon-thank-you.gif" alt="银色气球字感谢观看" width="360">
 
@@ -103,7 +117,7 @@ A square sheet of coral paper on a soft cream background folds open in two quick
 
 `thank-you` `balloon` `bubbles`
 
-### 8. 面包店希伯来文霓虹招牌闪烁
+### 9. 面包店希伯来文霓虹招牌闪烁
 
 <img src="../gifs/hebrew-neon-bakery-sign.gif" alt="面包店希伯来文霓虹招牌闪烁" width="360">
 
@@ -119,7 +133,7 @@ A seamless looping animated GIF of a glowing neon sign on a dark brick wall of a
 
 `neon` `sign` `text-in-gif` `hebrew` `night`
 
-### 9. 平成时代象征社交动图
+### 10. 平成时代象征社交动图
 
 <img src="../gifs/heisei-era-sns-gif.gif" alt="平成时代象征社交动图" width="360">
 
@@ -135,7 +149,7 @@ A seamless looping animated GIF of a glowing neon sign on a dark brick wall of a
 
 `heisei` `retro` `nostalgia` `social`
 
-### 10. 戴围巾的橘色小熊吉祥物挥手
+### 11. 戴围巾的橘色小熊吉祥物挥手
 
 <img src="../gifs/orange-bear-scarf-mascot.gif" alt="戴围巾的橘色小熊吉祥物挥手" width="360">
 
@@ -151,7 +165,7 @@ A seamless looping animated GIF of a glowing neon sign on a dark brick wall of a
 
 `mascot` `bear` `brand`
 
-### 11. 圆润机器人吉祥物欢迎挥手
+### 12. 圆润机器人吉祥物欢迎挥手
 
 <img src="../gifs/robot-mascot-welcome-wave.gif" alt="圆润机器人吉祥物欢迎挥手" width="360">
 
@@ -167,7 +181,7 @@ A seamless looping animated GIF of a glowing neon sign on a dark brick wall of a
 
 `mascot` `brand` `3d`
 
-### 12. “ON AIR”霓虹灯与音量表闪动
+### 13. “ON AIR”霓虹灯与音量表闪动
 
 <img src="../gifs/on-air-neon-meter-pulse.gif" alt="“ON AIR”霓虹灯与音量表闪动" width="360">
 
@@ -183,7 +197,7 @@ Locked tripod close-up shot through a dark midnight recording studio glass booth
 
 `neon` `studio` `text`
 
-### 13. EMBER 标志火焰跳动
+### 14. EMBER 标志火焰跳动
 
 <img src="../gifs/ember-logo-flame-flicker.gif" alt="EMBER 标志火焰跳动" width="360">
 
@@ -199,7 +213,7 @@ Minimalist flat vector brand logo lockup on a solid charcoal-black square backgr
 
 `logo` `brand` `flat`
 
-### 14. 滑板 360 尖翻
+### 15. 滑板 360 尖翻
 
 <img src="../gifs/skateboard-kickflip-360.gif" alt="滑板 360 尖翻" width="360">
 
@@ -215,7 +229,7 @@ Create a GIF of a 360 kickflip on a skateboard
 
 `skateboard` `sport` `trick`
 
-### 15. 成语物件猜谜：四个陶瓷摆件轮流弹跳
+### 16. 成语物件猜谜：四个陶瓷摆件轮流弹跳
 
 <img src="../gifs/idiom-riddle-ceramic-props.gif" alt="成语物件猜谜：四个陶瓷摆件轮流弹跳" width="360">
 
@@ -340,7 +354,7 @@ Create a GIF of a 360 kickflip on a skateboard
 
 `riddle` `chinese idiom` `3d`
 
-### 16. 迷幻风跳舞猫
+### 17. 迷幻风跳舞猫
 
 <img src="../gifs/psychedelic-cat-dance.gif" alt="迷幻风跳舞猫" width="360">
 
@@ -356,7 +370,7 @@ psychedelic gif of cat dancing
 
 `cat` `psychedelic` `dance`
 
-### 17. 烤鸡晚餐揭盖
+### 18. 烤鸡晚餐揭盖
 
 <img src="../gifs/turkey-dinner-steam.gif" alt="烤鸡晚餐揭盖" width="360">
 
@@ -370,7 +384,7 @@ A silver dome lid lifts off a golden roast chicken on a platter, a burst of stea
 
 `dinner` `holiday` `food`
 
-### 18. 爆米花蹦出来
+### 19. 爆米花蹦出来
 
 <img src="../gifs/popcorn-bowl-pop.gif" alt="爆米花蹦出来" width="360">
 
@@ -384,7 +398,7 @@ Kernels in a red and white striped bowl burst into fluffy popcorn one by one, so
 
 `popcorn` `snack` `movie`
 
-### 19. 平底锅翻煎饼
+### 20. 平底锅翻煎饼
 
 <img src="../gifs/pancake-pan-flip.gif" alt="平底锅翻煎饼" width="360">
 
@@ -398,7 +412,7 @@ A golden pancake is tossed up from a cast iron pan, flips once in the air and la
 
 `pancake` `food` `kitchen`
 
-### 20. 旅行手账贴纸逐个贴上
+### 21. 旅行手账贴纸逐个贴上
 
 <img src="../gifs/travel-journal-stickers.gif" alt="旅行手账贴纸逐个贴上" width="360">
 
@@ -412,7 +426,7 @@ An open travel journal on an ivory desk; little stickers of a plane, a ticket st
 
 `scrapbook` `travel` `journal`
 
-### 21. 木棋子翻面落定
+### 22. 木棋子翻面落定
 
 <img src="../gifs/wood-game-piece-flip.gif" alt="木棋子翻面落定" width="360">
 
@@ -426,7 +440,7 @@ A pale wooden pentagon-shaped board game piece flips over in the air and lands w
 
 `board-game` `wood` `flip`
 
-### 22. 包豪斯几何块换位
+### 23. 包豪斯几何块换位
 
 <img src="../gifs/bauhaus-shapes-shuffle.gif" alt="包豪斯几何块换位" width="360">
 
@@ -440,7 +454,7 @@ A grid of Bauhaus shapes in red, yellow, blue and black, circles, half circles, 
 
 `bauhaus` `geometric` `motion-design`
 
-### 23. 蹦跳的购物袋
+### 24. 蹦跳的购物袋
 
 <img src="../gifs/shopping-bag-hop.gif" alt="蹦跳的购物袋" width="360">
 
@@ -454,7 +468,7 @@ A glossy orange shopping bag with rope handles hops up, squashes on landing, and
 
 `shopping` `bag` `promo`
 
-### 24. 摇摆的促销吊牌
+### 25. 摇摆的促销吊牌
 
 <img src="../gifs/sale-tag-swing.gif" alt="摇摆的促销吊牌" width="360">
 
@@ -470,7 +484,7 @@ A red paper price tag that says SALE hangs from a string and swings left and rig
 
 `sale` `black-friday` `ad`
 
-### 25. 粉饼盒打开
+### 26. 粉饼盒打开
 
 <img src="../gifs/compact-mirror-open.gif" alt="粉饼盒打开" width="360">
 
@@ -484,7 +498,7 @@ A rose-gold makeup compact clicks open, the mirror catches a flash of light and 
 
 `beauty` `product` `compact`
 
-### 26. 键帽波浪按压
+### 27. 键帽波浪按压
 
 <img src="../gifs/keycap-ripple-press.gif" alt="键帽波浪按压" width="360">
 
@@ -498,7 +512,7 @@ Mechanical keyboard keycaps press down one after another in a wave from left to 
 
 `keyboard` `product` `tech`
 
-### 27. 冰块落入柠檬水
+### 28. 冰块落入柠檬水
 
 <img src="../gifs/lemonade-ice-drop.gif" alt="冰块落入柠檬水" width="360">
 
@@ -512,7 +526,7 @@ Ice cubes and a lemon slice drop into a tall glass of lemonade, splashing drople
 
 `drink` `summer` `ad`
 
-### 28. 魔法书游戏菜单
+### 29. 魔法书游戏菜单
 
 <img src="../gifs/spellbook-menu-pop.gif" alt="魔法书游戏菜单" width="360">
 
@@ -526,7 +540,7 @@ A worn leather spellbook drops onto a wooden table, flips open, and three glowin
 
 `book` `game` `menu`
 
-### 29. 墨镜反光扫过
+### 30. 墨镜反光扫过
 
 <img src="../gifs/sunglasses-sky-sweep.gif" alt="墨镜反光扫过" width="360">
 
@@ -540,7 +554,7 @@ A pair of tortoiseshell sunglasses rotates gently on a stand while a reflection 
 
 `sunglasses` `product` `summer`
 
-### 30. 巧克力掰开
+### 31. 巧克力掰开
 
 <img src="../gifs/chocolate-bar-snap.gif" alt="巧克力掰开" width="360">
 
@@ -554,7 +568,7 @@ A dark chocolate bar snaps cleanly in half and small crumbs pop into the air. Cl
 
 `chocolate` `food` `product`
 
-### 31. 甜甜圈旋转撒糖
+### 32. 甜甜圈旋转撒糖
 
 <img src="../gifs/donut-sprinkle-spin.gif" alt="甜甜圈旋转撒糖" width="360">
 
@@ -568,7 +582,7 @@ A glazed pink donut turns slowly on a small pedestal as rainbow sprinkles rain d
 
 `donut` `food` `ad`
 
-### 32. 书里飞出纸鸟
+### 33. 书里飞出纸鸟
 
 <img src="../gifs/book-paper-birds.gif" alt="书里飞出纸鸟" width="360">
 
@@ -582,7 +596,7 @@ A hardcover book opens on a table, warm light spills out and a few small paper b
 
 `book` `magic` `promo`
 
-### 33. 雨伞弹开
+### 34. 雨伞弹开
 
 <img src="../gifs/umbrella-pop-open.gif" alt="雨伞弹开" width="360">
 
@@ -596,7 +610,7 @@ A navy folding umbrella pops open and spins once while raindrops bead and roll o
 
 `umbrella` `product` `rain`
 
-### 34. 汉堡层层落下
+### 35. 汉堡层层落下
 
 <img src="../gifs/burger-stack-drop.gif" alt="汉堡层层落下" width="360">
 
@@ -610,7 +624,7 @@ Burger layers drop from above one by one, bun, patty, cheese, lettuce, tomato, t
 
 `burger` `food` `ad`
 
-### 35. 茶包入水晕开
+### 36. 茶包入水晕开
 
 <img src="../gifs/tea-bag-dunk.gif" alt="茶包入水晕开" width="360">
 
@@ -624,7 +638,7 @@ A tea bag is dipped into a clear glass mug of hot water and amber color blooms o
 
 `tea` `product` `drink`
 
-### 36. 球鞋落地回弹
+### 37. 球鞋落地回弹
 
 <img src="../gifs/sneaker-drop-bounce.gif" alt="球鞋落地回弹" width="360">
 
@@ -638,7 +652,7 @@ A white running sneaker drops onto a round platform, the sole squashes and sprin
 
 `sneaker` `product` `bounce`
 
-### 37. 面霜罐开盖
+### 38. 面霜罐开盖
 
 <img src="../gifs/skincare-jar-lid.gif" alt="面霜罐开盖" width="360">
 
@@ -652,7 +666,7 @@ A frosted glass skincare jar's lid twists off and lifts, revealing smooth white 
 
 `skincare` `product` `beauty`
 
-### 38. 生日蛋糕彩纸
+### 39. 生日蛋糕彩纸
 
 <img src="../gifs/birthday-cake-confetti.gif" alt="生日蛋糕彩纸" width="360">
 
@@ -666,7 +680,7 @@ A pink frosted birthday cake with three lit candles sits on a table; the flames 
 
 `birthday` `cake` `celebration`
 
-### 39. 浓缩咖啡萃取
+### 40. 浓缩咖啡萃取
 
 <img src="../gifs/espresso-shot-pour.gif" alt="浓缩咖啡萃取" width="360">
 
@@ -680,7 +694,7 @@ Close-up of a chrome espresso machine pulling a shot into a small glass cup; the
 
 `coffee` `product` `espresso`
 
-### 40. 文章头图纸飞机
+### 41. 文章头图纸飞机
 
 <img src="../gifs/blog-header-plane.gif" alt="文章头图纸飞机" width="360">
 
@@ -696,7 +710,7 @@ A wide article header banner in soft pastel colors with the short title 'WEEKLY 
 
 `banner` `header` `text`
 
-### 41. 亚克力挂件转动
+### 42. 亚克力挂件转动
 
 <img src="../gifs/acrylic-charm-spin.gif" alt="亚克力挂件转动" width="360">
 
@@ -710,7 +724,7 @@ A clear acrylic keychain charm shaped like a bunny in a strawberry hat spins slo
 
 `acrylic` `keychain` `merch`
 
-### 42. 黄色大衣跳跃大片
+### 43. 黄色大衣跳跃大片
 
 <img src="../gifs/yellow-coat-jump.gif" alt="黄色大衣跳跃大片" width="360">
 
@@ -724,7 +738,7 @@ A fashion model in an oversized mustard-yellow coat leaps mid-air in a clean stu
 
 `fashion` `editorial` `jump`
 
-### 43. 把 logo 再放大点
+### 44. 把 logo 再放大点
 
 <img src="../gifs/logo-gets-bigger.gif" alt="把 logo 再放大点" width="360">
 
@@ -738,7 +752,7 @@ A plain kraft shipping box on a white table; the simple round star emblem printe
 
 `product` `meme` `logo`
 
-### 44. 同一个盘子换菜
+### 45. 同一个盘子换菜
 
 <img src="../gifs/same-plate-dish-swap.gif" alt="同一个盘子换菜" width="360">
 
@@ -752,7 +766,7 @@ Top-down shot of one white plate on a fixed wooden table; the dish on it changes
 
 `food` `menu` `restaurant`
 
-### 45. 乐器联动的动态签名
+### 46. 乐器联动的动态签名
 
 <img src="../gifs/violin-signature-notes.gif" alt="乐器联动的动态签名" width="360">
 
@@ -766,7 +780,7 @@ A flowing gold handwritten signature draws itself across a dark navy card while 
 
 `signature` `music` `particles`
 
-### 46. 雪山大字标题登场
+### 47. 雪山大字标题登场
 
 <img src="../gifs/mountain-title-reveal.gif" alt="雪山大字标题登场" width="360">
 
@@ -780,7 +794,7 @@ The single bold word WILD rises letter by letter over a misty snow-capped mounta
 
 `typography` `title` `landscape`
 
-### 47. 咖啡豆飞溅
+### 48. 咖啡豆飞溅
 
 <img src="../gifs/coffee-bean-burst.gif" alt="咖啡豆飞溅" width="360">
 
@@ -794,7 +808,7 @@ A matte black coffee bag with a blank label, roasted beans burst up from behind 
 
 `product` `coffee` `ad`
 
-### 48. 手机开箱
+### 49. 手机开箱
 
 <img src="../gifs/phone-unbox-reveal.gif" alt="手机开箱" width="360">
 
@@ -808,7 +822,7 @@ A plain white box lid lifts off to reveal a generic slim smartphone that rises s
 
 `product` `tech` `unboxing`
 
-### 49. 香薰蜡烛点亮
+### 50. 香薰蜡烛点亮
 
 <img src="../gifs/candle-jar-light.gif" alt="香薰蜡烛点亮" width="360">
 
@@ -822,7 +836,7 @@ A frosted glass candle jar with a blank label, the wick sparks and lights, warm 
 
 `product` `candle` `ad`
 
-### 50. 运动鞋自动系鞋带
+### 51. 运动鞋自动系鞋带
 
 <img src="../gifs/sneaker-lace-tie.gif" alt="运动鞋自动系鞋带" width="360">
 
@@ -836,7 +850,7 @@ A white sneaker on a pedestal ties its own laces into a neat bow, then gives a t
 
 `product` `fashion` `3d`
 
-### 51. 冰淇淋滴落广告
+### 52. 冰淇淋滴落广告
 
 <img src="../gifs/ice-cream-drip-promo.gif" alt="冰淇淋滴落广告" width="360">
 
@@ -850,7 +864,7 @@ A pink strawberry ice cream cone slowly drips one drop of melted cream while spr
 
 `product` `food` `ad`
 
-### 52. 蜂蜜滴落
+### 53. 蜂蜜滴落
 
 <img src="../gifs/honey-dipper-drizzle.gif" alt="蜂蜜滴落" width="360">
 
@@ -864,7 +878,7 @@ A wooden honey dipper lifts above a jar, a thick ribbon of golden honey drizzles
 
 `food` `product` `macro`
 
-### 53. 精华滴管
+### 54. 精华滴管
 
 <img src="../gifs/serum-dropper-drip.gif" alt="精华滴管" width="360">
 
@@ -878,7 +892,7 @@ A glass skincare dropper squeezes out one clear golden drop that falls into an o
 
 `product` `beauty` `skincare`
 
-### 54. 冰镇汽水罐
+### 55. 冰镇汽水罐
 
 <img src="../gifs/soda-can-fizz.gif" alt="冰镇汽水罐" width="360">
 
@@ -892,7 +906,7 @@ An unbranded mint-green soda can covered in cold condensation stands on crushed 
 
 `product` `drink` `ecommerce`
 
-### 55. 麦片倒牛奶
+### 56. 麦片倒牛奶
 
 <img src="../gifs/cereal-milk-pour.gif" alt="麦片倒牛奶" width="360">
 
@@ -906,7 +920,7 @@ Milk pours into a white bowl of colorful ring cereal, the rings bob up and swirl
 
 `food` `product` `breakfast`
 
-### 56. 照片卡片错位滑动
+### 57. 照片卡片错位滑动
 
 <img src="../gifs/photo-cards-shuffle.gif" alt="照片卡片错位滑动" width="360">
 
@@ -920,7 +934,7 @@ Three overlapping instant photo cards showing a beach, a mountain and a city at 
 
 `photo` `layout` `social`
 
-### 57. 陶瓷花瓶转台
+### 58. 陶瓷花瓶转台
 
 <img src="../gifs/vase-turntable-spin.gif" alt="陶瓷花瓶转台" width="360">
 
@@ -934,7 +948,7 @@ A speckled sage-green ceramic vase holding one dried branch rotates a full turn 
 
 `product` `ceramic` `turntable`
 
-### 58. 开幕帷幕与彩纸
+### 59. 开幕帷幕与彩纸
 
 <img src="../gifs/stage-curtain-confetti.gif" alt="开幕帷幕与彩纸" width="360">
 
@@ -948,7 +962,7 @@ Red velvet theater curtains part on a small stage; a spotlight sweeps across and
 
 `event` `announcement` `celebration`
 
-### 59. 耳机盒开盖
+### 60. 耳机盒开盖
 
 <img src="../gifs/earbud-case-open.gif" alt="耳机盒开盖" width="360">
 
@@ -962,7 +976,7 @@ A matte terracotta-orange egg-shaped charging case with a wooden lid sits on a b
 
 `product` `tech` `ecommerce`
 
-### 60. 中文草书签名
+### 61. 中文草书签名
 
 <img src="../gifs/chinese-brush-signature.gif" alt="中文草书签名" width="360">
 
@@ -978,7 +992,7 @@ On textured rice paper, a black ink brush writes two Chinese characters in flowi
 
 `signature` `calligraphy` `text`
 
-### 61. 水彩街景翻页书
+### 62. 水彩街景翻页书
 
 <img src="../gifs/watercolor-street-flipbook.gif" alt="水彩街景翻页书" width="360">
 
@@ -992,7 +1006,7 @@ A sketchbook lies open and its pages turn by themselves, each showing a loose wa
 
 `watercolor` `sketchbook` `city`
 
-### 62. 玻璃罐里的小岛
+### 63. 玻璃罐里的小岛
 
 <img src="../gifs/jar-island-lighthouse.gif" alt="玻璃罐里的小岛" width="360">
 
@@ -1006,7 +1020,7 @@ A tiny island with a white lighthouse sealed inside a glass jar on a table; smal
 
 `miniature` `glass` `diorama`
 
-### 63. 旅行明信片翻页
+### 64. 旅行明信片翻页
 
 <img src="../gifs/travel-postcard-stack.gif" alt="旅行明信片翻页" width="360">
 
@@ -1020,7 +1034,7 @@ A stack of illustrated travel postcards flips one after another: a mountain lake
 
 `travel` `illustration` `flip`
 
-### 64. 漫画风 BOOM 海报
+### 65. 漫画风 BOOM 海报
 
 <img src="../gifs/comic-boom-poster.gif" alt="漫画风 BOOM 海报" width="360">
 
@@ -1034,7 +1048,7 @@ A halftone comic-print poster: a small cartoon rocket blasts upward and a big ja
 
 `poster` `comic` `text`
 
-### 65. 3D 金币旋转
+### 66. 3D 金币旋转
 
 <img src="../gifs/gold-token-spin.gif" alt="3D 金币旋转" width="360">
 
@@ -1048,7 +1062,7 @@ A thick 3D gold coin embossed with a simple star emblem spins smoothly on its ve
 
 `3d` `coin` `spin`
 
-### 66. 戴上耳机，街道瞬间安静
+### 67. 戴上耳机，街道瞬间安静
 
 <img src="../gifs/headphones-silence-cut.gif" alt="戴上耳机，街道瞬间安静" width="360">
 
@@ -1062,7 +1076,7 @@ Stylized illustration: a person on a crowded noisy street with honking cars puts
 
 `product` `ad` `before-after`
 
-### 67. 星云闪烁的美甲片
+### 68. 星云闪烁的美甲片
 
 <img src="../gifs/nail-tips-nebula.gif" alt="星云闪烁的美甲片" width="360">
 
@@ -1076,7 +1090,7 @@ Five glossy almond-shaped nail tips on a white display stand, each painted deep 
 
 `beauty` `product` `sparkle`
 
-### 68. 一个瓶子三个世界
+### 69. 一个瓶子三个世界
 
 <img src="../gifs/bottle-three-worlds.gif" alt="一个瓶子三个世界" width="360">
 
@@ -1090,7 +1104,7 @@ A frosted glass serum bottle stays fixed in the center while the world behind it
 
 `product` `ad` `background`
 
-### 69. 金色签名自己写出来
+### 70. 金色签名自己写出来
 
 <img src="../gifs/signature-ink-write.gif" alt="金色签名自己写出来" width="360">
 
@@ -1104,7 +1118,7 @@ An elegant cursive signature reading Mira writes itself stroke by stroke in shim
 
 `signature` `text` `brand`
 
-### 70. 极简手表特写
+### 71. 极简手表特写
 
 <img src="../gifs/watch-hands-sweep.gif" alt="极简手表特写" width="360">
 
@@ -1118,7 +1132,7 @@ A minimalist wristwatch with a white dial lying on a linen surface, the second h
 
 `product` `watch` `minimal`
 
-### 71. 旋出的口红
+### 72. 旋出的口红
 
 <img src="../gifs/lipstick-twist-up.gif" alt="旋出的口红" width="360">
 
@@ -1134,7 +1148,7 @@ A lipstick in a plain smooth rose-gold cylindrical case with no logo, letters or
 
 `product` `beauty` `luxury`
 
-### 72. 柑橘饮料瓶溅水
+### 73. 柑橘饮料瓶溅水
 
 <img src="../gifs/citrus-bottle-splash.gif" alt="柑橘饮料瓶溅水" width="360">
 
@@ -1148,7 +1162,7 @@ A glass bottle of orange juice with a plain unbranded label standing in the cent
 
 `product` `drink` `splash`
 
-### 73. 悬浮旋转的耳机
+### 74. 悬浮旋转的耳机
 
 <img src="../gifs/headphones-float-spin.gif" alt="悬浮旋转的耳机" width="360">
 
@@ -1162,7 +1176,7 @@ A pair of matte white over-ear headphones floating above a round pedestal, slowl
 
 `product` `tech` `studio`
 
-### 74. 虚构品牌标志展开
+### 75. 虚构品牌标志展开
 
 <img src="../gifs/leaf-logo-reveal.gif" alt="虚构品牌标志展开" width="360">
 
@@ -1176,7 +1190,7 @@ A minimal logo reveal on a deep green background for a fictional tea brand calle
 
 `logo` `brand` `reveal`
 
-### 75. 纸拼贴夜景逐块拼出
+### 76. 纸拼贴夜景逐块拼出
 
 <img src="../gifs/collage-moon-cut.gif" alt="纸拼贴夜景逐块拼出" width="360">
 
@@ -1192,7 +1206,7 @@ A paper collage on a blank cream page: torn paper pieces slide in one by one to 
 
 `collage` `b-roll` `reveal`
 
-### 76. 帆布包卖点标注
+### 77. 帆布包卖点标注
 
 <img src="../gifs/tote-feature-callouts.gif" alt="帆布包卖点标注" width="360">
 
@@ -1206,7 +1220,7 @@ A product shot of a natural canvas tote bag; small glowing circle markers with p
 
 `product` `ecommerce` `callout`
 
-### 77. 马克杯换色展示
+### 78. 马克杯换色展示
 
 <img src="../gifs/mug-color-cycle.gif" alt="马克杯换色展示" width="360">
 
@@ -1222,7 +1236,7 @@ A single ceramic coffee mug shown whole and centered in a square frame, handle t
 
 `product` `colorway` `ecommerce`
 
-### 78. 霓虹星星与环绕光轨
+### 79. 霓虹星星与环绕光轨
 
 <img src="../gifs/neon-star-orbit.gif" alt="霓虹星星与环绕光轨" width="360">
 
@@ -1236,7 +1250,7 @@ A neon sign shaped like a five-pointed star, outlined in orange-pink LED dots, g
 
 `neon` `glow` `sign`
 
-### 79. 房屋剖面展开
+### 80. 房屋剖面展开
 
 <img src="../gifs/house-cutaway.gif" alt="房屋剖面展开" width="360">
 
@@ -1250,7 +1264,7 @@ An isometric 3D cutaway of a small two-story house: the front wall slides away t
 
 `3d` `isometric` `reveal`
 
-### 80. 网点漫画动感海报
+### 81. 网点漫画动感海报
 
 <img src="../gifs/halftone-fox-poster.gif" alt="网点漫画动感海报" width="360">
 
@@ -1264,7 +1278,7 @@ A bold comic-style action poster: a masked fox thief in a long red coat leaps ac
 
 `poster` `comic` `bold`
 
-### 81. 冰晶绽放
+### 82. 冰晶绽放
 
 <img src="../gifs/ice-crystal-bloom.gif" alt="冰晶绽放" width="360">
 
@@ -1278,7 +1292,7 @@ A pale blue ice crystal growing from the center of the frame, frost branches spr
 
 `vfx` `ice` `game`
 
-### 82. 水流旋涡球
+### 83. 水流旋涡球
 
 <img src="../gifs/water-spiral-orb.gif" alt="水流旋涡球" width="360">
 
@@ -1292,7 +1306,7 @@ A floating sphere of clear water with a spiral current turning inside it, small 
 
 `vfx` `water` `game`
 
-### 83. 瓶中闪电
+### 84. 瓶中闪电
 
 <img src="../gifs/lightning-jar.gif" alt="瓶中闪电" width="360">
 
@@ -1306,7 +1320,7 @@ A corked glass jar on a wooden table with a tiny bolt of blue-white lightning cr
 
 `vfx` `lightning` `fantasy`
 
-### 84. 火焰法阵
+### 85. 火焰法阵
 
 <img src="../gifs/fire-ring-spell.gif" alt="火焰法阵" width="360">
 
@@ -1320,7 +1334,7 @@ A glowing circular magic sigil on dark stone floor ignites into a ring of orange
 
 `vfx` `fire` `game`
 
-### 85. 礼物盒弹出小白鬼
+### 86. 礼物盒弹出小白鬼
 
 <img src="../gifs/gift-box-ghost-pop.gif" alt="礼物盒弹出小白鬼" width="360">
 
@@ -1334,7 +1348,7 @@ A glossy red cartoon gift box with a gold ribbon: the lid pops open and a tiny r
 
 `3d` `surprise` `bouncy`
 
-### 86. 同一只狐狸换六种材质
+### 87. 同一只狐狸换六种材质
 
 <img src="../gifs/material-style-flip.gif" alt="同一只狐狸换六种材质" width="360">
 
@@ -1348,7 +1362,7 @@ The same sitting fox in the same pose, each frame rendered in a different materi
 
 `style` `material` `comparison`
 
-### 87. 城堡拔地而起
+### 88. 城堡拔地而起
 
 <img src="../gifs/castle-builds-up.gif" alt="城堡拔地而起" width="360">
 
@@ -1362,7 +1376,7 @@ A medieval stone castle on a green hill building itself up from the foundation: 
 
 `build` `castle` `timelapse`
 
-### 88. 小人们搭建三明治
+### 89. 小人们搭建三明治
 
 <img src="../gifs/tiny-chefs-sandwich.gif" alt="小人们搭建三明治" width="360">
 
@@ -1376,7 +1390,7 @@ A team of miniature people in aprons on a full-size kitchen table hauling a lett
 
 `miniature` `food` `funny`
 
-### 89. 城市千年变迁
+### 90. 城市千年变迁
 
 <img src="../gifs/city-future-timelapse.gif" alt="城市千年变迁" width="360">
 
@@ -1390,7 +1404,7 @@ The same riverside city skyline from a fixed viewpoint changing era by era: low 
 
 `timelapse` `city` `sci-fi`
 
-### 90. 聊天气泡逐条弹出
+### 91. 聊天气泡逐条弹出
 
 <img src="../gifs/chat-bubbles-pop.gif" alt="聊天气泡逐条弹出" width="360">
 
@@ -1404,7 +1418,7 @@ A phone chat screen where three message bubbles pop in one by one: grey "Are you
 
 `ui` `chat` `text`
 
-### 91. 两行活动标题动效
+### 92. 两行活动标题动效
 
 <img src="../gifs/event-title-reveal.gif" alt="两行活动标题动效" width="360">
 
@@ -1418,7 +1432,7 @@ A bold two-line title "SUMMER" and "MARKET 2026" sliding in from the left one li
 
 `text` `title` `motion-graphics`
 
-### 92. 香水瓶在水面旋转
+### 93. 香水瓶在水面旋转
 
 <img src="../gifs/perfume-water-spin.gif" alt="香水瓶在水面旋转" width="360">
 
@@ -1432,7 +1446,7 @@ A square amber perfume bottle labeled "SOL" slowly rotating on the surface of st
 
 `product` `perfume` `water`
 
-### 93. 产品背景光掠过
+### 94. 产品背景光掠过
 
 <img src="../gifs/product-light-sweep.gif" alt="产品背景光掠过" width="360">
 
@@ -1446,7 +1460,7 @@ A frosted glass skincare bottle standing still on a beige stone plinth while a s
 
 `product` `ad` `light`
 
-### 94. 霓虹 OPEN 招牌闪烁
+### 95. 霓虹 OPEN 招牌闪烁
 
 <img src="../gifs/neon-open-sign.gif" alt="霓虹 OPEN 招牌闪烁" width="360">
 
@@ -1460,7 +1474,7 @@ A pink and blue neon "OPEN" sign in a dark shop window at night, buzzing and fli
 
 `neon` `sign` `text`
 
-### 95. 纸飞机从桌面滑到笔记本
+### 96. 纸飞机从桌面滑到笔记本
 
 <img src="../gifs/paper-airplane-glide.gif" alt="纸飞机从桌面滑到笔记本" width="360">
 
@@ -1474,7 +1488,7 @@ An orange paper airplane with one navy stripe lifting off a wooden desk, gliding
 
 `storyboard` `object` `desk`
 
-### 96. 杂志拼贴逐格弹出
+### 97. 杂志拼贴逐格弹出
 
 <img src="../gifs/magazine-panels-pop.gif" alt="杂志拼贴逐格弹出" width="360">
 
@@ -1490,7 +1504,7 @@ A fashion-magazine collage layout where photo panels pop in one by one — a flo
 
 `flash-cut` `editorial` `layout`
 
-### 97. 一棵树的四季
+### 98. 一棵树的四季
 
 <img src="../gifs/four-seasons-tree.gif" alt="一棵树的四季" width="360">
 
@@ -1504,7 +1518,7 @@ The same lone round tree on a small hill, framed identically in every frame, cyc
 
 `flash-cut` `nature` `seasons`
 
-### 98. 球鞋配色快闪
+### 99. 球鞋配色快闪
 
 <img src="../gifs/sneaker-colorway-flash.gif" alt="球鞋配色快闪" width="360">
 
@@ -1520,7 +1534,7 @@ A fast flash-cut in a square frame: the same chunky sneaker seen from the side, 
 
 `flash-cut` `product` `fashion`
 
-### 99. 猫头 Logo 品牌快闪
+### 100. 猫头 Logo 品牌快闪
 
 <img src="../gifs/cat-brand-reel.gif" alt="猫头 Logo 品牌快闪" width="360">
 
@@ -1536,7 +1550,7 @@ A quick-cut brand reel for a fictional cat food brand called "MEOWBITE". The sam
 
 `flash-cut` `branding` `logo`
 
-### 100. 花卉微距快闪
+### 101. 花卉微距快闪
 
 <img src="../gifs/flower-macro-flash.gif" alt="花卉微距快闪" width="360">
 

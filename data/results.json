@@ -8582,5 +8582,215 @@
     "generatedAt": "2026-12-19",
     "seconds": null,
     "via": "Google Flow"
+  },
+  "arcade-claw-plush-victory": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-20",
+    "via": "source",
+    "bytes": 940154
+  },
+  "arcade-start-light-racers": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-20",
+    "via": "source",
+    "bytes": 726763
+  },
+  "clockwork-crab-tin-walk": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-20",
+    "via": "source",
+    "bytes": 603885
+  },
+  "confetti-checkmark-button-ui": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-20",
+    "via": "source",
+    "bytes": 217847
+  },
+  "ginger-tea-lacquer-steam": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-20",
+    "via": "source",
+    "bytes": 857830
+  },
+  "heron-umbrella-wind-mishap": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-20",
+    "via": "source",
+    "bytes": 584458
+  },
+  "moth-moon-envelope-postcard": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-20",
+    "via": "source",
+    "bytes": 538935
+  },
+  "pocket-dragon-walnut-snooze": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-20",
+    "via": "source",
+    "bytes": 1064225
+  },
+  "sea-lion-beach-ball-bounce": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-20",
+    "via": "source",
+    "bytes": 712356
+  },
+  "starlight-crystal-shield-sprite": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-20",
+    "via": "source",
+    "bytes": 311300
+  },
+  "chinchilla-knit-beret-ear-wiggle-avatar": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 802200,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-20",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "egg-tart-custard-wobble-food": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 655528,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-20",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "newton-cradle-momentum-explainer": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 785626,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-20",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "pixel-floppy-disk-save-icon": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 243666,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-20",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "taiyaki-iron-mold-steam-food": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 625788,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-20",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "vinano-wax-seal-stamp-reveal": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 691870,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-20",
+    "seconds": 45,
+    "via": "Google Flow"
+  },
+  "vintage-typewriter-carriage-product": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 499754,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-20",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "wombat-frosty-breath-puff-sticker": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 494951,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-20",
+    "seconds": 50,
+    "via": "Google Flow"
+  },
+  "wooden-waterwheel-frost-stream-loop": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 995291,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-20",
+    "seconds": 45,
+    "via": "Google Flow"
+  },
+  "yule-log-cake-sparkler-holiday": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 666719,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-20",
+    "seconds": null,
+    "via": "Google Flow"
   }
 }

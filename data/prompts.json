@@ -10991,6 +10991,346 @@
         "salt",
         "steam"
       ]
+    },
+    {
+      "id": "arcade-claw-plush-victory",
+      "category": "loops",
+      "title": "Arcade Claw Plush Pickup",
+      "title_zh": "糖果色娃娃机抓月牙玩偶",
+      "prompt": "View a chunky arcade claw through the glass of a miniature candy-colored cabinet. It descends to pick up one plush crescent, carries it toward the prize chute, and reappears overhead for a loop. Peach and blue toy-brick palette, locked front camera, distinct claw motion, blank cabinet panels, no text.",
+      "tags": [
+        "arcade",
+        "claw machine",
+        "plush",
+        "toy",
+        "loop"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-arcade-claw-victory/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "arcade-start-light-racers",
+      "category": "pixel-ui",
+      "title": "Arcade Starting Lights Countdown",
+      "title_zh": "16 位像素赛车起跑红绿灯",
+      "prompt": "A low-resolution arcade starting-light animation: three bright red bulbs above a navy track turn off in order, one lime bulb lights, and two little racers launch from either side. A brisk scan-line wipe resets the scene on the last beat. Original 16-bit pixel art, no lettering, no borrowed game UI.",
+      "tags": [
+        "pixel art",
+        "arcade",
+        "racing",
+        "countdown",
+        "16-bit"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-arcade-start-light/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "clockwork-crab-tin-walk",
+      "category": "product",
+      "title": "Clockwork Tin Crab Walk",
+      "title_zh": "红铜珐琅发条螃蟹横行",
+      "prompt": "A toy clockwork crab assembled from copper tin and turquoise enamel takes four sideways steps on a dark blue tabletop. Its little wind-up key turns and alternating leg pairs lift visibly. Use a side silhouette, fixed camera and an invisible moving-belt effect to keep it centered. Clean mechanical loop, no words.",
+      "tags": [
+        "clockwork",
+        "tin toy",
+        "crab",
+        "mechanical",
+        "loop"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-clockwork-crab-walk/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "confetti-checkmark-button-ui",
+      "category": "pixel-ui",
+      "title": "Confetti Checkmark Button Feedback",
+      "title_zh": "勾选按钮按压撒彩纸微交互",
+      "prompt": "A round apricot button with a simple cream checkmark presses inward, rebounds, and sends five flat confetti diamonds outward before they fade. Keep the icon centered and readable, photographed as nothing: this is a flat two-dimensional microinteraction on pale lavender, with no labels. Return to the unpressed button in a loop.",
+      "tags": [
+        "ui",
+        "microinteraction",
+        "button",
+        "checkmark",
+        "confetti"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-confetti-stamp-feedback/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "ginger-tea-lacquer-steam",
+      "category": "food",
+      "title": "Ginger Tea Steam Cinemagraph",
+      "title_zh": "深红漆盘热姜茶袅袅升烟",
+      "prompt": "A low glass cup of ginger tea on a deep-red lacquer tray, seen from the side in a close studio shot. Two translucent strands of steam slowly uncurl and fade while the cup, sliced ginger and reflected daylight remain still. Cozy shallow depth of field, no text, quiet repeating cinemagraph GIF.",
+      "tags": [
+        "ginger tea",
+        "steam",
+        "cinemagraph",
+        "drink",
+        "cozy"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-ginger-tea-steam/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "heron-umbrella-wind-mishap",
+      "category": "stickers",
+      "title": "Heron Umbrella Wind Mishap",
+      "title_zh": "穿雨靴苍鹭雨伞被吹翻",
+      "prompt": "A blue heron wearing yellow rain boots and holding a tiny red umbrella on a mint backdrop. A gust flips the umbrella inside out, the heron freezes in embarrassment for one beat, then flicks it open again and takes the opening stance. Bold cut-paper sticker, fixed framing, no captions, repeating GIF.",
+      "tags": [
+        "heron",
+        "umbrella",
+        "wind",
+        "sticker",
+        "cut-paper"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-heron-umbrella-mishap/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "moth-moon-envelope-postcard",
+      "category": "holidays",
+      "title": "Luna Moth Moon Envelope",
+      "title_zh": "月蛾信封展翅吐金色弯月",
+      "prompt": "A small lavender luna moth in a navy envelope opens its wings, releases one tiny gold crescent charm, then folds back into the envelope as the charm disappears behind the flap. Flat midnight-blue field, gold-foil accents, paper-cut sticker, fixed camera, no text, seamless short animation.",
+      "tags": [
+        "luna moth",
+        "envelope",
+        "crescent",
+        "paper-cut",
+        "greeting"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-moth-moon-postcard/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "pocket-dragon-walnut-snooze",
+      "category": "loops",
+      "title": "Pocket Dragon Walnut Snooze",
+      "title_zh": "核桃壳里打盹的迷你小龙",
+      "prompt": "A tiny moss-green dragon sleeps curled inside an empty walnut shell, with both wings folded and one little horn visible. Its side rises and falls and a firefly circles just above it once. Make it feel like a macro photograph of a handmade miniature. No text or camera drift. Short quiet loop.",
+      "tags": [
+        "dragon",
+        "walnut",
+        "miniature",
+        "firefly",
+        "loop"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-pocket-dragon-snooze/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "sea-lion-beach-ball-bounce",
+      "category": "stickers",
+      "title": "Sea Lion Beach Ball Bounce",
+      "title_zh": "泳帽小海狮顶彩球回弹",
+      "prompt": "A round blue sea lion in a tangerine swim cap stands on a pink pool deck. A striped beach ball drops into frame, taps its nose, and rebounds out along the same path while the seal dips and rises. Glossy inflatable toy aesthetic, strong silhouette, no captions, square reaction loop.",
+      "tags": [
+        "sea lion",
+        "beach ball",
+        "toy",
+        "reaction",
+        "sticker"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-sea-lion-ball-save/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "starlight-crystal-shield-sprite",
+      "category": "pixel-ui",
+      "title": "Starlight Crystal Shield Sprite",
+      "title_zh": "16 位像素星光菱晶护盾特效",
+      "prompt": "A small cyan diamond crystal hovers at the center of a dark plum field. Four pixel sparks draw an octagonal ring of starlight around it, flash once, then retract into the diamond. Keep the center locked, sharp 16-bit sprite effect, high-contrast silhouette, seamless looping GIF, no text.",
+      "tags": [
+        "pixel art",
+        "crystal",
+        "shield",
+        "vfx",
+        "sprite"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-starlight-shield-loop/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "wombat-frosty-breath-puff-sticker",
+      "category": "stickers",
+      "title": "Wombat Frosty Breath Puff",
+      "title_zh": "冬日袋熊呼出白气贴纸",
+      "prompt": "Cute flat-vector chibi brown wombat wearing a knitted mustard beanie and red scarf sitting centered on a soft pale-blue solid backdrop; it puffs its cheeks and exhales a small round cloud of frosty white winter breath that drifts upward and fades before the wombat blinks cheerfully. Fixed camera, no cuts, no zoom, no text.",
+      "tags": [
+        "wombat",
+        "winter",
+        "breath",
+        "sticker",
+        "chibi"
+      ]
+    },
+    {
+      "id": "vinano-wax-seal-stamp-reveal",
+      "category": "flash",
+      "title": "ViNano Wax Seal Stamp Reveal",
+      "title_zh": "火漆印章压出 ViNano 徽章",
+      "prompt": "Clean studio macro motion graphic on warm cream cotton paper: a glossy crimson round wax seal sits centered with crisp gold embossed lettering \"ViNano\" in the middle; a soft diagonal beam of warm golden light sweeps smoothly across the glossy wax surface and makes the embossed letters gleam softly before fading back to start. Fixed overhead camera, no cuts, no zoom.",
+      "tags": [
+        "vinano",
+        "wax seal",
+        "brand",
+        "reveal",
+        "flash"
+      ]
+    },
+    {
+      "id": "wooden-waterwheel-frost-stream-loop",
+      "category": "loops",
+      "title": "Wooden Waterwheel Frost Stream",
+      "title_zh": "冬溪木水车缓缓转动循环",
+      "prompt": "Cozy hand-painted gouache landscape of a small rustic wooden waterwheel turning steadily beside a mossy stone mill over a clear winter creek, shimmering water droplets dripping off each paddle into gentle ripples below while a few soft snowflakes drift across the cool twilight sky. Fixed wide camera, no cuts, no zoom, no text.",
+      "tags": [
+        "waterwheel",
+        "winter",
+        "creek",
+        "gouache",
+        "loop"
+      ]
+    },
+    {
+      "id": "pixel-floppy-disk-save-icon",
+      "category": "pixel-ui",
+      "title": "Pixel Floppy Disk Save Icon",
+      "title_zh": "像素软盘保存进度图标",
+      "prompt": "Crisp 16-bit pixel art UI icon centered on a solid dark-navy background: a retro teal floppy disk whose silver metal shutter slides open cleanly to the right, a small bright green pixel checkmark flashes above the disk, and the shutter glides smoothly back closed. Fixed camera, no cuts, no zoom, no text.",
+      "tags": [
+        "pixel art",
+        "floppy disk",
+        "save",
+        "ui",
+        "icon"
+      ]
+    },
+    {
+      "id": "newton-cradle-momentum-explainer",
+      "category": "explainers",
+      "title": "Newton's Cradle Momentum Transfer",
+      "title_zh": "牛顿摆动量传递科普图解",
+      "prompt": "Clean flat-vector physics diagram on a solid off-white background: a sleek dark-slate frame holds five identical metallic silver steel spheres hanging in a neat centered row; the leftmost sphere swings down to tap the stationary middle spheres, instantly sending the rightmost sphere swinging outward to the same height and swinging back in steady rhythmic symmetry. Fixed front camera, no cuts, no zoom, no text labels.",
+      "tags": [
+        "physics",
+        "newton cradle",
+        "momentum",
+        "explainer",
+        "diagram"
+      ]
+    },
+    {
+      "id": "yule-log-cake-sparkler-holiday",
+      "category": "holidays",
+      "title": "Yule Log Cake Sparkler Glow",
+      "title_zh": "圣诞树干蛋糕仙女棒星火",
+      "prompt": "Warm storybook illustration on a deep pine-green backdrop: a chocolate frosted yule log cake dusted with powdered sugar and topped with tiny red berries and rosemary sprigs sits centered on a cream plate; a single golden sparkler planted on top crackles gently, showering soft glowing golden sparks that drift outward and fade. Fixed camera, no cuts, no zoom, no text.",
+      "tags": [
+        "yule log",
+        "holiday",
+        "sparkler",
+        "christmas",
+        "cake"
+      ]
+    },
+    {
+      "id": "vintage-typewriter-carriage-product",
+      "category": "product",
+      "title": "Mint Vintage Typewriter Carriage",
+      "title_zh": "薄荷绿复古打字机字锤敲击",
+      "prompt": "Minimalist studio product shot on a soft warm-gray seamless backdrop: a compact mint-green mechanical typewriter angled gently in the center; two shiny chrome typebars snap swiftly upward in turn to strike a blank cream sheet of paper while the carriage shifts smoothly one notch to the left and returns cleanly. Fixed camera, no cuts, no zoom, no brand logos or text.",
+      "tags": [
+        "typewriter",
+        "vintage",
+        "product",
+        "mechanical",
+        "studio"
+      ]
+    },
+    {
+      "id": "taiyaki-iron-mold-steam-food",
+      "category": "food",
+      "title": "Taiyaki Iron Mold Steam",
+      "title_zh": "鲷鱼烧烤模微开冒热气",
+      "prompt": "Cozy close-up studio food shot on a dark wood counter: a black cast-iron fish-shaped taiyaki mold rests centered with a golden-brown crispy taiyaki waffle nestled inside; the top iron lid lifts slightly upward, releasing two delicate curls of warm white steam into the air before settling gently back down. Fixed camera, no cuts, no zoom, no text.",
+      "tags": [
+        "taiyaki",
+        "street food",
+        "steam",
+        "cast iron",
+        "food"
+      ]
+    },
+    {
+      "id": "chinchilla-knit-beret-ear-wiggle-avatar",
+      "category": "avatars",
+      "title": "Chinchilla Knit Beret Avatar",
+      "title_zh": "戴贝雷帽龙猫抖耳头像",
+      "prompt": "Cute animated avatar portrait framed neatly inside a soft lavender circular badge on a clean solid cream background: a fluffy silver-gray chinchilla wearing a cozy terracotta knit beret and round brass glasses wiggles both round ears playfully twice and gives a warm friendly blink. Fixed camera, no cuts, no zoom, no text.",
+      "tags": [
+        "chinchilla",
+        "beret",
+        "avatar",
+        "cute",
+        "animal"
+      ]
+    },
+    {
+      "id": "egg-tart-custard-wobble-food",
+      "category": "food",
+      "title": "Flaky Egg Tart Custard Wobble",
+      "title_zh": "酥皮蛋挞焦糖布丁心轻晃",
+      "prompt": "Appetizing studio macro food shot on a warm terracotta ceramic plate over a pale linen table: a freshly baked golden flaky pastry egg tart with lightly caramelized spots sits centered; the glossy silky yellow custard filling gives two gentle springy wobbles from side to side while a faint wisp of warm steam rises softly above. Fixed camera, no cuts, no zoom, no text.",
+      "tags": [
+        "egg tart",
+        "pastry",
+        "custard",
+        "wobble",
+        "food"
+      ]
     }
   ]
 }

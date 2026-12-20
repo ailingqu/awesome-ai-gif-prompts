@@ -1,8 +1,38 @@
-# 节日与祝福 · 30 条提示词
+# 节日与祝福 · 32 条提示词
 
 [← README](../README_zh.md)
 
-### 1. 红丝带雪松果节日挂件
+### 1. 圣诞树干蛋糕仙女棒星火
+
+<img src="../gifs/yule-log-cake-sparkler-holiday.gif" alt="圣诞树干蛋糕仙女棒星火" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-20</sub>
+
+**提示词**
+
+```text
+Warm storybook illustration on a deep pine-green backdrop: a chocolate frosted yule log cake dusted with powdered sugar and topped with tiny red berries and rosemary sprigs sits centered on a cream plate; a single golden sparkler planted on top crackles gently, showering soft glowing golden sparks that drift outward and fade. Fixed camera, no cuts, no zoom, no text.
+```
+
+`yule log` `holiday` `sparkler` `christmas` `cake`
+
+### 2. 月蛾信封展翅吐金色弯月
+
+<img src="../gifs/moth-moon-envelope-postcard.gif" alt="月蛾信封展翅吐金色弯月" width="360">
+
+<sub>9 帧 · 480×480 · 1.4s · GPT Image 2.6</sub>
+
+📌 **来源：** [RaphaelAI-OpenLab on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-moth-moon-postcard/README.md)
+
+**提示词**
+
+```text
+A small lavender luna moth in a navy envelope opens its wings, releases one tiny gold crescent charm, then folds back into the envelope as the charm disappears behind the flap. Flat midnight-blue field, gold-foil accents, paper-cut sticker, fixed camera, no text, seamless short animation.
+```
+
+`luna moth` `envelope` `crescent` `paper-cut` `greeting`
+
+### 3. 红丝带雪松果节日挂件
 
 <img src="../gifs/pinecone-ribbon-snow-holiday.gif" alt="红丝带雪松果节日挂件" width="360">
 
@@ -16,7 +46,7 @@ A frosted golden-brown pinecone ornament tied with a red velvet bow hangs from a
 
 `pinecone` `ornament` `winter` `holiday` `snow`
 
-### 2. 迷你 3D 圣诞树彩灯飘雪
+### 4. 迷你 3D 圣诞树彩灯飘雪
 
 <img src="../gifs/miniature-christmas-tree-twinkle.gif" alt="迷你 3D 圣诞树彩灯飘雪" width="360">
 
@@ -32,7 +62,7 @@ Create a seamlessly looping Christmas greeting GIF of a miniature Christmas tree
 
 `christmas` `tree` `twinkle` `snow` `3d`
 
-### 3. 立体圣诞贺卡展开
+### 5. 立体圣诞贺卡展开
 
 <img src="../gifs/holiday-popup-card-tree-open.gif" alt="立体圣诞贺卡展开" width="360">
 
@@ -46,7 +76,7 @@ A red paper greeting card on a wooden table opens by itself and a paper pine tre
 
 `holiday card` `pop-up` `christmas` `papercraft`
 
-### 4. 圣诞拉炮拉开
+### 6. 圣诞拉炮拉开
 
 <img src="../gifs/christmas-cracker-pull-pop.gif" alt="圣诞拉炮拉开" width="360">
 
@@ -60,7 +90,7 @@ Two mittened hands pull a striped red and gold Christmas cracker from both ends 
 
 `christmas` `cracker` `confetti` `holiday`
 
-### 5. 姜饼人挥手祝福
+### 7. 姜饼人挥手祝福
 
 <img src="../gifs/gingerbread-man-wave-greeting.gif" alt="姜饼人挥手祝福" width="360">
 
@@ -74,7 +104,7 @@ A smiling gingerbread man with white icing details waves one arm cheerfully and 
 
 `gingerbread` `holiday` `greeting` `christmas`
 
-### 6. 壁炉上的圣诞袜轻摆
+### 8. 壁炉上的圣诞袜轻摆
 
 <img src="../gifs/stocking-mantel-sway-firelight.gif" alt="壁炉上的圣诞袜轻摆" width="360">
 
@@ -88,7 +118,7 @@ Three knitted holiday stockings in red, green and cream hanging in a row from a 
 
 `christmas` `stockings` `fireplace` `cozy` `holiday`
 
-### 7. 姜饼屋亮灯
+### 9. 姜饼屋亮灯
 
 <img src="../gifs/gingerbread-house-icing-lights-twinkle.gif" alt="姜饼屋亮灯" width="360">
 
@@ -102,7 +132,7 @@ Close view of a small gingerbread house on a wooden table with white icing on th
 
 `gingerbread` `christmas` `holiday` `lights` `cozy`
 
-### 8. 门上花环铃铛摇响
+### 10. 门上花环铃铛摇响
 
 <img src="../gifs/front-door-wreath-bell-jingle.gif" alt="门上花环铃铛摇响" width="360">
 
@@ -116,7 +146,7 @@ Close view of a dark green wooden front door with a round pine wreath tied with 
 
 `holiday` `christmas` `wreath` `door`
 
-### 9. 冬至汤圆
+### 11. 冬至汤圆
 
 <img src="../gifs/winter-solstice-tangyuan-bowl.gif" alt="冬至汤圆" width="360">
 
@@ -130,7 +160,7 @@ Close-up of a white porcelain bowl of pink and white glutinous rice balls in cle
 
 `winter-solstice` `tangyuan` `chinese-festival` `steam`
 
-### 10. 节日邮筒飞出信件
+### 12. 节日邮筒飞出信件
 
 <img src="../gifs/red-mailbox-holiday-letters.gif" alt="节日邮筒飞出信件" width="360">
 
@@ -144,7 +174,7 @@ Claymation scene of a small round red mailbox standing in fresh snow, its front 
 
 `holiday` `christmas` `mailbox` `claymation`
 
-### 11. 纸星灯笼旋转发光
+### 13. 纸星灯笼旋转发光
 
 <img src="../gifs/paper-star-lantern-glow-spin.gif" alt="纸星灯笼旋转发光" width="360">
 
@@ -158,7 +188,7 @@ A folded white paper star lantern hanging in a dark window, slowly rotating on i
 
 `lantern` `star` `holiday` `winter`
 
-### 12. 玻璃彩球枝头摇摆
+### 14. 玻璃彩球枝头摇摆
 
 <img src="../gifs/glass-bauble-branch-sway.gif" alt="玻璃彩球枝头摇摆" width="360">
 
@@ -172,7 +202,7 @@ Close-up of a single deep red glass bauble hanging from a frosted pine branch, s
 
 `christmas` `ornament` `bauble` `holiday`
 
-### 13. 圣诞饼干撒糖粒
+### 15. 圣诞饼干撒糖粒
 
 <img src="../gifs/christmas-cookie-sprinkle-shake.gif" alt="圣诞饼干撒糖粒" width="360">
 
@@ -186,7 +216,7 @@ Top-down view of a star-shaped sugar cookie with white icing on a red checkered 
 
 `christmas` `cookie` `baking` `holiday`
 
-### 14. 七烛台烛光
+### 16. 七烛台烛光
 
 <img src="../gifs/kinara-candles-glow.gif" alt="七烛台烛光" width="360">
 
@@ -200,7 +230,7 @@ Flat warm illustration of a wooden candle holder with seven candles, three red, 
 
 `kwanzaa` `candles` `holiday` `warm`
 
-### 15. 新年仙女棒画爱心
+### 17. 新年仙女棒画爱心
 
 <img src="../gifs/new-year-sparkler-heart.gif" alt="新年仙女棒画爱心" width="360">
 
@@ -214,7 +244,7 @@ A gloved hand holding a lit sparkler against a black night sky, tracing a glowin
 
 `new year` `sparkler` `heart` `night`
 
-### 16. 黏土雪人挥手
+### 18. 黏土雪人挥手
 
 <img src="../gifs/clay-snowman-scarf-wave.gif" alt="黏土雪人挥手" width="360">
 
@@ -228,7 +258,7 @@ A round clay snowman with a knitted red scarf and a carrot nose standing on soft
 
 `snowman` `clay` `winter` `greeting`
 
-### 17. 剪纸雪花彩带摇摆
+### 19. 剪纸雪花彩带摇摆
 
 <img src="../gifs/paper-snowflake-garland-sway.gif" alt="剪纸雪花彩带摇摆" width="360">
 
@@ -242,7 +272,7 @@ A string of white cut-paper snowflakes hanging across a dark blue wall, the garl
 
 `winter` `paper craft` `snowflake` `decoration`
 
-### 18. 礼花筒喷彩纸
+### 20. 礼花筒喷彩纸
 
 <img src="../gifs/party-popper-confetti-burst.gif" alt="礼花筒喷彩纸" width="360">
 
@@ -256,7 +286,7 @@ A striped paper party popper on a deep navy background bursts open, shooting col
 
 `new year` `party` `confetti` `celebration`
 
-### 19. 毛绒驯鹿摇铃铛
+### 21. 毛绒驯鹿摇铃铛
 
 <img src="../gifs/plush-reindeer-bell-jingle.gif" alt="毛绒驯鹿摇铃铛" width="360">
 
@@ -270,7 +300,7 @@ A plush brown reindeer toy with stubby felt antlers and a red ribbon collar, sit
 
 `reindeer` `plush` `bell` `christmas`
 
-### 20. 圣诞树顶星星闪烁
+### 22. 圣诞树顶星星闪烁
 
 <img src="../gifs/christmas-tree-star-twinkle.gif" alt="圣诞树顶星星闪烁" width="360">
 
@@ -284,7 +314,7 @@ A small decorated Christmas tree in a cozy living-room corner, the gold star on 
 
 `christmas` `tree` `star` `holiday`
 
-### 21. 光明节烛台依次点亮
+### 23. 光明节烛台依次点亮
 
 <img src="../gifs/hanukkah-candles-light-up.gif" alt="光明节烛台依次点亮" width="360">
 
@@ -298,7 +328,7 @@ A simple brass menorah on a windowsill at night; its candles light up one after 
 
 `hanukkah` `menorah` `candles` `holiday`
 
-### 22. 雪花球里的小企鹅
+### 24. 雪花球里的小企鹅
 
 <img src="../gifs/snow-globe-penguin-shake.gif" alt="雪花球里的小企鹅" width="360">
 
@@ -312,7 +342,7 @@ A glass snow globe on a wooden table holds a tiny penguin in a red scarf; snow s
 
 `snow globe` `penguin` `winter` `christmas`
 
-### 23. 圣诞倒数日历开门
+### 25. 圣诞倒数日历开门
 
 <img src="../gifs/advent-calendar-door-pop.gif" alt="圣诞倒数日历开门" width="360">
 
@@ -326,7 +356,7 @@ A cozy wooden advent calendar on a dark green wall; the small door numbered 1 sw
 
 `advent` `christmas` `december` `calendar`
 
-### 24. 纸艺火鸡开屏
+### 26. 纸艺火鸡开屏
 
 <img src="../gifs/paper-turkey-feather-fan.gif" alt="纸艺火鸡开屏" width="360">
 
@@ -340,7 +370,7 @@ A hand-cut paper craft turkey glued on kraft paper fans its tail of orange, yell
 
 `thanksgiving` `paper-craft` `turkey` `card`
 
-### 25. 蓝色木门上的花环铃铛
+### 27. 蓝色木门上的花环铃铛
 
 <img src="../gifs/cranberry-wreath-door-bell.gif" alt="蓝色木门上的花环铃铛" width="360">
 
@@ -354,7 +384,7 @@ A round wreath of pine branches and red cranberries hangs on a dark blue front d
 
 `christmas` `wreath` `greeting` `winter`
 
-### 26. 复古圣诞舞者与卡通眼镜
+### 28. 复古圣诞舞者与卡通眼镜
 
 <img src="../gifs/retro-christmas-dancer-cartoon-glasses.gif" alt="复古圣诞舞者与卡通眼镜" width="360">
 
@@ -370,7 +400,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `christmas` `dance` `retro` `90s` `portrait`
 
-### 27. 3D 礼物盒打开蹦出白色小鬼
+### 29. 3D 礼物盒打开蹦出白色小鬼
 
 <img src="../gifs/clay-gift-box-ghost-pop.gif" alt="3D 礼物盒打开蹦出白色小鬼" width="360">
 
@@ -386,7 +416,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `gift` `surprise` `3d` `blender` `squash-and-stretch` `chinese`
 
-### 28. 羊毛毡风生日蛋糕与戴帽小猫
+### 30. 羊毛毡风生日蛋糕与戴帽小猫
 
 <img src="../gifs/felt-birthday-cake-kitten.gif" alt="羊毛毡风生日蛋糕与戴帽小猫" width="360">
 
@@ -402,7 +432,7 @@ Looping animation. A pretty, stylish young woman with an eye-catching, one-of-a-
 
 `birthday` `felt` `greeting`
 
-### 29. 冒热气的感恩节南瓜派
+### 31. 冒热气的感恩节南瓜派
 
 <img src="../gifs/harvest-pie-steam.gif" alt="冒热气的感恩节南瓜派" width="360">
 
@@ -416,7 +446,7 @@ A whole pumpkin pie on a checkered cloth with three curls of steam rising and fa
 
 `thanksgiving` `pie` `thank you`
 
-### 30. 姜饼屋门口挥手的小姜饼人
+### 32. 姜饼屋门口挥手的小姜饼人
 
 <img src="../gifs/gingerbread-door-wave.gif" alt="姜饼屋门口挥手的小姜饼人" width="360">
 
