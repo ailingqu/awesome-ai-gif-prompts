@@ -11331,6 +11331,346 @@
         "wobble",
         "food"
       ]
+    },
+    {
+      "id": "citrus-macro-editorial-cuts",
+      "category": "flash",
+      "title": "Citrus Macro Editorial Flash Cuts",
+      "title_zh": "微距柑橘果肉快闪剪辑",
+      "prompt": "An editorial rapid-cut GIF of blood-orange pulp, grapefruit membranes and yuzu peel at extreme macro scale. Match each cut along the same diagonal ridge, alternating ruby, blush and ochre in a fixed graphic rhythm. Sharp analog flash and fine film grain. Match the final red frame to the opening; no type.",
+      "tags": [
+        "citrus",
+        "macro",
+        "flash cut",
+        "editorial",
+        "food"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-citrus-macro-rhythm/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "ink-wash-crane-pond-bow",
+      "category": "loops",
+      "title": "Ink-Wash Crane Pond Bow",
+      "title_zh": "水墨丹顶鹤池畔俯身涟漪",
+      "prompt": "A black ink-wash crane with a vermilion crown bows once at a reed-fringed pond, sending one ring of ink outward. The ripples fade into the textured ivory paper as the crane straightens. Reserve empty paper above the bird, retain expressive brush edges, no seals or calligraphy, looping locked scene.",
+      "tags": [
+        "ink wash",
+        "crane",
+        "pond",
+        "ripples",
+        "loop"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-ink-crane-bows/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "late-night-printmaker-roller",
+      "category": "loops",
+      "title": "Late-Night Printmaker Ink Roller",
+      "title_zh": "深夜版画工坊滚筒上墨",
+      "prompt": "A quiet illustration of a late-night printmaker in striped sleeves rolling turquoise ink onto a small block at a cluttered desk. The roller rocks forward and back, a warm pendant light stays centered, and a few leaves move behind the studio window. Pastel pencils and blue shadows, fixed frame, no text, loop.",
+      "tags": [
+        "printmaking",
+        "cozy",
+        "studio",
+        "illustration",
+        "loop"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-late-night-print-room/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "opera-pufferfish-high-note",
+      "category": "stickers",
+      "title": "Opera Pufferfish High Note",
+      "title_zh": "歌剧舞台鼓气河豚飙高音",
+      "prompt": "A lemon-yellow pufferfish floats just above a lilac opera stage, wearing a tiny velvet bow tie. It takes a breath, puffs into a ball, opens its mouth for a silent high note and settles back to its small size. Glossy hand-painted clay, blue spotlight, fixed camera, no typography, loop.",
+      "tags": [
+        "pufferfish",
+        "clay",
+        "opera",
+        "sticker",
+        "funny"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-opera-pufferfish/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "otter-skillet-pancake-flip",
+      "category": "food",
+      "title": "Claymation Otter Pancake Flip",
+      "title_zh": "黏土小水獭铁锅抛煎饼",
+      "prompt": "A claymation river otter in a blue gingham apron flips a miniature pancake from a cast-iron skillet at a sunflower-yellow breakfast counter. The pancake makes one visible airborne turn, lands back in the pan, and the otter resets its wrist. Stable medium shot, chunky crafted forms, no text, looping GIF.",
+      "tags": [
+        "otter",
+        "claymation",
+        "pancake",
+        "breakfast",
+        "food"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-otter-pancake-flip/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "pixel-bicycle-courier-cycle",
+      "category": "pixel-ui",
+      "title": "Pixel Bicycle Courier Pedaling",
+      "title_zh": "像素单车信使蹬车循环",
+      "prompt": "A side-view pixel sprite of a teal-clad courier on a small orange bicycle, pedaling in place with a satchel bouncing behind the shoulder. Show a clean leg and wheel cycle on a single solid dark-plum field. Retro handheld game palette, crisp pixels, a fixed center point, no platform, UI or type; loop.",
+      "tags": [
+        "pixel art",
+        "sprite",
+        "bicycle",
+        "courier",
+        "loop"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-pixel-courier-cycle/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "pixel-acorn-mushroom-guardian",
+      "category": "pixel-ui",
+      "title": "Pixel Acorn Mushroom Guardian",
+      "title_zh": "像素橡果盔蘑菇守卫释放孢子",
+      "prompt": "A side-on pixel sprite of a squat mushroom guardian wearing an acorn-shell helmet, on a solid midnight field. It crouches, springs upward, releases a ring of three amber spore pixels and lands in its starting stance. Limited jade and gold palette, consistent scale, crisp edges, no game interface, square loop.",
+      "tags": [
+        "pixel art",
+        "sprite",
+        "mushroom",
+        "game",
+        "loop"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-pixel-mushroom-guardian/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "bus-shelter-raindrops-bokeh",
+      "category": "loops",
+      "title": "Blue-Hour Bus Shelter Raindrops",
+      "title_zh": "蓝调时刻公交站玻璃雨滴",
+      "prompt": "Blue-hour rain on the slanted glass of an empty bus shelter, lit by distant violet and amber traffic bokeh. Two sharp drops meet and glide down the foreground pane while new beads gather higher up. Stationary composition, no people, signs or lettering, muted photographic palette, looping cinemagraph.",
+      "tags": [
+        "rain",
+        "cinemagraph",
+        "blue hour",
+        "bokeh",
+        "loop"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-raindrops-bus-shelter/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "alpine-funicular-dawn-fog",
+      "category": "loops",
+      "title": "Alpine Ruby Funicular in Fog",
+      "title_zh": "晨雾高山红色缆车穿松林",
+      "prompt": "A little ruby funicular crosses an alpine viaduct at dawn; mist parts as its warm windows pass between two black pines. Let a dense bank of fog obscure the track at the end and reopen onto the starting view. Charcoal and gouache, textured cool palette, no signage, wide locked camera, short loop.",
+      "tags": [
+        "train",
+        "funicular",
+        "alpine",
+        "fog",
+        "gouache"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-red-train-in-fog/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "sound-garden-risograph-collage",
+      "category": "flash",
+      "title": "Risograph Sound Garden Collage",
+      "title_zh": "孔版印刷唱片绿叶节拍器拼贴",
+      "prompt": "A screen-printed collage of a lime record, a cobalt ficus leaf and a vermilion metronome, arranged like an art-school editorial on ivory stock. Small blocks slide outward in sequence to reveal the objects, then glide back together. Sharp risograph registration, playful layering, fixed page boundaries, no readable type, looping GIF.",
+      "tags": [
+        "risograph",
+        "collage",
+        "editorial",
+        "flash",
+        "loop"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-sound-garden-risograph/README.md",
+        "author": "RaphaelAI-OpenLab",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "quokka-leaf-cheer-bounce-sticker",
+      "category": "stickers",
+      "title": "Cheering Quokka Leaf Bounce Sticker",
+      "title_zh": "举叶欢呼短尾矮袋鼠贴纸",
+      "prompt": "Cute flat-illustrated chibi smiling brown quokka holding a fresh green eucalyptus leaf in both paws, centered on a warm solid butter-cream background. It makes one joyful little hop upward while waving the leaf happily overhead, then lands softly back into its starting stance. Clean bold outlines, fixed camera, no cuts, no zoom, no text.",
+      "tags": [
+        "quokka",
+        "sticker",
+        "cheer",
+        "cute",
+        "flat illustration"
+      ]
+    },
+    {
+      "id": "vinano-stained-glass-glow-reveal",
+      "category": "flash",
+      "title": "ViNano Stained Glass Glow Reveal",
+      "title_zh": "彩绘玻璃微光 ViNano",
+      "prompt": "Ornate geometric stained-glass panel made of cobalt blue, emerald green, and warm amber glass tiles set in a dark wooden frame filling a wide shot. A warm golden backlight sweeps smoothly across the panel from left to right, illuminating crisp bold cream lettering reading \"ViNano\" in the central medallion before softly dimming back. Fixed front camera, no cuts, no zoom.",
+      "tags": [
+        "brand",
+        "vinano",
+        "stained glass",
+        "reveal",
+        "glow"
+      ]
+    },
+    {
+      "id": "brass-orrery-study-lamp-loop",
+      "category": "loops",
+      "title": "Brass Desk Orrery Study Loop",
+      "title_zh": "书桌黄铜太阳系仪循环",
+      "prompt": "Miniature antique brass desktop orrery with tiny painted marble planets orbiting steadily around a small glowing brass sun on a dark walnut study desk beside a warm vintage reading lamp, deep twilight library shelves softly blurred behind. Only the brass gear rings and miniature planets turn smoothly while everything else stays still. Fixed wide camera, no cuts, no zoom, no text.",
+      "tags": [
+        "orrery",
+        "brass",
+        "study",
+        "ambient",
+        "loop"
+      ]
+    },
+    {
+      "id": "pixel-gramophone-notes-icon",
+      "category": "pixel-ui",
+      "title": "Pixel Brass Gramophone Music Icon",
+      "title_zh": "像素留声机音符图标",
+      "prompt": "Crisp 16-bit retro pixel art vintage wooden gramophone with a curved brass horn centered on a solid deep indigo background. The black vinyl disc spins gently while two bright golden pixel eighth-notes drift upward out of the brass horn and fade out cleanly. Fixed camera, no cuts, no zoom, no text.",
+      "tags": [
+        "pixel art",
+        "gramophone",
+        "music",
+        "ui",
+        "icon"
+      ]
+    },
+    {
+      "id": "fixed-pulley-weight-lift-explainer",
+      "category": "explainers",
+      "title": "Fixed Pulley Weight Lift Explainer",
+      "title_zh": "定滑轮提重物原理图解",
+      "prompt": "Clean flat-vector science diagram on a warm off-white paper background showing a brass fixed pulley wheel mounted at the top with a charcoal rope looped over it. As the right side of the rope pulls smoothly downward, the pulley wheel rotates and lifts a coral-red square block straight up on the left, then smoothly lowers it back to the starting height. Fixed front camera, no cuts, no zoom, no text labels.",
+      "tags": [
+        "physics",
+        "pulley",
+        "diagram",
+        "explainer",
+        "mechanics"
+      ]
+    },
+    {
+      "id": "festive-brass-handbell-ribbon-holiday",
+      "category": "holidays",
+      "title": "Festive Brass Handbell & Ribbon",
+      "title_zh": "红丝带黄铜节日摇铃",
+      "prompt": "Gleaming small polished brass holiday handbell tied with a crimson velvet ribbon bow hanging centered in front of dark evergreen pine needles and soft warm golden bokeh lights. The brass bell swings gently left and right as two faint golden chime shimmer arcs ripple outward, then settles smoothly back to center. Fixed camera, no cuts, no zoom, no text.",
+      "tags": [
+        "holiday",
+        "bell",
+        "ribbon",
+        "winter",
+        "festive"
+      ]
+    },
+    {
+      "id": "moka-pot-espresso-brew-product",
+      "category": "product",
+      "title": "Sage Moka Pot Espresso Brew",
+      "title_zh": "鼠尾草绿摩卡壶咖啡展示",
+      "prompt": "Minimalist studio product shot of a matte sage-green octagonal aluminum moka coffee pot with its hinged lid open, centered on a warm travertine stone slab against a soft taupe backdrop. Rich dark espresso wells smoothly up from the center spout as delicate wisps of warm steam curl upward, with clean soft studio rim lighting. Fixed front camera, no cuts, no zoom, no text.",
+      "tags": [
+        "product",
+        "moka pot",
+        "coffee",
+        "espresso",
+        "studio"
+      ]
+    },
+    {
+      "id": "tiramisu-cocoa-dusting-food",
+      "category": "food",
+      "title": "Tiramisu Cocoa Powder Dusting",
+      "title_zh": "提拉米苏撒可可粉特写",
+      "prompt": "Warm close-up studio food shot of a neat square slice of creamy mascarpone tiramisu resting on a matte white porcelain plate on an oak cafe table. A fine brass mesh sifter hovers just above and taps gently, showering a soft cloud of dark cocoa powder evenly onto the cream top before pausing. Fixed camera, no cuts, no zoom, no text.",
+      "tags": [
+        "food",
+        "tiramisu",
+        "dessert",
+        "cocoa",
+        "cafe"
+      ]
+    },
+    {
+      "id": "platypus-knit-scarf-blink-avatar",
+      "category": "avatars",
+      "title": "Knit Scarf Platypus Avatar",
+      "title_zh": "姜黄围巾鸭嘴兽头像",
+      "prompt": "Cozy centered illustrated avatar portrait of a friendly brown platypus wearing a mustard-yellow ribbed knit scarf and tiny round wire glasses, centered inside a wide soft sage-green background. It blinks slowly twice and tilts its head slightly to one side with a gentle smile, then returns to center. Clean storybook gouache texture, fixed camera, no cuts, no zoom, no text.",
+      "tags": [
+        "avatar",
+        "platypus",
+        "scarf",
+        "glasses",
+        "cute"
+      ]
+    },
+    {
+      "id": "tapir-beret-ear-wiggle-avatar",
+      "category": "avatars",
+      "title": "Wool Beret Tapir Avatar",
+      "title_zh": "酒红贝雷帽马来貘头像",
+      "prompt": "Charming centered illustrated avatar portrait of a cute black-and-white Malayan tapir wearing a soft burgundy wool beret against a pale cream-blue studio backdrop. Its flexible little snout gives a playful wiggle and both rounded ears twitch happily before relaxing back to neutral. Warm flat-gouache illustration style, fixed camera, no cuts, no zoom, no text.",
+      "tags": [
+        "avatar",
+        "tapir",
+        "beret",
+        "ear wiggle",
+        "illustration"
+      ]
     }
   ]
 }

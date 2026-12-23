@@ -8792,5 +8792,215 @@
     "generatedAt": "2026-12-20",
     "seconds": null,
     "via": "Google Flow"
+  },
+  "citrus-macro-editorial-cuts": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-23",
+    "via": "source",
+    "bytes": 1398334
+  },
+  "ink-wash-crane-pond-bow": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-23",
+    "via": "source",
+    "bytes": 1656511
+  },
+  "late-night-printmaker-roller": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-23",
+    "via": "source",
+    "bytes": 1104396
+  },
+  "opera-pufferfish-high-note": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-23",
+    "via": "source",
+    "bytes": 672988
+  },
+  "otter-skillet-pancake-flip": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-23",
+    "via": "source",
+    "bytes": 1078230
+  },
+  "pixel-bicycle-courier-cycle": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-23",
+    "via": "source",
+    "bytes": 360314
+  },
+  "pixel-acorn-mushroom-guardian": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-23",
+    "via": "source",
+    "bytes": 229840
+  },
+  "bus-shelter-raindrops-bokeh": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-23",
+    "via": "source",
+    "bytes": 1138119
+  },
+  "alpine-funicular-dawn-fog": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-23",
+    "via": "source",
+    "bytes": 1257027
+  },
+  "sound-garden-risograph-collage": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-23",
+    "via": "source",
+    "bytes": 1220429
+  },
+  "brass-orrery-study-lamp-loop": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 458329,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-23",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "festive-brass-handbell-ribbon-holiday": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 852142,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-23",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "fixed-pulley-weight-lift-explainer": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 745447,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-23",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "moka-pot-espresso-brew-product": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 442556,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-23",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "pixel-gramophone-notes-icon": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 400443,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-23",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "platypus-knit-scarf-blink-avatar": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 717287,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-23",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "quokka-leaf-cheer-bounce-sticker": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 771638,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-23",
+    "seconds": 48,
+    "via": "Google Flow"
+  },
+  "tapir-beret-ear-wiggle-avatar": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 592559,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-23",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "tiramisu-cocoa-dusting-food": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 699808,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-23",
+    "seconds": 54,
+    "via": "Google Flow"
+  },
+  "vinano-stained-glass-glow-reveal": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 776467,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-23",
+    "seconds": 54,
+    "via": "Google Flow"
   }
 }

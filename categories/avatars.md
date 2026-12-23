@@ -1,8 +1,36 @@
-# Animated Avatars · 29 prompts
+# Animated Avatars · 31 prompts
 
 [← README](../README.md)
 
-### 1. Chinchilla Knit Beret Avatar
+### 1. Wool Beret Tapir Avatar
+
+<img src="../gifs/tapir-beret-ear-wiggle-avatar.gif" alt="Wool Beret Tapir Avatar" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-23</sub>
+
+**Prompt**
+
+```text
+Charming centered illustrated avatar portrait of a cute black-and-white Malayan tapir wearing a soft burgundy wool beret against a pale cream-blue studio backdrop. Its flexible little snout gives a playful wiggle and both rounded ears twitch happily before relaxing back to neutral. Warm flat-gouache illustration style, fixed camera, no cuts, no zoom, no text.
+```
+
+`avatar` `tapir` `beret` `ear wiggle` `illustration`
+
+### 2. Knit Scarf Platypus Avatar
+
+<img src="../gifs/platypus-knit-scarf-blink-avatar.gif" alt="Knit Scarf Platypus Avatar" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-23</sub>
+
+**Prompt**
+
+```text
+Cozy centered illustrated avatar portrait of a friendly brown platypus wearing a mustard-yellow ribbed knit scarf and tiny round wire glasses, centered inside a wide soft sage-green background. It blinks slowly twice and tilts its head slightly to one side with a gentle smile, then returns to center. Clean storybook gouache texture, fixed camera, no cuts, no zoom, no text.
+```
+
+`avatar` `platypus` `scarf` `glasses` `cute`
+
+### 3. Chinchilla Knit Beret Avatar
 
 <img src="../gifs/chinchilla-knit-beret-ear-wiggle-avatar.gif" alt="Chinchilla Knit Beret Avatar" width="360">
 
@@ -16,7 +44,7 @@ Cute animated avatar portrait framed neatly inside a soft lavender circular badg
 
 `chinchilla` `beret` `avatar` `cute` `animal`
 
-### 2. Snowy Ferret in Earmuffs
+### 4. Snowy Ferret in Earmuffs
 
 <img src="../gifs/ferret-earmuffs-nose-twitch-avatar.gif" alt="Snowy Ferret in Earmuffs" width="360">
 
@@ -30,7 +58,7 @@ A round avatar portrait of a fluffy white ferret wearing burgundy plush earmuffs
 
 `ferret` `avatar` `earmuffs` `blink` `cute`
 
-### 3. Alpaca in a Scarf
+### 5. Alpaca in a Scarf
 
 <img src="../gifs/alpaca-scarf-chew-blink-avatar.gif" alt="Alpaca in a Scarf" width="360">
 
@@ -44,7 +72,7 @@ A round avatar portrait of a fluffy cream alpaca wearing a striped red scarf, fa
 
 `alpaca` `avatar` `blink` `cute`
 
-### 4. Puffin in a Bobble Hat
+### 6. Puffin in a Bobble Hat
 
 <img src="../gifs/puffin-bobble-hat-blink-avatar.gif" alt="Puffin in a Bobble Hat" width="360">
 
@@ -58,7 +86,7 @@ A round avatar portrait of a cheerful puffin wearing a teal knitted bobble hat f
 
 `puffin` `avatar` `blink` `cute`
 
-### 5. Red Panda Head Tilt Avatar
+### 7. Red Panda Head Tilt Avatar
 
 <img src="../gifs/red-panda-blink-head-tilt-avatar.gif" alt="Red Panda Head Tilt Avatar" width="360">
 
@@ -72,7 +100,7 @@ A round avatar portrait of a fluffy red panda facing the viewer, it blinks slowl
 
 `red panda` `avatar` `blink` `cute`
 
-### 6. Snowy Owl in a Scarf Avatar
+### 8. Snowy Owl in a Scarf Avatar
 
 <img src="../gifs/snowy-owl-scarf-head-turn-avatar.gif" alt="Snowy Owl in a Scarf Avatar" width="360">
 
@@ -86,7 +114,7 @@ A round avatar-style portrait of a fluffy snowy owl wearing a mustard yellow kni
 
 `owl` `avatar` `scarf` `winter` `blink`
 
-### 7. Arctic Hare in a Pom-Pom Hat
+### 9. Arctic Hare in a Pom-Pom Hat
 
 <img src="../gifs/arctic-hare-pom-hat-ear-flop-avatar.gif" alt="Arctic Hare in a Pom-Pom Hat" width="360">
 
@@ -100,7 +128,7 @@ Cute chibi white arctic hare with long ears poking out of a red knit hat with a 
 
 `hare` `bunny` `avatar` `winter hat` `chibi`
 
-### 8. Lynx Earflap Hat Avatar
+### 10. Lynx Earflap Hat Avatar
 
 <img src="../gifs/lynx-earflap-hat-blink-avatar.gif" alt="Lynx Earflap Hat Avatar" width="360">
 
@@ -114,7 +142,7 @@ Cute chibi lynx with tufted ears poking through a cream earflap hat, head and sh
 
 `avatar` `lynx` `winter` `cute`
 
-### 9. Hedgehog Mug Sip Avatar
+### 11. Hedgehog Mug Sip Avatar
 
 <img src="../gifs/hedgehog-scarf-mug-sip-avatar.gif" alt="Hedgehog Mug Sip Avatar" width="360">
 
@@ -128,7 +156,7 @@ Cute chibi hedgehog wearing a striped mustard scarf holding a tiny red mug with 
 
 `avatar` `hedgehog` `cute` `winter`
 
-### 10. Fennec Fox Earmuff Avatar
+### 12. Fennec Fox Earmuff Avatar
 
 <img src="../gifs/fennec-fox-earmuff-blink-avatar.gif" alt="Fennec Fox Earmuff Avatar" width="360">
 
@@ -142,7 +170,7 @@ Fennec fox with oversized ears tucked under fluffy pink earmuffs, head and shoul
 
 `fox` `winter` `avatar` `blink`
 
-### 11. Hamster Chef Nod Avatar
+### 13. Hamster Chef Nod Avatar
 
 <img src="../gifs/hamster-chef-hat-nod-avatar.gif" alt="Hamster Chef Nod Avatar" width="360">
 
@@ -156,7 +184,7 @@ Round golden hamster in a tall white chef hat, head and shoulders centered on a 
 
 `hamster` `chef` `avatar` `nod`
 
-### 12. Chameleon Color Shift Avatar
+### 14. Chameleon Color Shift Avatar
 
 <img src="../gifs/chameleon-beanie-color-shift-avatar.gif" alt="Chameleon Color Shift Avatar" width="360">
 
@@ -170,7 +198,7 @@ Cute chibi chameleon wearing a mustard knit beanie, head and shoulders centered 
 
 `chameleon` `avatar` `color-shift` `cute`
 
-### 13. Snow Leopard Mitten Wave
+### 15. Snow Leopard Mitten Wave
 
 <img src="../gifs/snow-leopard-mitten-wave-avatar.gif" alt="Snow Leopard Mitten Wave" width="360">
 
@@ -184,7 +212,7 @@ Round-faced chibi snow leopard wearing red knitted mittens, waving one paw hello
 
 `snow leopard` `avatar` `winter` `wave`
 
-### 14. Koala Headphones Nod
+### 16. Koala Headphones Nod
 
 <img src="../gifs/koala-headphones-nod-avatar.gif" alt="Koala Headphones Nod" width="360">
 
@@ -198,7 +226,7 @@ Cute chibi koala wearing chunky yellow headphones, eyes closed, nodding its head
 
 `koala` `avatar` `music` `cute`
 
-### 15. Corgi Beret Artist Avatar
+### 17. Corgi Beret Artist Avatar
 
 <img src="../gifs/corgi-beret-artist-avatar.gif" alt="Corgi Beret Artist Avatar" width="360">
 
@@ -212,7 +240,7 @@ Circular profile avatar of a corgi wearing a tilted mustard beret on a soft lave
 
 `corgi` `avatar` `dog` `beret`
 
-### 16. Penguin Scarf Wink Avatar
+### 18. Penguin Scarf Wink Avatar
 
 <img src="../gifs/penguin-scarf-wink-avatar.gif" alt="Penguin Scarf Wink Avatar" width="360">
 
@@ -226,7 +254,7 @@ Circular profile avatar of a chubby penguin wearing a striped mint scarf on a pa
 
 `penguin` `avatar` `wink` `winter`
 
-### 17. Sheep with Earmuffs Head Tilt
+### 19. Sheep with Earmuffs Head Tilt
 
 <img src="../gifs/sheep-earmuffs-head-tilt-avatar.gif" alt="Sheep with Earmuffs Head Tilt" width="360">
 
@@ -240,7 +268,7 @@ A fluffy white sheep with a dark face and fuzzy lavender earmuffs, head-and-shou
 
 `sheep` `avatar` `earmuffs` `winter`
 
-### 18. Polar Bear Cub in a Beanie
+### 20. Polar Bear Cub in a Beanie
 
 <img src="../gifs/polar-bear-cub-beanie-avatar.gif" alt="Polar Bear Cub in a Beanie" width="360">
 
@@ -254,7 +282,7 @@ A round, fluffy polar bear cub wearing a knitted teal beanie with a pom-pom, hea
 
 `polar bear` `avatar` `beanie` `cute`
 
-### 19. Owl Adjusting Reading Glasses
+### 21. Owl Adjusting Reading Glasses
 
 <img src="../gifs/owl-reading-glasses-avatar.gif" alt="Owl Adjusting Reading Glasses" width="360">
 
@@ -268,7 +296,7 @@ Round profile avatar of a brown barn owl wearing tiny round reading glasses, cen
 
 `owl` `avatar` `glasses` `smart`
 
-### 20. Axolotl Blowing Bubbles
+### 22. Axolotl Blowing Bubbles
 
 <img src="../gifs/axolotl-bubble-avatar.gif" alt="Axolotl Blowing Bubbles" width="360">
 
@@ -282,7 +310,7 @@ Round profile avatar of a pink axolotl with frilly gills, head and shoulders cen
 
 `axolotl` `avatar` `cute` `bubbles`
 
-### 21. Raccoon in a Hoodie Head Tilt
+### 23. Raccoon in a Hoodie Head Tilt
 
 <img src="../gifs/raccoon-hoodie-head-tilt.gif" alt="Raccoon in a Hoodie Head Tilt" width="360">
 
@@ -296,7 +324,7 @@ Circular profile avatar of a raccoon in a mustard yellow hoodie, tilting its hea
 
 `avatar` `raccoon` `flat` `hoodie`
 
-### 22. Hedgehog in Sunglasses Avatar
+### 24. Hedgehog in Sunglasses Avatar
 
 <img src="../gifs/hedgehog-sunglasses-avatar.gif" alt="Hedgehog in Sunglasses Avatar" width="360">
 
@@ -310,7 +338,7 @@ Circular profile avatar of a round brown hedgehog wearing small heart-shaped pin
 
 `avatar` `hedgehog` `3d` `cute`
 
-### 23. Orange Cat Mascot with a Lantern
+### 25. Orange Cat Mascot with a Lantern
 
 <img src="../gifs/lantern-cat-mascot-hello.gif" alt="Orange Cat Mascot with a Lantern" width="360">
 
@@ -326,7 +354,7 @@ A cheerful round orange cat mascot with a tiny lantern, waving hello and blinkin
 
 `cat` `mascot` `lantern`
 
-### 24. Orange Fox Mascot Hello
+### 26. Orange Fox Mascot Hello
 
 <img src="../gifs/fox-brand-mascot-hello.gif" alt="Orange Fox Mascot Hello" width="360">
 
@@ -342,7 +370,7 @@ A cute orange fox brand mascot waving hello and blinking, flat vector sticker st
 
 `fox` `mascot` `wave`
 
-### 25. Potted Cactus Mascot Wave
+### 27. Potted Cactus Mascot Wave
 
 <img src="../gifs/terracotta-cactus-mascot-wave.gif" alt="Potted Cactus Mascot Wave" width="360">
 
@@ -358,7 +386,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A cheerful ca
 
 `cactus` `mascot` `wave`
 
-### 26. Teal Owl Wing Wave
+### 28. Teal Owl Wing Wave
 
 <img src="../gifs/teal-owl-wing-wave.gif" alt="Teal Owl Wing Wave" width="360">
 
@@ -374,7 +402,7 @@ A seamless looping animation of one adorable rounded teal owl with amber eyes, c
 
 `owl` `mascot` `wave`
 
-### 27. Small Orange Robot Waving
+### 29. Small Orange Robot Waving
 
 <img src="../gifs/orange-robot-tiny-wave.gif" alt="Small Orange Robot Waving" width="360">
 
@@ -390,7 +418,7 @@ A friendly small orange robot waves one hand hello. Clean white background, fixe
 
 `robot` `wave` `3d` `mascot`
 
-### 28. Astronaut cat blinking
+### 30. Astronaut cat blinking
 
 <img src="../gifs/astronaut-cat-blink.gif" alt="Astronaut cat blinking" width="360">
 
@@ -404,7 +432,7 @@ Circular profile avatar of a grey cat inside a round astronaut helmet, blinking 
 
 `avatar` `cat` `space`
 
-### 29. Fox with headphones nodding
+### 31. Fox with headphones nodding
 
 <img src="../gifs/fox-headphones-nod.gif" alt="Fox with headphones nodding" width="360">
 
