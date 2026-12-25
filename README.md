@@ -1,12 +1,12 @@
-# Awesome AI GIF Prompts · 837+ Cases
+# Awesome AI GIF Prompts · 847+ Cases
 
 **English** · [简体中文](README_zh.md)
 
-![prompts](https://img.shields.io/badge/prompts-837-ff713a) ![model](https://img.shields.io/badge/model-GPT%20Image%202.6-8a63d2) ![updated](https://img.shields.io/badge/updated-2026--12--23-2ea44f) ![license](https://img.shields.io/badge/license-CC%20BY%204.0-2bb3a3) [![awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![prompts](https://img.shields.io/badge/prompts-847-ff713a) ![model](https://img.shields.io/badge/model-GPT%20Image%202.6-8a63d2) ![updated](https://img.shields.io/badge/updated-2026--12--25-2ea44f) ![license](https://img.shields.io/badge/license-CC%20BY%204.0-2bb3a3) [![awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 A curated collection of prompts for making **animated GIFs directly with AI** — stickers, reactions, flash cuts, brand reels, ambient loops and pixel art. Our own examples were generated from the exact prompt shown, with no editing; community picks are marked with their source and credited to their creators.
 
-> 🔄 **Updated daily** — 10 new prompts tested by us plus up to 10 credited community picks from X and the web, almost every day. Last update: **2026-12-23**. ⭐ Star or 👀 watch the repo to get new cases.
+> 🔄 **Updated daily** — 10 new prompts tested by us plus up to 10 credited community picks from X and the web, almost every day. Last update: **2026-12-25**. ⭐ Star or 👀 watch the repo to get new cases.
 >
 > 🎞️ **Try these prompts online:** paste any prompt into the [ViNano AI GIF Generator](https://vinano.ai/gif-generator) — text or a photo in, looping GIF out, powered by GPT Image 2.6.
 
@@ -25,13 +25,13 @@ A curated collection of prompts for making **animated GIFs directly with AI** �
 ## Contents
 
 - [How these GIFs are made](#how-these-gifs-are-made)
-- [Stickers & Reactions](#stickers-reactions) · 261 prompts
+- [Stickers & Reactions](#stickers-reactions) · 267 prompts
 - [Flash Cuts & Brand Reels](#flash-cuts-brand-reels) · 104 prompts
-- [Ambient Loops](#ambient-loops) · 183 prompts
+- [Ambient Loops](#ambient-loops) · 186 prompts
 - [Pixel Art & UI Motion](#pixel-art-ui-motion) · 119 prompts
 - [Science & Explainers](#science-explainers) · 33 prompts
 - [Holidays & Greetings](#holidays-greetings) · 33 prompts
-- [Product Showcase](#product-showcase) · 36 prompts
+- [Product Showcase](#product-showcase) · 37 prompts
 - [Food & Drinks](#food-drinks) · 37 prompts
 - [Animated Avatars](#animated-avatars) · 31 prompts
 - [Generate them yourself](#generate-them-yourself)
@@ -64,9 +64,105 @@ Since 2026-12-04 our own daily examples are made in Google Flow instead: the sam
 
 ## Stickers & Reactions
 
-The 12 newest of 261 prompts in this category. [See all 261 →](categories/stickers.md)
+The 12 newest of 267 prompts in this category. [See all 267 →](categories/stickers.md)
 
-### 1. Cheering Quokka Leaf Bounce Sticker
+### 1. Tin Robot with a Blinking Chest Lamp
+
+<img src="gifs/tin-robot-waddle-lamp.gif" alt="Tin Robot with a Blinking Chest Lamp" width="360">
+
+<sub>17 frames · 480×480 · 1.8s · GPT Image 2.6</sub>
+
+📌 **Source:** [@shrey on Segmind](https://www.segmind.com/@shrey/gpt-image-2-6)
+
+**Prompt**
+
+```text
+A playful looping sticker of a chunky retro wind-up tin robot with round rivets, a square head and a little antenna, drawn as a glossy flat illustration with a clean thick white die-cut border. The robot waddles from side to side on the spot and the round lamp on its chest blinks on and off, the motion repeating so the last frame flows back into the first for a seamless loop. Fully transparent background with a real alpha channel, no backdrop, no text, no logos, no brand marks.
+```
+
+`robot` `tin toy` `light` `sticker`
+
+### 2. A Sleepy Teapot Blows a Bubble
+
+<img src="gifs/teapot-snooze-steam-bubble.gif" alt="A Sleepy Teapot Blows a Bubble" width="360">
+
+<sub>9 frames · 480×480 · 1.4s · GPT Image 2.6</sub>
+
+📌 **Source:** [Raphael on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-teapot-reactions/README.md)
+
+**Prompt**
+
+```text
+A sleepy butter-yellow teapot with a purple lid on lilac. The lid droops like an eyelid and a single round steam bubble swells above the spout, quietly pops, and the character settles back into its starting pose. Screen-printed sticker with thick outlines, fixed framing, no typography, gentle GIF loop.
+```
+
+`teapot` `sleepy` `bubble` `sticker`
+
+### 3. Cactus Clocks Out
+
+<img src="gifs/desk-cactus-chair-escape.gif" alt="Cactus Clocks Out" width="360">
+
+<sub>9 frames · 480×480 · 1.4s · GPT Image 2.6</sub>
+
+📌 **Source:** [Raphael on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-desk-plant-workday/README.md)
+
+**Prompt**
+
+```text
+A tiny lilac potted cactus with button eyes in a home office hops into a red rolling desk chair and scoots toward the right. A quick circular wipe returns to the original setup as the pot sits down again. Mint desk, polymer-clay aesthetic, playful lettering-free loop with legible motions.
+```
+
+`cactus` `office` `rolling chair` `clay`
+
+### 4. A Mailbox Waves Hello
+
+<img src="gifs/seafoam-mailbox-envelope-wave.gif" alt="A Mailbox Waves Hello" width="360">
+
+<sub>9 frames · 480×480 · 1.4s · GPT Image 2.6</sub>
+
+📌 **Source:** [Raphael on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-mailbox-hello/README.md)
+
+**Prompt**
+
+```text
+A squat seafoam mailbox with red gumboots greets the viewer by raising its little hinged flag and waving an envelope like a hand. Put it on a coral background with a dark offset print shadow. The flag and envelope return to rest. Centered looping sticker, linocut texture, no words, static camera.
+```
+
+`mailbox` `greeting` `letter` `linocut`
+
+### 5. Teapot Gives a Thumbs-Up
+
+<img src="gifs/teapot-mitten-thumbs-up.gif" alt="Teapot Gives a Thumbs-Up" width="360">
+
+<sub>9 frames · 480×480 · 1.4s · GPT Image 2.6</sub>
+
+📌 **Source:** [Raphael on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-teapot-reactions/README.md)
+
+**Prompt**
+
+```text
+A butter-yellow teapot character with a purple lid and small mitten hands stands against soft lilac. It lifts one mitten in a decisive thumbs-up as the lid pops once, then lowers the hand and settles. Bold screen-printed edges, a few accent rays, fixed square composition. Seamless sticker loop, no letters.
+```
+
+`teapot` `thumbs up` `mitten` `sticker`
+
+### 6. Ceramic Octopus Stretch
+
+<img src="gifs/ceramic-octopus-stretch-sticker.gif" alt="Ceramic Octopus Stretch" width="360">
+
+<sub>9 frames · 480×480 · 1.4s · GPT Image 2.6</sub>
+
+📌 **Source:** [Raphael on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-ceramic-octopus-stretch/README.md)
+
+**Prompt**
+
+```text
+A short square animated sticker of a glossy orange ceramic octopus with eight rubber-hose arms on a flat cobalt backdrop. It compresses like an accordion, stretches tall to fan its arms with a delighted expression, then settles into the original crouch. Smooth pose-to-pose motion, centered silhouette, locked camera, clean side light, no lettering. Loop back naturally to the opening pose.
+```
+
+`octopus` `ceramic` `stretch` `sticker`
+
+### 7. Cheering Quokka Leaf Bounce Sticker
 
 <img src="gifs/quokka-leaf-cheer-bounce-sticker.gif" alt="Cheering Quokka Leaf Bounce Sticker" width="360">
 
@@ -80,7 +176,7 @@ Cute flat-illustrated chibi smiling brown quokka holding a fresh green eucalyptu
 
 `quokka` `sticker` `cheer` `cute` `flat illustration`
 
-### 2. Opera Pufferfish High Note
+### 8. Opera Pufferfish High Note
 
 <img src="gifs/opera-pufferfish-high-note.gif" alt="Opera Pufferfish High Note" width="360">
 
@@ -96,7 +192,7 @@ A lemon-yellow pufferfish floats just above a lilac opera stage, wearing a tiny 
 
 `pufferfish` `clay` `opera` `sticker` `funny`
 
-### 3. Wombat Frosty Breath Puff
+### 9. Wombat Frosty Breath Puff
 
 <img src="gifs/wombat-frosty-breath-puff-sticker.gif" alt="Wombat Frosty Breath Puff" width="360">
 
@@ -110,7 +206,7 @@ Cute flat-vector chibi brown wombat wearing a knitted mustard beanie and red sca
 
 `wombat` `winter` `breath` `sticker` `chibi`
 
-### 4. Sea Lion Beach Ball Bounce
+### 10. Sea Lion Beach Ball Bounce
 
 <img src="gifs/sea-lion-beach-ball-bounce.gif" alt="Sea Lion Beach Ball Bounce" width="360">
 
@@ -126,7 +222,7 @@ A round blue sea lion in a tangerine swim cap stands on a pink pool deck. A stri
 
 `sea lion` `beach ball` `toy` `reaction` `sticker`
 
-### 5. Heron Umbrella Wind Mishap
+### 11. Heron Umbrella Wind Mishap
 
 <img src="gifs/heron-umbrella-wind-mishap.gif" alt="Heron Umbrella Wind Mishap" width="360">
 
@@ -142,7 +238,7 @@ A blue heron wearing yellow rain boots and holding a tiny red umbrella on a mint
 
 `heron` `umbrella` `wind` `sticker` `cut-paper`
 
-### 6. Badger Blowing on Hot Tea
+### 12. Badger Blowing on Hot Tea
 
 <img src="gifs/badger-sweater-tea-blow-sticker.gif" alt="Badger Blowing on Hot Tea" width="360">
 
@@ -156,128 +252,7 @@ A cute flat-illustrated badger wearing round glasses and a knitted red sweater h
 
 `badger` `tea` `sticker` `cozy` `cute`
 
-### 7. Bunny Tossing Its Ears (Not Listening)
-
-<img src="gifs/bunny-ears-toss-not-listening.gif" alt="Bunny Tossing Its Ears (Not Listening)" width="360">
-
-<sub>16 frames · 384×384 · 1.6s · GPT Image 2.6</sub>
-
-📌 **Source:** [@@PixVerse_JP on X](https://x.com/PixVerse_JP/status/2129093459827126292)
-
-**Prompt**
-
-```text
-実際に動くリアクションGIFを制作してください。短く、インパクトがあり、繰り返し楽しめるループ形式のミームにしてください。
-
-登場するキャラクターは【好きな動物を入力】の赤ちゃん1匹だけ。その動物らしい顔立ち、鼻、目、毛色、左右2つの耳を自然に再現してください。ふわふわで柔らかく、細部まで写実的に描写された毛並みと、丸みのある愛らしい体型。背景は継ぎ目のない、淡いオフホワイトのスタジオ背景。柔らかな拡散光を使い、構図は極めてシンプルにしてください。
-
-正面向きのバストアップで、左右の前足が両方見えるようにしてください。耳が飛んでいくための余白を、頭上と画面左側に十分に確保してください。カメラは固定し、動物の顔立ちや体型を一貫させてください。服、文字、透かし、場面転換は不要です。
-
-ギャグのテーマは「聞きたくない」。動物が、取り外し可能なぬいぐるみのパーツのように、両耳を落ち着いて取り外し、ポイッと放り投げます。現実にはありえない、遊び心のある漫画的なギャグとして表現してください。けが、痛み、傷口、出血は一切描写しないでください。
-
-全16フレームで、以下の順序を明確に表現してください。
-
-フレーム1〜3：
-両耳が付いた状態で正面を向き、無表情で少し冷めた表情を見せます。片方の前足を頭に向かって上げます。
-
-フレーム4〜6：
-上げた前足で両耳をまとめてつかみ、同時に持ち上げて取り外します。耳を外した頭は、全面が毛で覆われた、なめらかで丸い形になります。耳や耳の付け根は一切残さないでください。
-
-フレーム7〜10：
-前足を外側へ勢いよく振り、取り外した2つの耳パーツを画面左上へ放り投げます。2つの耳はそれぞれ別々に回転しながら宙を飛びます。耳の周囲に、黒い手描き風の短い曲線の動線を2〜3本添えてください。
-
-フレーム11〜14：
-耳パーツが画面の外へ消え、前足を下ろします。動物は耳のない丸い頭のまま、落ち着いた満足げな表情を見せます。
-
-フレーム15〜16：
-耳のない、コミカルな姿をそのままキープします。
-
-ループの再開時は、最初の「耳が付いた状態」へ直接切り替え、テンポよく繰り返すミームにしてください。
-
-取り外した耳は、元の動物の耳と形、毛並み、色を一致させてください。もう片方の前足は胸元に置いたままにしてください。
-
-耳の動きがはっきり読み取れ、頭から完全に離れたことがわかるようにしてください。耳を折りたたむだけの表現、耳が飛んでいる間に新しい耳が生える表現、人間の手の追加、別の動物への変形は禁止です。
-
-写実的で愛らしい毛並みに、最小限の漫画的な動線を組み合わせてください。全フレームを通して、明るさとオフホワイトの背景を一定に保ってください。
-```
-
-`reaction` `bunny` `not listening` `meme` `16 frames`
-
-### 8. Raccoon Fixes the Radio
-
-<img src="gifs/raccoon-retro-radio-repair.gif" alt="Raccoon Fixes the Radio" width="360">
-
-<sub>9 frames · 480×480 · 1.4s · GPT Image 2.6</sub>
-
-📌 **Source:** [RaphaelAI-OpenLab on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-raccoon-radio-repair/README.md)
-
-**Prompt**
-
-```text
-A tiny raccoon mechanic in red overalls flips two toggles on a retro tabletop radio; the amber dial flickers, a spring pops up, and the raccoon catches it and resets. Risograph grain with violet shadows and acid-yellow highlights. Static square framing, one readable burst of activity, no lettering, short looping GIF.
-```
-
-`raccoon` `radio` `risograph` `retro` `sticker`
-
-### 9. Felted Meerkat Double Take
-
-<img src="gifs/meerkat-burrow-double-take.gif" alt="Felted Meerkat Double Take" width="360">
-
-<sub>9 frames · 480×480 · 1.4s · GPT Image 2.6</sub>
-
-📌 **Source:** [RaphaelAI-OpenLab on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-meerkat-double-take/README.md)
-
-**Prompt**
-
-```text
-A felted meerkat with a turquoise scarf peers from a terracotta burrow against a peach studio background. Its ears perk, it glances right, then snaps its gaze back with wide eyes before relaxing into the opening pose. Handcrafted wool fibers, medium close-up, no question marks or captions, short looping reaction GIF.
-```
-
-`meerkat` `felt` `reaction` `double take` `sticker`
-
-### 10. Snow Angel Bunny
-
-<img src="gifs/snow-angel-bunny-sticker.gif" alt="Snow Angel Bunny" width="360">
-
-<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-16</sub>
-
-**Prompt**
-
-```text
-A chubby white bunny lies on its back in fresh snow and sweeps its arms and legs up and down, leaving a snow-angel shape, then giggles, cute chibi sticker style with a thick white outline on a pale blue background, fixed camera, no cuts, no zoom.
-```
-
-`bunny` `snow` `sticker` `winter`
-
-### 11. Hedgehog Rolling a Snowball
-
-<img src="gifs/hedgehog-snowball-roll-grow-sticker.gif" alt="Hedgehog Rolling a Snowball" width="360">
-
-<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-13</sub>
-
-**Prompt**
-
-```text
-A chibi sticker of a tiny hedgehog in green mittens pushing a snowball across the frame, the snowball grows bigger until it gently bumps back and the hedgehog peeks around it, flat bold outline illustration on a soft lavender background, fixed camera, no cuts, no zoom.
-```
-
-`hedgehog` `snowball` `funny` `sticker`
-
-### 12. Sneezing Duckling
-
-<img src="gifs/duckling-sneeze-scarf-fly-sticker.gif" alt="Sneezing Duckling" width="360">
-
-<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-13</sub>
-
-**Prompt**
-
-```text
-A chibi sticker of a fluffy yellow duckling in an oversized red scarf, it scrunches its face, sneezes hard so the scarf flips up over its head, then shakes it back down, bold outline flat illustration on a pale blue background, fixed camera, no cuts, no zoom.
-```
-
-`duckling` `sneeze` `winter` `sticker`
-
-**[See all 261 prompts in this category →](categories/stickers.md)**
+**[See all 267 prompts in this category →](categories/stickers.md)**
 
 ## Flash Cuts & Brand Reels
 
@@ -464,9 +439,57 @@ A seamless looping animated GIF of a glowing neon sign on a dark brick wall of a
 
 ## Ambient Loops
 
-The 12 newest of 183 prompts in this category. [See all 183 →](categories/loops.md)
+The 12 newest of 186 prompts in this category. [See all 186 →](categories/loops.md)
 
-### 1. Brass Desk Orrery Study Loop
+### 1. Molten Metal in the Foundry
+
+<img src="gifs/foundry-molten-iron-pour.gif" alt="Molten Metal in the Foundry" width="360">
+
+<sub>9 frames · 480×480 · 1.8s · GPT Image 2.6</sub>
+
+📌 **Source:** [@shrey on Segmind](https://www.segmind.com/@shrey/gpt-image-2-6)
+
+**Prompt**
+
+```text
+A dark iron foundry: a heavy steel ladle tips and a glowing stream of molten metal pours into a sand mould below, a continuous fountain of bright orange sparks spitting off the falling stream and skittering across the cast-iron floor, heat haze rippling above the metal, deep shadows on the sooty brick walls behind. The pour runs steadily and the shower of sparks keeps cascading, so the last frame flows back into the first for a seamless loop. Gritty industrial realism, hard rim light from the molten glow. No people, no text, no logos, no brand marks, no readable signage.
+```
+
+`foundry` `molten metal` `sparks` `industrial`
+
+### 2. Arctic Hare Looks Up at the Aurora
+
+<img src="gifs/arctic-hare-aurora-diorama.gif" alt="Arctic Hare Looks Up at the Aurora" width="360">
+
+<sub>9 frames · 480×480 · 1.4s · GPT Image 2.6</sub>
+
+📌 **Source:** [Raphael on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-hare-under-aurora/README.md)
+
+**Prompt**
+
+```text
+A white arctic hare beside frosted spruce seedlings turns its head upward while a ribbon of green aurora passes behind it. Its ears pick up, relax, then sink back to the first pose as slow snowflakes drift. Tactile paper-layer diorama, purple night, stationary scene, no words, ambient repeat.
+```
+
+`hare` `aurora` `snow` `paper art`
+
+### 3. Felt Sheep by the Stove
+
+<img src="gifs/felt-sheep-quilt-stove.gif" alt="Felt Sheep by the Stove" width="360">
+
+<sub>9 frames · 480×480 · 1.4s · GPT Image 2.6</sub>
+
+📌 **Source:** [Raphael on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-sheep-in-a-cabin/README.md)
+
+**Prompt**
+
+```text
+A hand-sewn felt sheep sleeps in a wicker chair beneath a teal quilt, beside a small iron stove. Breathe life into the quilt with slow rises and falls and let a warm stove glow flicker gently. Still camera at floor level, real felt texture, no typography, subtle square looping GIF.
+```
+
+`felt` `sheep` `stove` `cabin`
+
+### 4. Brass Desk Orrery Study Loop
 
 <img src="gifs/brass-orrery-study-lamp-loop.gif" alt="Brass Desk Orrery Study Loop" width="360">
 
@@ -480,7 +503,7 @@ Miniature antique brass desktop orrery with tiny painted marble planets orbiting
 
 `orrery` `brass` `study` `ambient` `loop`
 
-### 2. Alpine Ruby Funicular in Fog
+### 5. Alpine Ruby Funicular in Fog
 
 <img src="gifs/alpine-funicular-dawn-fog.gif" alt="Alpine Ruby Funicular in Fog" width="360">
 
@@ -496,7 +519,7 @@ A little ruby funicular crosses an alpine viaduct at dawn; mist parts as its war
 
 `train` `funicular` `alpine` `fog` `gouache`
 
-### 3. Blue-Hour Bus Shelter Raindrops
+### 6. Blue-Hour Bus Shelter Raindrops
 
 <img src="gifs/bus-shelter-raindrops-bokeh.gif" alt="Blue-Hour Bus Shelter Raindrops" width="360">
 
@@ -512,7 +535,7 @@ Blue-hour rain on the slanted glass of an empty bus shelter, lit by distant viol
 
 `rain` `cinemagraph` `blue hour` `bokeh` `loop`
 
-### 4. Late-Night Printmaker Ink Roller
+### 7. Late-Night Printmaker Ink Roller
 
 <img src="gifs/late-night-printmaker-roller.gif" alt="Late-Night Printmaker Ink Roller" width="360">
 
@@ -528,7 +551,7 @@ A quiet illustration of a late-night printmaker in striped sleeves rolling turqu
 
 `printmaking` `cozy` `studio` `illustration` `loop`
 
-### 5. Ink-Wash Crane Pond Bow
+### 8. Ink-Wash Crane Pond Bow
 
 <img src="gifs/ink-wash-crane-pond-bow.gif" alt="Ink-Wash Crane Pond Bow" width="360">
 
@@ -544,7 +567,7 @@ A black ink-wash crane with a vermilion crown bows once at a reed-fringed pond, 
 
 `ink wash` `crane` `pond` `ripples` `loop`
 
-### 6. Wooden Waterwheel Frost Stream
+### 9. Wooden Waterwheel Frost Stream
 
 <img src="gifs/wooden-waterwheel-frost-stream-loop.gif" alt="Wooden Waterwheel Frost Stream" width="360">
 
@@ -558,7 +581,7 @@ Cozy hand-painted gouache landscape of a small rustic wooden waterwheel turning 
 
 `waterwheel` `winter` `creek` `gouache` `loop`
 
-### 7. Pocket Dragon Walnut Snooze
+### 10. Pocket Dragon Walnut Snooze
 
 <img src="gifs/pocket-dragon-walnut-snooze.gif" alt="Pocket Dragon Walnut Snooze" width="360">
 
@@ -574,7 +597,7 @@ A tiny moss-green dragon sleeps curled inside an empty walnut shell, with both w
 
 `dragon` `walnut` `miniature` `firefly` `loop`
 
-### 8. Arcade Claw Plush Pickup
+### 11. Arcade Claw Plush Pickup
 
 <img src="gifs/arcade-claw-plush-victory.gif" alt="Arcade Claw Plush Pickup" width="360">
 
@@ -590,7 +613,7 @@ View a chunky arcade claw through the glass of a miniature candy-colored cabinet
 
 `arcade` `claw machine` `plush` `toy` `loop`
 
-### 9. Snowy Onsen Wooden Bucket
+### 12. Snowy Onsen Wooden Bucket
 
 <img src="gifs/onsen-wooden-bucket-steam-loop.gif" alt="Snowy Onsen Wooden Bucket" width="360">
 
@@ -604,55 +627,7 @@ An outdoor stone hot spring pool at winter dusk where a small hinoki wooden buck
 
 `onsen` `hot spring` `winter` `steam` `loop`
 
-### 10. Sketchbook Bicycle Comes Alive
-
-<img src="gifs/sketchbook-bicycle-doodle-ride.gif" alt="Sketchbook Bicycle Comes Alive" width="360">
-
-<sub>9 frames · 480×480 · 1.4s · GPT Image 2.6</sub>
-
-📌 **Source:** [RaphaelAI-OpenLab on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-sketchbook-bicycle/README.md)
-
-**Prompt**
-
-```text
-A sketchbook close-up with a simple cobalt pen doodle of a tiny bicycle. The wheels start spinning and a pennant flutters, then the bicycle rides in one small circle on the page and returns to its original outline. Keep the paper and camera fixed, no hands or text, whimsical looping animation.
-```
-
-`sketchbook` `doodle` `bicycle` `pen` `loop`
-
-### 11. Desert Greenhouse Dawn to Night
-
-<img src="gifs/desert-greenhouse-day-night.gif" alt="Desert Greenhouse Dawn to Night" width="360">
-
-<sub>9 frames · 480×480 · 1.4s · GPT Image 2.6</sub>
-
-📌 **Source:** [RaphaelAI-OpenLab on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-greenhouse-day-to-night/README.md)
-
-**Prompt**
-
-```text
-Seen from outside, a tiny steel-framed desert greenhouse holds several tall cacti. Pink dawn sweeps into turquoise afternoon glass, then deep violet night with a single interior grow lamp and back to dawn. Fixed wide composition and architecture, softly textured gouache, smooth light changes in a brief ambient loop, no text.
-```
-
-`greenhouse` `desert` `day to night` `gouache` `loop`
-
-### 12. Observatory Through Four Skies
-
-<img src="gifs/observatory-four-skies-loop.gif" alt="Observatory Through Four Skies" width="360">
-
-<sub>9 frames · 480×480 · 1.4s · GPT Image 2.6</sub>
-
-📌 **Source:** [RaphaelAI-OpenLab on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-observatory-weather-cycle/README.md)
-
-**Prompt**
-
-```text
-A small red-domed observatory on a rocky bluff against a locked circular composition, illustrated as colored pencil over paper. Clouds give way to a shower, dawn rainbow, clear starry sky and then back to drifting clouds. Preserve the building and horizon in every frame. Soft weather transitions in a short square loop.
-```
-
-`observatory` `weather` `colored pencil` `loop`
-
-**[See all 183 prompts in this category →](categories/loops.md)**
+**[See all 186 prompts in this category →](categories/loops.md)**
 
 ## Pixel Art & UI Motion
 
@@ -1196,9 +1171,25 @@ Close-up of a white porcelain bowl of pink and white glutinous rice balls in cle
 
 ## Product Showcase
 
-The 12 newest of 36 prompts in this category. [See all 36 →](categories/product.md)
+The 12 newest of 37 prompts in this category. [See all 37 →](categories/product.md)
 
-### 1. Sage Moka Pot Espresso Brew
+### 1. Twin-Lens Reflex Camera Turntable
+
+<img src="gifs/twin-lens-camera-turntable.gif" alt="Twin-Lens Reflex Camera Turntable" width="360">
+
+<sub>12 frames · 480×480 · 1.9s · GPT Image 2.6</sub>
+
+📌 **Source:** [@shrey on Segmind](https://www.segmind.com/@shrey/gpt-image-2-6)
+
+**Prompt**
+
+```text
+A vintage twin-lens reflex camera stands on a seamless light-grey backdrop and rotates a smooth, steady 360-degree turntable around its vertical axis, one full revolution across the loop. It is a boxy black-and-chrome body with two stacked round glass lenses, a knurled focus knob, a brushed-metal winding crank and textured black leatherette panels. Keep the lens rings, engraved dial markings, rivets and leather grain identical in every frame; even studio lighting, fixed camera, no zoom. The last frame flows back into the first. No brand names, no logos, no text.
+```
+
+`camera` `turntable` `product` `photography`
+
+### 2. Sage Moka Pot Espresso Brew
 
 <img src="gifs/moka-pot-espresso-brew-product.gif" alt="Sage Moka Pot Espresso Brew" width="360">
 
@@ -1212,7 +1203,7 @@ Minimalist studio product shot of a matte sage-green octagonal aluminum moka cof
 
 `product` `moka pot` `coffee` `espresso` `studio`
 
-### 2. Mint Vintage Typewriter Carriage
+### 3. Mint Vintage Typewriter Carriage
 
 <img src="gifs/vintage-typewriter-carriage-product.gif" alt="Mint Vintage Typewriter Carriage" width="360">
 
@@ -1226,7 +1217,7 @@ Minimalist studio product shot on a soft warm-gray seamless backdrop: a compact 
 
 `typewriter` `vintage` `product` `mechanical` `studio`
 
-### 3. Clockwork Tin Crab Walk
+### 4. Clockwork Tin Crab Walk
 
 <img src="gifs/clockwork-crab-tin-walk.gif" alt="Clockwork Tin Crab Walk" width="360">
 
@@ -1242,7 +1233,7 @@ A toy clockwork crab assembled from copper tin and turquoise enamel takes four s
 
 `clockwork` `tin toy` `crab` `mechanical` `loop`
 
-### 4. Manual Coffee Grinder Crank
+### 5. Manual Coffee Grinder Crank
 
 <img src="gifs/manual-coffee-grinder-crank-product.gif" alt="Manual Coffee Grinder Crank" width="360">
 
@@ -1256,7 +1247,7 @@ Minimalist product shot of a matte black and walnut manual coffee grinder center
 
 `coffee grinder` `product` `minimal` `studio` `walnut`
 
-### 5. Trail Bottle Colorways Flash
+### 6. Trail Bottle Colorways Flash
 
 <img src="gifs/trail-bottle-colorway-flash.gif" alt="Trail Bottle Colorways Flash" width="360">
 
@@ -1272,7 +1263,7 @@ A compact ribbed aluminum trail bottle centered on a stationary plinth. Flash fr
 
 `product` `bottle` `colorways` `flash` `editorial`
 
-### 6. Sea Salt Soap Launch Loop
+### 7. Sea Salt Soap Launch Loop
 
 <img src="gifs/sea-salt-soap-plinth-cuts.gif" alt="Sea Salt Soap Launch Loop" width="360">
 
@@ -1288,7 +1279,7 @@ A pale blue rectangular bar of unbranded sea-salt soap turns slowly on a sand-co
 
 `product` `soap` `turntable` `match cut` `minimal`
 
-### 7. Wooden Music Box Opening
+### 8. Wooden Music Box Opening
 
 <img src="gifs/music-box-lid-open-gears-product.gif" alt="Wooden Music Box Opening" width="360">
 
@@ -1302,7 +1293,7 @@ Product shot of a polished walnut music box on a cream backdrop, its lid slowly 
 
 `music box` `product` `wood` `gift`
 
-### 8. Ski Goggles Lens Shine
+### 9. Ski Goggles Lens Shine
 
 <img src="gifs/ski-goggles-lens-reflection-product.gif" alt="Ski Goggles Lens Shine" width="360">
 
@@ -1316,7 +1307,7 @@ A pair of unbranded ski goggles with a mirrored orange lens rests on fresh snow,
 
 `product` `ski goggles` `winter` `reflection`
 
-### 9. Sneaker Slow Turntable
+### 10. Sneaker Slow Turntable
 
 <img src="gifs/sneaker-sole-spin-product-shot.gif" alt="Sneaker Slow Turntable" width="360">
 
@@ -1330,7 +1321,7 @@ A single white-and-mint running sneaker floats centered on a seamless light gray
 
 `sneaker` `product` `turntable` `studio`
 
-### 10. Mechanical Watch Movement Macro
+### 11. Mechanical Watch Movement Macro
 
 <img src="gifs/mechanical-watch-gears-tick-macro.gif" alt="Mechanical Watch Movement Macro" width="360">
 
@@ -1344,7 +1335,7 @@ A macro product shot of an open mechanical watch movement on a dark slate surfac
 
 `watch` `gears` `macro` `product` `luxury`
 
-### 11. Camera Lens Aperture Blades
+### 12. Camera Lens Aperture Blades
 
 <img src="gifs/camera-lens-aperture-blades-close.gif" alt="Camera Lens Aperture Blades" width="360">
 
@@ -1358,21 +1349,7 @@ Front close-up product shot of a black camera lens on a dark grey background, th
 
 `camera` `lens` `aperture` `product` `tech`
 
-### 12. Gooseneck Kettle Pour-Over
-
-<img src="gifs/gooseneck-kettle-pour-over-drip.gif" alt="Gooseneck Kettle Pour-Over" width="360">
-
-<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-08</sub>
-
-**Prompt**
-
-```text
-Minimal product shot of a matte black gooseneck kettle pouring a thin steady stream of hot water in a slow circle into a white ceramic pour-over dripper on a clear glass carafe, coffee drips into the carafe below and a little steam rises. Warm beige studio background, soft side light, photorealistic, fixed camera, no cuts, no zoom.
-```
-
-`product` `coffee` `kettle` `pour-over`
-
-**[See all 36 prompts in this category →](categories/product.md)**
+**[See all 37 prompts in this category →](categories/product.md)**
 
 ## Food & Drinks
 

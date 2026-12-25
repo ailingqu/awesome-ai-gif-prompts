@@ -9002,5 +9002,105 @@
     "generatedAt": "2026-12-23",
     "seconds": 54,
     "via": "Google Flow"
+  },
+  "ceramic-octopus-stretch-sticker": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-25",
+    "via": "source",
+    "bytes": 580540
+  },
+  "teapot-mitten-thumbs-up": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-25",
+    "via": "source",
+    "bytes": 603612
+  },
+  "seafoam-mailbox-envelope-wave": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-25",
+    "via": "source",
+    "bytes": 1177305
+  },
+  "desk-cactus-chair-escape": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-25",
+    "via": "source",
+    "bytes": 819371
+  },
+  "felt-sheep-quilt-stove": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-25",
+    "via": "source",
+    "bytes": 1189016
+  },
+  "arctic-hare-aurora-diorama": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-25",
+    "via": "source",
+    "bytes": 1193627
+  },
+  "teapot-snooze-steam-bubble": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-25",
+    "via": "source",
+    "bytes": 588530
+  },
+  "foundry-molten-iron-pour": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1830,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-25",
+    "via": "source",
+    "bytes": 1154025
+  },
+  "tin-robot-waddle-lamp": {
+    "width": 480,
+    "height": 480,
+    "frames": 17,
+    "durationMs": 1830,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-25",
+    "via": "source",
+    "bytes": 479586
+  },
+  "twin-lens-camera-turntable": {
+    "width": 480,
+    "height": 480,
+    "frames": 12,
+    "durationMs": 1910,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-25",
+    "via": "source",
+    "bytes": 1338819
   }
 }

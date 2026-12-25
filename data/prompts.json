@@ -11671,6 +11671,199 @@
         "ear wiggle",
         "illustration"
       ]
+    },
+    {
+      "id": "ceramic-octopus-stretch-sticker",
+      "category": "stickers",
+      "title": "Ceramic Octopus Stretch",
+      "title_zh": "橙釉陶瓷章鱼伸懒腰",
+      "prompt": "A short square animated sticker of a glossy orange ceramic octopus with eight rubber-hose arms on a flat cobalt backdrop. It compresses like an accordion, stretches tall to fan its arms with a delighted expression, then settles into the original crouch. Smooth pose-to-pose motion, centered silhouette, locked camera, clean side light, no lettering. Loop back naturally to the opening pose.",
+      "tags": [
+        "octopus",
+        "ceramic",
+        "stretch",
+        "sticker"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-ceramic-octopus-stretch/README.md",
+        "author": "Raphael",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "teapot-mitten-thumbs-up",
+      "category": "stickers",
+      "title": "Teapot Gives a Thumbs-Up",
+      "title_zh": "小黄茶壶竖起大拇指",
+      "prompt": "A butter-yellow teapot character with a purple lid and small mitten hands stands against soft lilac. It lifts one mitten in a decisive thumbs-up as the lid pops once, then lowers the hand and settles. Bold screen-printed edges, a few accent rays, fixed square composition. Seamless sticker loop, no letters.",
+      "tags": [
+        "teapot",
+        "thumbs up",
+        "mitten",
+        "sticker"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-teapot-reactions/README.md",
+        "author": "Raphael",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "seafoam-mailbox-envelope-wave",
+      "category": "stickers",
+      "title": "A Mailbox Waves Hello",
+      "title_zh": "穿雨靴的邮筒挥信打招呼",
+      "prompt": "A squat seafoam mailbox with red gumboots greets the viewer by raising its little hinged flag and waving an envelope like a hand. Put it on a coral background with a dark offset print shadow. The flag and envelope return to rest. Centered looping sticker, linocut texture, no words, static camera.",
+      "tags": [
+        "mailbox",
+        "greeting",
+        "letter",
+        "linocut"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-mailbox-hello/README.md",
+        "author": "Raphael",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "desk-cactus-chair-escape",
+      "category": "stickers",
+      "title": "Cactus Clocks Out",
+      "title_zh": "仙人掌坐着转椅下班",
+      "prompt": "A tiny lilac potted cactus with button eyes in a home office hops into a red rolling desk chair and scoots toward the right. A quick circular wipe returns to the original setup as the pot sits down again. Mint desk, polymer-clay aesthetic, playful lettering-free loop with legible motions.",
+      "tags": [
+        "cactus",
+        "office",
+        "rolling chair",
+        "clay"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-desk-plant-workday/README.md",
+        "author": "Raphael",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "felt-sheep-quilt-stove",
+      "category": "loops",
+      "title": "Felt Sheep by the Stove",
+      "title_zh": "炉边盖着被子熟睡的毛毡小羊",
+      "prompt": "A hand-sewn felt sheep sleeps in a wicker chair beneath a teal quilt, beside a small iron stove. Breathe life into the quilt with slow rises and falls and let a warm stove glow flicker gently. Still camera at floor level, real felt texture, no typography, subtle square looping GIF.",
+      "tags": [
+        "felt",
+        "sheep",
+        "stove",
+        "cabin"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-sheep-in-a-cabin/README.md",
+        "author": "Raphael",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "arctic-hare-aurora-diorama",
+      "category": "loops",
+      "title": "Arctic Hare Looks Up at the Aurora",
+      "title_zh": "纸雕北极兔抬头看极光",
+      "prompt": "A white arctic hare beside frosted spruce seedlings turns its head upward while a ribbon of green aurora passes behind it. Its ears pick up, relax, then sink back to the first pose as slow snowflakes drift. Tactile paper-layer diorama, purple night, stationary scene, no words, ambient repeat.",
+      "tags": [
+        "hare",
+        "aurora",
+        "snow",
+        "paper art"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-hare-under-aurora/README.md",
+        "author": "Raphael",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "teapot-snooze-steam-bubble",
+      "category": "stickers",
+      "title": "A Sleepy Teapot Blows a Bubble",
+      "title_zh": "瞌睡茶壶吹出蒸汽泡",
+      "prompt": "A sleepy butter-yellow teapot with a purple lid on lilac. The lid droops like an eyelid and a single round steam bubble swells above the spout, quietly pops, and the character settles back into its starting pose. Screen-printed sticker with thick outlines, fixed framing, no typography, gentle GIF loop.",
+      "tags": [
+        "teapot",
+        "sleepy",
+        "bubble",
+        "sticker"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-teapot-reactions/README.md",
+        "author": "Raphael",
+        "profile_url": "https://github.com/RaphaelAI-OpenLab"
+      }
+    },
+    {
+      "id": "foundry-molten-iron-pour",
+      "category": "loops",
+      "title": "Molten Metal in the Foundry",
+      "title_zh": "铸造车间浇注铁水与飞溅火花",
+      "prompt": "A dark iron foundry: a heavy steel ladle tips and a glowing stream of molten metal pours into a sand mould below, a continuous fountain of bright orange sparks spitting off the falling stream and skittering across the cast-iron floor, heat haze rippling above the metal, deep shadows on the sooty brick walls behind. The pour runs steadily and the shower of sparks keeps cascading, so the last frame flows back into the first for a seamless loop. Gritty industrial realism, hard rim light from the molten glow. No people, no text, no logos, no brand marks, no readable signage.",
+      "tags": [
+        "foundry",
+        "molten metal",
+        "sparks",
+        "industrial"
+      ],
+      "source": {
+        "platform": "Segmind",
+        "url": "https://www.segmind.com/@shrey/gpt-image-2-6",
+        "author": "Shrey Rajvanshi",
+        "handle": "shrey",
+        "profile_url": "https://www.segmind.com/@shrey"
+      }
+    },
+    {
+      "id": "tin-robot-waddle-lamp",
+      "category": "stickers",
+      "title": "Tin Robot with a Blinking Chest Lamp",
+      "title_zh": "铁皮机器人摇摆闪灯贴纸",
+      "prompt": "A playful looping sticker of a chunky retro wind-up tin robot with round rivets, a square head and a little antenna, drawn as a glossy flat illustration with a clean thick white die-cut border. The robot waddles from side to side on the spot and the round lamp on its chest blinks on and off, the motion repeating so the last frame flows back into the first for a seamless loop. Fully transparent background with a real alpha channel, no backdrop, no text, no logos, no brand marks.",
+      "tags": [
+        "robot",
+        "tin toy",
+        "light",
+        "sticker"
+      ],
+      "source": {
+        "platform": "Segmind",
+        "url": "https://www.segmind.com/@shrey/gpt-image-2-6",
+        "author": "Shrey Rajvanshi",
+        "handle": "shrey",
+        "profile_url": "https://www.segmind.com/@shrey"
+      }
+    },
+    {
+      "id": "twin-lens-camera-turntable",
+      "category": "product",
+      "title": "Twin-Lens Reflex Camera Turntable",
+      "title_zh": "双镜头反光相机转台展示",
+      "prompt": "A vintage twin-lens reflex camera stands on a seamless light-grey backdrop and rotates a smooth, steady 360-degree turntable around its vertical axis, one full revolution across the loop. It is a boxy black-and-chrome body with two stacked round glass lenses, a knurled focus knob, a brushed-metal winding crank and textured black leatherette panels. Keep the lens rings, engraved dial markings, rivets and leather grain identical in every frame; even studio lighting, fixed camera, no zoom. The last frame flows back into the first. No brand names, no logos, no text.",
+      "tags": [
+        "camera",
+        "turntable",
+        "product",
+        "photography"
+      ],
+      "source": {
+        "platform": "Segmind",
+        "url": "https://www.segmind.com/@shrey/gpt-image-2-6",
+        "author": "Shrey Rajvanshi",
+        "handle": "shrey",
+        "profile_url": "https://www.segmind.com/@shrey"
+      }
     }
   ]
 }
