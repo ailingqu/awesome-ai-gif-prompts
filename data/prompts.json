@@ -11864,6 +11864,176 @@
         "handle": "shrey",
         "profile_url": "https://www.segmind.com/@shrey"
       }
+    },
+    {
+      "id": "surf-below-coastal-cliffs",
+      "category": "loops",
+      "title": "Surf Below the Coastal Cliffs",
+      "title_zh": "海崖下涌起的白浪",
+      "prompt": "A soaring drone footage captures the majestic beauty of a coastal cliff, its red and yellow stratified rock faces rich in color and against the vibrant turquoise of the sea. Seabirds can be seen taking flight around the cliff's precipices. As the drone slowly moves from different angles, the changing sunlight casts shifting shadows that highlight the rugged textures of the cliff and the surrounding calm sea. The water gently laps at the rock base and the greenery that clings to the top of the cliff, and the scene gives a sense of peaceful isolation at the fringes of the ocean. The video captures the essence of pristine natural beauty untouched by human structures.",
+      "tags": [
+        "coast",
+        "cliffs",
+        "waves",
+        "aerial"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "author": "HPC-AI Tech",
+        "profile_url": "https://github.com/hpcaitech",
+        "url": "https://github.com/hpcaitech/Open-Sora#-latest-demo"
+      }
+    },
+    {
+      "id": "sunflower-field-low-angle",
+      "category": "loops",
+      "title": "Sunflowers Seen from Below",
+      "title_zh": "仰望向日葵花田",
+      "prompt": "The vibrant beauty of a sunflower field. The sunflowers, with their bright yellow petals and dark brown centers, are in full bloom, creating a stunning contrast against the green leaves and stems. The sunflowers are arranged in neat rows, creating a sense of order and symmetry. The sun is shining brightly, casting a warm glow on the flowers and highlighting their intricate details. The video is shot from a low angle, looking up at the sunflowers, which adds a sense of grandeur and awe to the scene. The sunflowers are the main focus of the video, with no other objects or people present. The video is a celebration of nature's beauty and the simple joy of a sunny day in the countryside.",
+      "tags": [
+        "sunflowers",
+        "field",
+        "sunshine",
+        "summer"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "author": "HPC-AI Tech",
+        "profile_url": "https://github.com/hpcaitech",
+        "url": "https://github.com/hpcaitech/Open-Sora#-latest-demo"
+      }
+    },
+    {
+      "id": "chestnut-horse-misty-street",
+      "category": "loops",
+      "title": "Chestnut Horse on a Misty Street",
+      "title_zh": "雾街上的栗色奔马",
+      "prompt": "A horse galloping on a street",
+      "tags": [
+        "horse",
+        "gallop",
+        "street",
+        "mist"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "author": "Picsart AI Research",
+        "profile_url": "https://github.com/Picsart-AI-Research",
+        "url": "https://github.com/Picsart-AI-Research/Text2Video-Zero#text-to-video-1"
+      }
+    },
+    {
+      "id": "panda-solo-street-stroll",
+      "category": "stickers",
+      "title": "Panda Walking Solo",
+      "title_zh": "熊猫独自逛街",
+      "prompt": "A panda walking alone down the street",
+      "tags": [
+        "panda",
+        "walk",
+        "street"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "author": "Picsart AI Research",
+        "profile_url": "https://github.com/Picsart-AI-Research",
+        "url": "https://github.com/Picsart-AI-Research/Text2Video-Zero#text-to-video-1"
+      }
+    },
+    {
+      "id": "forest-mushroom-disco",
+      "category": "loops",
+      "title": "Mushroom Disco in the Woods",
+      "title_zh": "林间蘑菇舞会",
+      "prompt": "A group of anthropomorphic mushrooms having a disco party in the middle of a dark enchanted forest, with glowing neon lights and exaggerated dance moves, their smooth textures and reflective surfaces emphasizing a comical 3D look.",
+      "tags": [
+        "forest",
+        "mushrooms",
+        "disco",
+        "glow"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "author": "HPC-AI Tech",
+        "profile_url": "https://github.com/hpcaitech",
+        "url": "https://github.com/hpcaitech/Open-Sora#-latest-demo"
+      }
+    },
+    {
+      "id": "panda-rests-on-logs",
+      "category": "loops",
+      "title": "Panda Settles on a Log Platform",
+      "title_zh": "熊猫趴上原木台",
+      "prompt": "A panda bear with distinct black patches climbs and rests on a wooden log platform amid lush, natural foliage.",
+      "tags": [
+        "panda",
+        "logs",
+        "forest",
+        "rest"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "author": "HPC-AI Tech",
+        "profile_url": "https://github.com/hpcaitech",
+        "url": "https://github.com/hpcaitech/Open-Sora#-latest-demo"
+      }
+    },
+    {
+      "id": "poolside-lifeguard-cat",
+      "category": "stickers",
+      "title": "Poolside Lifeguard Cat",
+      "title_zh": "泳池边的墨镜救生猫",
+      "prompt": "A cat wearing sunglasses and working as a lifeguard at a pool.",
+      "tags": [
+        "cat",
+        "sunglasses",
+        "lifeguard",
+        "pool"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "author": "ai-forever",
+        "profile_url": "https://github.com/ai-forever",
+        "url": "https://github.com/ai-forever/KandinskyVideo#1-text2video"
+      }
+    },
+    {
+      "id": "ink-ring-tiger-leap",
+      "category": "stickers",
+      "title": "Tiger Through the Ink Ring",
+      "title_zh": "水墨猛虎跃过墨圈",
+      "prompt": "A powerful original orange tiger painted in expressive Chinese ink and\nsaturated vermilion watercolor, on warm ivory rice paper. One dramatic\nleap cycle: crouch low, leap through a black ink ring with forelegs\nstretching far forward, land with a sweeping splash of ink beneath the\npaws, then gather back into the original crouch as the ink ring reforms.\nStrong readable silhouette, muscular full-body action, brushstroke energy\nrather than tiny facial motion. Fixed side three-quarter camera, full\ntiger and tail always visible with generous margins. Preserve stripe\nidentity, four legs and coherent anatomy. Background paper stays still\nwhile the ink effects move. Seamless repeating GIF, no calligraphy, text\nor logos.",
+      "tags": [
+        "tiger",
+        "ink",
+        "watercolor",
+        "leap"
+      ],
+      "source": {
+        "platform": "GifBunny",
+        "url": "https://gifbunny.com/blog/how-to-make-gifs-with-chatgpt-images-2-6",
+        "author": "GifBunny Team",
+        "profile_url": "https://gifbunny.com/"
+      }
+    },
+    {
+      "id": "ringed-planet-red-crater",
+      "category": "loops",
+      "title": "Red Crater on a Ringed Planet",
+      "title_zh": "带环行星上的红色陨坑",
+      "prompt": "Looping GIF animation of a small cartoon planet with a tilted ring, rotating in place on a deep navy starry background.\nFlat illustration. A large red crater-spot on the planet's surface clearly travels from the left edge of the planet to the right edge across the frames, so the rotation is easy to see.\nThe planet and ring stay centered and the same size.\nThe last frame matches the first frame so the loop is seamless. No text.",
+      "tags": [
+        "planet",
+        "ring",
+        "space",
+        "illustration"
+      ],
+      "source": {
+        "platform": "Image-2",
+        "url": "https://image-2.net/blog/gpt-image-2-6-gif-animation-tutorial/",
+        "author": "Image-2 Team",
+        "profile_url": "https://image-2.net/"
+      }
     }
   ]
 }

@@ -9102,5 +9102,95 @@
     "generatedAt": "2026-12-25",
     "via": "source",
     "bytes": 1338819
+  },
+  "surf-below-coastal-cliffs": {
+    "width": 480,
+    "height": 480,
+    "frames": 16,
+    "durationMs": 2000,
+    "model": "Open-Sora 1.0",
+    "generatedAt": "2026-12-26",
+    "via": "source",
+    "bytes": 1971723
+  },
+  "sunflower-field-low-angle": {
+    "width": 480,
+    "height": 480,
+    "frames": 16,
+    "durationMs": 2000,
+    "model": "Open-Sora 1.0",
+    "generatedAt": "2026-12-26",
+    "via": "source",
+    "bytes": 2197191
+  },
+  "chestnut-horse-misty-street": {
+    "width": 480,
+    "height": 480,
+    "frames": 8,
+    "durationMs": 2660,
+    "model": "Text2Video-Zero",
+    "generatedAt": "2026-12-26",
+    "via": "source",
+    "bytes": 854294
+  },
+  "panda-solo-street-stroll": {
+    "width": 480,
+    "height": 480,
+    "frames": 8,
+    "durationMs": 2660,
+    "model": "Text2Video-Zero",
+    "generatedAt": "2026-12-26",
+    "via": "source",
+    "bytes": 994728
+  },
+  "forest-mushroom-disco": {
+    "width": 288,
+    "height": 512,
+    "frames": 65,
+    "durationMs": 5410,
+    "model": "Open-Sora 2.0",
+    "generatedAt": "2026-12-26",
+    "via": "source",
+    "bytes": 3842911
+  },
+  "panda-rests-on-logs": {
+    "width": 480,
+    "height": 270,
+    "frames": 54,
+    "durationMs": 5410,
+    "model": "Open-Sora 2.0",
+    "generatedAt": "2026-12-26",
+    "via": "source",
+    "bytes": 4208616
+  },
+  "poolside-lifeguard-cat": {
+    "width": 480,
+    "height": 480,
+    "frames": 45,
+    "durationMs": 5410,
+    "model": "Kandinsky Video 1.1",
+    "generatedAt": "2026-12-26",
+    "via": "source",
+    "bytes": 4699480
+  },
+  "ink-ring-tiger-leap": {
+    "width": 480,
+    "height": 480,
+    "frames": 12,
+    "durationMs": 1160,
+    "model": "GPT Image 2.6 (ChatGPT)",
+    "generatedAt": "2026-12-26",
+    "via": "source",
+    "bytes": 2030059
+  },
+  "ringed-planet-red-crater": {
+    "width": 480,
+    "height": 480,
+    "frames": 16,
+    "durationMs": 1580,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-26",
+    "via": "source",
+    "bytes": 531553
   }
 }

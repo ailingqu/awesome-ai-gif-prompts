@@ -1,12 +1,12 @@
-# Awesome AI GIF Prompts · 847+ 个案例
+# Awesome AI GIF Prompts · 856+ 个案例
 
 [English](README.md) · **简体中文**
 
-![prompts](https://img.shields.io/badge/prompts-847-ff713a) ![model](https://img.shields.io/badge/model-GPT%20Image%202.6-8a63d2) ![updated](https://img.shields.io/badge/updated-2026--12--25-2ea44f) ![license](https://img.shields.io/badge/license-CC%20BY%204.0-2bb3a3) [![awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![prompts](https://img.shields.io/badge/prompts-856-ff713a) ![model](https://img.shields.io/badge/model-GPT%20Image%202.6-8a63d2) ![updated](https://img.shields.io/badge/updated-2026--12--26-2ea44f) ![license](https://img.shields.io/badge/license-CC%20BY%204.0-2bb3a3) [![awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 精选 **AI 直出 GIF 动图** 提示词合集：表情包、反应图、快闪、品牌动效、氛围循环、像素风。自有示例都是用所列提示词原样生成的，未做任何后期修改；社区精选标注了来源并署名作者。
 
-> 🔄 **每日更新**：几乎每天新增 10 条我们实测的提示词，外加最多 10 条标注来源的 X 与网络社区精选，最近更新：**2026-12-25**。点 ⭐ Star 或 👀 Watch 第一时间看到新案例。
+> 🔄 **每日更新**：几乎每天新增 10 条我们实测的提示词，外加最多 10 条标注来源的 X 与网络社区精选，最近更新：**2026-12-26**。点 ⭐ Star 或 👀 Watch 第一时间看到新案例。
 >
 > 🎞️ **在线试用：** 把任意提示词粘贴到 [ViNano AI GIF Generator](https://vinano.ai/gif-generator)，输入文字或上传照片即可得到循环 GIF（由 GPT Image 2.6 驱动）。
 
@@ -25,9 +25,9 @@
 ## 目录
 
 - [这些 GIF 是怎么生成的](#这些-gif-是怎么生成的)
-- [表情包与贴纸](#表情包与贴纸) · 267 条提示词
+- [表情包与贴纸](#表情包与贴纸) · 270 条提示词
 - [快闪与品牌动效](#快闪与品牌动效) · 104 条提示词
-- [氛围循环动画](#氛围循环动画) · 186 条提示词
+- [氛围循环动画](#氛围循环动画) · 192 条提示词
 - [像素风与界面动效](#像素风与界面动效) · 119 条提示词
 - [科普讲解动图](#科普讲解动图) · 33 条提示词
 - [节日与祝福](#节日与祝福) · 33 条提示词
@@ -64,9 +64,67 @@ Animate it as a short, smooth, seamlessly looping GIF with clear motion between 
 
 ## 表情包与贴纸
 
-这里展示本分类最新的 12 条（共 267 条）。[查看全部 267 条 →](categories/stickers_zh.md)
+这里展示本分类最新的 12 条（共 270 条）。[查看全部 270 条 →](categories/stickers_zh.md)
 
-### 1. 铁皮机器人摇摆闪灯贴纸
+### 1. 水墨猛虎跃过墨圈
+
+<img src="gifs/ink-ring-tiger-leap.gif" alt="水墨猛虎跃过墨圈" width="360">
+
+<sub>12 帧 · 480×480 · 1.2s · GPT Image 2.6 (ChatGPT)</sub>
+
+📌 **来源：** [GifBunny Team on GifBunny](https://gifbunny.com/blog/how-to-make-gifs-with-chatgpt-images-2-6)
+
+**提示词**
+
+```text
+A powerful original orange tiger painted in expressive Chinese ink and
+saturated vermilion watercolor, on warm ivory rice paper. One dramatic
+leap cycle: crouch low, leap through a black ink ring with forelegs
+stretching far forward, land with a sweeping splash of ink beneath the
+paws, then gather back into the original crouch as the ink ring reforms.
+Strong readable silhouette, muscular full-body action, brushstroke energy
+rather than tiny facial motion. Fixed side three-quarter camera, full
+tiger and tail always visible with generous margins. Preserve stripe
+identity, four legs and coherent anatomy. Background paper stays still
+while the ink effects move. Seamless repeating GIF, no calligraphy, text
+or logos.
+```
+
+`tiger` `ink` `watercolor` `leap`
+
+### 2. 泳池边的墨镜救生猫
+
+<img src="gifs/poolside-lifeguard-cat.gif" alt="泳池边的墨镜救生猫" width="360">
+
+<sub>45 帧 · 480×480 · 5.4s · Kandinsky Video 1.1</sub>
+
+📌 **来源：** [ai-forever on GitHub](https://github.com/ai-forever/KandinskyVideo#1-text2video)
+
+**提示词**
+
+```text
+A cat wearing sunglasses and working as a lifeguard at a pool.
+```
+
+`cat` `sunglasses` `lifeguard` `pool`
+
+### 3. 熊猫独自逛街
+
+<img src="gifs/panda-solo-street-stroll.gif" alt="熊猫独自逛街" width="360">
+
+<sub>8 帧 · 480×480 · 2.7s · Text2Video-Zero</sub>
+
+📌 **来源：** [Picsart AI Research on GitHub](https://github.com/Picsart-AI-Research/Text2Video-Zero#text-to-video-1)
+
+**提示词**
+
+```text
+A panda walking alone down the street
+```
+
+`panda` `walk` `street`
+
+### 4. 铁皮机器人摇摆闪灯贴纸
 
 <img src="gifs/tin-robot-waddle-lamp.gif" alt="铁皮机器人摇摆闪灯贴纸" width="360">
 
@@ -82,7 +140,7 @@ A playful looping sticker of a chunky retro wind-up tin robot with round rivets,
 
 `robot` `tin toy` `light` `sticker`
 
-### 2. 瞌睡茶壶吹出蒸汽泡
+### 5. 瞌睡茶壶吹出蒸汽泡
 
 <img src="gifs/teapot-snooze-steam-bubble.gif" alt="瞌睡茶壶吹出蒸汽泡" width="360">
 
@@ -98,7 +156,7 @@ A sleepy butter-yellow teapot with a purple lid on lilac. The lid droops like an
 
 `teapot` `sleepy` `bubble` `sticker`
 
-### 3. 仙人掌坐着转椅下班
+### 6. 仙人掌坐着转椅下班
 
 <img src="gifs/desk-cactus-chair-escape.gif" alt="仙人掌坐着转椅下班" width="360">
 
@@ -114,7 +172,7 @@ A tiny lilac potted cactus with button eyes in a home office hops into a red rol
 
 `cactus` `office` `rolling chair` `clay`
 
-### 4. 穿雨靴的邮筒挥信打招呼
+### 7. 穿雨靴的邮筒挥信打招呼
 
 <img src="gifs/seafoam-mailbox-envelope-wave.gif" alt="穿雨靴的邮筒挥信打招呼" width="360">
 
@@ -130,7 +188,7 @@ A squat seafoam mailbox with red gumboots greets the viewer by raising its littl
 
 `mailbox` `greeting` `letter` `linocut`
 
-### 5. 小黄茶壶竖起大拇指
+### 8. 小黄茶壶竖起大拇指
 
 <img src="gifs/teapot-mitten-thumbs-up.gif" alt="小黄茶壶竖起大拇指" width="360">
 
@@ -146,7 +204,7 @@ A butter-yellow teapot character with a purple lid and small mitten hands stands
 
 `teapot` `thumbs up` `mitten` `sticker`
 
-### 6. 橙釉陶瓷章鱼伸懒腰
+### 9. 橙釉陶瓷章鱼伸懒腰
 
 <img src="gifs/ceramic-octopus-stretch-sticker.gif" alt="橙釉陶瓷章鱼伸懒腰" width="360">
 
@@ -162,7 +220,7 @@ A short square animated sticker of a glossy orange ceramic octopus with eight ru
 
 `octopus` `ceramic` `stretch` `sticker`
 
-### 7. 举叶欢呼短尾矮袋鼠贴纸
+### 10. 举叶欢呼短尾矮袋鼠贴纸
 
 <img src="gifs/quokka-leaf-cheer-bounce-sticker.gif" alt="举叶欢呼短尾矮袋鼠贴纸" width="360">
 
@@ -176,7 +234,7 @@ Cute flat-illustrated chibi smiling brown quokka holding a fresh green eucalyptu
 
 `quokka` `sticker` `cheer` `cute` `flat illustration`
 
-### 8. 歌剧舞台鼓气河豚飙高音
+### 11. 歌剧舞台鼓气河豚飙高音
 
 <img src="gifs/opera-pufferfish-high-note.gif" alt="歌剧舞台鼓气河豚飙高音" width="360">
 
@@ -192,7 +250,7 @@ A lemon-yellow pufferfish floats just above a lilac opera stage, wearing a tiny 
 
 `pufferfish` `clay` `opera` `sticker` `funny`
 
-### 9. 冬日袋熊呼出白气贴纸
+### 12. 冬日袋熊呼出白气贴纸
 
 <img src="gifs/wombat-frosty-breath-puff-sticker.gif" alt="冬日袋熊呼出白气贴纸" width="360">
 
@@ -206,53 +264,7 @@ Cute flat-vector chibi brown wombat wearing a knitted mustard beanie and red sca
 
 `wombat` `winter` `breath` `sticker` `chibi`
 
-### 10. 泳帽小海狮顶彩球回弹
-
-<img src="gifs/sea-lion-beach-ball-bounce.gif" alt="泳帽小海狮顶彩球回弹" width="360">
-
-<sub>9 帧 · 480×480 · 1.4s · GPT Image 2.6</sub>
-
-📌 **来源：** [RaphaelAI-OpenLab on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-sea-lion-ball-save/README.md)
-
-**提示词**
-
-```text
-A round blue sea lion in a tangerine swim cap stands on a pink pool deck. A striped beach ball drops into frame, taps its nose, and rebounds out along the same path while the seal dips and rises. Glossy inflatable toy aesthetic, strong silhouette, no captions, square reaction loop.
-```
-
-`sea lion` `beach ball` `toy` `reaction` `sticker`
-
-### 11. 穿雨靴苍鹭雨伞被吹翻
-
-<img src="gifs/heron-umbrella-wind-mishap.gif" alt="穿雨靴苍鹭雨伞被吹翻" width="360">
-
-<sub>9 帧 · 480×480 · 1.4s · GPT Image 2.6</sub>
-
-📌 **来源：** [RaphaelAI-OpenLab on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-heron-umbrella-mishap/README.md)
-
-**提示词**
-
-```text
-A blue heron wearing yellow rain boots and holding a tiny red umbrella on a mint backdrop. A gust flips the umbrella inside out, the heron freezes in embarrassment for one beat, then flicks it open again and takes the opening stance. Bold cut-paper sticker, fixed framing, no captions, repeating GIF.
-```
-
-`heron` `umbrella` `wind` `sticker` `cut-paper`
-
-### 12. 毛衣小獾吹热茶贴纸
-
-<img src="gifs/badger-sweater-tea-blow-sticker.gif" alt="毛衣小獾吹热茶贴纸" width="360">
-
-<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-19</sub>
-
-**提示词**
-
-```text
-A cute flat-illustrated badger wearing round glasses and a knitted red sweater holds a warm ceramic mug with both paws, gently blowing steam away and squinting with a happy smile, centered on a plain warm cream background, fixed camera, no cuts, no zoom.
-```
-
-`badger` `tea` `sticker` `cozy` `cute`
-
-**[查看本分类全部 267 条 →](categories/stickers_zh.md)**
+**[查看本分类全部 270 条 →](categories/stickers_zh.md)**
 
 ## 快闪与品牌动效
 
@@ -439,9 +451,108 @@ A seamless looping animated GIF of a glowing neon sign on a dark brick wall of a
 
 ## 氛围循环动画
 
-这里展示本分类最新的 12 条（共 186 条）。[查看全部 186 条 →](categories/loops_zh.md)
+这里展示本分类最新的 12 条（共 192 条）。[查看全部 192 条 →](categories/loops_zh.md)
 
-### 1. 铸造车间浇注铁水与飞溅火花
+### 1. 带环行星上的红色陨坑
+
+<img src="gifs/ringed-planet-red-crater.gif" alt="带环行星上的红色陨坑" width="360">
+
+<sub>16 帧 · 480×480 · 1.6s · GPT Image 2.6</sub>
+
+📌 **来源：** [Image-2 Team on Image-2](https://image-2.net/blog/gpt-image-2-6-gif-animation-tutorial/)
+
+**提示词**
+
+```text
+Looping GIF animation of a small cartoon planet with a tilted ring, rotating in place on a deep navy starry background.
+Flat illustration. A large red crater-spot on the planet's surface clearly travels from the left edge of the planet to the right edge across the frames, so the rotation is easy to see.
+The planet and ring stay centered and the same size.
+The last frame matches the first frame so the loop is seamless. No text.
+```
+
+`planet` `ring` `space` `illustration`
+
+### 2. 熊猫趴上原木台
+
+<img src="gifs/panda-rests-on-logs.gif" alt="熊猫趴上原木台" width="360">
+
+<sub>54 帧 · 480×270 · 5.4s · Open-Sora 2.0</sub>
+
+📌 **来源：** [HPC-AI Tech on GitHub](https://github.com/hpcaitech/Open-Sora#-latest-demo)
+
+**提示词**
+
+```text
+A panda bear with distinct black patches climbs and rests on a wooden log platform amid lush, natural foliage.
+```
+
+`panda` `logs` `forest` `rest`
+
+### 3. 林间蘑菇舞会
+
+<img src="gifs/forest-mushroom-disco.gif" alt="林间蘑菇舞会" width="360">
+
+<sub>65 帧 · 288×512 · 5.4s · Open-Sora 2.0</sub>
+
+📌 **来源：** [HPC-AI Tech on GitHub](https://github.com/hpcaitech/Open-Sora#-latest-demo)
+
+**提示词**
+
+```text
+A group of anthropomorphic mushrooms having a disco party in the middle of a dark enchanted forest, with glowing neon lights and exaggerated dance moves, their smooth textures and reflective surfaces emphasizing a comical 3D look.
+```
+
+`forest` `mushrooms` `disco` `glow`
+
+### 4. 雾街上的栗色奔马
+
+<img src="gifs/chestnut-horse-misty-street.gif" alt="雾街上的栗色奔马" width="360">
+
+<sub>8 帧 · 480×480 · 2.7s · Text2Video-Zero</sub>
+
+📌 **来源：** [Picsart AI Research on GitHub](https://github.com/Picsart-AI-Research/Text2Video-Zero#text-to-video-1)
+
+**提示词**
+
+```text
+A horse galloping on a street
+```
+
+`horse` `gallop` `street` `mist`
+
+### 5. 仰望向日葵花田
+
+<img src="gifs/sunflower-field-low-angle.gif" alt="仰望向日葵花田" width="360">
+
+<sub>16 帧 · 480×480 · 2.0s · Open-Sora 1.0</sub>
+
+📌 **来源：** [HPC-AI Tech on GitHub](https://github.com/hpcaitech/Open-Sora#-latest-demo)
+
+**提示词**
+
+```text
+The vibrant beauty of a sunflower field. The sunflowers, with their bright yellow petals and dark brown centers, are in full bloom, creating a stunning contrast against the green leaves and stems. The sunflowers are arranged in neat rows, creating a sense of order and symmetry. The sun is shining brightly, casting a warm glow on the flowers and highlighting their intricate details. The video is shot from a low angle, looking up at the sunflowers, which adds a sense of grandeur and awe to the scene. The sunflowers are the main focus of the video, with no other objects or people present. The video is a celebration of nature's beauty and the simple joy of a sunny day in the countryside.
+```
+
+`sunflowers` `field` `sunshine` `summer`
+
+### 6. 海崖下涌起的白浪
+
+<img src="gifs/surf-below-coastal-cliffs.gif" alt="海崖下涌起的白浪" width="360">
+
+<sub>16 帧 · 480×480 · 2.0s · Open-Sora 1.0</sub>
+
+📌 **来源：** [HPC-AI Tech on GitHub](https://github.com/hpcaitech/Open-Sora#-latest-demo)
+
+**提示词**
+
+```text
+A soaring drone footage captures the majestic beauty of a coastal cliff, its red and yellow stratified rock faces rich in color and against the vibrant turquoise of the sea. Seabirds can be seen taking flight around the cliff's precipices. As the drone slowly moves from different angles, the changing sunlight casts shifting shadows that highlight the rugged textures of the cliff and the surrounding calm sea. The water gently laps at the rock base and the greenery that clings to the top of the cliff, and the scene gives a sense of peaceful isolation at the fringes of the ocean. The video captures the essence of pristine natural beauty untouched by human structures.
+```
+
+`coast` `cliffs` `waves` `aerial`
+
+### 7. 铸造车间浇注铁水与飞溅火花
 
 <img src="gifs/foundry-molten-iron-pour.gif" alt="铸造车间浇注铁水与飞溅火花" width="360">
 
@@ -457,7 +568,7 @@ A dark iron foundry: a heavy steel ladle tips and a glowing stream of molten met
 
 `foundry` `molten metal` `sparks` `industrial`
 
-### 2. 纸雕北极兔抬头看极光
+### 8. 纸雕北极兔抬头看极光
 
 <img src="gifs/arctic-hare-aurora-diorama.gif" alt="纸雕北极兔抬头看极光" width="360">
 
@@ -473,7 +584,7 @@ A white arctic hare beside frosted spruce seedlings turns its head upward while 
 
 `hare` `aurora` `snow` `paper art`
 
-### 3. 炉边盖着被子熟睡的毛毡小羊
+### 9. 炉边盖着被子熟睡的毛毡小羊
 
 <img src="gifs/felt-sheep-quilt-stove.gif" alt="炉边盖着被子熟睡的毛毡小羊" width="360">
 
@@ -489,7 +600,7 @@ A hand-sewn felt sheep sleeps in a wicker chair beneath a teal quilt, beside a s
 
 `felt` `sheep` `stove` `cabin`
 
-### 4. 书桌黄铜太阳系仪循环
+### 10. 书桌黄铜太阳系仪循环
 
 <img src="gifs/brass-orrery-study-lamp-loop.gif" alt="书桌黄铜太阳系仪循环" width="360">
 
@@ -503,7 +614,7 @@ Miniature antique brass desktop orrery with tiny painted marble planets orbiting
 
 `orrery` `brass` `study` `ambient` `loop`
 
-### 5. 晨雾高山红色缆车穿松林
+### 11. 晨雾高山红色缆车穿松林
 
 <img src="gifs/alpine-funicular-dawn-fog.gif" alt="晨雾高山红色缆车穿松林" width="360">
 
@@ -519,7 +630,7 @@ A little ruby funicular crosses an alpine viaduct at dawn; mist parts as its war
 
 `train` `funicular` `alpine` `fog` `gouache`
 
-### 6. 蓝调时刻公交站玻璃雨滴
+### 12. 蓝调时刻公交站玻璃雨滴
 
 <img src="gifs/bus-shelter-raindrops-bokeh.gif" alt="蓝调时刻公交站玻璃雨滴" width="360">
 
@@ -535,99 +646,7 @@ Blue-hour rain on the slanted glass of an empty bus shelter, lit by distant viol
 
 `rain` `cinemagraph` `blue hour` `bokeh` `loop`
 
-### 7. 深夜版画工坊滚筒上墨
-
-<img src="gifs/late-night-printmaker-roller.gif" alt="深夜版画工坊滚筒上墨" width="360">
-
-<sub>9 帧 · 480×480 · 1.4s · GPT Image 2.6</sub>
-
-📌 **来源：** [RaphaelAI-OpenLab on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-late-night-print-room/README.md)
-
-**提示词**
-
-```text
-A quiet illustration of a late-night printmaker in striped sleeves rolling turquoise ink onto a small block at a cluttered desk. The roller rocks forward and back, a warm pendant light stays centered, and a few leaves move behind the studio window. Pastel pencils and blue shadows, fixed frame, no text, loop.
-```
-
-`printmaking` `cozy` `studio` `illustration` `loop`
-
-### 8. 水墨丹顶鹤池畔俯身涟漪
-
-<img src="gifs/ink-wash-crane-pond-bow.gif" alt="水墨丹顶鹤池畔俯身涟漪" width="360">
-
-<sub>9 帧 · 480×480 · 1.4s · GPT Image 2.6</sub>
-
-📌 **来源：** [RaphaelAI-OpenLab on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-ink-crane-bows/README.md)
-
-**提示词**
-
-```text
-A black ink-wash crane with a vermilion crown bows once at a reed-fringed pond, sending one ring of ink outward. The ripples fade into the textured ivory paper as the crane straightens. Reserve empty paper above the bird, retain expressive brush edges, no seals or calligraphy, looping locked scene.
-```
-
-`ink wash` `crane` `pond` `ripples` `loop`
-
-### 9. 冬溪木水车缓缓转动循环
-
-<img src="gifs/wooden-waterwheel-frost-stream-loop.gif" alt="冬溪木水车缓缓转动循环" width="360">
-
-<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-20</sub>
-
-**提示词**
-
-```text
-Cozy hand-painted gouache landscape of a small rustic wooden waterwheel turning steadily beside a mossy stone mill over a clear winter creek, shimmering water droplets dripping off each paddle into gentle ripples below while a few soft snowflakes drift across the cool twilight sky. Fixed wide camera, no cuts, no zoom, no text.
-```
-
-`waterwheel` `winter` `creek` `gouache` `loop`
-
-### 10. 核桃壳里打盹的迷你小龙
-
-<img src="gifs/pocket-dragon-walnut-snooze.gif" alt="核桃壳里打盹的迷你小龙" width="360">
-
-<sub>9 帧 · 480×480 · 1.4s · GPT Image 2.6</sub>
-
-📌 **来源：** [RaphaelAI-OpenLab on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-pocket-dragon-snooze/README.md)
-
-**提示词**
-
-```text
-A tiny moss-green dragon sleeps curled inside an empty walnut shell, with both wings folded and one little horn visible. Its side rises and falls and a firefly circles just above it once. Make it feel like a macro photograph of a handmade miniature. No text or camera drift. Short quiet loop.
-```
-
-`dragon` `walnut` `miniature` `firefly` `loop`
-
-### 11. 糖果色娃娃机抓月牙玩偶
-
-<img src="gifs/arcade-claw-plush-victory.gif" alt="糖果色娃娃机抓月牙玩偶" width="360">
-
-<sub>9 帧 · 480×480 · 1.4s · GPT Image 2.6</sub>
-
-📌 **来源：** [RaphaelAI-OpenLab on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-arcade-claw-victory/README.md)
-
-**提示词**
-
-```text
-View a chunky arcade claw through the glass of a miniature candy-colored cabinet. It descends to pick up one plush crescent, carries it toward the prize chute, and reappears overhead for a loop. Peach and blue toy-brick palette, locked front camera, distinct claw motion, blank cabinet panels, no text.
-```
-
-`arcade` `claw machine` `plush` `toy` `loop`
-
-### 12. 雪夜温泉漂浮木桶
-
-<img src="gifs/onsen-wooden-bucket-steam-loop.gif" alt="雪夜温泉漂浮木桶" width="360">
-
-<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-19</sub>
-
-**提示词**
-
-```text
-An outdoor stone hot spring pool at winter dusk where a small hinoki wooden bucket bobs gently on the dark rippling water, soft white steam curls upward and light snowflakes drift down past snowy rocks, calm painterly illustration, fixed camera, no cuts, no zoom.
-```
-
-`onsen` `hot spring` `winter` `steam` `loop`
-
-**[查看本分类全部 186 条 →](categories/loops_zh.md)**
+**[查看本分类全部 192 条 →](categories/loops_zh.md)**
 
 ## 像素风与界面动效
 
