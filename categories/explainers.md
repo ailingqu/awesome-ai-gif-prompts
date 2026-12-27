@@ -1,8 +1,40 @@
-# Science & Explainers · 33 prompts
+# Science & Explainers · 35 prompts
 
 [← README](../README.md)
 
-### 1. Fixed Pulley Weight Lift Explainer
+### 1. Scan a QR Code in Three Steps
+
+<img src="../gifs/phone-qr-scan-steps.gif" alt="Scan a QR Code in Three Steps" width="360">
+
+<sub>3 frames · 480×482 · 2.7s · GPT Image 2.6</sub>
+
+📌 **Source:** [AI-Bridge Lab on note](https://note.com/doerstokyo_kb/n/nd71142ba2b9b)
+
+**Prompt**
+
+```text
+スマートフォンでQRコードを読み取る手順を、3コマのループGIFにしてください。1コマ目はカメラアプリを開く場面、2コマ目はQRコードにカメラを向ける場面、3コマ目は画面にリンクが表示される場面です。シンプルなフラットイラストにして、各コマの左上に「1」「2」「3」の番号を入れてください。
+```
+
+`phone` `qr` `tutorial` `diagram`
+
+### 2. Expense Claim in Four Steps
+
+<img src="../gifs/expense-claim-paper-trail.gif" alt="Expense Claim in Four Steps" width="360">
+
+<sub>9 frames · 480×158 · 2.5s · GPT Image 2.6 (ChatGPT)</sub>
+
+📌 **Source:** [WEEL（ウィール）メディア編集部 on WEEL](https://weel.co.jp/media/innovator/chatgpt-gif/)
+
+**Prompt**
+
+```text
+新人研修で使う、経費精算の流れを説明する動く図解GIFを作ってください。「申請」→「上長承認」→「経理確認」→「振込」の4ステップを左から右に並べ、矢印に沿って書類のアイコンが順番に進んでいくアニメーションにしてください。各ステップの文字は日本語で正確に表示し、背景は白のフラットデザインにしてください。
+```
+
+`expenses` `document` `workflow` `japanese`
+
+### 3. Fixed Pulley Weight Lift Explainer
 
 <img src="../gifs/fixed-pulley-weight-lift-explainer.gif" alt="Fixed Pulley Weight Lift Explainer" width="360">
 
@@ -16,7 +48,7 @@ Clean flat-vector science diagram on a warm off-white paper background showing a
 
 `physics` `pulley` `diagram` `explainer` `mechanics`
 
-### 2. Newton's Cradle Momentum Transfer
+### 4. Newton's Cradle Momentum Transfer
 
 <img src="../gifs/newton-cradle-momentum-explainer.gif" alt="Newton's Cradle Momentum Transfer" width="360">
 
@@ -30,7 +62,7 @@ Clean flat-vector physics diagram on a solid off-white background: a sleek dark-
 
 `physics` `newton cradle` `momentum` `explainer` `diagram`
 
-### 3. Tuning Fork Sound Waves
+### 5. Tuning Fork Sound Waves
 
 <img src="../gifs/tuning-fork-sound-wave-explainer.gif" alt="Tuning Fork Sound Waves" width="360">
 
@@ -44,7 +76,7 @@ Clean flat vector science diagram on a soft off-white background showing a silve
 
 `sound waves` `physics` `explainer` `diagram` `vector`
 
-### 4. How the Moon Makes Tides
+### 6. How the Moon Makes Tides
 
 <img src="../gifs/moon-tides-pull-explainer.gif" alt="How the Moon Makes Tides" width="360">
 
@@ -58,7 +90,7 @@ Simple flat science diagram, the Moon slowly circles a blue Earth and a light bl
 
 `tides` `moon` `science` `diagram`
 
-### 5. Greenhouse Effect
+### 7. Greenhouse Effect
 
 <img src="../gifs/greenhouse-effect-heat-trap-explainer.gif" alt="Greenhouse Effect" width="360">
 
@@ -72,7 +104,7 @@ A clean flat science diagram of the Earth's surface under a thin atmosphere laye
 
 `science` `climate` `diagram` `explainer`
 
-### 6. Day and Night on Earth
+### 8. Day and Night on Earth
 
 <img src="../gifs/earth-day-night-terminator-explainer.gif" alt="Day and Night on Earth" width="360">
 
@@ -86,7 +118,7 @@ A clean flat educational animation of the Earth rotating slowly in space with th
 
 `earth` `rotation` `day night` `science`
 
-### 7. Volcano Cutaway: Magma Rises
+### 9. Volcano Cutaway: Magma Rises
 
 <img src="../gifs/volcano-magma-chamber-explainer.gif" alt="Volcano Cutaway: Magma Rises" width="360">
 
@@ -102,7 +134,7 @@ A clean flat cutaway diagram of a volcano on a light background: an orange magma
 
 `volcano` `diagram` `science` `cutaway` `education`
 
-### 8. Convection in a Pot of Water
+### 10. Convection in a Pot of Water
 
 <img src="../gifs/heat-convection-pot-explainer.gif" alt="Convection in a Pot of Water" width="360">
 
@@ -116,7 +148,7 @@ Clean flat science explainer illustration of a cutaway glass pot of water on a s
 
 `convection` `heat` `physics` `science` `explainer`
 
-### 9. Lemon Battery Lights an LED
+### 11. Lemon Battery Lights an LED
 
 <img src="../gifs/lemon-battery-led-explainer.gif" alt="Lemon Battery Lights an LED" width="360">
 
@@ -130,7 +162,7 @@ Clean science explainer illustration of a halved lemon on a white desk with a co
 
 `explainer` `science` `electricity` `lemon`
 
-### 10. Bee Pollination
+### 12. Bee Pollination
 
 <img src="../gifs/bee-pollination-flower-explainer.gif" alt="Bee Pollination" width="360">
 
@@ -144,7 +176,7 @@ Flat educational illustration of a honeybee landing on a large yellow flower in 
 
 `science` `bee` `pollination` `explainer`
 
-### 11. How a Snowflake Grows
+### 13. How a Snowflake Grows
 
 <img src="../gifs/snowflake-hexagon-growth-explainer.gif" alt="How a Snowflake Grows" width="360">
 
@@ -158,7 +190,7 @@ Flat vector science illustration on a dark navy background: a tiny ice dot in th
 
 `science` `snowflake` `crystal` `explainer`
 
-### 12. Earth Tilt and Seasons
+### 14. Earth Tilt and Seasons
 
 <img src="../gifs/earth-axial-tilt-seasons.gif" alt="Earth Tilt and Seasons" width="360">
 
@@ -172,7 +204,7 @@ Simple flat diagram on a dark navy background: a glowing yellow Sun in the cente
 
 `earth` `seasons` `astronomy` `diagram`
 
-### 13. Moon Phases Orbit Explainer
+### 15. Moon Phases Orbit Explainer
 
 <img src="../gifs/moon-phases-orbit-explainer.gif" alt="Moon Phases Orbit Explainer" width="360">
 
@@ -186,7 +218,7 @@ Simple flat diagram on a navy background with the Earth in the center and the Mo
 
 `moon` `astronomy` `diagram` `science`
 
-### 14. Magnetic Field Lines Forming
+### 16. Magnetic Field Lines Forming
 
 <img src="../gifs/magnet-field-lines.gif" alt="Magnetic Field Lines Forming" width="360">
 
@@ -200,7 +232,7 @@ Simple science diagram of a red and blue bar magnet on white paper: scattered ir
 
 `physics` `magnet` `science` `diagram`
 
-### 15. How a Submarine Dives and Surfaces
+### 17. How a Submarine Dives and Surfaces
 
 <img src="../gifs/submarine-dive-surface-explainer.gif" alt="How a Submarine Dives and Surfaces" width="360">
 
@@ -216,7 +248,7 @@ Simple science diagram of a red and blue bar magnet on white paper: scattered ir
 
 `science` `submarine` `buoyancy` `diagram` `chinese`
 
-### 16. Light Bulb Halo Pulse
+### 18. Light Bulb Halo Pulse
 
 <img src="../gifs/light-bulb-halo-pulse.gif" alt="Light Bulb Halo Pulse" width="360">
 
@@ -232,7 +264,7 @@ A single centered minimalist light bulb, its soft golden halo gently pulsing bri
 
 `explainer` `light-bulb` `minimal`
 
-### 17. Luminol Chemiluminescence Vortex
+### 19. Luminol Chemiluminescence Vortex
 
 <img src="../gifs/luminol-beaker-vortex.gif" alt="Luminol Chemiluminescence Vortex" width="360">
 
@@ -252,7 +284,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `chemistry` `luminol` `experiment` `science`
 
-### 18. Osaka Castle Construction Process
+### 20. Osaka Castle Construction Process
 
 <img src="../gifs/osaka-castle-construction.gif" alt="Osaka Castle Construction Process" width="360">
 
@@ -268,7 +300,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `castle` `construction` `history` `process`
 
-### 19. Water Cycle Classroom Diagram
+### 21. Water Cycle Classroom Diagram
 
 <img src="../gifs/water-cycle-classroom-diagram.gif" alt="Water Cycle Classroom Diagram" width="360">
 
@@ -286,7 +318,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `water-cycle` `education` `flat-design` `diagram` `chinese-labels`
 
-### 20. Paper invoice to spreadsheet via AI, 4 panels
+### 22. Paper invoice to spreadsheet via AI, 4 panels
 
 <img src="../gifs/invoice-ai-scan-flow.gif" alt="Paper invoice to spreadsheet via AI, 4 panels" width="360">
 
@@ -302,7 +334,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `workflow` `business` `japanese`
 
-### 21. Seed sprouting in a soil cutaway
+### 23. Seed sprouting in a soil cutaway
 
 <img src="../gifs/seed-sprout-soil-cutaway.gif" alt="Seed sprouting in a soil cutaway" width="360">
 
@@ -318,7 +350,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `science` `plant` `education`
 
-### 22. Annual revenue bar chart growing
+### 24. Annual revenue bar chart growing
 
 <img src="../gifs/revenue-bar-chart-grow.gif" alt="Annual revenue bar chart growing" width="360">
 
@@ -334,7 +366,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `chart` `business` `data`
 
-### 23. Sicilian Defense chess opening
+### 25. Sicilian Defense chess opening
 
 <img src="../gifs/sicilian-defense-chess.gif" alt="Sicilian Defense chess opening" width="360">
 
@@ -350,7 +382,7 @@ A simple animation of the Sicilian Defense opening on a chess board, flat vector
 
 `chess` `opening` `diagram`
 
-### 24. Speaker sound waves
+### 26. Speaker sound waves
 
 <img src="../gifs/sound-wave-speaker.gif" alt="Speaker sound waves" width="360">
 
@@ -364,7 +396,7 @@ Side view diagram of a loudspeaker whose cone pushes in and out, sending evenly 
 
 `sound` `physics` `waves`
 
-### 25. Photosynthesis in a leaf
+### 27. Photosynthesis in a leaf
 
 <img src="../gifs/photosynthesis-leaf-flow.gif" alt="Photosynthesis in a leaf" width="360">
 
@@ -378,7 +410,7 @@ Simple science diagram of a green leaf: yellow sun rays enter from the top, blue
 
 `photosynthesis` `biology` `diagram`
 
-### 26. Seesaw lever balance
+### 28. Seesaw lever balance
 
 <img src="../gifs/seesaw-lever-balance.gif" alt="Seesaw lever balance" width="360">
 
@@ -392,7 +424,7 @@ A simple wooden seesaw on a triangle pivot tips one way as a heavy block drops o
 
 `lever` `physics` `simple-machines`
 
-### 27. Prism splits light
+### 29. Prism splits light
 
 <img src="../gifs/prism-rainbow-split.gif" alt="Prism splits light" width="360">
 
@@ -406,7 +438,7 @@ A white beam of light enters a glass triangular prism and fans out into a rainbo
 
 `light` `prism` `physics`
 
-### 28. Planets orbit the sun
+### 30. Planets orbit the sun
 
 <img src="../gifs/solar-system-orbit.gif" alt="Planets orbit the sun" width="360">
 
@@ -420,7 +452,7 @@ A flat top-down diagram of a glowing sun with four colorful planets moving along
 
 `solar-system` `astronomy` `diagram`
 
-### 29. Beating heart diagram
+### 31. Beating heart diagram
 
 <img src="../gifs/heart-pump-diagram.gif" alt="Beating heart diagram" width="360">
 
@@ -434,7 +466,7 @@ A friendly simplified anatomical heart in red and blue squeezes and relaxes in a
 
 `heart` `biology` `infographic`
 
-### 30. Bean sprouting underground
+### 32. Bean sprouting underground
 
 <img src="../gifs/bean-roots-cutaway.gif" alt="Bean sprouting underground" width="360">
 
@@ -448,7 +480,7 @@ A cutaway of a soil pot shows a bean seed splitting open, a root reaching down a
 
 `plant` `germination` `biology`
 
-### 31. Moon phases
+### 33. Moon phases
 
 <img src="../gifs/moon-phases-cycle.gif" alt="Moon phases" width="360">
 
@@ -462,7 +494,7 @@ A single moon centered in a square frame of dark starry sky goes through its pha
 
 `moon` `astronomy` `science`
 
-### 32. Water cycle
+### 34. Water cycle
 
 <img src="../gifs/water-cycle-loop.gif" alt="Water cycle" width="360">
 
@@ -476,7 +508,7 @@ A friendly cutaway landscape showing the water cycle: vapor rises from a lake, g
 
 `water-cycle` `science` `diagram`
 
-### 33. Pendulum swing
+### 35. Pendulum swing
 
 <img src="../gifs/pendulum-swing-trace.gif" alt="Pendulum swing" width="360">
 

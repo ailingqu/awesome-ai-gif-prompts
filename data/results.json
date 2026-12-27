@@ -9192,5 +9192,171 @@
     "generatedAt": "2026-12-26",
     "via": "source",
     "bytes": 531553
+  },
+  "armadillo-shy-curl": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 658222,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-27",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "harbor-bell-buoy-rock": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 825658,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-27",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "midnight-paper-party-blower": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 384148,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-27",
+    "seconds": null,
+    "via": "Google Flow"
+  },
+  "pink-grapefruit-juicer": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 636760,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-27",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "pixel-arcade-skeeball": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 393596,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-27",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "vinano-clapperboard-snap": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 400327,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-27",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "expense-claim-paper-trail": {
+    "width": 480,
+    "height": 158,
+    "frames": 9,
+    "durationMs": 2500,
+    "model": "GPT Image 2.6 (ChatGPT)",
+    "generatedAt": "2026-12-27",
+    "via": "source",
+    "bytes": 246464
+  },
+  "blue-robot-salute-ok": {
+    "width": 412,
+    "height": 412,
+    "frames": 9,
+    "durationMs": 1250,
+    "model": "GPT Image 2.6 (ChatGPT)",
+    "generatedAt": "2026-12-27",
+    "via": "source",
+    "bytes": 324858
+  },
+  "gold-bow-lid-bounce": {
+    "width": 480,
+    "height": 378,
+    "frames": 9,
+    "durationMs": 1830,
+    "model": "GPT Image 2.6 Sunburst",
+    "generatedAt": "2026-12-27",
+    "via": "source",
+    "bytes": 685272
+  },
+  "plush-fan-twin-glow-sticks": {
+    "width": 480,
+    "height": 480,
+    "frames": 6,
+    "durationMs": 910,
+    "model": "GPT Image 2.6 Flare",
+    "generatedAt": "2026-12-27",
+    "via": "source",
+    "bytes": 530185
+  },
+  "plush-bear-apology-nod": {
+    "width": 480,
+    "height": 480,
+    "frames": 6,
+    "durationMs": 1160,
+    "model": "GPT Image 2.6 Flare",
+    "generatedAt": "2026-12-27",
+    "via": "source",
+    "bytes": 556204
+  },
+  "lemon-yellow-wink-ok": {
+    "width": 357,
+    "height": 356,
+    "frames": 12,
+    "durationMs": 1910,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-27",
+    "via": "source",
+    "bytes": 253060
+  },
+  "phone-qr-scan-steps": {
+    "width": 480,
+    "height": 482,
+    "frames": 3,
+    "durationMs": 2660,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-27",
+    "via": "source",
+    "bytes": 162568
+  },
+  "pixel-strawberry-hat-hop": {
+    "width": 358,
+    "height": 358,
+    "frames": 12,
+    "durationMs": 2000,
+    "model": "GPT Image 2.6 (ChatGPT)",
+    "generatedAt": "2026-12-27",
+    "via": "source",
+    "bytes": 546321
+  },
+  "orange-tabby-cookie-nudge": {
+    "width": 358,
+    "height": 358,
+    "frames": 12,
+    "durationMs": 3000,
+    "model": "GPT Image 2.6 (ChatGPT)",
+    "generatedAt": "2026-12-27",
+    "via": "source",
+    "bytes": 772856
+  },
+  "fox-peekaboo-teal-mug": {
+    "width": 480,
+    "height": 480,
+    "frames": 7,
+    "durationMs": 1080,
+    "model": "GPT Image 2.6 Sunburst",
+    "generatedAt": "2026-12-27",
+    "via": "source",
+    "bytes": 241364
   }
 }

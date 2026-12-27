@@ -12034,6 +12034,272 @@
         "author": "Image-2 Team",
         "profile_url": "https://image-2.net/"
       }
+    },
+    {
+      "id": "midnight-paper-party-blower",
+      "category": "holidays",
+      "title": "Midnight Party Blower",
+      "title_zh": "午夜派对纸吹龙",
+      "prompt": "A striped gold and coral paper party blower lies sideways on a midnight-blue New Year table sprinkled with tiny foil stars. Its tightly curled paper tongue unfurls to the right and rolls itself back up. Overhead stop-motion cut paper, plenty of empty space on both sides. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "new-year",
+        "party",
+        "paper",
+        "stars"
+      ]
+    },
+    {
+      "id": "pink-grapefruit-juicer",
+      "category": "food",
+      "title": "Grapefruit on a Glass Juicer",
+      "title_zh": "粉红西柚榨汁",
+      "prompt": "A single pink grapefruit half rests cut side down on the ribbed cone of a clear glass citrus juicer. The fruit twists a quarter turn and two rivulets of pink juice run down the glass into the trough. Bright side view on a sunlit blush counter, tight food photograph with the whole juicer in frame. No hands. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "grapefruit",
+        "juicer",
+        "citrus",
+        "breakfast"
+      ]
+    },
+    {
+      "id": "armadillo-shy-curl",
+      "category": "stickers",
+      "title": "Armadillo Hides Its Nose",
+      "title_zh": "犰狳害羞蜷成球",
+      "prompt": "A tiny three-banded armadillo with a honey-colored shell and blush cheeks stands in profile on a plain sky-blue background. It tucks its snout and tail under the shell and curls into a neat ball. Chunky clay sticker with clean rounded plates, centered with a soft contact shadow. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "armadillo",
+        "shy",
+        "clay",
+        "curl"
+      ]
+    },
+    {
+      "id": "pixel-arcade-skeeball",
+      "category": "pixel-ui",
+      "title": "Pixel Ball Hits the High Ring",
+      "title_zh": "像素滚球入环",
+      "prompt": "A straight-on 16-bit arcade ball ramp fills a dark violet cabinet. One lime ball rolls up the center lane, hops off the lip and drops neatly through the small top ring. The rim flashes yellow on contact. Symmetrical stepped scoring rings, chunky pixels, no lettering or scores. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "pixel",
+        "arcade",
+        "ball",
+        "ramp"
+      ]
+    },
+    {
+      "id": "harbor-bell-buoy-rock",
+      "category": "loops",
+      "title": "Bell Buoy in Winter Swell",
+      "title_zh": "冬港钟形浮标",
+      "prompt": "A solitary red bell buoy sits in the middle of a slate-blue winter harbor. A low swell tips the buoy to one side, and the little brass bell inside its open frame swings the opposite way. Distant snow-covered breakwater held still. Wide gouache seascape with crisp red reflections. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "winter",
+        "harbor",
+        "buoy",
+        "gouache"
+      ]
+    },
+    {
+      "id": "vinano-clapperboard-snap",
+      "category": "flash",
+      "title": "ViNano Clapperboard Snap",
+      "title_zh": "ViNano 场记板合拍",
+      "prompt": "A matte black film clapperboard stands centered against a solid butter-yellow studio background. The only lettering is \"ViNano\" in large clear white type on the stationary board. The raised striped top bar snaps shut once, sending two small white impact lines out from the right corner. Bold graphic poster style. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "vinano",
+        "cinema",
+        "clapperboard",
+        "snap"
+      ]
+    },
+    {
+      "id": "expense-claim-paper-trail",
+      "category": "explainers",
+      "title": "Expense Claim in Four Steps",
+      "title_zh": "报销单流转四步图",
+      "prompt": "新人研修で使う、経費精算の流れを説明する動く図解GIFを作ってください。「申請」→「上長承認」→「経理確認」→「振込」の4ステップを左から右に並べ、矢印に沿って書類のアイコンが順番に進んでいくアニメーションにしてください。各ステップの文字は日本語で正確に表示し、背景は白のフラットデザインにしてください。",
+      "tags": [
+        "expenses",
+        "document",
+        "workflow",
+        "japanese"
+      ],
+      "source": {
+        "platform": "WEEL",
+        "author": "WEEL（ウィール）メディア編集部",
+        "url": "https://weel.co.jp/media/innovator/chatgpt-gif/",
+        "profile_url": "https://weel.co.jp/media/"
+      }
+    },
+    {
+      "id": "blue-robot-salute-ok",
+      "category": "stickers",
+      "title": "Blue Robot Salutes and Signs OK",
+      "title_zh": "蓝色机器人敬礼比 OK",
+      "prompt": "社内チャットで使う「了解です！」のリアクションGIFを作ってください。キャラクターは、丸いフォルムの青いロボットのマスコット。笑顔で敬礼したあと、右手でOKサインを出す動きにしてください。背景は白で、継ぎ目なくループするようにしてください。",
+      "tags": [
+        "robot",
+        "salute",
+        "ok",
+        "japanese"
+      ],
+      "source": {
+        "platform": "WEEL",
+        "author": "WEEL（ウィール）メディア編集部",
+        "url": "https://weel.co.jp/media/innovator/chatgpt-gif/",
+        "profile_url": "https://weel.co.jp/media/"
+      }
+    },
+    {
+      "id": "gold-bow-lid-bounce",
+      "category": "product",
+      "title": "Black Gift Box with a Bouncing Gold Bow",
+      "title_zh": "黑色礼盒金蝴蝶结轻弹",
+      "prompt": "SCENE: A plain cream background with a soft shadow under the gift box.\n\nSUBJECT: A square black gift box with a matte finish and a separate lid. A wide gold satin ribbon wraps around the box and ties into a large, shiny bow on top of the lid.\n\nMOTION: The lid lifts a little, then drops back onto the box with a small bounce, and the bow wobbles as it lands. The movement ends the way it starts, so the loop repeats without a jump. The box base and the background stay still.\n\nART STYLE: Clean product photography. Soft studio light from the upper left, a slight top-down angle, and the box in the center of the frame.\n\nCONSTRAINTS: One gift box only. The lid stays closed enough to hide what is inside. No text, logos, or extra decorations.",
+      "tags": [
+        "gift",
+        "box",
+        "bow",
+        "ribbon"
+      ],
+      "source": {
+        "platform": "OpenArt",
+        "author": "Sameer Sohail",
+        "url": "https://openart.ai/blog/gpt-image-2-6-prompt-guide/",
+        "profile_url": "https://openart.ai/blog/authors/sameer-sohail/"
+      }
+    },
+    {
+      "id": "plush-fan-twin-glow-sticks",
+      "category": "stickers",
+      "title": "Plush Fan Waving Two Glow Sticks",
+      "title_zh": "粉发玩偶挥舞双荧光棒",
+      "prompt": "ピンクの髪のデフォルメした女の子のぬいぐるみが、両手に持った水色のペンライトを左右に振るループGIF。背景はうすい紫のグラデーション。動くのは腕とペンライトだけ。最後のコマは最初と同じ。実在の人物には似せない。文字は入れない。",
+      "tags": [
+        "plush",
+        "glowsticks",
+        "cheer"
+      ],
+      "source": {
+        "platform": "AimanaVo",
+        "author": "さくら",
+        "url": "https://aimanavo.com/c/sakuchan/a/bQHKXODwps0zXg",
+        "profile_url": "https://aimanavo.com/c/sakuchan"
+      }
+    },
+    {
+      "id": "plush-bear-apology-nod",
+      "category": "stickers",
+      "title": "Teddy Bear Dips Its Head in Apology",
+      "title_zh": "泰迪熊低头致歉",
+      "prompt": "やさしいパステルピンクの無地の背景の中央に、茶色いくまのぬいぐるみが正面を向いて座っている、ループするGIF用の画像を作ってください。\n動くのはくまの頭だけで、ぺこりとおじぎをして「ごめんね」と謝る動きにします。体と手足と背景は止めたままです。\n前半で頭をゆっくり下げ、後半で同じ速さで元の位置に戻ります。いちばん深く下がっているのは真ん中のコマです。\n最後のコマは最初のコマと同じ形にして、切れ目なくループさせます。\n文字は入れず、実在のキャラクターには似せません。",
+      "tags": [
+        "teddy",
+        "apology",
+        "bow",
+        "plush"
+      ],
+      "source": {
+        "platform": "AimanaVo",
+        "author": "さくら",
+        "url": "https://aimanavo.com/c/sakuchan/a/bQHKXODwps0zXg",
+        "profile_url": "https://aimanavo.com/c/sakuchan"
+      }
+    },
+    {
+      "id": "lemon-yellow-wink-ok",
+      "category": "stickers",
+      "title": "Yellow Mascot Winks and Gives a Thumbs-Up",
+      "title_zh": "小黄球眨眼点赞",
+      "prompt": "丸い体の黄色いキャラクターが、親指を立てて「OK!」と笑うループGIFを作ってください。背景は白一色にして、キャラクターだけを動かしてください。1コマ目だけでも「OK」の意味が伝わる絵にしてください。",
+      "tags": [
+        "wink",
+        "ok",
+        "thumbs-up",
+        "mascot"
+      ],
+      "source": {
+        "platform": "note",
+        "author": "AI-Bridge Lab",
+        "url": "https://note.com/doerstokyo_kb/n/nd71142ba2b9b",
+        "profile_url": "https://note.com/doerstokyo_kb"
+      }
+    },
+    {
+      "id": "phone-qr-scan-steps",
+      "category": "explainers",
+      "title": "Scan a QR Code in Three Steps",
+      "title_zh": "手机扫码三步图",
+      "prompt": "スマートフォンでQRコードを読み取る手順を、3コマのループGIFにしてください。1コマ目はカメラアプリを開く場面、2コマ目はQRコードにカメラを向ける場面、3コマ目は画面にリンクが表示される場面です。シンプルなフラットイラストにして、各コマの左上に「1」「2」「3」の番号を入れてください。",
+      "tags": [
+        "phone",
+        "qr",
+        "tutorial",
+        "diagram"
+      ],
+      "source": {
+        "platform": "note",
+        "author": "AI-Bridge Lab",
+        "url": "https://note.com/doerstokyo_kb/n/nd71142ba2b9b",
+        "profile_url": "https://note.com/doerstokyo_kb"
+      }
+    },
+    {
+      "id": "pixel-strawberry-hat-hop",
+      "category": "pixel-ui",
+      "title": "Strawberry Hat Hop in a Pixel Garden",
+      "title_zh": "像素花园里的草莓帽跳跃",
+      "prompt": "Create an adorable animated pixel art GIF featuring\nan original tiny Japanese kawaii character.\n\nCharacter:\nA chubby little pixel girl with rosy cheeks,\na large strawberry-shaped hat, a butter-yellow\npinafore dress, and tiny brown shoes.\n\nScene:\nA dreamy pastel pink garden with a small white\nflower, soft cream-colored ground, and delicate\npixel decorations.\n\nAnimation:\nThe little girl bends her knees, jumps happily\ninto the air, and lands with a soft bounce.\nHer strawberry hat bobs gently, her dress sways,\nand the nearby flower wiggles.\n\nStyle:\nCharming Japanese indie-game pixel art,\ncrisp 16-bit-inspired pixels, pastel colors,\nexpressive character animation, and cozy\nretro-game aesthetics.\n\nCreate a seamless looping animated GIF,\napproximately 2 seconds long.\n\nUse 12 distinct animation frames.\nKeep the character design consistent.\nFixed camera, square 1:1 composition.\n\nNo text, no watermark, no realistic textures.\nDeliver an actual animated GIF.",
+      "tags": [
+        "pixel",
+        "strawberry",
+        "jump",
+        "garden"
+      ],
+      "source": {
+        "platform": "PhotoGrid",
+        "author": "rachel",
+        "url": "https://www.photogrid.app/blog/gpt-image-2-6/",
+        "profile_url": "https://www.photogrid.app/blog/author/racheljupiterpalace-ai/"
+      }
+    },
+    {
+      "id": "orange-tabby-cookie-nudge",
+      "category": "stickers",
+      "title": "Tabby Nudges a Cookie off the Table",
+      "title_zh": "橘猫把饼干推下桌",
+      "prompt": "Create a funny, seamless looping GIF of a fluffy, round-faced orange tabby cat sitting at a pale wooden kitchen table.\n\nA small cookie rests near the table’s edge. The cat slowly reaches out with one paw and gently pushes the cookie until it falls.\n\nThe cat suddenly freezes, opens its eyes wide, and looks straight at the camera with an innocent expression.\n\nUse soft morning light, realistic fur texture, and a cozy pastel kitchen background.\n\nKeep the cat’s face and body consistent. Use a fixed camera, smooth paw movement, and a natural looping transition. Export as a GIF.",
+      "tags": [
+        "tabby",
+        "cookie",
+        "mischief"
+      ],
+      "source": {
+        "platform": "PhotoGrid",
+        "author": "rachel",
+        "url": "https://www.photogrid.app/blog/gpt-image-2-6/",
+        "profile_url": "https://www.photogrid.app/blog/author/racheljupiterpalace-ai/"
+      }
+    },
+    {
+      "id": "fox-peekaboo-teal-mug",
+      "category": "stickers",
+      "title": "Fox Playing Peekaboo in a Teal Mug",
+      "title_zh": "蓝绿色马克杯里捉迷藏的小狐狸",
+      "prompt": "Seven-frame looping sticker of one orange foxwith pointed ears playing peekaboo in a teal mug. The large plain ceramic mug fills the lower half, fixed in exactly the same spot and size in every frame. 1. Mug alone, fox fully hidden inside. 2. Just ear tips. 3. Eyes peeking over the rim. 4. Full happy face and paws high above the rim. 5. Eyes at rim again. 6. Ear tips only. 7. Empty mug looks exactly like frame one. Fixed camera. Bold ink outlines, flat colors, pale cream background. No text, numbers or decorations.",
+      "tags": [
+        "fox",
+        "peekaboo",
+        "mug",
+        "sticker"
+      ],
+      "source": {
+        "platform": "nanoodle",
+        "author": "nanoodle",
+        "url": "https://nanoodle.com/guide/examples/one-prompt-looping-gif",
+        "profile_url": "https://nanoodle.com/"
+      }
     }
   ]
 }
