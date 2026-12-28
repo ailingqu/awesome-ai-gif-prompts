@@ -9358,5 +9358,182 @@
     "generatedAt": "2026-12-27",
     "via": "source",
     "bytes": 241364
+  },
+  "green-concertina-bellows": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 764699,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-28",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "hummingbird-sage-hover": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 609746,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-28",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "lacquer-top-new-year": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 505361,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-28",
+    "seconds": null,
+    "via": "Google Flow"
+  },
+  "lychee-shell-split": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 564293,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-28",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "pixel-midnight-monorail": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 633080,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-28",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "sundown-linen-breeze": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 624994,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-28",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "vinano-marquee-chase": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 520391,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-28",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "fox-laptop-ship-it": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1830,
+    "model": "GPT Image 2.6 Flare",
+    "generatedAt": "2026-12-28",
+    "via": "source",
+    "bytes": 935266
+  },
+  "coffee-robot-loading": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1830,
+    "model": "GPT Image 2.6 Sunburst",
+    "generatedAt": "2026-12-28",
+    "via": "source",
+    "bytes": 727281
+  },
+  "penguin-one-more-bug": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1830,
+    "model": "GPT Image 2.6 Flare",
+    "generatedAt": "2026-12-28",
+    "via": "source",
+    "bytes": 608796
+  },
+  "friday-mode-office-shades": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1830,
+    "model": "GPT Image 2.6 Flare",
+    "generatedAt": "2026-12-28",
+    "via": "source",
+    "bytes": 981142
+  },
+  "gray-cat-sure-side-eye": {
+    "width": 480,
+    "height": 480,
+    "frames": 9,
+    "durationMs": 1830,
+    "model": "GPT Image 2.6 Sunburst",
+    "generatedAt": "2026-12-28",
+    "via": "source",
+    "bytes": 1184418
+  },
+  "snug-box-ear-twitch": {
+    "width": 439,
+    "height": 440,
+    "frames": 8,
+    "durationMs": 2000,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-28",
+    "via": "source",
+    "bytes": 1024294
+  },
+  "gym-dumpling-squash": {
+    "width": 439,
+    "height": 440,
+    "frames": 8,
+    "durationMs": 2000,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-28",
+    "via": "source",
+    "bytes": 531490
+  },
+  "office-cactus-tie-nod": {
+    "width": 439,
+    "height": 438,
+    "frames": 8,
+    "durationMs": 2000,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-28",
+    "via": "source",
+    "bytes": 607226
+  },
+  "star-bow-fluffy-wave": {
+    "width": 309,
+    "height": 414,
+    "frames": 12,
+    "durationMs": 1660,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-28",
+    "via": "source",
+    "bytes": 551403
+  },
+  "laughing-kitten-garden-hop": {
+    "width": 414,
+    "height": 406,
+    "frames": 9,
+    "durationMs": 1080,
+    "model": "GPT Image 2.6",
+    "generatedAt": "2026-12-28",
+    "via": "source",
+    "bytes": 672706
   }
 }

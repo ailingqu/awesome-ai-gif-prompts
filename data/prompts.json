@@ -12300,6 +12300,287 @@
         "url": "https://nanoodle.com/guide/examples/one-prompt-looping-gif",
         "profile_url": "https://nanoodle.com/"
       }
+    },
+    {
+      "id": "lacquer-top-new-year",
+      "category": "holidays",
+      "title": "New Year Lacquer Top",
+      "title_zh": "新年漆绘陀螺",
+      "prompt": "A red lacquer spinning top with a cream spiral on its broad shoulder spins on a gold floor. Its tip stays at the center as the stem tilts in a small circle. Two flat pine sprigs frame the scene from the corners like a woodblock New Year card. Wide view, the whole top visible. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "top",
+        "new-year",
+        "lacquer",
+        "spiral"
+      ]
+    },
+    {
+      "id": "green-concertina-bellows",
+      "category": "product",
+      "title": "Pocket Concertina in Motion",
+      "title_zh": "袖珍六角手风琴开合",
+      "prompt": "A small hexagonal concertina with green wooden ends and bright cream pleated bellows stands on a dark teal tabletop. The two ends ease apart horizontally, opening the accordion folds, then squeeze together. Front product view in soft studio light, lots of space at either side, no hands or labels. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "concertina",
+        "bellows",
+        "instrument",
+        "studio"
+      ]
+    },
+    {
+      "id": "lychee-shell-split",
+      "category": "food",
+      "title": "Lychee Peels Open",
+      "title_zh": "荔枝裂壳露白",
+      "prompt": "One ripe pink lychee sits in a shallow mint saucer. Its pebbly shell splits down the middle and the two halves bend outward, revealing a glossy white sphere of fruit. Close food photograph in warm window light. Keep the entire fruit centered and the saucer still, no hands. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "lychee",
+        "fruit",
+        "peel",
+        "macro"
+      ]
+    },
+    {
+      "id": "pixel-midnight-monorail",
+      "category": "pixel-ui",
+      "title": "Last Monorail Home",
+      "title_zh": "像素夜归单轨列车",
+      "prompt": "A short silver monorail with glowing amber windows glides from left to right along an elevated rail across a snowy midnight town. Its warm reflection travels across the canal below. Flat side view, chunky 16-bit pixels, dark indigo rooftops and a small crescent moon, broad panorama. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "monorail",
+        "pixel",
+        "night",
+        "canal"
+      ]
+    },
+    {
+      "id": "sundown-linen-breeze",
+      "category": "loops",
+      "title": "Laundry in the Evening Breeze",
+      "title_zh": "暮风吹起晾衣绳上的床单",
+      "prompt": "A square saffron bedsheet hangs by two wooden pegs from a horizontal clothesline against a pale lavender evening sky. A breeze lifts the loose lower hem in a slow rolling wave and lets it fall. Wide side view, both pegs steady, fine paper grain and long violet shadows in a gouache painting. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "laundry",
+        "cloth",
+        "breeze",
+        "gouache"
+      ]
+    },
+    {
+      "id": "hummingbird-sage-hover",
+      "category": "loops",
+      "title": "Hummingbird at Red Sage",
+      "title_zh": "蜂鸟悬停采蜜",
+      "prompt": "A jewel-green hummingbird hovers in profile just left of a single scarlet sage blossom against a smooth dark olive background. Its wings beat in translucent arcs as it leans forward to sip nectar, then draws back. Slow-motion wildlife photography, full bird visible with room for its wings. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "hummingbird",
+        "flower",
+        "wildlife",
+        "hover"
+      ]
+    },
+    {
+      "id": "vinano-marquee-chase",
+      "category": "flash",
+      "title": "ViNano Marquee Lights",
+      "title_zh": "ViNano 灯牌跑马灯",
+      "prompt": "A horizontal red theater marquee hangs in the middle of a midnight blue wall. The only text is \"ViNano\" in large, crisp ivory letters. A ripple of light travels around the border of round golden bulbs while the letters remain fixed. Straight-on graphic poster composition, entire sign visible. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "vinano",
+        "theater",
+        "marquee",
+        "bulbs"
+      ]
+    },
+    {
+      "id": "fox-laptop-ship-it",
+      "category": "stickers",
+      "title": "Ship It! A Fox Celebrates at Its Laptop",
+      "title_zh": "小狐狸举爪庆祝上线",
+      "prompt": "Create a looping reaction GIF meme. A cheerful small orange fox at a laptop\nraises both paws in a tiny celebration, blinks, then returns to its starting\npose. Clean flat illustration, cream background, fixed camera. The bold dark\ncaption SHIP IT stays completely still and readable throughout. Seamless\nloop, consistent character.",
+      "tags": [
+        "fox",
+        "code",
+        "laptop",
+        "celebration"
+      ],
+      "source": {
+        "platform": "RouteMux Docs",
+        "url": "https://routemux.com/docs/images/gpt-image-2-6",
+        "author": "RouteMux",
+        "profile_url": "https://routemux.com/docs"
+      }
+    },
+    {
+      "id": "coffee-robot-loading",
+      "category": "stickers",
+      "title": "Coffee Robot Wakes Up",
+      "title_zh": "咖啡机器人缓缓开机",
+      "prompt": "Create a looping reaction GIF meme. A sleepy round purple robot holding a\ncoffee mug slowly opens its eyes, lifts the mug a little, and returns to the\nstarting pose. Minimal flat illustration on a pale lavender background,\nfixed camera. The caption LOADING stays completely still and readable\nthroughout. Smooth seamless loop, consistent character.",
+      "tags": [
+        "robot",
+        "coffee",
+        "loading",
+        "wakeup"
+      ],
+      "source": {
+        "platform": "RouteMux Docs",
+        "url": "https://routemux.com/docs/images/gpt-image-2-6",
+        "author": "RouteMux",
+        "profile_url": "https://routemux.com/docs"
+      }
+    },
+    {
+      "id": "penguin-one-more-bug",
+      "category": "stickers",
+      "title": "A Penguin Spots One More Bug",
+      "title_zh": "企鹅程序员又发现一只虫",
+      "prompt": "Create a square looping reaction GIF meme. An original small round penguin wearing\nround glasses sits at a laptop, looking pleased. One tiny lime-green cartoon bug\npops up beside the laptop; the penguin slowly side-eyes it, then the bug ducks away\nand the penguin returns to the initial pose. Clean bold 2D comic illustration, navy\noutlines, pale blue background, centered composition, fixed camera. Across the top,\nlarge dark lettering reads exactly ONE MORE BUG and remains completely still and\nreadable in every frame. One character, one small bug, subtle motion, seamless loop.\nNo other text, logos or watermarks.",
+      "tags": [
+        "penguin",
+        "laptop",
+        "bug",
+        "coding"
+      ],
+      "source": {
+        "platform": "RouteMux Docs",
+        "url": "https://routemux.com/docs/images/gpt-image-2-6",
+        "author": "RouteMux",
+        "profile_url": "https://routemux.com/docs"
+      }
+    },
+    {
+      "id": "friday-mode-office-shades",
+      "category": "stickers",
+      "title": "Friday Mode in Sunglasses",
+      "title_zh": "橘猫戴上墨镜进入周五模式",
+      "prompt": "Create a square looping reaction GIF meme. An original chubby orange office cat in a\ntiny loose blue necktie sits at a desk. The cat lowers black sunglasses over its\neyes, makes a tiny satisfied head nod, then lifts the glasses and returns to its\ninitial pose. Bold sticker-like 2D illustration with thick clean outlines, warm\npeach background, centered composition, fixed camera. The large dark caption FRIDAY\nMODE is fixed across the top, exactly those words, crisp and motionless in every\nframe. Only the glasses, one paw and head move. Seamless loop. No other text, logos\nor watermarks.",
+      "tags": [
+        "office",
+        "friday",
+        "sunglasses",
+        "tabby"
+      ],
+      "source": {
+        "platform": "RouteMux Docs",
+        "url": "https://routemux.com/docs/images/gpt-image-2-6",
+        "author": "RouteMux",
+        "profile_url": "https://routemux.com/docs"
+      }
+    },
+    {
+      "id": "gray-cat-sure-side-eye",
+      "category": "avatars",
+      "title": "A Skeptical Glance from a Gray Cat",
+      "title_zh": "灰猫眯眼表示怀疑",
+      "prompt": "Create a square looping reaction GIF meme. Close-up portrait of an original fluffy\nround gray cat with expressive amber eyes. It looks straight ahead, slowly narrows\none eye and glances sideways with gentle skepticism, then blinks and returns to the\ninitial expression. Tactile soft clay-like 3D illustration, lilac studio background,\nsoft even light, fixed camera, no camera movement. Big dark lettering across the top\nreads exactly SURE and stays perfectly still and legible in every frame. Tiny\ncontrolled facial animation, consistent face, seamless loop. No other text, logos or\nwatermarks.",
+      "tags": [
+        "cat",
+        "skeptical",
+        "side-eye",
+        "portrait"
+      ],
+      "source": {
+        "platform": "RouteMux Docs",
+        "url": "https://routemux.com/docs/images/gpt-image-2-6",
+        "author": "RouteMux",
+        "profile_url": "https://routemux.com/docs"
+      }
+    },
+    {
+      "id": "snug-box-ear-twitch",
+      "category": "stickers",
+      "title": "One Ear Twitch in a Tiny Box",
+      "title_zh": "小纸箱里的胖猫动了动耳朵",
+      "prompt": "Создай зацикленный GIF: очень упитанный полосатый кот с абсолютно серьёзной мордой сидит в явно маленькой картонной коробке. \nБока нависают над краями, но кот выглядит довольным своим выбором. Реалистичная шерсть, простой светлый фон, мягкий дневной свет, квадратная композиция. \nВсё неподвижно, кроме одного уха: оно слегка отклоняется назад и возвращается в исходное положение. Один небольшой жест за цикл около двух секунд. \nКоробка не деформируется, кот не меняет позу и размер, камера неподвижна. \nПереход к следующему повтору без скачка. Верни анимированный файл GIF, без текста.",
+      "tags": [
+        "tabby",
+        "box",
+        "ear",
+        "twitch"
+      ],
+      "source": {
+        "platform": "Habr",
+        "url": "https://habr.com/ru/companies/study_ai/articles/1106702/",
+        "author": "StudyAI",
+        "profile_url": "https://habr.com/ru/users/StudyAI/"
+      }
+    },
+    {
+      "id": "gym-dumpling-squash",
+      "category": "food",
+      "title": "A Dumpling Works Out",
+      "title_zh": "戴发带的饺子做深蹲",
+      "prompt": "Создай короткий зацикленный GIF в стиле качественной объёмной предметной иллюстрации. \nОдин крупный пельмень в красной спортивной повязке лежит на маленьком синем гимнастическом коврике. \nУ него нет лица, рук и ног. Комизм — в нелепой серьёзности этой сцены. \nЕдинственное движение: пельмень чуть сжимается по высоте и расправляется до исходной формы, будто делает самое ленивое упражнение в мире. \nОснование остаётся на месте, складки теста и повязка сохраняются. \nПростой светлый фон, мягкий свет, фиксированная камера, квадратный кадр. \nОдин мягкий цикл около двух секунд, без скачка при повторе. \nНужен готовый анимированный GIF без текста.",
+      "tags": [
+        "dumpling",
+        "headband",
+        "exercise",
+        "mat"
+      ],
+      "source": {
+        "platform": "Habr",
+        "url": "https://habr.com/ru/companies/study_ai/articles/1106702/",
+        "author": "StudyAI",
+        "profile_url": "https://habr.com/ru/users/StudyAI/"
+      }
+    },
+    {
+      "id": "office-cactus-tie-nod",
+      "category": "stickers",
+      "title": "A Necktied Cactus Nods Along",
+      "title_zh": "系领带的仙人掌开会点头",
+      "prompt": "Создай зацикленный GIF: маленький круглый кактус в терракотовом горшке. \nНа передней стенке горшка закреплён узкий синий галстук, будто растение собралось на деловую встречу. \nНадписей нет. Минималистичная реалистичная предметная сцена на светлом столе, мягкий дневной свет. \nЕдинственное движение: верхушка кактуса очень немного склоняется вперёд и возвращается, как усталый кивок. \nГоршок, галстук и основание растения неподвижны, колючки не исчезают и не удлиняются. \nБез лица и человеческих конечностей. Камера зафиксирована. \nКороткий плавный цикл около двух секунд, без рывка и задержки на стыке. \nВыдай анимированный GIF.",
+      "tags": [
+        "cactus",
+        "tie",
+        "meeting",
+        "nod"
+      ],
+      "source": {
+        "platform": "Habr",
+        "url": "https://habr.com/ru/companies/study_ai/articles/1106702/",
+        "author": "StudyAI",
+        "profile_url": "https://habr.com/ru/users/StudyAI/"
+      }
+    },
+    {
+      "id": "star-bow-fluffy-wave",
+      "category": "stickers",
+      "title": "A Fluffy Wave with a Star Bow",
+      "title_zh": "星星蝴蝶结小团子挥手",
+      "prompt": "【丸い耳と大きな瞳が特徴】の【ふわふわした小さな動物キャラクター】が、【可愛く手を振る】GIFアニメーションを作ってください。\nキャラクターの顔・色・体型・デザインは、すべてのコマで統一してください。\n指定した動作や表情がわかりやすく伝わるようにしてください。\n背景はシンプルにして、短い動きが自然につながるループGIFにしてください。\n手足や顔が不自然に変形しないように注意してください。",
+      "tags": [
+        "fluffy",
+        "wave",
+        "bow",
+        "star"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/mezi_creator/n/n4cfe6b87bd3b",
+        "author": "Mezi.",
+        "profile_url": "https://note.com/mezi_creator"
+      }
+    },
+    {
+      "id": "laughing-kitten-garden-hop",
+      "category": "loops",
+      "title": "A Laughing Kitten Bounds in the Sun",
+      "title_zh": "花园里笑着蹦跳的小猫",
+      "prompt": "猫が笑いながら飛び跳ねる、ループするGIFを作って",
+      "tags": [
+        "kitten",
+        "jump",
+        "garden",
+        "laughter"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/raikaandrei/n/n925bba75d590",
+        "author": "Raika & Rei｜AIと仲良くなるための等身大ログ",
+        "profile_url": "https://note.com/raikaandrei"
+      }
     }
   ]
 }
