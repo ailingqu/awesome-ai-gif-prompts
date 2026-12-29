@@ -12581,6 +12581,312 @@
         "author": "Raika & Rei｜AIと仲良くなるための等身大ログ",
         "profile_url": "https://note.com/raikaandrei"
       }
+    },
+    {
+      "id": "new-year-mochi-balance",
+      "category": "holidays",
+      "title": "A Wobbly Mandarin on New Year Mochi",
+      "title_zh": "新年镜饼上的小橘子",
+      "prompt": "Two round white rice cakes are stacked on a red lacquer stand, with one small mandarin and a single green leaf balanced on top. The mandarin rocks gently left and right, its leaf bobbing to a stop. Japanese New Year postcard in cut paper, pale jade background, entire stack centered with wide margins. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "new-year",
+        "kagami-mochi",
+        "mandarin",
+        "balance"
+      ]
+    },
+    {
+      "id": "toucan-beak-clack",
+      "category": "avatars",
+      "title": "Toucan Clacks Its Beak",
+      "title_zh": "巨嘴鸟合喙眨眼",
+      "prompt": "A black toucan with a tangerine bill and a sky-blue eye ring faces left in profile. It opens its long beak, snaps it shut and blinks. Crisp screen-printed portrait on solid coral, full bill and crown well inside the central area, background fills the frame. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "toucan",
+        "beak",
+        "blink",
+        "portrait"
+      ]
+    },
+    {
+      "id": "mint-stapler-click",
+      "category": "product",
+      "title": "Mint Stapler Click",
+      "title_zh": "薄荷绿订书机按合",
+      "prompt": "A mint enamel stapler sits sideways on a peach studio table. Its long hinged top presses down against the chrome base, then springs back open. A sheet of ivory paper rests between the jaws. Soft product lighting with a sharp contact shadow. Whole stapler centered, no hands, no text. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "stapler",
+        "spring",
+        "stationery",
+        "studio"
+      ]
+    },
+    {
+      "id": "fortune-cookie-crack",
+      "category": "food",
+      "title": "Fortune Cookie Opens",
+      "title_zh": "幸运饼干裂开",
+      "prompt": "A single golden fortune cookie rests in the center of a cobalt blue plate. A fine crack travels across the crisp fold, then the two halves ease apart to expose a narrow strip of blank white paper. Overhead food photograph, a few crumbs between the halves, no hands or writing. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "cookie",
+        "fortune",
+        "paper",
+        "crack"
+      ]
+    },
+    {
+      "id": "sliding-compression-wave",
+      "category": "explainers",
+      "title": "A Compression Wave in a Spring",
+      "title_zh": "弹簧中的压缩波",
+      "prompt": "A long horizontal silver coil spring stretches between two fixed posts on a midnight blue background. One tight cluster of compressed coils travels from the left end to the right while each section behind it opens back up. Clear side-view physics animation with fine white highlights. The spring stays straight and fully in frame, no text. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "spring",
+        "compression",
+        "wave",
+        "physics"
+      ]
+    },
+    {
+      "id": "comb-jelly-rainbow-combs",
+      "category": "loops",
+      "title": "Comb Jelly Light Chase",
+      "title_zh": "栉水母的彩虹光带",
+      "prompt": "A translucent oval comb jelly hangs perfectly centered in deep black water. Fine rainbow lights ripple down the curved ribs of its clear body in parallel rows. A close aquarium view with tiny suspended specks, generous dark space around the entire animal, no long tentacles. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "comb-jelly",
+        "ocean",
+        "refraction",
+        "rainbow"
+      ]
+    },
+    {
+      "id": "tiny-sailboat-bottle",
+      "category": "loops",
+      "title": "A Breeze Inside a Bottle",
+      "title_zh": "瓶中帆船迎风",
+      "prompt": "A clear glass bottle lies on its side on a sunlit oak shelf. Inside, a tiny wooden sloop with a red triangular sail rocks gently on miniature blue waves while the bottle remains perfectly still. Hand-built seaside diorama, cork at the right, the whole bottle centered against a cream wall. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "sailboat",
+        "glass",
+        "diorama",
+        "waves"
+      ]
+    },
+    {
+      "id": "vinano-luggage-tag-flip",
+      "category": "flash",
+      "title": "ViNano Luggage Tag Flip",
+      "title_zh": "ViNano 行李牌翻面",
+      "prompt": "A large rectangular yellow luggage tag hangs by a short leather strap against a solid dark green wall. The blank back turns halfway around its vertical axis to reveal the front with the single word \"ViNano\" printed in bold black letters. The tag settles facing the viewer. Centered graphic animation with clear space on every side. Fixed camera, no cuts, no zoom.",
+      "tags": [
+        "vinano",
+        "travel",
+        "tag",
+        "flip"
+      ]
+    },
+    {
+      "id": "sale-badge-pulse",
+      "category": "flash",
+      "title": "Pulsing SALE Badge",
+      "title_zh": "红色促销徽章放大回弹",
+      "prompt": "A round red badge with the white word SALE gently pulses once. Plain white background, flat design, seamless loop.",
+      "tags": [
+        "sale",
+        "badge",
+        "promo",
+        "typography"
+      ],
+      "source": {
+        "platform": "CVY.AI",
+        "url": "https://cvy.ai/blog/gpt-image-2-6-gif",
+        "author": "CVY.AI",
+        "profile_url": "https://cvy.ai/"
+      }
+    },
+    {
+      "id": "watercolor-flowers-open-window",
+      "category": "loops",
+      "title": "A Breeze in the Windowsill Bouquet",
+      "title_zh": "微风拂过窗台花束",
+      "prompt": "窓辺に飾った小さな花が、そよ風でゆっくり揺れるGIFを作ってください。やさしい水彩画風で、カメラは固定。自然にループさせてください。",
+      "tags": [
+        "flowers",
+        "breeze",
+        "watercolor",
+        "window"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/fine_dietes580/n/nbf96f3fa4146",
+        "author": "ぱそみん｜IT講師×AIクリエイター",
+        "profile_url": "https://note.com/fine_dietes580"
+      }
+    },
+    {
+      "id": "blue-robot-hello-placard",
+      "category": "stickers",
+      "title": "Robot Tilts a Hello Sign",
+      "title_zh": "蓝色机器人举牌问好",
+      "prompt": "青いロボットが『Hello』と書かれた看板を持つ、約3秒のループGIF",
+      "tags": [
+        "robot",
+        "hello",
+        "sign",
+        "greeting"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/butterflyhead/n/n579649edaba0",
+        "author": "Keota",
+        "profile_url": "https://note.com/butterflyhead"
+      }
+    },
+    {
+      "id": "rubber-duck-sunset-swell",
+      "category": "loops",
+      "title": "Rubber Duck on Sunset Waves",
+      "title_zh": "夕阳浪尖的小黄鸭",
+      "prompt": "Impressionist style, a yellow rubber duck floating on the wave on the sunset",
+      "tags": [
+        "duck",
+        "sunset",
+        "waves",
+        "impressionism"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/AILab-CVC/VideoCrafter",
+        "author": "AILab-CVC",
+        "profile_url": "https://github.com/AILab-CVC"
+      }
+    },
+    {
+      "id": "white-goat-rocky-perch",
+      "category": "avatars",
+      "title": "Mountain Goat Looks Around",
+      "title_zh": "岩石上的白山羊转头张望",
+      "prompt": "Goat standing over a rock",
+      "tags": [
+        "goat",
+        "mountain",
+        "rock",
+        "portrait"
+      ],
+      "source": {
+        "platform": "VideoGuide",
+        "url": "https://videoguide2025.github.io/",
+        "author": "Dohun Lee, Bryan S Kim, Geon Yeong Park, Jong Chul Ye",
+        "profile_url": "https://github.com/DoHunLee1/VideoGuide"
+      },
+      "tips": "This is the second GIF in the original AnimateDiff (RCNZcartoon) pair. The project page lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy was resized and compressed.",
+      "tips_zh": "此处选用原页 AnimateDiff (RCNZcartoon) 这组示例中的第二张动图。项目页标注 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，本版做了缩放和压缩。"
+    },
+    {
+      "id": "airplane-window-river-bend",
+      "category": "loops",
+      "title": "River Bend Through a Cabin Window",
+      "title_zh": "透过舷窗看河湾",
+      "prompt": "View through window in airplane.",
+      "tags": [
+        "airplane",
+        "window",
+        "river",
+        "landscape"
+      ],
+      "source": {
+        "platform": "VideoGuide",
+        "url": "https://videoguide2025.github.io/",
+        "author": "Dohun Lee, Bryan S Kim, Geon Yeong Park, Jong Chul Ye",
+        "profile_url": "https://github.com/DoHunLee1/VideoGuide"
+      },
+      "tips": "This is the second GIF in the original AnimateDiff (RCNZcartoon) pair. The project page lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy was resized and compressed.",
+      "tips_zh": "此处选用原页 AnimateDiff (RCNZcartoon) 这组示例中的第二张动图。项目页标注 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，本版做了缩放和压缩。"
+    },
+    {
+      "id": "smoky-steak-grill-pan",
+      "category": "food",
+      "title": "Smoke Rises from a Grilled Steak",
+      "title_zh": "煎牛排冒起轻烟",
+      "prompt": "Grilling a steak on a pan grill.",
+      "tags": [
+        "steak",
+        "smoke",
+        "grill",
+        "cooking"
+      ],
+      "source": {
+        "platform": "VideoGuide",
+        "url": "https://videoguide2025.github.io/",
+        "author": "Dohun Lee, Bryan S Kim, Geon Yeong Park, Jong Chul Ye",
+        "profile_url": "https://github.com/DoHunLee1/VideoGuide"
+      },
+      "tips": "This is the second GIF in the original AnimateDiff (FilmVelvia) pair. The project page lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy was resized and compressed.",
+      "tips_zh": "此处选用原页 AnimateDiff (FilmVelvia) 这组示例中的第二张动图。项目页标注 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，本版做了缩放和压缩。"
+    },
+    {
+      "id": "cloud-bank-crosses-moon",
+      "category": "loops",
+      "title": "Clouds Drift Across the Full Moon",
+      "title_zh": "云层掠过满月",
+      "prompt": "Dark clouds overshadowing the full moon.",
+      "tags": [
+        "clouds",
+        "night",
+        "moon",
+        "sky"
+      ],
+      "source": {
+        "platform": "VideoGuide",
+        "url": "https://videoguide2025.github.io/",
+        "author": "Dohun Lee, Bryan S Kim, Geon Yeong Park, Jong Chul Ye",
+        "profile_url": "https://github.com/DoHunLee1/VideoGuide"
+      },
+      "tips": "This is the second GIF in the original AnimateDiff (FilmVelvia) pair. The project page lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy was resized and compressed.",
+      "tips_zh": "此处选用原页 AnimateDiff (FilmVelvia) 这组示例中的第二张动图。项目页标注 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，本版做了缩放和压缩。"
+    },
+    {
+      "id": "koala-forest-pianist",
+      "category": "avatars",
+      "title": "Koala at a Forest Piano",
+      "title_zh": "树袋熊林间弹琴",
+      "prompt": "A koala bear playing piano in the forest.",
+      "tags": [
+        "koala",
+        "piano",
+        "forest",
+        "music"
+      ],
+      "source": {
+        "platform": "VideoGuide",
+        "url": "https://videoguide2025.github.io/",
+        "author": "Dohun Lee, Bryan S Kim, Geon Yeong Park, Jong Chul Ye",
+        "profile_url": "https://github.com/DoHunLee1/VideoGuide"
+      },
+      "tips": "This is the second GIF in the original AnimateDiff (RealisticVision) pair. The project page lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy was resized and compressed.",
+      "tips_zh": "此处选用原页 AnimateDiff (RealisticVision) 这组示例中的第二张动图。项目页标注 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，本版做了缩放和压缩。"
+    },
+    {
+      "id": "mountainside-freight-cars",
+      "category": "loops",
+      "title": "Freight Cars Round a Mountain Bend",
+      "title_zh": "货运列车绕过山坡",
+      "prompt": "Cargo train traveling on the mountainside.",
+      "tags": [
+        "freight",
+        "train",
+        "mountain",
+        "rail"
+      ],
+      "source": {
+        "platform": "MotionPrompt",
+        "url": "https://motionprompt.github.io/",
+        "author": "Hyelin Nam, Jaemin Kim, Dohun Lee, Jong Chul Ye",
+        "profile_url": "https://github.com/HyelinNAM/MotionPrompt"
+      },
+      "tips": "This is the second GIF in the original LaVie pair. The project page lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy was resized and compressed.",
+      "tips_zh": "此处选用原页 LaVie 这组示例中的第二张动图。项目页标注 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，本版做了缩放和压缩。"
     }
   ]
 }

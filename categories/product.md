@@ -1,8 +1,22 @@
-# Product Showcase · 39 prompts
+# Product Showcase · 40 prompts
 
 [← README](../README.md)
 
-### 1. Pocket Concertina in Motion
+### 1. Mint Stapler Click
+
+<img src="../gifs/mint-stapler-click.gif" alt="Mint Stapler Click" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-29</sub>
+
+**Prompt**
+
+```text
+A mint enamel stapler sits sideways on a peach studio table. Its long hinged top presses down against the chrome base, then springs back open. A sheet of ivory paper rests between the jaws. Soft product lighting with a sharp contact shadow. Whole stapler centered, no hands, no text. Fixed camera, no cuts, no zoom.
+```
+
+`stapler` `spring` `stationery` `studio`
+
+### 2. Pocket Concertina in Motion
 
 <img src="../gifs/green-concertina-bellows.gif" alt="Pocket Concertina in Motion" width="360">
 
@@ -16,7 +30,7 @@ A small hexagonal concertina with green wooden ends and bright cream pleated bel
 
 `concertina` `bellows` `instrument` `studio`
 
-### 2. Black Gift Box with a Bouncing Gold Bow
+### 3. Black Gift Box with a Bouncing Gold Bow
 
 <img src="../gifs/gold-bow-lid-bounce.gif" alt="Black Gift Box with a Bouncing Gold Bow" width="360">
 
@@ -40,7 +54,7 @@ CONSTRAINTS: One gift box only. The lid stays closed enough to hide what is insi
 
 `gift` `box` `bow` `ribbon`
 
-### 3. Twin-Lens Reflex Camera Turntable
+### 4. Twin-Lens Reflex Camera Turntable
 
 <img src="../gifs/twin-lens-camera-turntable.gif" alt="Twin-Lens Reflex Camera Turntable" width="360">
 
@@ -56,7 +70,7 @@ A vintage twin-lens reflex camera stands on a seamless light-grey backdrop and r
 
 `camera` `turntable` `product` `photography`
 
-### 4. Sage Moka Pot Espresso Brew
+### 5. Sage Moka Pot Espresso Brew
 
 <img src="../gifs/moka-pot-espresso-brew-product.gif" alt="Sage Moka Pot Espresso Brew" width="360">
 
@@ -70,7 +84,7 @@ Minimalist studio product shot of a matte sage-green octagonal aluminum moka cof
 
 `product` `moka pot` `coffee` `espresso` `studio`
 
-### 5. Mint Vintage Typewriter Carriage
+### 6. Mint Vintage Typewriter Carriage
 
 <img src="../gifs/vintage-typewriter-carriage-product.gif" alt="Mint Vintage Typewriter Carriage" width="360">
 
@@ -84,7 +98,7 @@ Minimalist studio product shot on a soft warm-gray seamless backdrop: a compact 
 
 `typewriter` `vintage` `product` `mechanical` `studio`
 
-### 6. Clockwork Tin Crab Walk
+### 7. Clockwork Tin Crab Walk
 
 <img src="../gifs/clockwork-crab-tin-walk.gif" alt="Clockwork Tin Crab Walk" width="360">
 
@@ -100,7 +114,7 @@ A toy clockwork crab assembled from copper tin and turquoise enamel takes four s
 
 `clockwork` `tin toy` `crab` `mechanical` `loop`
 
-### 7. Manual Coffee Grinder Crank
+### 8. Manual Coffee Grinder Crank
 
 <img src="../gifs/manual-coffee-grinder-crank-product.gif" alt="Manual Coffee Grinder Crank" width="360">
 
@@ -114,7 +128,7 @@ Minimalist product shot of a matte black and walnut manual coffee grinder center
 
 `coffee grinder` `product` `minimal` `studio` `walnut`
 
-### 8. Trail Bottle Colorways Flash
+### 9. Trail Bottle Colorways Flash
 
 <img src="../gifs/trail-bottle-colorway-flash.gif" alt="Trail Bottle Colorways Flash" width="360">
 
@@ -130,7 +144,7 @@ A compact ribbed aluminum trail bottle centered on a stationary plinth. Flash fr
 
 `product` `bottle` `colorways` `flash` `editorial`
 
-### 9. Sea Salt Soap Launch Loop
+### 10. Sea Salt Soap Launch Loop
 
 <img src="../gifs/sea-salt-soap-plinth-cuts.gif" alt="Sea Salt Soap Launch Loop" width="360">
 
@@ -146,7 +160,7 @@ A pale blue rectangular bar of unbranded sea-salt soap turns slowly on a sand-co
 
 `product` `soap` `turntable` `match cut` `minimal`
 
-### 10. Wooden Music Box Opening
+### 11. Wooden Music Box Opening
 
 <img src="../gifs/music-box-lid-open-gears-product.gif" alt="Wooden Music Box Opening" width="360">
 
@@ -160,7 +174,7 @@ Product shot of a polished walnut music box on a cream backdrop, its lid slowly 
 
 `music box` `product` `wood` `gift`
 
-### 11. Ski Goggles Lens Shine
+### 12. Ski Goggles Lens Shine
 
 <img src="../gifs/ski-goggles-lens-reflection-product.gif" alt="Ski Goggles Lens Shine" width="360">
 
@@ -174,7 +188,7 @@ A pair of unbranded ski goggles with a mirrored orange lens rests on fresh snow,
 
 `product` `ski goggles` `winter` `reflection`
 
-### 12. Sneaker Slow Turntable
+### 13. Sneaker Slow Turntable
 
 <img src="../gifs/sneaker-sole-spin-product-shot.gif" alt="Sneaker Slow Turntable" width="360">
 
@@ -188,7 +202,7 @@ A single white-and-mint running sneaker floats centered on a seamless light gray
 
 `sneaker` `product` `turntable` `studio`
 
-### 13. Mechanical Watch Movement Macro
+### 14. Mechanical Watch Movement Macro
 
 <img src="../gifs/mechanical-watch-gears-tick-macro.gif" alt="Mechanical Watch Movement Macro" width="360">
 
@@ -202,7 +216,7 @@ A macro product shot of an open mechanical watch movement on a dark slate surfac
 
 `watch` `gears` `macro` `product` `luxury`
 
-### 14. Camera Lens Aperture Blades
+### 15. Camera Lens Aperture Blades
 
 <img src="../gifs/camera-lens-aperture-blades-close.gif" alt="Camera Lens Aperture Blades" width="360">
 
@@ -216,7 +230,7 @@ Front close-up product shot of a black camera lens on a dark grey background, th
 
 `camera` `lens` `aperture` `product` `tech`
 
-### 15. Gooseneck Kettle Pour-Over
+### 16. Gooseneck Kettle Pour-Over
 
 <img src="../gifs/gooseneck-kettle-pour-over-drip.gif" alt="Gooseneck Kettle Pour-Over" width="360">
 
@@ -230,7 +244,7 @@ Minimal product shot of a matte black gooseneck kettle pouring a thin steady str
 
 `product` `coffee` `kettle` `pour-over`
 
-### 16. Aroma Diffuser Mist
+### 17. Aroma Diffuser Mist
 
 <img src="../gifs/amber-glass-diffuser-mist.gif" alt="Aroma Diffuser Mist" width="360">
 
@@ -244,7 +258,7 @@ Product shot of an amber glass essential oil diffuser with a light wood base on 
 
 `product` `diffuser` `home` `mist`
 
-### 17. Knit Beanie Turntable
+### 18. Knit Beanie Turntable
 
 <img src="../gifs/knit-beanie-pompom-turntable.gif" alt="Knit Beanie Turntable" width="360">
 
@@ -258,7 +272,7 @@ Clean product shot of a chunky cream knit beanie with a fluffy oatmeal pom-pom s
 
 `product` `beanie` `knitwear` `turntable`
 
-### 18. Fountain Pen Ink Drop
+### 19. Fountain Pen Ink Drop
 
 <img src="../gifs/fountain-pen-turntable-ink-drop.gif" alt="Fountain Pen Ink Drop" width="360">
 
@@ -272,7 +286,7 @@ Clean product shot of a navy blue fountain pen with a gold nib lying on a slowly
 
 `pen` `stationery` `product` `turntable`
 
-### 19. Tumbler Ice Clink
+### 20. Tumbler Ice Clink
 
 <img src="../gifs/insulated-tumbler-ice-clink.gif" alt="Tumbler Ice Clink" width="360">
 
@@ -286,7 +300,7 @@ Clean product shot of a sage green stainless steel tumbler on a light stone pede
 
 `tumbler` `drinkware` `product` `ice`
 
-### 20. Glass Candle Jar Flicker
+### 21. Glass Candle Jar Flicker
 
 <img src="../gifs/glass-candle-jar-flicker.gif" alt="Glass Candle Jar Flicker" width="360">
 
@@ -300,7 +314,7 @@ A frosted amber glass candle jar with a blank cream label on a light oak table, 
 
 `candle` `product` `home decor` `warm light`
 
-### 21. Wireless Charger Ring Glow
+### 22. Wireless Charger Ring Glow
 
 <img src="../gifs/wireless-charger-ring-glow.gif" alt="Wireless Charger Ring Glow" width="360">
 
@@ -314,7 +328,7 @@ A smartphone resting on a round white wireless charging pad on a light oak desk,
 
 `charger` `wireless` `tech` `product`
 
-### 22. Matte Black Mug with Rising Steam
+### 23. Matte Black Mug with Rising Steam
 
 <img src="../gifs/matte-black-mug-steam.gif" alt="Matte Black Mug with Rising Steam" width="360">
 
@@ -330,7 +344,7 @@ A matte black coffee mug on a wooden table, steam rising slowly.
 
 `mug` `coffee` `steam` `product`
 
-### 23. Smart Speaker Light Ring
+### 24. Smart Speaker Light Ring
 
 <img src="../gifs/smart-speaker-ring-pulse.gif" alt="Smart Speaker Light Ring" width="360">
 
@@ -344,7 +358,7 @@ A tall hexagonal smart speaker made of dark walnut wood with a brass top stands 
 
 `smart speaker` `tech` `product` `glow`
 
-### 24. Lipstick Twist-Up Reveal
+### 25. Lipstick Twist-Up Reveal
 
 <img src="../gifs/lipstick-twist-up-product.gif" alt="Lipstick Twist-Up Reveal" width="360">
 
@@ -358,7 +372,7 @@ A matte gold lipstick tube stands on a blush pink podium; the cap lifts away and
 
 `lipstick` `cosmetics` `product` `beauty`
 
-### 25. Backpack Zipper Opening
+### 26. Backpack Zipper Opening
 
 <img src="../gifs/backpack-zipper-reveal.gif" alt="Backpack Zipper Opening" width="360">
 
@@ -372,7 +386,7 @@ A forest green canvas backpack stands upright on a light grey studio floor; its 
 
 `backpack` `fashion` `product-shot` `ecommerce`
 
-### 26. Mechanical Keyboard Key Wave
+### 27. Mechanical Keyboard Key Wave
 
 <img src="../gifs/keyboard-keypress-wave.gif" alt="Mechanical Keyboard Key Wave" width="360">
 
@@ -386,7 +400,7 @@ A compact mechanical keyboard with cream and sage green keycaps sits on a light 
 
 `keyboard` `tech` `product-shot` `desk`
 
-### 27. Frosted Perfume Light Sweep
+### 28. Frosted Perfume Light Sweep
 
 <img src="../gifs/frosted-perfume-light-band.gif" alt="Frosted Perfume Light Sweep" width="360">
 
@@ -402,7 +416,7 @@ A frosted glass perfume bottle on a round stone pedestal. The sequence: a soft b
 
 `perfume` `light-sweep` `product`
 
-### 28. NIGHT LAB Mug Steam Loop
+### 29. NIGHT LAB Mug Steam Loop
 
 <img src="../gifs/night-lab-mug-steam.gif" alt="NIGHT LAB Mug Steam Loop" width="360">
 
@@ -418,7 +432,7 @@ Seamless looping product animation. One ivory ceramic mug with a simple teal owl
 
 `mug` `steam` `product`
 
-### 29. Noise-Cancelling: Street Turns to White Studio
+### 30. Noise-Cancelling: Street Turns to White Studio
 
 <img src="../gifs/noise-cancelling-street-to-studio.gif" alt="Noise-Cancelling: Street Turns to White Studio" width="360">
 
@@ -434,7 +448,7 @@ Seamless looping product animation. One ivory ceramic mug with a simple teal owl
 
 `product` `headphones` `ad` `transformation`
 
-### 30. Sword in Stone 360 Turntable
+### 31. Sword in Stone 360 Turntable
 
 <img src="../gifs/sword-in-stone-360-turntable.gif" alt="Sword in Stone 360 Turntable" width="360">
 
@@ -450,7 +464,7 @@ create a gif of a "3d legendary sword in a stone game asset" spinning full 360 d
 
 `3d` `game-asset` `turntable` `sword`
 
-### 31. Futuristic Motorbike 360 Turntable
+### 32. Futuristic Motorbike 360 Turntable
 
 <img src="../gifs/futuristic-motorbike-360-turntable.gif" alt="Futuristic Motorbike 360 Turntable" width="360">
 
@@ -466,7 +480,7 @@ create a gif of a "AAA 3d futuristic motorbike game asset" spinning full 360 deg
 
 `3d` `game-asset` `turntable` `motorbike`
 
-### 32. 3D Dwarf Model 360 Turntable
+### 33. 3D Dwarf Model 360 Turntable
 
 <img src="../gifs/dwarf-axe-360-turntable.gif" alt="3D Dwarf Model 360 Turntable" width="360">
 
@@ -482,7 +496,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `3d` `game-asset` `turntable` `dwarf`
 
-### 33. Bathroom remodel banner with rising steam
+### 34. Bathroom remodel banner with rising steam
 
 <img src="../gifs/bath-remodel-steam-banner.gif" alt="Bathroom remodel banner with rising steam" width="360">
 
@@ -498,7 +512,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `banner` `ad` `japanese`
 
-### 34. Earbuds case lid opens and closes
+### 35. Earbuds case lid opens and closes
 
 <img src="../gifs/earbuds-case-lid-open-close.gif" alt="Earbuds case lid opens and closes" width="360">
 
@@ -514,7 +528,7 @@ create a gif of a "3d dwarf game model carrying a huge axe on his shoulders" spi
 
 `product` `tech` `ecommerce`
 
-### 35. Earbuds case with pulsing LED
+### 36. Earbuds case with pulsing LED
 
 <img src="../gifs/earbuds-case-led-pulse.gif" alt="Earbuds case with pulsing LED" width="360">
 
@@ -530,7 +544,7 @@ Locked macro studio product shot on a dark brushed-aluminum desk. A matte smoke-
 
 `product` `tech` `macro`
 
-### 36. Coffee bag hero shot with espresso steam
+### 37. Coffee bag hero shot with espresso steam
 
 <img src="../gifs/coffee-bag-espresso-steam.gif" alt="Coffee bag hero shot with espresso steam" width="360">
 
@@ -546,7 +560,7 @@ Locked tripod commercial product shot in soft morning studio light. A matte terr
 
 `product` `coffee` `steam`
 
-### 37. Water bottle rocking (product loop)
+### 38. Water bottle rocking (product loop)
 
 <img src="../gifs/water-bottle-rock-product.gif" alt="Water bottle rocking (product loop)" width="360">
 
@@ -562,7 +576,7 @@ Generate an actual animated GIF file, not a still picture, sprite sheet, video, 
 
 `product` `bottle` `api`
 
-### 38. Smartwatch screen wake-up
+### 39. Smartwatch screen wake-up
 
 <img src="../gifs/smartwatch-face-glow.gif" alt="Smartwatch screen wake-up" width="360">
 
@@ -576,7 +590,7 @@ A round matte black smartwatch with a sage green strap lies on a light stone sur
 
 `smartwatch` `wearable` `product shot`
 
-### 39. Sneaker on a turntable
+### 40. Sneaker on a turntable
 
 <img src="../gifs/sneaker-turntable-spin.gif" alt="Sneaker on a turntable" width="360">
 

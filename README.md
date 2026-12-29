@@ -1,12 +1,12 @@
-# Awesome AI GIF Prompts · 889+ Cases
+# Awesome AI GIF Prompts · 907+ Cases
 
 **English** · [简体中文](README_zh.md)
 
-![prompts](https://img.shields.io/badge/prompts-889-ff713a) ![model](https://img.shields.io/badge/model-GPT%20Image%202.6-8a63d2) ![updated](https://img.shields.io/badge/updated-2026--12--28-2ea44f) ![license](https://img.shields.io/badge/license-CC%20BY%204.0-2bb3a3) [![awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![prompts](https://img.shields.io/badge/prompts-907-ff713a) ![model](https://img.shields.io/badge/model-GPT%20Image%202.6-8a63d2) ![updated](https://img.shields.io/badge/updated-2026--12--29-2ea44f) ![license](https://img.shields.io/badge/license-CC%20BY%204.0-2bb3a3) [![awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 A curated collection of prompts for making **animated GIFs directly with AI** — stickers, reactions, flash cuts, brand reels, ambient loops and pixel art. Our own examples were generated from the exact prompt shown, with no editing; community picks are marked with their source and credited to their creators.
 
-> 🔄 **Updated daily** — 10 new prompts tested by us plus up to 10 credited community picks from X and the web, almost every day. Last update: **2026-12-28**. ⭐ Star or 👀 watch the repo to get new cases.
+> 🔄 **Updated daily** — 10 new prompts tested by us plus up to 10 credited community picks from X and the web, almost every day. Last update: **2026-12-29**. ⭐ Star or 👀 watch the repo to get new cases.
 >
 > 🎞️ **Try these prompts online:** paste any prompt into the [ViNano AI GIF Generator](https://vinano.ai/gif-generator) — text or a photo in, looping GIF out, powered by GPT Image 2.6.
 
@@ -25,15 +25,15 @@ A curated collection of prompts for making **animated GIFs directly with AI** �
 ## Contents
 
 - [How these GIFs are made](#how-these-gifs-are-made)
-- [Stickers & Reactions](#stickers-reactions) · 284 prompts
-- [Flash Cuts & Brand Reels](#flash-cuts-brand-reels) · 106 prompts
-- [Ambient Loops](#ambient-loops) · 196 prompts
+- [Stickers & Reactions](#stickers-reactions) · 285 prompts
+- [Flash Cuts & Brand Reels](#flash-cuts-brand-reels) · 108 prompts
+- [Ambient Loops](#ambient-loops) · 203 prompts
 - [Pixel Art & UI Motion](#pixel-art-ui-motion) · 122 prompts
-- [Science & Explainers](#science-explainers) · 35 prompts
-- [Holidays & Greetings](#holidays-greetings) · 35 prompts
-- [Product Showcase](#product-showcase) · 39 prompts
-- [Food & Drinks](#food-drinks) · 40 prompts
-- [Animated Avatars](#animated-avatars) · 32 prompts
+- [Science & Explainers](#science-explainers) · 36 prompts
+- [Holidays & Greetings](#holidays-greetings) · 36 prompts
+- [Product Showcase](#product-showcase) · 40 prompts
+- [Food & Drinks](#food-drinks) · 42 prompts
+- [Animated Avatars](#animated-avatars) · 35 prompts
 - [Generate them yourself](#generate-them-yourself)
 
 ## How these GIFs are made
@@ -64,9 +64,25 @@ Since 2026-12-04 our own daily examples are made in Google Flow instead: the sam
 
 ## Stickers & Reactions
 
-The 12 newest of 284 prompts in this category. [See all 284 →](categories/stickers.md)
+The 12 newest of 285 prompts in this category. [See all 285 →](categories/stickers.md)
 
-### 1. A Fluffy Wave with a Star Bow
+### 1. Robot Tilts a Hello Sign
+
+<img src="gifs/blue-robot-hello-placard.gif" alt="Robot Tilts a Hello Sign" width="360">
+
+<sub>30 frames · 480×270 · 3.0s · Gemini</sub>
+
+📌 **Source:** [Keota on note](https://note.com/butterflyhead/n/n579649edaba0)
+
+**Prompt**
+
+```text
+青いロボットが『Hello』と書かれた看板を持つ、約3秒のループGIF
+```
+
+`robot` `hello` `sign` `greeting`
+
+### 2. A Fluffy Wave with a Star Bow
 
 <img src="gifs/star-bow-fluffy-wave.gif" alt="A Fluffy Wave with a Star Bow" width="360">
 
@@ -86,7 +102,7 @@ The 12 newest of 284 prompts in this category. [See all 284 →](categories/stic
 
 `fluffy` `wave` `bow` `star`
 
-### 2. A Necktied Cactus Nods Along
+### 3. A Necktied Cactus Nods Along
 
 <img src="gifs/office-cactus-tie-nod.gif" alt="A Necktied Cactus Nods Along" width="360">
 
@@ -109,7 +125,7 @@ The 12 newest of 284 prompts in this category. [See all 284 →](categories/stic
 
 `cactus` `tie` `meeting` `nod`
 
-### 3. One Ear Twitch in a Tiny Box
+### 4. One Ear Twitch in a Tiny Box
 
 <img src="gifs/snug-box-ear-twitch.gif" alt="One Ear Twitch in a Tiny Box" width="360">
 
@@ -129,7 +145,7 @@ The 12 newest of 284 prompts in this category. [See all 284 →](categories/stic
 
 `tabby` `box` `ear` `twitch`
 
-### 4. Friday Mode in Sunglasses
+### 5. Friday Mode in Sunglasses
 
 <img src="gifs/friday-mode-office-shades.gif" alt="Friday Mode in Sunglasses" width="360">
 
@@ -152,7 +168,7 @@ or watermarks.
 
 `office` `friday` `sunglasses` `tabby`
 
-### 5. A Penguin Spots One More Bug
+### 6. A Penguin Spots One More Bug
 
 <img src="gifs/penguin-one-more-bug.gif" alt="A Penguin Spots One More Bug" width="360">
 
@@ -175,7 +191,7 @@ No other text, logos or watermarks.
 
 `penguin` `laptop` `bug` `coding`
 
-### 6. Coffee Robot Wakes Up
+### 7. Coffee Robot Wakes Up
 
 <img src="gifs/coffee-robot-loading.gif" alt="Coffee Robot Wakes Up" width="360">
 
@@ -195,7 +211,7 @@ throughout. Smooth seamless loop, consistent character.
 
 `robot` `coffee` `loading` `wakeup`
 
-### 7. Ship It! A Fox Celebrates at Its Laptop
+### 8. Ship It! A Fox Celebrates at Its Laptop
 
 <img src="gifs/fox-laptop-ship-it.gif" alt="Ship It! A Fox Celebrates at Its Laptop" width="360">
 
@@ -215,7 +231,7 @@ loop, consistent character.
 
 `fox` `code` `laptop` `celebration`
 
-### 8. Fox Playing Peekaboo in a Teal Mug
+### 9. Fox Playing Peekaboo in a Teal Mug
 
 <img src="gifs/fox-peekaboo-teal-mug.gif" alt="Fox Playing Peekaboo in a Teal Mug" width="360">
 
@@ -231,7 +247,7 @@ Seven-frame looping sticker of one orange foxwith pointed ears playing peekaboo 
 
 `fox` `peekaboo` `mug` `sticker`
 
-### 9. Tabby Nudges a Cookie off the Table
+### 10. Tabby Nudges a Cookie off the Table
 
 <img src="gifs/orange-tabby-cookie-nudge.gif" alt="Tabby Nudges a Cookie off the Table" width="360">
 
@@ -255,7 +271,7 @@ Keep the cat’s face and body consistent. Use a fixed camera, smooth paw moveme
 
 `tabby` `cookie` `mischief`
 
-### 10. Yellow Mascot Winks and Gives a Thumbs-Up
+### 11. Yellow Mascot Winks and Gives a Thumbs-Up
 
 <img src="gifs/lemon-yellow-wink-ok.gif" alt="Yellow Mascot Winks and Gives a Thumbs-Up" width="360">
 
@@ -271,7 +287,7 @@ Keep the cat’s face and body consistent. Use a fixed camera, smooth paw moveme
 
 `wink` `ok` `thumbs-up` `mascot`
 
-### 11. Teddy Bear Dips Its Head in Apology
+### 12. Teddy Bear Dips Its Head in Apology
 
 <img src="gifs/plush-bear-apology-nod.gif" alt="Teddy Bear Dips Its Head in Apology" width="360">
 
@@ -291,29 +307,43 @@ Keep the cat’s face and body consistent. Use a fixed camera, smooth paw moveme
 
 `teddy` `apology` `bow` `plush`
 
-### 12. Plush Fan Waving Two Glow Sticks
+**[See all 285 prompts in this category →](categories/stickers.md)**
 
-<img src="gifs/plush-fan-twin-glow-sticks.gif" alt="Plush Fan Waving Two Glow Sticks" width="360">
+## Flash Cuts & Brand Reels
 
-<sub>6 frames · 480×480 · 0.9s · GPT Image 2.6 Flare</sub>
+The 12 newest of 108 prompts in this category. [See all 108 →](categories/flash.md)
 
-📌 **Source:** [さくら on AimanaVo](https://aimanavo.com/c/sakuchan/a/bQHKXODwps0zXg)
+### 1. Pulsing SALE Badge
+
+<img src="gifs/sale-badge-pulse.gif" alt="Pulsing SALE Badge" width="360">
+
+<sub>9 frames · 480×362 · 2.0s · GPT Image 2.6 Flare</sub>
+
+📌 **Source:** [CVY.AI on CVY.AI](https://cvy.ai/blog/gpt-image-2-6-gif)
 
 **Prompt**
 
 ```text
-ピンクの髪のデフォルメした女の子のぬいぐるみが、両手に持った水色のペンライトを左右に振るループGIF。背景はうすい紫のグラデーション。動くのは腕とペンライトだけ。最後のコマは最初と同じ。実在の人物には似せない。文字は入れない。
+A round red badge with the white word SALE gently pulses once. Plain white background, flat design, seamless loop.
 ```
 
-`plush` `glowsticks` `cheer`
+`sale` `badge` `promo` `typography`
 
-**[See all 284 prompts in this category →](categories/stickers.md)**
+### 2. ViNano Luggage Tag Flip
 
-## Flash Cuts & Brand Reels
+<img src="gifs/vinano-luggage-tag-flip.gif" alt="ViNano Luggage Tag Flip" width="360">
 
-The 12 newest of 106 prompts in this category. [See all 106 →](categories/flash.md)
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-29</sub>
 
-### 1. ViNano Marquee Lights
+**Prompt**
+
+```text
+A large rectangular yellow luggage tag hangs by a short leather strap against a solid dark green wall. The blank back turns halfway around its vertical axis to reveal the front with the single word "ViNano" printed in bold black letters. The tag settles facing the viewer. Centered graphic animation with clear space on every side. Fixed camera, no cuts, no zoom.
+```
+
+`vinano` `travel` `tag` `flip`
+
+### 3. ViNano Marquee Lights
 
 <img src="gifs/vinano-marquee-chase.gif" alt="ViNano Marquee Lights" width="360">
 
@@ -327,7 +357,7 @@ A horizontal red theater marquee hangs in the middle of a midnight blue wall. Th
 
 `vinano` `theater` `marquee` `bulbs`
 
-### 2. ViNano Clapperboard Snap
+### 4. ViNano Clapperboard Snap
 
 <img src="gifs/vinano-clapperboard-snap.gif" alt="ViNano Clapperboard Snap" width="360">
 
@@ -341,7 +371,7 @@ A matte black film clapperboard stands centered against a solid butter-yellow st
 
 `vinano` `cinema` `clapperboard` `snap`
 
-### 3. ViNano Stained Glass Glow Reveal
+### 5. ViNano Stained Glass Glow Reveal
 
 <img src="gifs/vinano-stained-glass-glow-reveal.gif" alt="ViNano Stained Glass Glow Reveal" width="360">
 
@@ -355,7 +385,7 @@ Ornate geometric stained-glass panel made of cobalt blue, emerald green, and war
 
 `brand` `vinano` `stained glass` `reveal` `glow`
 
-### 4. Risograph Sound Garden Collage
+### 6. Risograph Sound Garden Collage
 
 <img src="gifs/sound-garden-risograph-collage.gif" alt="Risograph Sound Garden Collage" width="360">
 
@@ -371,7 +401,7 @@ A screen-printed collage of a lime record, a cobalt ficus leaf and a vermilion m
 
 `risograph` `collage` `editorial` `flash` `loop`
 
-### 5. Citrus Macro Editorial Flash Cuts
+### 7. Citrus Macro Editorial Flash Cuts
 
 <img src="gifs/citrus-macro-editorial-cuts.gif" alt="Citrus Macro Editorial Flash Cuts" width="360">
 
@@ -387,7 +417,7 @@ An editorial rapid-cut GIF of blood-orange pulp, grapefruit membranes and yuzu p
 
 `citrus` `macro` `flash cut` `editorial` `food`
 
-### 6. ViNano Wax Seal Stamp Reveal
+### 8. ViNano Wax Seal Stamp Reveal
 
 <img src="gifs/vinano-wax-seal-stamp-reveal.gif" alt="ViNano Wax Seal Stamp Reveal" width="360">
 
@@ -401,7 +431,7 @@ Clean studio macro motion graphic on warm cream cotton paper: a glossy crimson r
 
 `vinano` `wax seal` `brand` `reveal` `flash`
 
-### 7. ViNano Snow Globe Reveal
+### 9. ViNano Snow Globe Reveal
 
 <img src="gifs/vinano-snowglobe-shimmer-reveal.gif" alt="ViNano Snow Globe Reveal" width="360">
 
@@ -415,7 +445,7 @@ A clear glass snow globe resting on a polished walnut base against a dark cozy b
 
 `vinano` `snow globe` `text reveal` `winter` `brand`
 
-### 8. ViNano in Cocoa Foam
+### 10. ViNano in Cocoa Foam
 
 <img src="gifs/vinano-cocoa-foam-letters.gif" alt="ViNano in Cocoa Foam" width="360">
 
@@ -429,7 +459,7 @@ Top-down view of a mug of hot cocoa, marshmallows drift aside and the word "ViNa
 
 `vinano` `text reveal` `cocoa` `winter`
 
-### 9. ViNano Frost Wipe Reveal
+### 11. ViNano Frost Wipe Reveal
 
 <img src="gifs/vinano-frost-wipe-window-reveal.gif" alt="ViNano Frost Wipe Reveal" width="360">
 
@@ -443,7 +473,7 @@ A frosted window glass fills the frame, a mittened hand wipes across it once, re
 
 `vinano` `text reveal` `frost` `winter`
 
-### 10. ViNano Revealed Under Snow
+### 12. ViNano Revealed Under Snow
 
 <img src="gifs/vinano-snow-brush-reveal.gif" alt="ViNano Revealed Under Snow" width="360">
 
@@ -457,41 +487,127 @@ A top-down view of a smooth layer of fresh white snow covering a dark wooden boa
 
 `brand` `logo reveal` `snow` `text` `winter`
 
-### 11. ViNano Neon Sign Flickers On
-
-<img src="gifs/vinano-neon-sign-flicker-on.gif" alt="ViNano Neon Sign Flickers On" width="360">
-
-<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-10</sub>
-
-**Prompt**
-
-```text
-A dark red brick wall at night with an unlit neon sign spelling the word "ViNano" in cursive letters, the sign flickers twice and then lights up in bright pink and cyan, casting a soft glow on the bricks, with a light snow falling in front. Moody urban look, fixed camera, no cuts, no zoom.
-```
-
-`neon` `sign` `brand` `logo reveal` `night`
-
-### 12. ViNano Paper Fold Reveal
-
-<img src="gifs/vinano-paper-fold-reveal.gif" alt="ViNano Paper Fold Reveal" width="360">
-
-<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-08</sub>
-
-**Prompt**
-
-```text
-A square sheet of coral paper on a soft cream background folds open in two quick creases like origami, revealing the word "ViNano" printed in bold dark navy letters in the center, then a small paper star pops up beside it. Clean flat motion graphics style, soft shadows, fixed camera, no cuts, no zoom.
-```
-
-`brand` `logo-reveal` `paper` `motion-graphics`
-
-**[See all 106 prompts in this category →](categories/flash.md)**
+**[See all 108 prompts in this category →](categories/flash.md)**
 
 ## Ambient Loops
 
-The 12 newest of 196 prompts in this category. [See all 196 →](categories/loops.md)
+The 12 newest of 203 prompts in this category. [See all 203 →](categories/loops.md)
 
-### 1. A Laughing Kitten Bounds in the Sun
+### 1. Freight Cars Round a Mountain Bend
+
+<img src="gifs/mountainside-freight-cars.gif" alt="Freight Cars Round a Mountain Bend" width="360">
+
+<sub>16 frames · 480×300 · 1.6s · LaVie</sub>
+
+📌 **Source:** [Hyelin Nam, Jaemin Kim, Dohun Lee, Jong Chul Ye on MotionPrompt](https://motionprompt.github.io/)
+
+**Prompt**
+
+```text
+Cargo train traveling on the mountainside.
+```
+
+> 💡 **Tip:** This is the second GIF in the original LaVie pair. The project page lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy was resized and compressed.
+
+`freight` `train` `mountain` `rail`
+
+### 2. Clouds Drift Across the Full Moon
+
+<img src="gifs/cloud-bank-crosses-moon.gif" alt="Clouds Drift Across the Full Moon" width="360">
+
+<sub>16 frames · 480×480 · 2.1s · AnimateDiff (FilmVelvia)</sub>
+
+📌 **Source:** [Dohun Lee, Bryan S Kim, Geon Yeong Park, Jong Chul Ye on VideoGuide](https://videoguide2025.github.io/)
+
+**Prompt**
+
+```text
+Dark clouds overshadowing the full moon.
+```
+
+> 💡 **Tip:** This is the second GIF in the original AnimateDiff (FilmVelvia) pair. The project page lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy was resized and compressed.
+
+`clouds` `night` `moon` `sky`
+
+### 3. River Bend Through a Cabin Window
+
+<img src="gifs/airplane-window-river-bend.gif" alt="River Bend Through a Cabin Window" width="360">
+
+<sub>16 frames · 480×480 · 2.1s · AnimateDiff (RCNZcartoon)</sub>
+
+📌 **Source:** [Dohun Lee, Bryan S Kim, Geon Yeong Park, Jong Chul Ye on VideoGuide](https://videoguide2025.github.io/)
+
+**Prompt**
+
+```text
+View through window in airplane.
+```
+
+> 💡 **Tip:** This is the second GIF in the original AnimateDiff (RCNZcartoon) pair. The project page lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy was resized and compressed.
+
+`airplane` `window` `river` `landscape`
+
+### 4. Rubber Duck on Sunset Waves
+
+<img src="gifs/rubber-duck-sunset-swell.gif" alt="Rubber Duck on Sunset Waves" width="360">
+
+<sub>16 frames · 480×300 · 1.6s · VideoCrafter</sub>
+
+📌 **Source:** [AILab-CVC on GitHub](https://github.com/AILab-CVC/VideoCrafter)
+
+**Prompt**
+
+```text
+Impressionist style, a yellow rubber duck floating on the wave on the sunset
+```
+
+`duck` `sunset` `waves` `impressionism`
+
+### 5. A Breeze in the Windowsill Bouquet
+
+<img src="gifs/watercolor-flowers-open-window.gif" alt="A Breeze in the Windowsill Bouquet" width="360">
+
+<sub>9 frames · 427×402 · 2.3s · ChatGPT Images 2.6</sub>
+
+📌 **Source:** [ぱそみん｜IT講師×AIクリエイター on note](https://note.com/fine_dietes580/n/nbf96f3fa4146)
+
+**Prompt**
+
+```text
+窓辺に飾った小さな花が、そよ風でゆっくり揺れるGIFを作ってください。やさしい水彩画風で、カメラは固定。自然にループさせてください。
+```
+
+`flowers` `breeze` `watercolor` `window`
+
+### 6. A Breeze Inside a Bottle
+
+<img src="gifs/tiny-sailboat-bottle.gif" alt="A Breeze Inside a Bottle" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-29</sub>
+
+**Prompt**
+
+```text
+A clear glass bottle lies on its side on a sunlit oak shelf. Inside, a tiny wooden sloop with a red triangular sail rocks gently on miniature blue waves while the bottle remains perfectly still. Hand-built seaside diorama, cork at the right, the whole bottle centered against a cream wall. Fixed camera, no cuts, no zoom.
+```
+
+`sailboat` `glass` `diorama` `waves`
+
+### 7. Comb Jelly Light Chase
+
+<img src="gifs/comb-jelly-rainbow-combs.gif" alt="Comb Jelly Light Chase" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-29</sub>
+
+**Prompt**
+
+```text
+A translucent oval comb jelly hangs perfectly centered in deep black water. Fine rainbow lights ripple down the curved ribs of its clear body in parallel rows. A close aquarium view with tiny suspended specks, generous dark space around the entire animal, no long tentacles. Fixed camera, no cuts, no zoom.
+```
+
+`comb-jelly` `ocean` `refraction` `rainbow`
+
+### 8. A Laughing Kitten Bounds in the Sun
 
 <img src="gifs/laughing-kitten-garden-hop.gif" alt="A Laughing Kitten Bounds in the Sun" width="360">
 
@@ -507,7 +623,7 @@ The 12 newest of 196 prompts in this category. [See all 196 →](categories/loop
 
 `kitten` `jump` `garden` `laughter`
 
-### 2. Hummingbird at Red Sage
+### 9. Hummingbird at Red Sage
 
 <img src="gifs/hummingbird-sage-hover.gif" alt="Hummingbird at Red Sage" width="360">
 
@@ -521,7 +637,7 @@ A jewel-green hummingbird hovers in profile just left of a single scarlet sage b
 
 `hummingbird` `flower` `wildlife` `hover`
 
-### 3. Laundry in the Evening Breeze
+### 10. Laundry in the Evening Breeze
 
 <img src="gifs/sundown-linen-breeze.gif" alt="Laundry in the Evening Breeze" width="360">
 
@@ -535,7 +651,7 @@ A square saffron bedsheet hangs by two wooden pegs from a horizontal clothesline
 
 `laundry` `cloth` `breeze` `gouache`
 
-### 4. Bell Buoy in Winter Swell
+### 11. Bell Buoy in Winter Swell
 
 <img src="gifs/harbor-bell-buoy-rock.gif" alt="Bell Buoy in Winter Swell" width="360">
 
@@ -549,7 +665,7 @@ A solitary red bell buoy sits in the middle of a slate-blue winter harbor. A low
 
 `winter` `harbor` `buoy` `gouache`
 
-### 5. Red Crater on a Ringed Planet
+### 12. Red Crater on a Ringed Planet
 
 <img src="gifs/ringed-planet-red-crater.gif" alt="Red Crater on a Ringed Planet" width="360">
 
@@ -568,119 +684,7 @@ The last frame matches the first frame so the loop is seamless. No text.
 
 `planet` `ring` `space` `illustration`
 
-### 6. Panda Settles on a Log Platform
-
-<img src="gifs/panda-rests-on-logs.gif" alt="Panda Settles on a Log Platform" width="360">
-
-<sub>54 frames · 480×270 · 5.4s · Open-Sora 2.0</sub>
-
-📌 **Source:** [HPC-AI Tech on GitHub](https://github.com/hpcaitech/Open-Sora#-latest-demo)
-
-**Prompt**
-
-```text
-A panda bear with distinct black patches climbs and rests on a wooden log platform amid lush, natural foliage.
-```
-
-`panda` `logs` `forest` `rest`
-
-### 7. Mushroom Disco in the Woods
-
-<img src="gifs/forest-mushroom-disco.gif" alt="Mushroom Disco in the Woods" width="360">
-
-<sub>65 frames · 288×512 · 5.4s · Open-Sora 2.0</sub>
-
-📌 **Source:** [HPC-AI Tech on GitHub](https://github.com/hpcaitech/Open-Sora#-latest-demo)
-
-**Prompt**
-
-```text
-A group of anthropomorphic mushrooms having a disco party in the middle of a dark enchanted forest, with glowing neon lights and exaggerated dance moves, their smooth textures and reflective surfaces emphasizing a comical 3D look.
-```
-
-`forest` `mushrooms` `disco` `glow`
-
-### 8. Chestnut Horse on a Misty Street
-
-<img src="gifs/chestnut-horse-misty-street.gif" alt="Chestnut Horse on a Misty Street" width="360">
-
-<sub>8 frames · 480×480 · 2.7s · Text2Video-Zero</sub>
-
-📌 **Source:** [Picsart AI Research on GitHub](https://github.com/Picsart-AI-Research/Text2Video-Zero#text-to-video-1)
-
-**Prompt**
-
-```text
-A horse galloping on a street
-```
-
-`horse` `gallop` `street` `mist`
-
-### 9. Sunflowers Seen from Below
-
-<img src="gifs/sunflower-field-low-angle.gif" alt="Sunflowers Seen from Below" width="360">
-
-<sub>16 frames · 480×480 · 2.0s · Open-Sora 1.0</sub>
-
-📌 **Source:** [HPC-AI Tech on GitHub](https://github.com/hpcaitech/Open-Sora#-latest-demo)
-
-**Prompt**
-
-```text
-The vibrant beauty of a sunflower field. The sunflowers, with their bright yellow petals and dark brown centers, are in full bloom, creating a stunning contrast against the green leaves and stems. The sunflowers are arranged in neat rows, creating a sense of order and symmetry. The sun is shining brightly, casting a warm glow on the flowers and highlighting their intricate details. The video is shot from a low angle, looking up at the sunflowers, which adds a sense of grandeur and awe to the scene. The sunflowers are the main focus of the video, with no other objects or people present. The video is a celebration of nature's beauty and the simple joy of a sunny day in the countryside.
-```
-
-`sunflowers` `field` `sunshine` `summer`
-
-### 10. Surf Below the Coastal Cliffs
-
-<img src="gifs/surf-below-coastal-cliffs.gif" alt="Surf Below the Coastal Cliffs" width="360">
-
-<sub>16 frames · 480×480 · 2.0s · Open-Sora 1.0</sub>
-
-📌 **Source:** [HPC-AI Tech on GitHub](https://github.com/hpcaitech/Open-Sora#-latest-demo)
-
-**Prompt**
-
-```text
-A soaring drone footage captures the majestic beauty of a coastal cliff, its red and yellow stratified rock faces rich in color and against the vibrant turquoise of the sea. Seabirds can be seen taking flight around the cliff's precipices. As the drone slowly moves from different angles, the changing sunlight casts shifting shadows that highlight the rugged textures of the cliff and the surrounding calm sea. The water gently laps at the rock base and the greenery that clings to the top of the cliff, and the scene gives a sense of peaceful isolation at the fringes of the ocean. The video captures the essence of pristine natural beauty untouched by human structures.
-```
-
-`coast` `cliffs` `waves` `aerial`
-
-### 11. Molten Metal in the Foundry
-
-<img src="gifs/foundry-molten-iron-pour.gif" alt="Molten Metal in the Foundry" width="360">
-
-<sub>9 frames · 480×480 · 1.8s · GPT Image 2.6</sub>
-
-📌 **Source:** [@shrey on Segmind](https://www.segmind.com/@shrey/gpt-image-2-6)
-
-**Prompt**
-
-```text
-A dark iron foundry: a heavy steel ladle tips and a glowing stream of molten metal pours into a sand mould below, a continuous fountain of bright orange sparks spitting off the falling stream and skittering across the cast-iron floor, heat haze rippling above the metal, deep shadows on the sooty brick walls behind. The pour runs steadily and the shower of sparks keeps cascading, so the last frame flows back into the first for a seamless loop. Gritty industrial realism, hard rim light from the molten glow. No people, no text, no logos, no brand marks, no readable signage.
-```
-
-`foundry` `molten metal` `sparks` `industrial`
-
-### 12. Arctic Hare Looks Up at the Aurora
-
-<img src="gifs/arctic-hare-aurora-diorama.gif" alt="Arctic Hare Looks Up at the Aurora" width="360">
-
-<sub>9 frames · 480×480 · 1.4s · GPT Image 2.6</sub>
-
-📌 **Source:** [Raphael on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-hare-under-aurora/README.md)
-
-**Prompt**
-
-```text
-A white arctic hare beside frosted spruce seedlings turns its head upward while a ribbon of green aurora passes behind it. Its ears pick up, relax, then sink back to the first pose as slow snowflakes drift. Tactile paper-layer diorama, purple night, stationary scene, no words, ambient repeat.
-```
-
-`hare` `aurora` `snow` `paper art`
-
-**[See all 196 prompts in this category →](categories/loops.md)**
+**[See all 203 prompts in this category →](categories/loops.md)**
 
 ## Pixel Art & UI Motion
 
@@ -905,9 +909,23 @@ A cozy pixel-art greenhouse at dusk: mint roof panes, terra-cotta pots and a tin
 
 ## Science & Explainers
 
-The 12 newest of 35 prompts in this category. [See all 35 →](categories/explainers.md)
+The 12 newest of 36 prompts in this category. [See all 36 →](categories/explainers.md)
 
-### 1. Scan a QR Code in Three Steps
+### 1. A Compression Wave in a Spring
+
+<img src="gifs/sliding-compression-wave.gif" alt="A Compression Wave in a Spring" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-29</sub>
+
+**Prompt**
+
+```text
+A long horizontal silver coil spring stretches between two fixed posts on a midnight blue background. One tight cluster of compressed coils travels from the left end to the right while each section behind it opens back up. Clear side-view physics animation with fine white highlights. The spring stays straight and fully in frame, no text. Fixed camera, no cuts, no zoom.
+```
+
+`spring` `compression` `wave` `physics`
+
+### 2. Scan a QR Code in Three Steps
 
 <img src="gifs/phone-qr-scan-steps.gif" alt="Scan a QR Code in Three Steps" width="360">
 
@@ -923,7 +941,7 @@ The 12 newest of 35 prompts in this category. [See all 35 →](categories/explai
 
 `phone` `qr` `tutorial` `diagram`
 
-### 2. Expense Claim in Four Steps
+### 3. Expense Claim in Four Steps
 
 <img src="gifs/expense-claim-paper-trail.gif" alt="Expense Claim in Four Steps" width="360">
 
@@ -939,7 +957,7 @@ The 12 newest of 35 prompts in this category. [See all 35 →](categories/explai
 
 `expenses` `document` `workflow` `japanese`
 
-### 3. Fixed Pulley Weight Lift Explainer
+### 4. Fixed Pulley Weight Lift Explainer
 
 <img src="gifs/fixed-pulley-weight-lift-explainer.gif" alt="Fixed Pulley Weight Lift Explainer" width="360">
 
@@ -953,7 +971,7 @@ Clean flat-vector science diagram on a warm off-white paper background showing a
 
 `physics` `pulley` `diagram` `explainer` `mechanics`
 
-### 4. Newton's Cradle Momentum Transfer
+### 5. Newton's Cradle Momentum Transfer
 
 <img src="gifs/newton-cradle-momentum-explainer.gif" alt="Newton's Cradle Momentum Transfer" width="360">
 
@@ -967,7 +985,7 @@ Clean flat-vector physics diagram on a solid off-white background: a sleek dark-
 
 `physics` `newton cradle` `momentum` `explainer` `diagram`
 
-### 5. Tuning Fork Sound Waves
+### 6. Tuning Fork Sound Waves
 
 <img src="gifs/tuning-fork-sound-wave-explainer.gif" alt="Tuning Fork Sound Waves" width="360">
 
@@ -981,7 +999,7 @@ Clean flat vector science diagram on a soft off-white background showing a silve
 
 `sound waves` `physics` `explainer` `diagram` `vector`
 
-### 6. How the Moon Makes Tides
+### 7. How the Moon Makes Tides
 
 <img src="gifs/moon-tides-pull-explainer.gif" alt="How the Moon Makes Tides" width="360">
 
@@ -995,7 +1013,7 @@ Simple flat science diagram, the Moon slowly circles a blue Earth and a light bl
 
 `tides` `moon` `science` `diagram`
 
-### 7. Greenhouse Effect
+### 8. Greenhouse Effect
 
 <img src="gifs/greenhouse-effect-heat-trap-explainer.gif" alt="Greenhouse Effect" width="360">
 
@@ -1009,7 +1027,7 @@ A clean flat science diagram of the Earth's surface under a thin atmosphere laye
 
 `science` `climate` `diagram` `explainer`
 
-### 8. Day and Night on Earth
+### 9. Day and Night on Earth
 
 <img src="gifs/earth-day-night-terminator-explainer.gif" alt="Day and Night on Earth" width="360">
 
@@ -1023,7 +1041,7 @@ A clean flat educational animation of the Earth rotating slowly in space with th
 
 `earth` `rotation` `day night` `science`
 
-### 9. Volcano Cutaway: Magma Rises
+### 10. Volcano Cutaway: Magma Rises
 
 <img src="gifs/volcano-magma-chamber-explainer.gif" alt="Volcano Cutaway: Magma Rises" width="360">
 
@@ -1039,7 +1057,7 @@ A clean flat cutaway diagram of a volcano on a light background: an orange magma
 
 `volcano` `diagram` `science` `cutaway` `education`
 
-### 10. Convection in a Pot of Water
+### 11. Convection in a Pot of Water
 
 <img src="gifs/heat-convection-pot-explainer.gif" alt="Convection in a Pot of Water" width="360">
 
@@ -1053,7 +1071,7 @@ Clean flat science explainer illustration of a cutaway glass pot of water on a s
 
 `convection` `heat` `physics` `science` `explainer`
 
-### 11. Lemon Battery Lights an LED
+### 12. Lemon Battery Lights an LED
 
 <img src="gifs/lemon-battery-led-explainer.gif" alt="Lemon Battery Lights an LED" width="360">
 
@@ -1067,27 +1085,27 @@ Clean science explainer illustration of a halved lemon on a white desk with a co
 
 `explainer` `science` `electricity` `lemon`
 
-### 12. Bee Pollination
+**[See all 36 prompts in this category →](categories/explainers.md)**
 
-<img src="gifs/bee-pollination-flower-explainer.gif" alt="Bee Pollination" width="360">
+## Holidays & Greetings
 
-<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-07</sub>
+The 12 newest of 36 prompts in this category. [See all 36 →](categories/holidays.md)
+
+### 1. A Wobbly Mandarin on New Year Mochi
+
+<img src="gifs/new-year-mochi-balance.gif" alt="A Wobbly Mandarin on New Year Mochi" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-29</sub>
 
 **Prompt**
 
 ```text
-Flat educational illustration of a honeybee landing on a large yellow flower in the center, golden pollen grains sticking to its fuzzy legs, then the bee lifting off toward a second flower on the right with small dotted arrows showing the path. Simple pastel colors, textbook diagram style, fixed camera, no cuts, no zoom.
+Two round white rice cakes are stacked on a red lacquer stand, with one small mandarin and a single green leaf balanced on top. The mandarin rocks gently left and right, its leaf bobbing to a stop. Japanese New Year postcard in cut paper, pale jade background, entire stack centered with wide margins. Fixed camera, no cuts, no zoom.
 ```
 
-`science` `bee` `pollination` `explainer`
+`new-year` `kagami-mochi` `mandarin` `balance`
 
-**[See all 35 prompts in this category →](categories/explainers.md)**
-
-## Holidays & Greetings
-
-The 12 newest of 35 prompts in this category. [See all 35 →](categories/holidays.md)
-
-### 1. New Year Lacquer Top
+### 2. New Year Lacquer Top
 
 <img src="gifs/lacquer-top-new-year.gif" alt="New Year Lacquer Top" width="360">
 
@@ -1101,7 +1119,7 @@ A red lacquer spinning top with a cream spiral on its broad shoulder spins on a 
 
 `top` `new-year` `lacquer` `spiral`
 
-### 2. Midnight Party Blower
+### 3. Midnight Party Blower
 
 <img src="gifs/midnight-paper-party-blower.gif" alt="Midnight Party Blower" width="360">
 
@@ -1115,7 +1133,7 @@ A striped gold and coral paper party blower lies sideways on a midnight-blue New
 
 `new-year` `party` `paper` `stars`
 
-### 3. Festive Brass Handbell & Ribbon
+### 4. Festive Brass Handbell & Ribbon
 
 <img src="gifs/festive-brass-handbell-ribbon-holiday.gif" alt="Festive Brass Handbell & Ribbon" width="360">
 
@@ -1129,7 +1147,7 @@ Gleaming small polished brass holiday handbell tied with a crimson velvet ribbon
 
 `holiday` `bell` `ribbon` `winter` `festive`
 
-### 4. Yule Log Cake Sparkler Glow
+### 5. Yule Log Cake Sparkler Glow
 
 <img src="gifs/yule-log-cake-sparkler-holiday.gif" alt="Yule Log Cake Sparkler Glow" width="360">
 
@@ -1143,7 +1161,7 @@ Warm storybook illustration on a deep pine-green backdrop: a chocolate frosted y
 
 `yule log` `holiday` `sparkler` `christmas` `cake`
 
-### 5. Luna Moth Moon Envelope
+### 6. Luna Moth Moon Envelope
 
 <img src="gifs/moth-moon-envelope-postcard.gif" alt="Luna Moth Moon Envelope" width="360">
 
@@ -1159,7 +1177,7 @@ A small lavender luna moth in a navy envelope opens its wings, releases one tiny
 
 `luna moth` `envelope` `crescent` `paper-cut` `greeting`
 
-### 6. Frosted Pinecone Holiday Ornament
+### 7. Frosted Pinecone Holiday Ornament
 
 <img src="gifs/pinecone-ribbon-snow-holiday.gif" alt="Frosted Pinecone Holiday Ornament" width="360">
 
@@ -1173,7 +1191,7 @@ A frosted golden-brown pinecone ornament tied with a red velvet bow hangs from a
 
 `pinecone` `ornament` `winter` `holiday` `snow`
 
-### 7. Miniature Christmas Tree Twinkle
+### 8. Miniature Christmas Tree Twinkle
 
 <img src="gifs/miniature-christmas-tree-twinkle.gif" alt="Miniature Christmas Tree Twinkle" width="360">
 
@@ -1189,7 +1207,7 @@ Create a seamlessly looping Christmas greeting GIF of a miniature Christmas tree
 
 `christmas` `tree` `twinkle` `snow` `3d`
 
-### 8. Pop-up Holiday Card
+### 9. Pop-up Holiday Card
 
 <img src="gifs/holiday-popup-card-tree-open.gif" alt="Pop-up Holiday Card" width="360">
 
@@ -1203,7 +1221,7 @@ A red paper greeting card on a wooden table opens by itself and a paper pine tre
 
 `holiday card` `pop-up` `christmas` `papercraft`
 
-### 9. Christmas Cracker Pop
+### 10. Christmas Cracker Pop
 
 <img src="gifs/christmas-cracker-pull-pop.gif" alt="Christmas Cracker Pop" width="360">
 
@@ -1217,7 +1235,7 @@ Two mittened hands pull a striped red and gold Christmas cracker from both ends 
 
 `christmas` `cracker` `confetti` `holiday`
 
-### 10. Gingerbread Man Waving
+### 11. Gingerbread Man Waving
 
 <img src="gifs/gingerbread-man-wave-greeting.gif" alt="Gingerbread Man Waving" width="360">
 
@@ -1231,7 +1249,7 @@ A smiling gingerbread man with white icing details waves one arm cheerfully and 
 
 `gingerbread` `holiday` `greeting` `christmas`
 
-### 11. Stockings Sway Above the Fireplace
+### 12. Stockings Sway Above the Fireplace
 
 <img src="gifs/stocking-mantel-sway-firelight.gif" alt="Stockings Sway Above the Fireplace" width="360">
 
@@ -1245,27 +1263,27 @@ Three knitted holiday stockings in red, green and cream hanging in a row from a 
 
 `christmas` `stockings` `fireplace` `cozy` `holiday`
 
-### 12. Gingerbread House Lights Up
+**[See all 36 prompts in this category →](categories/holidays.md)**
 
-<img src="gifs/gingerbread-house-icing-lights-twinkle.gif" alt="Gingerbread House Lights Up" width="360">
+## Product Showcase
 
-<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-10</sub>
+The 12 newest of 40 prompts in this category. [See all 40 →](categories/product.md)
+
+### 1. Mint Stapler Click
+
+<img src="gifs/mint-stapler-click.gif" alt="Mint Stapler Click" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-29</sub>
 
 **Prompt**
 
 ```text
-Close view of a small gingerbread house on a wooden table with white icing on the roof edges and gumdrop decorations, tiny candy lights along the roof flicker on one by one in red, green and gold while a light dusting of powdered sugar snow drifts down. Warm cozy kitchen background softly blurred, fixed camera, no cuts, no zoom.
+A mint enamel stapler sits sideways on a peach studio table. Its long hinged top presses down against the chrome base, then springs back open. A sheet of ivory paper rests between the jaws. Soft product lighting with a sharp contact shadow. Whole stapler centered, no hands, no text. Fixed camera, no cuts, no zoom.
 ```
 
-`gingerbread` `christmas` `holiday` `lights` `cozy`
+`stapler` `spring` `stationery` `studio`
 
-**[See all 35 prompts in this category →](categories/holidays.md)**
-
-## Product Showcase
-
-The 12 newest of 39 prompts in this category. [See all 39 →](categories/product.md)
-
-### 1. Pocket Concertina in Motion
+### 2. Pocket Concertina in Motion
 
 <img src="gifs/green-concertina-bellows.gif" alt="Pocket Concertina in Motion" width="360">
 
@@ -1279,7 +1297,7 @@ A small hexagonal concertina with green wooden ends and bright cream pleated bel
 
 `concertina` `bellows` `instrument` `studio`
 
-### 2. Black Gift Box with a Bouncing Gold Bow
+### 3. Black Gift Box with a Bouncing Gold Bow
 
 <img src="gifs/gold-bow-lid-bounce.gif" alt="Black Gift Box with a Bouncing Gold Bow" width="360">
 
@@ -1303,7 +1321,7 @@ CONSTRAINTS: One gift box only. The lid stays closed enough to hide what is insi
 
 `gift` `box` `bow` `ribbon`
 
-### 3. Twin-Lens Reflex Camera Turntable
+### 4. Twin-Lens Reflex Camera Turntable
 
 <img src="gifs/twin-lens-camera-turntable.gif" alt="Twin-Lens Reflex Camera Turntable" width="360">
 
@@ -1319,7 +1337,7 @@ A vintage twin-lens reflex camera stands on a seamless light-grey backdrop and r
 
 `camera` `turntable` `product` `photography`
 
-### 4. Sage Moka Pot Espresso Brew
+### 5. Sage Moka Pot Espresso Brew
 
 <img src="gifs/moka-pot-espresso-brew-product.gif" alt="Sage Moka Pot Espresso Brew" width="360">
 
@@ -1333,7 +1351,7 @@ Minimalist studio product shot of a matte sage-green octagonal aluminum moka cof
 
 `product` `moka pot` `coffee` `espresso` `studio`
 
-### 5. Mint Vintage Typewriter Carriage
+### 6. Mint Vintage Typewriter Carriage
 
 <img src="gifs/vintage-typewriter-carriage-product.gif" alt="Mint Vintage Typewriter Carriage" width="360">
 
@@ -1347,7 +1365,7 @@ Minimalist studio product shot on a soft warm-gray seamless backdrop: a compact 
 
 `typewriter` `vintage` `product` `mechanical` `studio`
 
-### 6. Clockwork Tin Crab Walk
+### 7. Clockwork Tin Crab Walk
 
 <img src="gifs/clockwork-crab-tin-walk.gif" alt="Clockwork Tin Crab Walk" width="360">
 
@@ -1363,7 +1381,7 @@ A toy clockwork crab assembled from copper tin and turquoise enamel takes four s
 
 `clockwork` `tin toy` `crab` `mechanical` `loop`
 
-### 7. Manual Coffee Grinder Crank
+### 8. Manual Coffee Grinder Crank
 
 <img src="gifs/manual-coffee-grinder-crank-product.gif" alt="Manual Coffee Grinder Crank" width="360">
 
@@ -1377,7 +1395,7 @@ Minimalist product shot of a matte black and walnut manual coffee grinder center
 
 `coffee grinder` `product` `minimal` `studio` `walnut`
 
-### 8. Trail Bottle Colorways Flash
+### 9. Trail Bottle Colorways Flash
 
 <img src="gifs/trail-bottle-colorway-flash.gif" alt="Trail Bottle Colorways Flash" width="360">
 
@@ -1393,7 +1411,7 @@ A compact ribbed aluminum trail bottle centered on a stationary plinth. Flash fr
 
 `product` `bottle` `colorways` `flash` `editorial`
 
-### 9. Sea Salt Soap Launch Loop
+### 10. Sea Salt Soap Launch Loop
 
 <img src="gifs/sea-salt-soap-plinth-cuts.gif" alt="Sea Salt Soap Launch Loop" width="360">
 
@@ -1409,7 +1427,7 @@ A pale blue rectangular bar of unbranded sea-salt soap turns slowly on a sand-co
 
 `product` `soap` `turntable` `match cut` `minimal`
 
-### 10. Wooden Music Box Opening
+### 11. Wooden Music Box Opening
 
 <img src="gifs/music-box-lid-open-gears-product.gif" alt="Wooden Music Box Opening" width="360">
 
@@ -1423,7 +1441,7 @@ Product shot of a polished walnut music box on a cream backdrop, its lid slowly 
 
 `music box` `product` `wood` `gift`
 
-### 11. Ski Goggles Lens Shine
+### 12. Ski Goggles Lens Shine
 
 <img src="gifs/ski-goggles-lens-reflection-product.gif" alt="Ski Goggles Lens Shine" width="360">
 
@@ -1437,27 +1455,45 @@ A pair of unbranded ski goggles with a mirrored orange lens rests on fresh snow,
 
 `product` `ski goggles` `winter` `reflection`
 
-### 12. Sneaker Slow Turntable
+**[See all 40 prompts in this category →](categories/product.md)**
 
-<img src="gifs/sneaker-sole-spin-product-shot.gif" alt="Sneaker Slow Turntable" width="360">
+## Food & Drinks
 
-<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-12</sub>
+The 12 newest of 42 prompts in this category. [See all 42 →](categories/food.md)
+
+### 1. Smoke Rises from a Grilled Steak
+
+<img src="gifs/smoky-steak-grill-pan.gif" alt="Smoke Rises from a Grilled Steak" width="360">
+
+<sub>16 frames · 480×480 · 2.1s · AnimateDiff (FilmVelvia)</sub>
+
+📌 **Source:** [Dohun Lee, Bryan S Kim, Geon Yeong Park, Jong Chul Ye on VideoGuide](https://videoguide2025.github.io/)
 
 **Prompt**
 
 ```text
-A single white-and-mint running sneaker floats centered on a seamless light gray studio background and rotates slowly on its vertical axis, soft shadow beneath, clean commercial product lighting, fixed camera, no cuts, no zoom.
+Grilling a steak on a pan grill.
 ```
 
-`sneaker` `product` `turntable` `studio`
+> 💡 **Tip:** This is the second GIF in the original AnimateDiff (FilmVelvia) pair. The project page lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy was resized and compressed.
 
-**[See all 39 prompts in this category →](categories/product.md)**
+`steak` `smoke` `grill` `cooking`
 
-## Food & Drinks
+### 2. Fortune Cookie Opens
 
-The 12 newest of 40 prompts in this category. [See all 40 →](categories/food.md)
+<img src="gifs/fortune-cookie-crack.gif" alt="Fortune Cookie Opens" width="360">
 
-### 1. A Dumpling Works Out
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-29</sub>
+
+**Prompt**
+
+```text
+A single golden fortune cookie rests in the center of a cobalt blue plate. A fine crack travels across the crisp fold, then the two halves ease apart to expose a narrow strip of blank white paper. Overhead food photograph, a few crumbs between the halves, no hands or writing. Fixed camera, no cuts, no zoom.
+```
+
+`cookie` `fortune` `paper` `crack`
+
+### 3. A Dumpling Works Out
 
 <img src="gifs/gym-dumpling-squash.gif" alt="A Dumpling Works Out" width="360">
 
@@ -1480,7 +1516,7 @@ The 12 newest of 40 prompts in this category. [See all 40 →](categories/food.m
 
 `dumpling` `headband` `exercise` `mat`
 
-### 2. Lychee Peels Open
+### 4. Lychee Peels Open
 
 <img src="gifs/lychee-shell-split.gif" alt="Lychee Peels Open" width="360">
 
@@ -1494,7 +1530,7 @@ One ripe pink lychee sits in a shallow mint saucer. Its pebbly shell splits down
 
 `lychee` `fruit` `peel` `macro`
 
-### 3. Grapefruit on a Glass Juicer
+### 5. Grapefruit on a Glass Juicer
 
 <img src="gifs/pink-grapefruit-juicer.gif" alt="Grapefruit on a Glass Juicer" width="360">
 
@@ -1508,7 +1544,7 @@ A single pink grapefruit half rests cut side down on the ribbed cone of a clear 
 
 `grapefruit` `juicer` `citrus` `breakfast`
 
-### 4. Tiramisu Cocoa Powder Dusting
+### 6. Tiramisu Cocoa Powder Dusting
 
 <img src="gifs/tiramisu-cocoa-dusting-food.gif" alt="Tiramisu Cocoa Powder Dusting" width="360">
 
@@ -1522,7 +1558,7 @@ Warm close-up studio food shot of a neat square slice of creamy mascarpone tiram
 
 `food` `tiramisu` `dessert` `cocoa` `cafe`
 
-### 5. Claymation Otter Pancake Flip
+### 7. Claymation Otter Pancake Flip
 
 <img src="gifs/otter-skillet-pancake-flip.gif" alt="Claymation Otter Pancake Flip" width="360">
 
@@ -1538,7 +1574,7 @@ A claymation river otter in a blue gingham apron flips a miniature pancake from 
 
 `otter` `claymation` `pancake` `breakfast` `food`
 
-### 6. Flaky Egg Tart Custard Wobble
+### 8. Flaky Egg Tart Custard Wobble
 
 <img src="gifs/egg-tart-custard-wobble-food.gif" alt="Flaky Egg Tart Custard Wobble" width="360">
 
@@ -1552,7 +1588,7 @@ Appetizing studio macro food shot on a warm terracotta ceramic plate over a pale
 
 `egg tart` `pastry` `custard` `wobble` `food`
 
-### 7. Taiyaki Iron Mold Steam
+### 9. Taiyaki Iron Mold Steam
 
 <img src="gifs/taiyaki-iron-mold-steam-food.gif" alt="Taiyaki Iron Mold Steam" width="360">
 
@@ -1566,7 +1602,7 @@ Cozy close-up studio food shot on a dark wood counter: a black cast-iron fish-sh
 
 `taiyaki` `street food` `steam` `cast iron` `food`
 
-### 8. Ginger Tea Steam Cinemagraph
+### 10. Ginger Tea Steam Cinemagraph
 
 <img src="gifs/ginger-tea-lacquer-steam.gif" alt="Ginger Tea Steam Cinemagraph" width="360">
 
@@ -1582,7 +1618,7 @@ A low glass cup of ginger tea on a deep-red lacquer tray, seen from the side in 
 
 `ginger tea` `steam` `cinemagraph` `drink` `cozy`
 
-### 9. Warm Pretzel Sea Salt Sprinkle
+### 11. Warm Pretzel Sea Salt Sprinkle
 
 <img src="gifs/pretzel-salt-sprinkle-bake-food.gif" alt="Warm Pretzel Sea Salt Sprinkle" width="360">
 
@@ -1596,7 +1632,7 @@ Close-up of a freshly baked glossy golden-brown soft pretzel resting on a rustic
 
 `pretzel` `bakery` `food` `salt` `steam`
 
-### 10. Crepe Batter Swirl on Griddle
+### 12. Crepe Batter Swirl on Griddle
 
 <img src="gifs/crepe-pan-batter-swirl-food.gif" alt="Crepe Batter Swirl on Griddle" width="360">
 
@@ -1610,41 +1646,63 @@ Close-up angled view of a dark cast-iron griddle where a wooden T-shaped spreade
 
 `crepe` `cooking` `food` `steam` `breakfast`
 
-### 11. Chocolate Lava Cake
-
-<img src="gifs/chocolate-lava-cake-spoon-ooze.gif" alt="Chocolate Lava Cake" width="360">
-
-<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-17</sub>
-
-**Prompt**
-
-```text
-Close-up of a chocolate lava cake on a white plate dusted with powdered sugar, a spoon presses into it and warm molten chocolate slowly oozes out onto the plate, soft restaurant light, fixed camera, no cuts, no zoom.
-```
-
-`chocolate` `dessert` `food` `lava cake`
-
-### 12. Tea Leaves Unfurling
-
-<img src="gifs/tea-leaves-unfurl-glass-pot.gif" alt="Tea Leaves Unfurling" width="360">
-
-<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-17</sub>
-
-**Prompt**
-
-```text
-Close-up of a clear glass teapot on a wooden table, hot water swirls inside as rolled green tea leaves slowly unfurl and drift down while the water turns pale gold, soft window light, fixed camera, no cuts, no zoom.
-```
-
-`tea` `glass` `food` `macro`
-
-**[See all 40 prompts in this category →](categories/food.md)**
+**[See all 42 prompts in this category →](categories/food.md)**
 
 ## Animated Avatars
 
-The 12 newest of 32 prompts in this category. [See all 32 →](categories/avatars.md)
+The 12 newest of 35 prompts in this category. [See all 35 →](categories/avatars.md)
 
-### 1. A Skeptical Glance from a Gray Cat
+### 1. Koala at a Forest Piano
+
+<img src="gifs/koala-forest-pianist.gif" alt="Koala at a Forest Piano" width="360">
+
+<sub>16 frames · 480×480 · 2.1s · AnimateDiff (RealisticVision)</sub>
+
+📌 **Source:** [Dohun Lee, Bryan S Kim, Geon Yeong Park, Jong Chul Ye on VideoGuide](https://videoguide2025.github.io/)
+
+**Prompt**
+
+```text
+A koala bear playing piano in the forest.
+```
+
+> 💡 **Tip:** This is the second GIF in the original AnimateDiff (RealisticVision) pair. The project page lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy was resized and compressed.
+
+`koala` `piano` `forest` `music`
+
+### 2. Mountain Goat Looks Around
+
+<img src="gifs/white-goat-rocky-perch.gif" alt="Mountain Goat Looks Around" width="360">
+
+<sub>16 frames · 480×480 · 2.1s · AnimateDiff (RCNZcartoon)</sub>
+
+📌 **Source:** [Dohun Lee, Bryan S Kim, Geon Yeong Park, Jong Chul Ye on VideoGuide](https://videoguide2025.github.io/)
+
+**Prompt**
+
+```text
+Goat standing over a rock
+```
+
+> 💡 **Tip:** This is the second GIF in the original AnimateDiff (RCNZcartoon) pair. The project page lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy was resized and compressed.
+
+`goat` `mountain` `rock` `portrait`
+
+### 3. Toucan Clacks Its Beak
+
+<img src="gifs/toucan-beak-clack.gif" alt="Toucan Clacks Its Beak" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-29</sub>
+
+**Prompt**
+
+```text
+A black toucan with a tangerine bill and a sky-blue eye ring faces left in profile. It opens its long beak, snaps it shut and blinks. Crisp screen-printed portrait on solid coral, full bill and crown well inside the central area, background fills the frame. Fixed camera, no cuts, no zoom.
+```
+
+`toucan` `beak` `blink` `portrait`
+
+### 4. A Skeptical Glance from a Gray Cat
 
 <img src="gifs/gray-cat-sure-side-eye.gif" alt="A Skeptical Glance from a Gray Cat" width="360">
 
@@ -1667,7 +1725,7 @@ watermarks.
 
 `cat` `skeptical` `side-eye` `portrait`
 
-### 2. Wool Beret Tapir Avatar
+### 5. Wool Beret Tapir Avatar
 
 <img src="gifs/tapir-beret-ear-wiggle-avatar.gif" alt="Wool Beret Tapir Avatar" width="360">
 
@@ -1681,7 +1739,7 @@ Charming centered illustrated avatar portrait of a cute black-and-white Malayan 
 
 `avatar` `tapir` `beret` `ear wiggle` `illustration`
 
-### 3. Knit Scarf Platypus Avatar
+### 6. Knit Scarf Platypus Avatar
 
 <img src="gifs/platypus-knit-scarf-blink-avatar.gif" alt="Knit Scarf Platypus Avatar" width="360">
 
@@ -1695,7 +1753,7 @@ Cozy centered illustrated avatar portrait of a friendly brown platypus wearing a
 
 `avatar` `platypus` `scarf` `glasses` `cute`
 
-### 4. Chinchilla Knit Beret Avatar
+### 7. Chinchilla Knit Beret Avatar
 
 <img src="gifs/chinchilla-knit-beret-ear-wiggle-avatar.gif" alt="Chinchilla Knit Beret Avatar" width="360">
 
@@ -1709,7 +1767,7 @@ Cute animated avatar portrait framed neatly inside a soft lavender circular badg
 
 `chinchilla` `beret` `avatar` `cute` `animal`
 
-### 5. Snowy Ferret in Earmuffs
+### 8. Snowy Ferret in Earmuffs
 
 <img src="gifs/ferret-earmuffs-nose-twitch-avatar.gif" alt="Snowy Ferret in Earmuffs" width="360">
 
@@ -1723,7 +1781,7 @@ A round avatar portrait of a fluffy white ferret wearing burgundy plush earmuffs
 
 `ferret` `avatar` `earmuffs` `blink` `cute`
 
-### 6. Alpaca in a Scarf
+### 9. Alpaca in a Scarf
 
 <img src="gifs/alpaca-scarf-chew-blink-avatar.gif" alt="Alpaca in a Scarf" width="360">
 
@@ -1737,7 +1795,7 @@ A round avatar portrait of a fluffy cream alpaca wearing a striped red scarf, fa
 
 `alpaca` `avatar` `blink` `cute`
 
-### 7. Puffin in a Bobble Hat
+### 10. Puffin in a Bobble Hat
 
 <img src="gifs/puffin-bobble-hat-blink-avatar.gif" alt="Puffin in a Bobble Hat" width="360">
 
@@ -1751,7 +1809,7 @@ A round avatar portrait of a cheerful puffin wearing a teal knitted bobble hat f
 
 `puffin` `avatar` `blink` `cute`
 
-### 8. Red Panda Head Tilt Avatar
+### 11. Red Panda Head Tilt Avatar
 
 <img src="gifs/red-panda-blink-head-tilt-avatar.gif" alt="Red Panda Head Tilt Avatar" width="360">
 
@@ -1765,7 +1823,7 @@ A round avatar portrait of a fluffy red panda facing the viewer, it blinks slowl
 
 `red panda` `avatar` `blink` `cute`
 
-### 9. Snowy Owl in a Scarf Avatar
+### 12. Snowy Owl in a Scarf Avatar
 
 <img src="gifs/snowy-owl-scarf-head-turn-avatar.gif" alt="Snowy Owl in a Scarf Avatar" width="360">
 
@@ -1779,49 +1837,7 @@ A round avatar-style portrait of a fluffy snowy owl wearing a mustard yellow kni
 
 `owl` `avatar` `scarf` `winter` `blink`
 
-### 10. Arctic Hare in a Pom-Pom Hat
-
-<img src="gifs/arctic-hare-pom-hat-ear-flop-avatar.gif" alt="Arctic Hare in a Pom-Pom Hat" width="360">
-
-<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-10</sub>
-
-**Prompt**
-
-```text
-Cute chibi white arctic hare with long ears poking out of a red knit hat with a fluffy pom-pom, head and shoulders centered in the frame, one ear slowly flops down over its eye, the hare blinks and wiggles its nose, then the ear pops back up. Soft lavender background, clean flat illustration, fixed camera, no cuts, no zoom.
-```
-
-`hare` `bunny` `avatar` `winter hat` `chibi`
-
-### 11. Lynx Earflap Hat Avatar
-
-<img src="gifs/lynx-earflap-hat-blink-avatar.gif" alt="Lynx Earflap Hat Avatar" width="360">
-
-<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-08</sub>
-
-**Prompt**
-
-```text
-Cute chibi lynx with tufted ears poking through a cream earflap hat, head and shoulders centered in the frame, blinking slowly and then giving a small smile while its ear tufts twitch. Soft mint green background, flat illustration avatar style, fixed camera, no cuts, no zoom.
-```
-
-`avatar` `lynx` `winter` `cute`
-
-### 12. Hedgehog Mug Sip Avatar
-
-<img src="gifs/hedgehog-scarf-mug-sip-avatar.gif" alt="Hedgehog Mug Sip Avatar" width="360">
-
-<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2026-12-07</sub>
-
-**Prompt**
-
-```text
-Cute chibi hedgehog wearing a striped mustard scarf holding a tiny red mug with both paws in the center of the frame, lifting it to take a sip and then closing its eyes happily as a little steam curl rises. Soft pastel peach background, flat illustration avatar style, fixed camera, no cuts, no zoom.
-```
-
-`avatar` `hedgehog` `cute` `winter`
-
-**[See all 32 prompts in this category →](categories/avatars.md)**
+**[See all 35 prompts in this category →](categories/avatars.md)**
 
 ## Generate them yourself
 

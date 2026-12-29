@@ -1,8 +1,40 @@
-# 美食饮品 · 40 条提示词
+# 美食饮品 · 42 条提示词
 
 [← README](../README_zh.md)
 
-### 1. 戴发带的饺子做深蹲
+### 1. 煎牛排冒起轻烟
+
+<img src="../gifs/smoky-steak-grill-pan.gif" alt="煎牛排冒起轻烟" width="360">
+
+<sub>16 帧 · 480×480 · 2.1s · AnimateDiff (FilmVelvia)</sub>
+
+📌 **来源：** [Dohun Lee, Bryan S Kim, Geon Yeong Park, Jong Chul Ye on VideoGuide](https://videoguide2025.github.io/)
+
+**提示词**
+
+```text
+Grilling a steak on a pan grill.
+```
+
+> 💡 **技巧：** 此处选用原页 AnimateDiff (FilmVelvia) 这组示例中的第二张动图。项目页标注 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，本版做了缩放和压缩。
+
+`steak` `smoke` `grill` `cooking`
+
+### 2. 幸运饼干裂开
+
+<img src="../gifs/fortune-cookie-crack.gif" alt="幸运饼干裂开" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-29</sub>
+
+**提示词**
+
+```text
+A single golden fortune cookie rests in the center of a cobalt blue plate. A fine crack travels across the crisp fold, then the two halves ease apart to expose a narrow strip of blank white paper. Overhead food photograph, a few crumbs between the halves, no hands or writing. Fixed camera, no cuts, no zoom.
+```
+
+`cookie` `fortune` `paper` `crack`
+
+### 3. 戴发带的饺子做深蹲
 
 <img src="../gifs/gym-dumpling-squash.gif" alt="戴发带的饺子做深蹲" width="360">
 
@@ -25,7 +57,7 @@
 
 `dumpling` `headband` `exercise` `mat`
 
-### 2. 荔枝裂壳露白
+### 4. 荔枝裂壳露白
 
 <img src="../gifs/lychee-shell-split.gif" alt="荔枝裂壳露白" width="360">
 
@@ -39,7 +71,7 @@ One ripe pink lychee sits in a shallow mint saucer. Its pebbly shell splits down
 
 `lychee` `fruit` `peel` `macro`
 
-### 3. 粉红西柚榨汁
+### 5. 粉红西柚榨汁
 
 <img src="../gifs/pink-grapefruit-juicer.gif" alt="粉红西柚榨汁" width="360">
 
@@ -53,7 +85,7 @@ A single pink grapefruit half rests cut side down on the ribbed cone of a clear 
 
 `grapefruit` `juicer` `citrus` `breakfast`
 
-### 4. 提拉米苏撒可可粉特写
+### 6. 提拉米苏撒可可粉特写
 
 <img src="../gifs/tiramisu-cocoa-dusting-food.gif" alt="提拉米苏撒可可粉特写" width="360">
 
@@ -67,7 +99,7 @@ Warm close-up studio food shot of a neat square slice of creamy mascarpone tiram
 
 `food` `tiramisu` `dessert` `cocoa` `cafe`
 
-### 5. 黏土小水獭铁锅抛煎饼
+### 7. 黏土小水獭铁锅抛煎饼
 
 <img src="../gifs/otter-skillet-pancake-flip.gif" alt="黏土小水獭铁锅抛煎饼" width="360">
 
@@ -83,7 +115,7 @@ A claymation river otter in a blue gingham apron flips a miniature pancake from 
 
 `otter` `claymation` `pancake` `breakfast` `food`
 
-### 6. 酥皮蛋挞焦糖布丁心轻晃
+### 8. 酥皮蛋挞焦糖布丁心轻晃
 
 <img src="../gifs/egg-tart-custard-wobble-food.gif" alt="酥皮蛋挞焦糖布丁心轻晃" width="360">
 
@@ -97,7 +129,7 @@ Appetizing studio macro food shot on a warm terracotta ceramic plate over a pale
 
 `egg tart` `pastry` `custard` `wobble` `food`
 
-### 7. 鲷鱼烧烤模微开冒热气
+### 9. 鲷鱼烧烤模微开冒热气
 
 <img src="../gifs/taiyaki-iron-mold-steam-food.gif" alt="鲷鱼烧烤模微开冒热气" width="360">
 
@@ -111,7 +143,7 @@ Cozy close-up studio food shot on a dark wood counter: a black cast-iron fish-sh
 
 `taiyaki` `street food` `steam` `cast iron` `food`
 
-### 8. 深红漆盘热姜茶袅袅升烟
+### 10. 深红漆盘热姜茶袅袅升烟
 
 <img src="../gifs/ginger-tea-lacquer-steam.gif" alt="深红漆盘热姜茶袅袅升烟" width="360">
 
@@ -127,7 +159,7 @@ A low glass cup of ginger tea on a deep-red lacquer tray, seen from the side in 
 
 `ginger tea` `steam` `cinemagraph` `drink` `cozy`
 
-### 9. 热扭结面包撒海盐
+### 11. 热扭结面包撒海盐
 
 <img src="../gifs/pretzel-salt-sprinkle-bake-food.gif" alt="热扭结面包撒海盐" width="360">
 
@@ -141,7 +173,7 @@ Close-up of a freshly baked glossy golden-brown soft pretzel resting on a rustic
 
 `pretzel` `bakery` `food` `salt` `steam`
 
-### 10. 铁盘摊可丽饼面糊
+### 12. 铁盘摊可丽饼面糊
 
 <img src="../gifs/crepe-pan-batter-swirl-food.gif" alt="铁盘摊可丽饼面糊" width="360">
 
@@ -155,7 +187,7 @@ Close-up angled view of a dark cast-iron griddle where a wooden T-shaped spreade
 
 `crepe` `cooking` `food` `steam` `breakfast`
 
-### 11. 熔岩巧克力蛋糕
+### 13. 熔岩巧克力蛋糕
 
 <img src="../gifs/chocolate-lava-cake-spoon-ooze.gif" alt="熔岩巧克力蛋糕" width="360">
 
@@ -169,7 +201,7 @@ Close-up of a chocolate lava cake on a white plate dusted with powdered sugar, a
 
 `chocolate` `dessert` `food` `lava cake`
 
-### 12. 玻璃壶茶叶舒展
+### 14. 玻璃壶茶叶舒展
 
 <img src="../gifs/tea-leaves-unfurl-glass-pot.gif" alt="玻璃壶茶叶舒展" width="360">
 
@@ -183,7 +215,7 @@ Close-up of a clear glass teapot on a wooden table, hot water swirls inside as r
 
 `tea` `glass` `food` `macro`
 
-### 13. 章鱼小丸子翻面
+### 15. 章鱼小丸子翻面
 
 <img src="../gifs/takoyaki-pan-pick-flip.gif" alt="章鱼小丸子翻面" width="360">
 
@@ -197,7 +229,7 @@ Close-up of a round cast iron takoyaki pan where two thin picks flip the golden 
 
 `takoyaki` `street food` `sizzle` `cooking`
 
-### 14. 筷子挑起拉面
+### 16. 筷子挑起拉面
 
 <img src="../gifs/ramen-bowl-steam-noodle-lift.gif" alt="筷子挑起拉面" width="360">
 
@@ -211,7 +243,7 @@ A close-up of a steaming bowl of ramen with a soft egg and green onions, chopsti
 
 `ramen` `noodles` `steam` `food`
 
-### 15. 敲开焦糖布蕾
+### 17. 敲开焦糖布蕾
 
 <img src="../gifs/creme-brulee-spoon-crack.gif" alt="敲开焦糖布蕾" width="360">
 
@@ -225,7 +257,7 @@ A close-up of a crème brûlée in a white ramekin on a wooden table, a silver s
 
 `dessert` `creme brulee` `food` `close-up` `crack`
 
-### 16. 烤红薯掰开冒热气
+### 18. 烤红薯掰开冒热气
 
 <img src="../gifs/roasted-sweet-potato-split-steam.gif" alt="烤红薯掰开冒热气" width="360">
 
@@ -239,7 +271,7 @@ Close view of a roasted sweet potato with dark caramelized skin resting on brown
 
 `sweet potato` `street food` `winter` `steam` `food`
 
-### 17. 热红酒搅拌香料
+### 19. 热红酒搅拌香料
 
 <img src="../gifs/mulled-wine-orange-star-anise-stir.gif" alt="热红酒搅拌香料" width="360">
 
@@ -253,7 +285,7 @@ Glass mug of deep red mulled wine on a wooden table with an orange slice, a star
 
 `food` `drink` `winter` `mulled-wine`
 
-### 18. 吉事果撒肉桂糖
+### 20. 吉事果撒肉桂糖
 
 <img src="../gifs/churros-cinnamon-sugar-dust.gif" alt="吉事果撒肉桂糖" width="360">
 
@@ -267,7 +299,7 @@ Three golden ridged churros on brown paper next to a small cup of chocolate sauc
 
 `food` `churros` `dessert` `sugar`
 
-### 19. 草莓大福切开
+### 21. 草莓大福切开
 
 <img src="../gifs/strawberry-daifuku-knife-cut.gif" alt="草莓大福切开" width="360">
 
@@ -281,7 +313,7 @@ Close-up of a round white strawberry daifuku on a small black slate plate, a kni
 
 `food` `mochi` `japanese-dessert` `strawberry`
 
-### 20. 芝士火锅蘸面包
+### 22. 芝士火锅蘸面包
 
 <img src="../gifs/cheese-fondue-bread-dip.gif" alt="芝士火锅蘸面包" width="360">
 
@@ -295,7 +327,7 @@ Small cast iron fondue pot of bubbling melted cheese, a cube of bread on a long 
 
 `fondue` `cheese` `winter` `food`
 
-### 21. 肉桂卷淋糖霜
+### 23. 肉桂卷淋糖霜
 
 <img src="../gifs/cinnamon-roll-icing-drizzle.gif" alt="肉桂卷淋糖霜" width="360">
 
@@ -309,7 +341,7 @@ Fresh cinnamon roll on a small ceramic plate, thick white icing drizzling from a
 
 `cinnamon-roll` `pastry` `icing` `food`
 
-### 22. 鸳鸯火锅翻滚
+### 24. 鸳鸯火锅翻滚
 
 <img src="../gifs/hotpot-broth-bubble.gif" alt="鸳鸯火锅翻滚" width="360">
 
@@ -323,7 +355,7 @@ Overhead view of a split hot pot, one side red chili broth and the other clear m
 
 `hotpot` `soup` `chinese food` `steam`
 
-### 23. 华夫饼黄油融化
+### 25. 华夫饼黄油融化
 
 <img src="../gifs/waffle-butter-melt.gif" alt="华夫饼黄油融化" width="360">
 
@@ -337,7 +369,7 @@ Close-up of a golden square waffle on a white plate, a cube of butter on top slo
 
 `waffle` `breakfast` `butter` `food`
 
-### 24. 草莓蘸巧克力
+### 26. 草莓蘸巧克力
 
 <img src="../gifs/strawberry-chocolate-dip.gif" alt="草莓蘸巧克力" width="360">
 
@@ -351,7 +383,7 @@ A fresh strawberry held by its stem dipping into a bowl of glossy melted dark ch
 
 `strawberry` `chocolate` `dessert` `close-up`
 
-### 25. 筷子夹起拉面
+### 27. 筷子夹起拉面
 
 <img src="../gifs/ramen-bowl-chopstick-lift.gif" alt="筷子夹起拉面" width="360">
 
@@ -365,7 +397,7 @@ A steaming bowl of ramen with a soft-boiled egg and green onions on a wooden cou
 
 `ramen` `noodles` `steam` `japanese food`
 
-### 26. 热红酒冒热气
+### 28. 热红酒冒热气
 
 <img src="../gifs/mulled-wine-cinnamon-steam.gif" alt="热红酒冒热气" width="360">
 
@@ -379,7 +411,7 @@ A clear glass mug of mulled wine with an orange slice and a cinnamon stick, stea
 
 `mulled wine` `winter` `drink` `steam`
 
-### 27. 松饼淋枫糖浆
+### 29. 松饼淋枫糖浆
 
 <img src="../gifs/pancake-stack-syrup-drip.gif" alt="松饼淋枫糖浆" width="360">
 
@@ -393,7 +425,7 @@ A tall stack of fluffy golden pancakes topped with a melting pat of butter on a 
 
 `pancake` `syrup` `breakfast` `food`
 
-### 28. 掀开蒸笼看饺子
+### 30. 掀开蒸笼看饺子
 
 <img src="../gifs/dumplings-steamer-lid-lift.gif" alt="掀开蒸笼看饺子" width="360">
 
@@ -407,7 +439,7 @@ A bamboo steamer on a dark wooden table; the lid lifts up and a big puff of stea
 
 `dumplings` `steam` `asian food` `food`
 
-### 29. 热可可里的棉花糖融化
+### 31. 热可可里的棉花糖融化
 
 <img src="../gifs/hot-chocolate-marshmallow-melt.gif" alt="热可可里的棉花糖融化" width="360">
 
@@ -421,7 +453,7 @@ A ceramic mug of hot chocolate on a knitted placemat; three marshmallows bob on 
 
 `hot chocolate` `marshmallow` `winter` `drink`
 
-### 30. 冰咖啡倒入奶油
+### 32. 冰咖啡倒入奶油
 
 <img src="../gifs/iced-coffee-cream-swirl.gif" alt="冰咖啡倒入奶油" width="360">
 
@@ -435,7 +467,7 @@ Fresh cream is poured into a tall glass of iced coffee, blooming into soft white
 
 `coffee` `drink` `pour` `cafe`
 
-### 31. 掰开酥皮可颂
+### 33. 掰开酥皮可颂
 
 <img src="../gifs/croissant-flaky-pull-apart.gif" alt="掰开酥皮可颂" width="360">
 
@@ -449,7 +481,7 @@ Two hands slowly pull apart a golden butter croissant above a wooden board, flak
 
 `croissant` `bakery` `close-up` `breakfast`
 
-### 32. 霓虹拉面摊前的墨镜黏土猫
+### 34. 霓虹拉面摊前的墨镜黏土猫
 
 <img src="../gifs/clay-cat-sunglasses-ramen.gif" alt="霓虹拉面摊前的墨镜黏土猫" width="360">
 
@@ -465,7 +497,7 @@ Two hands slowly pull apart a golden butter croissant above a wooden board, flak
 
 `cat` `ramen` `claymation`
 
-### 33. 窗边爱心拉花热气
+### 35. 窗边爱心拉花热气
 
 <img src="../gifs/heart-latte-window-steam.gif" alt="窗边爱心拉花热气" width="360">
 
@@ -481,7 +513,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `coffee` `steam` `cafe`
 
-### 34. 黏土猫咪咖啡师喝一口
+### 36. 黏土猫咪咖啡师喝一口
 
 <img src="../gifs/clay-cat-barista-sip.gif" alt="黏土猫咪咖啡师喝一口" width="360">
 
@@ -497,7 +529,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `cat` `coffee` `clay` `sprite-sheet`
 
-### 35. 夜晚窗边咖啡杯冒热气
+### 37. 夜晚窗边咖啡杯冒热气
 
 <img src="../gifs/coffee-cup-steam-night-window.gif" alt="夜晚窗边咖啡杯冒热气" width="360">
 
@@ -514,7 +546,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `coffee` `steam` `night` `cozy`
 
-### 36. 意式浓缩热气微动图
+### 38. 意式浓缩热气微动图
 
 <img src="../gifs/espresso-steam-cinemagraph.gif" alt="意式浓缩热气微动图" width="360">
 
@@ -530,7 +562,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `cinemagraph` `steam` `product`
 
-### 37. 手绘风热咖啡冒热气
+### 39. 手绘风热咖啡冒热气
 
 <img src="../gifs/handdrawn-coffee-steam.gif" alt="手绘风热咖啡冒热气" width="360">
 
@@ -546,7 +578,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `hand-drawn` `cozy`
 
-### 38. 阳光咖啡馆里冒热气的拉花拿铁
+### 40. 阳光咖啡馆里冒热气的拉花拿铁
 
 <img src="../gifs/latte-art-steam-cafe.gif" alt="阳光咖啡馆里冒热气的拉花拿铁" width="360">
 
@@ -562,7 +594,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `cafe` `steam`
 
-### 39. 披萨拉丝
+### 41. 披萨拉丝
 
 <img src="../gifs/pizza-cheese-pull.gif" alt="披萨拉丝" width="360">
 
@@ -576,7 +608,7 @@ A hand lifts one slice of pepperoni pizza away from the whole pie, long strings 
 
 `pizza` `cheese` `food`
 
-### 40. 奶茶加珍珠
+### 42. 奶茶加珍珠
 
 <img src="../gifs/boba-pearls-pour.gif" alt="奶茶加珍珠" width="360">
 

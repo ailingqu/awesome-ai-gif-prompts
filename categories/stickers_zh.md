@@ -1,8 +1,24 @@
-# 表情包与贴纸 · 284 条提示词
+# 表情包与贴纸 · 285 条提示词
 
 [← README](../README_zh.md)
 
-### 1. 星星蝴蝶结小团子挥手
+### 1. 蓝色机器人举牌问好
+
+<img src="../gifs/blue-robot-hello-placard.gif" alt="蓝色机器人举牌问好" width="360">
+
+<sub>30 帧 · 480×270 · 3.0s · Gemini</sub>
+
+📌 **来源：** [Keota on note](https://note.com/butterflyhead/n/n579649edaba0)
+
+**提示词**
+
+```text
+青いロボットが『Hello』と書かれた看板を持つ、約3秒のループGIF
+```
+
+`robot` `hello` `sign` `greeting`
+
+### 2. 星星蝴蝶结小团子挥手
 
 <img src="../gifs/star-bow-fluffy-wave.gif" alt="星星蝴蝶结小团子挥手" width="360">
 
@@ -22,7 +38,7 @@
 
 `fluffy` `wave` `bow` `star`
 
-### 2. 系领带的仙人掌开会点头
+### 3. 系领带的仙人掌开会点头
 
 <img src="../gifs/office-cactus-tie-nod.gif" alt="系领带的仙人掌开会点头" width="360">
 
@@ -45,7 +61,7 @@
 
 `cactus` `tie` `meeting` `nod`
 
-### 3. 小纸箱里的胖猫动了动耳朵
+### 4. 小纸箱里的胖猫动了动耳朵
 
 <img src="../gifs/snug-box-ear-twitch.gif" alt="小纸箱里的胖猫动了动耳朵" width="360">
 
@@ -65,7 +81,7 @@
 
 `tabby` `box` `ear` `twitch`
 
-### 4. 橘猫戴上墨镜进入周五模式
+### 5. 橘猫戴上墨镜进入周五模式
 
 <img src="../gifs/friday-mode-office-shades.gif" alt="橘猫戴上墨镜进入周五模式" width="360">
 
@@ -88,7 +104,7 @@ or watermarks.
 
 `office` `friday` `sunglasses` `tabby`
 
-### 5. 企鹅程序员又发现一只虫
+### 6. 企鹅程序员又发现一只虫
 
 <img src="../gifs/penguin-one-more-bug.gif" alt="企鹅程序员又发现一只虫" width="360">
 
@@ -111,7 +127,7 @@ No other text, logos or watermarks.
 
 `penguin` `laptop` `bug` `coding`
 
-### 6. 咖啡机器人缓缓开机
+### 7. 咖啡机器人缓缓开机
 
 <img src="../gifs/coffee-robot-loading.gif" alt="咖啡机器人缓缓开机" width="360">
 
@@ -131,7 +147,7 @@ throughout. Smooth seamless loop, consistent character.
 
 `robot` `coffee` `loading` `wakeup`
 
-### 7. 小狐狸举爪庆祝上线
+### 8. 小狐狸举爪庆祝上线
 
 <img src="../gifs/fox-laptop-ship-it.gif" alt="小狐狸举爪庆祝上线" width="360">
 
@@ -151,7 +167,7 @@ loop, consistent character.
 
 `fox` `code` `laptop` `celebration`
 
-### 8. 蓝绿色马克杯里捉迷藏的小狐狸
+### 9. 蓝绿色马克杯里捉迷藏的小狐狸
 
 <img src="../gifs/fox-peekaboo-teal-mug.gif" alt="蓝绿色马克杯里捉迷藏的小狐狸" width="360">
 
@@ -167,7 +183,7 @@ Seven-frame looping sticker of one orange foxwith pointed ears playing peekaboo 
 
 `fox` `peekaboo` `mug` `sticker`
 
-### 9. 橘猫把饼干推下桌
+### 10. 橘猫把饼干推下桌
 
 <img src="../gifs/orange-tabby-cookie-nudge.gif" alt="橘猫把饼干推下桌" width="360">
 
@@ -191,7 +207,7 @@ Keep the cat’s face and body consistent. Use a fixed camera, smooth paw moveme
 
 `tabby` `cookie` `mischief`
 
-### 10. 小黄球眨眼点赞
+### 11. 小黄球眨眼点赞
 
 <img src="../gifs/lemon-yellow-wink-ok.gif" alt="小黄球眨眼点赞" width="360">
 
@@ -207,7 +223,7 @@ Keep the cat’s face and body consistent. Use a fixed camera, smooth paw moveme
 
 `wink` `ok` `thumbs-up` `mascot`
 
-### 11. 泰迪熊低头致歉
+### 12. 泰迪熊低头致歉
 
 <img src="../gifs/plush-bear-apology-nod.gif" alt="泰迪熊低头致歉" width="360">
 
@@ -227,7 +243,7 @@ Keep the cat’s face and body consistent. Use a fixed camera, smooth paw moveme
 
 `teddy` `apology` `bow` `plush`
 
-### 12. 粉发玩偶挥舞双荧光棒
+### 13. 粉发玩偶挥舞双荧光棒
 
 <img src="../gifs/plush-fan-twin-glow-sticks.gif" alt="粉发玩偶挥舞双荧光棒" width="360">
 
@@ -243,7 +259,7 @@ Keep the cat’s face and body consistent. Use a fixed camera, smooth paw moveme
 
 `plush` `glowsticks` `cheer`
 
-### 13. 蓝色机器人敬礼比 OK
+### 14. 蓝色机器人敬礼比 OK
 
 <img src="../gifs/blue-robot-salute-ok.gif" alt="蓝色机器人敬礼比 OK" width="360">
 
@@ -259,7 +275,7 @@ Keep the cat’s face and body consistent. Use a fixed camera, smooth paw moveme
 
 `robot` `salute` `ok` `japanese`
 
-### 14. 犰狳害羞蜷成球
+### 15. 犰狳害羞蜷成球
 
 <img src="../gifs/armadillo-shy-curl.gif" alt="犰狳害羞蜷成球" width="360">
 
@@ -273,7 +289,7 @@ A tiny three-banded armadillo with a honey-colored shell and blush cheeks stands
 
 `armadillo` `shy` `clay` `curl`
 
-### 15. 水墨猛虎跃过墨圈
+### 16. 水墨猛虎跃过墨圈
 
 <img src="../gifs/ink-ring-tiger-leap.gif" alt="水墨猛虎跃过墨圈" width="360">
 
@@ -299,7 +315,7 @@ or logos.
 
 `tiger` `ink` `watercolor` `leap`
 
-### 16. 泳池边的墨镜救生猫
+### 17. 泳池边的墨镜救生猫
 
 <img src="../gifs/poolside-lifeguard-cat.gif" alt="泳池边的墨镜救生猫" width="360">
 
@@ -315,7 +331,7 @@ A cat wearing sunglasses and working as a lifeguard at a pool.
 
 `cat` `sunglasses` `lifeguard` `pool`
 
-### 17. 熊猫独自逛街
+### 18. 熊猫独自逛街
 
 <img src="../gifs/panda-solo-street-stroll.gif" alt="熊猫独自逛街" width="360">
 
@@ -331,7 +347,7 @@ A panda walking alone down the street
 
 `panda` `walk` `street`
 
-### 18. 铁皮机器人摇摆闪灯贴纸
+### 19. 铁皮机器人摇摆闪灯贴纸
 
 <img src="../gifs/tin-robot-waddle-lamp.gif" alt="铁皮机器人摇摆闪灯贴纸" width="360">
 
@@ -347,7 +363,7 @@ A playful looping sticker of a chunky retro wind-up tin robot with round rivets,
 
 `robot` `tin toy` `light` `sticker`
 
-### 19. 瞌睡茶壶吹出蒸汽泡
+### 20. 瞌睡茶壶吹出蒸汽泡
 
 <img src="../gifs/teapot-snooze-steam-bubble.gif" alt="瞌睡茶壶吹出蒸汽泡" width="360">
 
@@ -363,7 +379,7 @@ A sleepy butter-yellow teapot with a purple lid on lilac. The lid droops like an
 
 `teapot` `sleepy` `bubble` `sticker`
 
-### 20. 仙人掌坐着转椅下班
+### 21. 仙人掌坐着转椅下班
 
 <img src="../gifs/desk-cactus-chair-escape.gif" alt="仙人掌坐着转椅下班" width="360">
 
@@ -379,7 +395,7 @@ A tiny lilac potted cactus with button eyes in a home office hops into a red rol
 
 `cactus` `office` `rolling chair` `clay`
 
-### 21. 穿雨靴的邮筒挥信打招呼
+### 22. 穿雨靴的邮筒挥信打招呼
 
 <img src="../gifs/seafoam-mailbox-envelope-wave.gif" alt="穿雨靴的邮筒挥信打招呼" width="360">
 
@@ -395,7 +411,7 @@ A squat seafoam mailbox with red gumboots greets the viewer by raising its littl
 
 `mailbox` `greeting` `letter` `linocut`
 
-### 22. 小黄茶壶竖起大拇指
+### 23. 小黄茶壶竖起大拇指
 
 <img src="../gifs/teapot-mitten-thumbs-up.gif" alt="小黄茶壶竖起大拇指" width="360">
 
@@ -411,7 +427,7 @@ A butter-yellow teapot character with a purple lid and small mitten hands stands
 
 `teapot` `thumbs up` `mitten` `sticker`
 
-### 23. 橙釉陶瓷章鱼伸懒腰
+### 24. 橙釉陶瓷章鱼伸懒腰
 
 <img src="../gifs/ceramic-octopus-stretch-sticker.gif" alt="橙釉陶瓷章鱼伸懒腰" width="360">
 
@@ -427,7 +443,7 @@ A short square animated sticker of a glossy orange ceramic octopus with eight ru
 
 `octopus` `ceramic` `stretch` `sticker`
 
-### 24. 举叶欢呼短尾矮袋鼠贴纸
+### 25. 举叶欢呼短尾矮袋鼠贴纸
 
 <img src="../gifs/quokka-leaf-cheer-bounce-sticker.gif" alt="举叶欢呼短尾矮袋鼠贴纸" width="360">
 
@@ -441,7 +457,7 @@ Cute flat-illustrated chibi smiling brown quokka holding a fresh green eucalyptu
 
 `quokka` `sticker` `cheer` `cute` `flat illustration`
 
-### 25. 歌剧舞台鼓气河豚飙高音
+### 26. 歌剧舞台鼓气河豚飙高音
 
 <img src="../gifs/opera-pufferfish-high-note.gif" alt="歌剧舞台鼓气河豚飙高音" width="360">
 
@@ -457,7 +473,7 @@ A lemon-yellow pufferfish floats just above a lilac opera stage, wearing a tiny 
 
 `pufferfish` `clay` `opera` `sticker` `funny`
 
-### 26. 冬日袋熊呼出白气贴纸
+### 27. 冬日袋熊呼出白气贴纸
 
 <img src="../gifs/wombat-frosty-breath-puff-sticker.gif" alt="冬日袋熊呼出白气贴纸" width="360">
 
@@ -471,7 +487,7 @@ Cute flat-vector chibi brown wombat wearing a knitted mustard beanie and red sca
 
 `wombat` `winter` `breath` `sticker` `chibi`
 
-### 27. 泳帽小海狮顶彩球回弹
+### 28. 泳帽小海狮顶彩球回弹
 
 <img src="../gifs/sea-lion-beach-ball-bounce.gif" alt="泳帽小海狮顶彩球回弹" width="360">
 
@@ -487,7 +503,7 @@ A round blue sea lion in a tangerine swim cap stands on a pink pool deck. A stri
 
 `sea lion` `beach ball` `toy` `reaction` `sticker`
 
-### 28. 穿雨靴苍鹭雨伞被吹翻
+### 29. 穿雨靴苍鹭雨伞被吹翻
 
 <img src="../gifs/heron-umbrella-wind-mishap.gif" alt="穿雨靴苍鹭雨伞被吹翻" width="360">
 
@@ -503,7 +519,7 @@ A blue heron wearing yellow rain boots and holding a tiny red umbrella on a mint
 
 `heron` `umbrella` `wind` `sticker` `cut-paper`
 
-### 29. 毛衣小獾吹热茶贴纸
+### 30. 毛衣小獾吹热茶贴纸
 
 <img src="../gifs/badger-sweater-tea-blow-sticker.gif" alt="毛衣小獾吹热茶贴纸" width="360">
 
@@ -517,7 +533,7 @@ A cute flat-illustrated badger wearing round glasses and a knitted red sweater h
 
 `badger` `tea` `sticker` `cozy` `cute`
 
-### 30. 白兔摘耳扔掉「我不想听」
+### 31. 白兔摘耳扔掉「我不想听」
 
 <img src="../gifs/bunny-ears-toss-not-listening.gif" alt="白兔摘耳扔掉「我不想听」" width="360">
 
@@ -564,7 +580,7 @@ A cute flat-illustrated badger wearing round glasses and a knitted red sweater h
 
 `reaction` `bunny` `not listening` `meme` `16 frames`
 
-### 31. 浣熊修复古收音机弹弹簧
+### 32. 浣熊修复古收音机弹弹簧
 
 <img src="../gifs/raccoon-retro-radio-repair.gif" alt="浣熊修复古收音机弹弹簧" width="360">
 
@@ -580,7 +596,7 @@ A tiny raccoon mechanic in red overalls flips two toggles on a retro tabletop ra
 
 `raccoon` `radio` `risograph` `retro` `sticker`
 
-### 32. 羊毛毡狐獴回头瞪眼反应图
+### 33. 羊毛毡狐獴回头瞪眼反应图
 
 <img src="../gifs/meerkat-burrow-double-take.gif" alt="羊毛毡狐獴回头瞪眼反应图" width="360">
 
@@ -596,7 +612,7 @@ A felted meerkat with a turquoise scarf peers from a terracotta burrow against a
 
 `meerkat` `felt` `reaction` `double take` `sticker`
 
-### 33. 雪地天使小兔贴纸
+### 34. 雪地天使小兔贴纸
 
 <img src="../gifs/snow-angel-bunny-sticker.gif" alt="雪地天使小兔贴纸" width="360">
 
@@ -610,7 +626,7 @@ A chubby white bunny lies on its back in fresh snow and sweeps its arms and legs
 
 `bunny` `snow` `sticker` `winter`
 
-### 34. 刺猬滚雪球
+### 35. 刺猬滚雪球
 
 <img src="../gifs/hedgehog-snowball-roll-grow-sticker.gif" alt="刺猬滚雪球" width="360">
 
@@ -624,7 +640,7 @@ A chibi sticker of a tiny hedgehog in green mittens pushing a snowball across th
 
 `hedgehog` `snowball` `funny` `sticker`
 
-### 35. 打喷嚏的小鸭
+### 36. 打喷嚏的小鸭
 
 <img src="../gifs/duckling-sneeze-scarf-fly-sticker.gif" alt="打喷嚏的小鸭" width="360">
 
@@ -638,7 +654,7 @@ A chibi sticker of a fluffy yellow duckling in an oversized red scarf, it scrunc
 
 `duckling` `sneeze` `winter` `sticker`
 
-### 36. 猫咪疯狂敲键盘
+### 37. 猫咪疯狂敲键盘
 
 <img src="../gifs/cat-paw-keyboard-typing-sticker.gif" alt="猫咪疯狂敲键盘" width="360">
 
@@ -652,7 +668,7 @@ A chibi sticker of a round gray cat sitting at a tiny laptop, both front paws ha
 
 `cat` `typing` `funny` `sticker`
 
-### 37. 发抖捧着热可可的企鹅
+### 38. 发抖捧着热可可的企鹅
 
 <img src="../gifs/penguin-hot-cocoa-shiver-sticker.gif" alt="发抖捧着热可可的企鹅" width="360">
 
@@ -666,7 +682,7 @@ A chibi sticker-style penguin in a red knitted hat holds a steaming mug of hot c
 
 `penguin` `cocoa` `winter` `sticker`
 
-### 38. 水豚泡柚子浴
+### 39. 水豚泡柚子浴
 
 <img src="../gifs/capybara-yuzu-bath-sticker.gif" alt="水豚泡柚子浴" width="360">
 
@@ -680,7 +696,7 @@ A relaxed capybara sticker with a thick white outline sitting in a round wooden 
 
 `capybara` `sticker` `bath` `yuzu` `winter`
 
-### 39. 小海豹雪地打滚
+### 40. 小海豹雪地打滚
 
 <img src="../gifs/seal-pup-snow-roll-sticker.gif" alt="小海豹雪地打滚" width="360">
 
@@ -694,7 +710,7 @@ A chubby white seal pup sticker with a thick white outline, lying on a patch of 
 
 `seal` `sticker` `chibi` `snow` `cute`
 
-### 40. 浣熊被礼物丝带缠住
+### 41. 浣熊被礼物丝带缠住
 
 <img src="../gifs/raccoon-ribbon-tangle-wiggle-sticker.gif" alt="浣熊被礼物丝带缠住" width="360">
 
@@ -708,7 +724,7 @@ Round cartoon raccoon sitting in the center of the frame, wrapped up in a long s
 
 `raccoon` `gift` `ribbon` `christmas` `sticker`
 
-### 41. 水獭滑冰转圈
+### 42. 水獭滑冰转圈
 
 <img src="../gifs/otter-ice-skate-spin-sticker.gif" alt="水獭滑冰转圈" width="360">
 
@@ -722,7 +738,7 @@ Chubby chibi sea otter in a mustard yellow scarf and tiny white ice skates stand
 
 `otter` `ice skating` `winter` `sticker` `chibi`
 
-### 42. 海象戴手套鼓掌贴纸
+### 43. 海象戴手套鼓掌贴纸
 
 <img src="../gifs/walrus-mitten-clap-sticker.gif" alt="海象戴手套鼓掌贴纸" width="360">
 
@@ -736,7 +752,7 @@ Round cartoon walrus with small ivory tusks wearing teal mittens on its flippers
 
 `sticker` `walrus` `applause` `reaction`
 
-### 43. 北极熊宝宝滑雪橇贴纸
+### 44. 北极熊宝宝滑雪橇贴纸
 
 <img src="../gifs/polar-bear-cub-sled-slide-sticker.gif" alt="北极熊宝宝滑雪橇贴纸" width="360">
 
@@ -750,7 +766,7 @@ Chubby chibi polar bear cub in a red knit hat sitting on a small wooden sled in 
 
 `sticker` `polar-bear` `winter` `cute`
 
-### 44. 杂耍橙子的章鱼
+### 45. 杂耍橙子的章鱼
 
 <img src="../gifs/octopus-juggling-oranges-sticker.gif" alt="杂耍橙子的章鱼" width="360">
 
@@ -764,7 +780,7 @@ Chibi pink octopus sticker with a thick white outline, juggling three oranges wi
 
 `octopus` `juggling` `sticker` `cute`
 
-### 45. 困倦树懒喝咖啡贴纸
+### 46. 困倦树懒喝咖啡贴纸
 
 <img src="../gifs/sleepy-sloth-coffee-sticker.gif" alt="困倦树懒喝咖啡贴纸" width="360">
 
@@ -778,7 +794,7 @@ Sticker-style cartoon of a sleepy sloth in pajamas hugging a giant coffee mug on
 
 `sloth` `coffee` `sleepy` `sticker`
 
-### 46. 裹成卷饼的猫
+### 47. 裹成卷饼的猫
 
 <img src="../gifs/cat-blanket-burrito-sticker.gif" alt="裹成卷饼的猫" width="360">
 
@@ -792,7 +808,7 @@ A chubby gray cat rolled up in a cream blanket like a burrito, sticker style wit
 
 `cat` `blanket` `sleepy` `sticker`
 
-### 47. 被弹出的吐司吓一跳
+### 48. 被弹出的吐司吓一跳
 
 <img src="../gifs/toast-pops-surprised.gif" alt="被弹出的吐司吓一跳" width="360">
 
@@ -806,7 +822,7 @@ A cheerful retro toaster on a white background; two slices of toast with cartoon
 
 `toast` `breakfast` `sticker` `funny`
 
-### 48. 树懒按掉闹钟
+### 49. 树懒按掉闹钟
 
 <img src="../gifs/sloth-alarm-snooze.gif" alt="树懒按掉闹钟" width="360">
 
@@ -820,7 +836,7 @@ A chubby cartoon sloth in pajamas lies in bed as a red alarm clock rings and sha
 
 `sloth` `morning` `sticker` `sleepy`
 
-### 49. 疯狂敲键盘的猫
+### 50. 疯狂敲键盘的猫
 
 <img src="../gifs/cat-typing-keyboard-fast.gif" alt="疯狂敲键盘的猫" width="360">
 
@@ -836,7 +852,7 @@ A chubby cartoon sloth in pajamas lies in bed as a red alarm clock rings and sha
 
 `cat` `keyboard` `work` `meme` `minimal-prompt`
 
-### 50. 穿花朵玩偶服跳舞的猫
+### 51. 穿花朵玩偶服跳舞的猫
 
 <img src="../gifs/flower-costume-cat-dance.gif" alt="穿花朵玩偶服跳舞的猫" width="360">
 
@@ -852,7 +868,7 @@ A chubby cartoon sloth in pajamas lies in bed as a red alarm clock rings and sha
 
 `cat` `dance` `costume` `minimal-prompt` `japanese`
 
-### 51. 西装白猫下班告辞（文字弹出）
+### 52. 西装白猫下班告辞（文字弹出）
 
 <img src="../gifs/suit-cat-osakini-shitsurei.gif" alt="西装白猫下班告辞（文字弹出）" width="360">
 
@@ -868,7 +884,7 @@ GIFを作って。スーツを着た白い猫が、鞄を持って、会釈し�
 
 `cat` `office` `caption` `japanese-text` `greeting`
 
-### 52. 白猫“大成功”蓄力大跳
+### 53. 白猫“大成功”蓄力大跳
 
 <img src="../gifs/white-cat-big-success-jump.gif" alt="白猫“大成功”蓄力大跳" width="360">
 
@@ -884,7 +900,7 @@ GIFを作って。白いふわふわの猫のキャラクターが「大成功�
 
 `cat` `celebration` `squash-and-stretch` `confetti` `japanese`
 
-### 53. 跳舞的猫（官方示例提示词）
+### 54. 跳舞的猫（官方示例提示词）
 
 <img src="../gifs/openai-demo-cat-dancing.gif" alt="跳舞的猫（官方示例提示词）" width="360">
 
@@ -900,7 +916,7 @@ make a gif of a cat dancing
 
 `cat` `dance` `minimal-prompt`
 
-### 54. 上班族鸽子看股票暴跌哭泣
+### 55. 上班族鸽子看股票暴跌哭泣
 
 <img src="../gifs/office-pigeon-stock-crash-cry.gif" alt="上班族鸽子看股票暴跌哭泣" width="360">
 
@@ -942,7 +958,7 @@ No captions, no words, no numbers, no logos, no watermark, no speech bubbles, no
 
 `pigeon` `stocks` `crying` `sprite-sheet`
 
-### 55. 锅盖头狗狗蹲马桶刷手机
+### 56. 锅盖头狗狗蹲马桶刷手机
 
 <img src="../gifs/bowl-cut-dog-toilet-scroll.gif" alt="锅盖头狗狗蹲马桶刷手机" width="360">
 
@@ -958,7 +974,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A photorealis
 
 `dog` `phone` `sprite-sheet` `funny`
 
-### 56. 银背大猩猩背影扭胯舞
+### 57. 银背大猩猩背影扭胯舞
 
 <img src="../gifs/silverback-gorilla-hip-dance.gif" alt="银背大猩猩背影扭胯舞" width="360">
 
@@ -974,7 +990,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A photorealis
 
 `gorilla` `dance` `sprite-sheet` `photoreal`
 
-### 57. 小机器人挥手说辛苦了
+### 58. 小机器人挥手说辛苦了
 
 <img src="../gifs/robot-otsukaresama-wave.gif" alt="小机器人挥手说辛苦了" width="360">
 
@@ -992,7 +1008,7 @@ GIFを作って。
 
 `robot` `wave` `work`
 
-### 58. 围青色围巾的剪纸狐狸招手
+### 59. 围青色围巾的剪纸狐狸招手
 
 <img src="../gifs/paper-fox-teal-scarf-wave.gif" alt="围青色围巾的剪纸狐狸招手" width="360">
 
@@ -1008,7 +1024,7 @@ A cheerful paper-cut fox with a teal scarf sits on a grassy hill, waves one paw,
 
 `fox` `paper-cut` `wave`
 
-### 59. 打开电脑见 100 封未读又合上
+### 60. 打开电脑见 100 封未读又合上
 
 <img src="../gifs/office-worker-100-unread-emails.gif" alt="打开电脑见 100 封未读又合上" width="360">
 
@@ -1024,7 +1040,7 @@ Create a funny animated GIF of a cartoon office worker opening their laptop, see
 
 `reaction` `office` `email` `meme`
 
-### 60. 黑白八字猫玩逗猫棒
+### 61. 黑白八字猫玩逗猫棒
 
 <img src="../gifs/hachiware-cat-teaser-toy.gif" alt="黑白八字猫玩逗猫棒" width="360">
 
@@ -1040,7 +1056,7 @@ Create a funny animated GIF of a cartoon office worker opening their laptop, see
 
 `cat` `anime` `cute` `japanese`
 
-### 61. 背带裤橘猫「需求又改了」
+### 62. 背带裤橘猫「需求又改了」
 
 <img src="../gifs/overalls-cat-spec-changed-again.gif" alt="背带裤橘猫「需求又改了」" width="360">
 
@@ -1056,7 +1072,7 @@ Chibi-style animated chat sticker, square 1:1, pure white background. Original c
 
 `sticker` `cat` `office` `chinese-text` `wechat`
 
-### 62. 雨夜街头橘猫拍毛线球
+### 63. 雨夜街头橘猫拍毛线球
 
 <img src="../gifs/street-tabby-cat-yarn-play.gif" alt="雨夜街头橘猫拍毛线球" width="360">
 
@@ -1072,7 +1088,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `cat` `yarn` `night-street` `realistic`
 
-### 63. 雨夜街头橘猫双爪打招呼
+### 64. 雨夜街头橘猫双爪打招呼
 
 <img src="../gifs/street-tabby-cat-waving-hello.gif" alt="雨夜街头橘猫双爪打招呼" width="360">
 
@@ -1088,7 +1104,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `cat` `greeting` `night-street` `realistic`
 
-### 64. Q版功夫少女演武
+### 65. Q版功夫少女演武
 
 <img src="../gifs/chibi-kungfu-girl.gif" alt="Q版功夫少女演武" width="360">
 
@@ -1104,7 +1120,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `chibi` `kung-fu` `martial-arts` `short-prompt`
 
-### 65. 橘猫快递员「收到」表情
+### 66. 橘猫快递员「收到」表情
 
 <img src="../gifs/courier-cat-got-it-sticker.gif" alt="橘猫快递员「收到」表情" width="360">
 
@@ -1120,7 +1136,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `cat` `courier` `caption` `sticker`
 
-### 66. 旋转的猫
+### 67. 旋转的猫
 
 <img src="../gifs/cat-spinning.gif" alt="旋转的猫" width="360">
 
@@ -1136,7 +1152,7 @@ create a gif of a cat spinning
 
 `cat` `spin` `meme` `short-prompt`
 
-### 67. 橘猫扑雪花
+### 68. 橘猫扑雪花
 
 <img src="../gifs/tabby-cat-catching-snowflakes.gif" alt="橘猫扑雪花" width="360">
 
@@ -1152,7 +1168,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `cat` `snow` `night-street` `photoreal`
 
-### 68. 街头橘猫跳舞
+### 69. 街头橘猫跳舞
 
 <img src="../gifs/boxing-tabby-cat-dance.gif" alt="街头橘猫跳舞" width="360">
 
@@ -1168,7 +1184,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `cat` `dance` `night-street` `photoreal`
 
-### 69. 街头拳击橘猫出拳
+### 70. 街头拳击橘猫出拳
 
 <img src="../gifs/boxing-tabby-cat-punch.gif" alt="街头拳击橘猫出拳" width="360">
 
@@ -1184,7 +1200,7 @@ A chubby orange-and-white tabby cat, orange head and ears, cream-white chest and
 
 `cat` `boxing` `night-street` `photoreal`
 
-### 70. 股市大涨Q版打工人撒钱
+### 71. 股市大涨Q版打工人撒钱
 
 <img src="../gifs/chibi-stock-rally-cheer.gif" alt="股市大涨Q版打工人撒钱" width="360">
 
@@ -1200,7 +1216,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A super-cute 
 
 `chibi` `stock-market` `celebration` `office`
 
-### 71. 股市暴跌Q版打工人哭泣
+### 72. 股市暴跌Q版打工人哭泣
 
 <img src="../gifs/chibi-stock-crash-tears.gif" alt="股市暴跌Q版打工人哭泣" width="360">
 
@@ -1216,7 +1232,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A super-cute 
 
 `chibi` `stock-market` `crying` `office`
 
-### 72. 戴墨镜猫咪跳舞梗图
+### 73. 戴墨镜猫咪跳舞梗图
 
 <img src="../gifs/sunglasses-cat-dance-meme.gif" alt="戴墨镜猫咪跳舞梗图" width="360">
 
@@ -1232,7 +1248,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A super-cute 
 
 `cat` `sunglasses` `dance` `meme`
 
-### 73. 勤劳小蜜蜂每日打卡
+### 74. 勤劳小蜜蜂每日打卡
 
 <img src="../gifs/busy-bee-daily-checkin.gif" alt="勤劳小蜜蜂每日打卡" width="360">
 
@@ -1248,7 +1264,7 @@ Create a single animation sprite sheet for a seamless looping GIF. A super-cute 
 
 `bee` `check-in` `social` `cute`
 
-### 74. 戴礼帽青蛙跳舞表情
+### 75. 戴礼帽青蛙跳舞表情
 
 <img src="../gifs/top-hat-frog-ego-be-gone.gif" alt="戴礼帽青蛙跳舞表情" width="360">
 
@@ -1264,7 +1280,7 @@ dancing frog with a top hat on, with ego be gone! written at the top
 
 `frog` `dance` `meme` `caption`
 
-### 75. 小熊喝咖啡
+### 76. 小熊喝咖啡
 
 <img src="../gifs/cozy-bear-sipping-coffee.gif" alt="小熊喝咖啡" width="360">
 
@@ -1280,7 +1296,7 @@ dancing frog with a top hat on, with ego be gone! written at the top
 
 `bear` `coffee` `cute` `plush` `cozy`
 
-### 76. 橘猫看股票上涨欢呼
+### 77. 橘猫看股票上涨欢呼
 
 <img src="../gifs/orange-cat-stock-rally-cheer.gif" alt="橘猫看股票上涨欢呼" width="360">
 
@@ -1296,7 +1312,7 @@ dancing frog with a top hat on, with ego be gone! written at the top
 
 `cat` `reaction` `3d-cartoon` `stock-market` `office`
 
-### 77. 橙色机器人挥手眨眼循环
+### 78. 橙色机器人挥手眨眼循环
 
 <img src="../gifs/orange-robot-wave-blink-flare-api.gif" alt="橙色机器人挥手眨眼循环" width="360">
 
@@ -1312,7 +1328,7 @@ A small orange robot waves, blinks, and returns to its starting pose. Plain whit
 
 `robot` `wave` `blink` `seamless-loop`
 
-### 78. 橙色小机器人挥手
+### 79. 橙色小机器人挥手
 
 <img src="../gifs/orange-robot-wave-return-pose-chatgpt.gif" alt="橙色小机器人挥手" width="360">
 
@@ -1328,7 +1344,7 @@ Make a GIF of a small orange robot waving, then returning to its starting pose. 
 
 `robot` `wave` `mascot` `loop`
 
-### 79. 挥鳍打招呼的卡通鲨鱼
+### 80. 挥鳍打招呼的卡通鲨鱼
 
 <img src="../gifs/cartoon-shark-fin-wave.gif" alt="挥鳍打招呼的卡通鲨鱼" width="360">
 
@@ -1345,7 +1361,7 @@ Flat colors, plain white background, the last frame flows back into the first.
 
 `shark` `wave` `cartoon` `flat`
 
-### 80. 震惊橘猫反应动图
+### 81. 震惊橘猫反应动图
 
 <img src="../gifs/shocked-orange-tabby-reaction.gif" alt="震惊橘猫反应动图" width="360">
 
@@ -1361,7 +1377,7 @@ Create a short, seamless looping GIF of a funny orange tabby cat sitting against
 
 `reaction` `cat` `meme` `shocked`
 
-### 81. 周一猫咪滑进桌下表情贴
+### 82. 周一猫咪滑进桌下表情贴
 
 <img src="../gifs/monday-cat-office-sticker-slide.gif" alt="周一猫咪滑进桌下表情贴" width="360">
 
@@ -1385,7 +1401,7 @@ Keep the same cat, tie, laptop, chair, desk and lettering in every frame. Fixed 
 
 `sticker` `cat` `monday` `reaction` `line-style`
 
-### 82. 圆滚滚的蓝色机器人吉祥物打招呼
+### 83. 圆滚滚的蓝色机器人吉祥物打招呼
 
 <img src="../gifs/blue-robot-mascot-hello.gif" alt="圆滚滚的蓝色机器人吉祥物打招呼" width="360">
 
@@ -1401,7 +1417,7 @@ A round blue robot mascot waves hello. Seamless loop, same framing in every fram
 
 `mascot` `robot` `api`
 
-### 83. 粉色爱心心跳缩放
+### 84. 粉色爱心心跳缩放
 
 <img src="../gifs/pink-heart-heartbeat.gif" alt="粉色爱心心跳缩放" width="360">
 
@@ -1417,7 +1433,7 @@ A round blue robot mascot waves hello. Seamless loop, same framing in every fram
 
 `heart` `social` `flat`
 
-### 84. 绿斗篷银发少年原地轻跳
+### 85. 绿斗篷银发少年原地轻跳
 
 <img src="../gifs/cloak-boy-forest-jump.gif" alt="绿斗篷银发少年原地轻跳" width="360">
 
@@ -1433,7 +1449,7 @@ A round blue robot mascot waves hello. Seamless loop, same framing in every fram
 
 `anime` `character` `jump`
 
-### 85. 穿吊带裤的 3D 小白兔挥手
+### 86. 穿吊带裤的 3D 小白兔挥手
 
 <img src="../gifs/3d-bunny-overalls-wave.gif" alt="穿吊带裤的 3D 小白兔挥手" width="360">
 
@@ -1449,7 +1465,7 @@ A round blue robot mascot waves hello. Seamless loop, same framing in every fram
 
 `bunny` `3d` `greeting`
 
-### 86. 穿格子衫的黏土橘猫疯狂敲键盘
+### 87. 穿格子衫的黏土橘猫疯狂敲键盘
 
 <img src="../gifs/plaid-shirt-cat-coding-clay.gif" alt="穿格子衫的黏土橘猫疯狂敲键盘" width="360">
 
@@ -1465,7 +1481,7 @@ A round blue robot mascot waves hello. Seamless loop, same framing in every fram
 
 `cat` `3d-clay` `programmer`
 
-### 87. Q版上班族看到工作通知瘫倒
+### 88. Q版上班族看到工作通知瘫倒
 
 <img src="../gifs/chibi-worker-notification-flop.gif" alt="Q版上班族看到工作通知瘫倒" width="360">
 
@@ -1481,7 +1497,7 @@ A round blue robot mascot waves hello. Seamless loop, same framing in every fram
 
 `office` `reaction` `chibi`
 
-### 88. 3D 黏土橘猫挥手眨眼
+### 89. 3D 黏土橘猫挥手眨眼
 
 <img src="../gifs/clay-orange-cat-wave-blink.gif" alt="3D 黏土橘猫挥手眨眼" width="360">
 
@@ -1497,7 +1513,7 @@ A round blue robot mascot waves hello. Seamless loop, same framing in every fram
 
 `cat` `3d-clay` `sticker`
 
-### 89. 磁带“SIDE A”贴纸冒音符
+### 90. 磁带“SIDE A”贴纸冒音符
 
 <img src="../gifs/cassette-side-a-sticker.gif" alt="磁带“SIDE A”贴纸冒音符" width="360">
 
@@ -1513,7 +1529,7 @@ Locked front-on 1:1 animated die-cut vinyl sticker on a fully transparent backgr
 
 `sticker` `retro` `music`
 
-### 90. 浣熊梗图：五分钟修复搞崩线上
+### 91. 浣熊梗图：五分钟修复搞崩线上
 
 <img src="../gifs/raccoon-breaks-prod-meme.gif" alt="浣熊梗图：五分钟修复搞崩线上" width="360">
 
@@ -1529,7 +1545,7 @@ Square internet reaction meme GIF with a solid white top caption bar reading "WH
 
 `meme` `caption` `developer`
 
-### 91. “SHIP IT!”徽章贴纸摇摆
+### 92. “SHIP IT!”徽章贴纸摇摆
 
 <img src="../gifs/ship-it-badge-wiggle.gif" alt="“SHIP IT!”徽章贴纸摇摆" width="360">
 
@@ -1545,7 +1561,7 @@ Bold street-art die-cut sticker badge with a thick white cutout border on a comp
 
 `sticker` `text` `transparent`
 
-### 92. 黏土星星蹦跳贴纸
+### 93. 黏土星星蹦跳贴纸
 
 <img src="../gifs/clay-star-hop-sticker.gif" alt="黏土星星蹦跳贴纸" width="360">
 
@@ -1561,7 +1577,7 @@ Glossy 3D clay-style die-cut sticker with a thick white sticker border on a comp
 
 `sticker` `transparent` `3d-clay`
 
-### 93. 戴眼镜的青蛙疯狂打字
+### 94. 戴眼镜的青蛙疯狂打字
 
 <img src="../gifs/glasses-frog-fast-typing.gif" alt="戴眼镜的青蛙疯狂打字" width="360">
 
@@ -1577,7 +1593,7 @@ Flat cel-shaded comic reaction illustration, locked front-on camera. A determine
 
 `reaction` `frog` `work`
 
-### 94. 橘猫敲代码额度用光
+### 95. 橘猫敲代码额度用光
 
 <img src="../gifs/cat-codex-quota-out.gif" alt="橘猫敲代码额度用光" width="360">
 
@@ -1593,7 +1609,7 @@ Flat cel-shaded comic reaction illustration, locked front-on camera. A determine
 
 `cat` `coding` `meme`
 
-### 95. 着火房间里喝茶的狗
+### 96. 着火房间里喝茶的狗
 
 <img src="../gifs/this-is-fine-dog-tea.gif" alt="着火房间里喝茶的狗" width="360">
 
@@ -1609,7 +1625,7 @@ Flat cel-shaded comic reaction illustration, locked front-on camera. A determine
 
 `dog` `meme` `fire`
 
-### 96. 织围巾的企鹅
+### 97. 织围巾的企鹅
 
 <img src="../gifs/penguin-scarf-knit.gif" alt="织围巾的企鹅" width="360">
 
@@ -1623,7 +1639,7 @@ A round penguin sits clicking two knitting needles, a striped red scarf growing 
 
 `penguin` `knitting` `winter`
 
-### 97. 小兔吸面条
+### 98. 小兔吸面条
 
 <img src="../gifs/bunny-noodle-slurp.gif" alt="小兔吸面条" width="360">
 
@@ -1637,7 +1653,7 @@ A white bunny with chopsticks slurps a long noodle from a bowl, cheeks puffing, 
 
 `bunny` `noodles` `food`
 
-### 98. 章鱼喷墨尴尬
+### 99. 章鱼喷墨尴尬
 
 <img src="../gifs/octopus-ink-oops.gif" alt="章鱼喷墨尴尬" width="360">
 
@@ -1651,7 +1667,7 @@ A small pink octopus gets startled and puffs out a cloud of ink, then peeks out 
 
 `octopus` `oops` `funny`
 
-### 99. 河马打大哈欠
+### 100. 河马打大哈欠
 
 <img src="../gifs/hippo-big-yawn.gif" alt="河马打大哈欠" width="360">
 
@@ -1665,7 +1681,7 @@ A sleepy round lavender hippo opens its mouth in an enormous yawn, eyes squeezed
 
 `hippo` `yawn` `sleepy`
 
-### 100. 叼吐司赶路的柴犬
+### 101. 叼吐司赶路的柴犬
 
 <img src="../gifs/shiba-late-toast.gif" alt="叼吐司赶路的柴犬" width="360">
 
@@ -1679,7 +1695,7 @@ A shiba inu with a slice of toast in its mouth runs in place in a panic, ears fl
 
 `shiba` `late` `sticker`
 
-### 101. 小象鼻子喷水
+### 102. 小象鼻子喷水
 
 <img src="../gifs/elephant-trunk-spray.gif" alt="小象鼻子喷水" width="360">
 
@@ -1693,7 +1709,7 @@ A chubby baby elephant lifts its trunk and sprays a happy fountain of water over
 
 `elephant` `water` `cute`
 
-### 102. 涂鸦小人翻白眼
+### 103. 涂鸦小人翻白眼
 
 <img src="../gifs/doodle-eye-roll.gif" alt="涂鸦小人翻白眼" width="360">
 
@@ -1707,7 +1723,7 @@ A round hand-drawn doodle face with marker lines rolls its eyes up in exaggerate
 
 `doodle` `eye-roll` `reaction`
 
-### 103. 本子上的火柴人跳舞
+### 104. 本子上的火柴人跳舞
 
 <img src="../gifs/doodle-stick-dance.gif" alt="本子上的火柴人跳舞" width="360">
 
@@ -1721,7 +1737,7 @@ A hand-drawn ballpoint stick figure on lined notebook paper does a goofy hip-sha
 
 `doodle` `dance` `sketch`
 
-### 104. 小狐狸上前打招呼
+### 105. 小狐狸上前打招呼
 
 <img src="../gifs/fox-hello-steps.gif" alt="小狐狸上前打招呼" width="360">
 
@@ -1737,7 +1753,7 @@ An orange fox in a little blue scarf takes two small steps toward the viewer, wa
 
 `fox` `wave` `greeting`
 
-### 105. 小熊猫眨眼微笑
+### 106. 小熊猫眨眼微笑
 
 <img src="../gifs/red-panda-blink-smile.gif" alt="小熊猫眨眼微笑" width="360">
 
@@ -1751,7 +1767,7 @@ A fluffy red panda mascot closes its eyes, opens them again with a small happy s
 
 `red-panda` `blink` `cute`
 
-### 106. 薄荷色机器人挥手
+### 107. 薄荷色机器人挥手
 
 <img src="../gifs/robot-antenna-wave.gif" alt="薄荷色机器人挥手" width="360">
 
@@ -1765,7 +1781,7 @@ A small mint-green robot with a round screen face and a blinking antenna raises 
 
 `robot` `wave` `hello`
 
-### 107. 手机里修屏的小猫
+### 108. 手机里修屏的小猫
 
 <img src="../gifs/kitten-screen-repair.gif" alt="手机里修屏的小猫" width="360">
 
@@ -1779,7 +1795,7 @@ A tiny gray kitten in a yellow hard hat stands inside a cracked phone screen and
 
 `kitten` `phone` `repair`
 
-### 108. 转圈企鹅
+### 109. 转圈企鹅
 
 <img src="../gifs/penguin-pirouette.gif" alt="转圈企鹅" width="360">
 
@@ -1793,7 +1809,7 @@ A chubby penguin in a tiny tutu does one wobbly spin on ice and ends with a prou
 
 `penguin` `dance` `sticker`
 
-### 109. 纸箱探头猫
+### 110. 纸箱探头猫
 
 <img src="../gifs/cat-box-peek.gif" alt="纸箱探头猫" width="360">
 
@@ -1807,7 +1823,7 @@ A gray tabby slowly rises out of a cardboard box until its eyes clear the edge, 
 
 `cat` `box` `peek`
 
-### 110. 大叫的山羊
+### 111. 大叫的山羊
 
 <img src="../gifs/goat-yell-surprise.gif" alt="大叫的山羊" width="360">
 
@@ -1821,7 +1837,7 @@ A small white goat opens its mouth wide in a dramatic yell, ears flapping and mo
 
 `goat` `shock` `meme`
 
-### 111. 撞花的小蜜蜂
+### 112. 撞花的小蜜蜂
 
 <img src="../gifs/bee-flower-bump.gif" alt="撞花的小蜜蜂" width="360">
 
@@ -1835,7 +1851,7 @@ A round bumblebee buzzes forward, bonks into a big daisy, and spins dizzily with
 
 `bee` `oops` `sticker`
 
-### 112. 今天休息
+### 113. 今天休息
 
 <img src="../gifs/hamster-day-off.gif" alt="今天休息" width="360">
 
@@ -1849,7 +1865,7 @@ A hamster yawns and pulls a tiny quilt over its head, leaving only its ears and 
 
 `hamster` `rest` `sticker`
 
-### 113. 得救了谢谢
+### 114. 得救了谢谢
 
 <img src="../gifs/duck-lifebuoy-thanks.gif" alt="得救了谢谢" width="360">
 
@@ -1863,7 +1879,7 @@ A yellow duck clinging to a red-white lifebuoy pops up from water and waves grat
 
 `duck` `thanks` `sticker`
 
-### 114. 你先吃吧
+### 115. 你先吃吧
 
 <img src="../gifs/bear-eat-first.gif" alt="你先吃吧" width="360">
 
@@ -1877,7 +1893,7 @@ A brown bear in an apron sets down a steaming bowl and waves a paw toward it wit
 
 `bear` `dinner` `family`
 
-### 115. 回家带牛奶
+### 116. 回家带牛奶
 
 <img src="../gifs/cat-milk-please.gif" alt="回家带牛奶" width="360">
 
@@ -1891,7 +1907,7 @@ A round white cat holds up an empty milk carton and gives a hopeful little bow, 
 
 `cat` `family` `sticker`
 
-### 116. 顽强的盆栽
+### 117. 顽强的盆栽
 
 <img src="../gifs/plant-will-survive.gif" alt="顽强的盆栽" width="360">
 
@@ -1905,7 +1921,7 @@ A droopy potted plant with two leaves sags, then perks straight up and flexes on
 
 `plant` `survive` `sticker`
 
-### 117. 备战松鼠
+### 118. 备战松鼠
 
 <img src="../gifs/squirrel-boxing-nuts.gif" alt="备战松鼠" width="360">
 
@@ -1919,7 +1935,7 @@ A chubby red squirrel in tiny boxing gloves, cheeks stuffed with nuts, bounces o
 
 `squirrel` `fight` `sticker`
 
-### 118. 赶路的蜗牛
+### 119. 赶路的蜗牛
 
 <img src="../gifs/snail-rush-sweat.gif" alt="赶路的蜗牛" width="360">
 
@@ -1933,7 +1949,7 @@ A snail with a tiny backpack strains forward with sweat drops and speed lines fl
 
 `snail` `late` `sticker`
 
-### 119. 螃蟹剪刀舞
+### 120. 螃蟹剪刀舞
 
 <img src="../gifs/crab-claw-snip-dance.gif" alt="螃蟹剪刀舞" width="360">
 
@@ -1947,7 +1963,7 @@ A red crab sidesteps left and right, snipping both claws in rhythm with a proud 
 
 `crab` `dance` `sticker`
 
-### 120. 小猪踩泥巴
+### 121. 小猪踩泥巴
 
 <img src="../gifs/piglet-mud-splash.gif" alt="小猪踩泥巴" width="360">
 
@@ -1961,7 +1977,7 @@ A pink piglet hops into a mud puddle, brown droplets splash up, and it grins hap
 
 `pig` `happy` `sticker`
 
-### 121. 鹦鹉点头摇摆
+### 122. 鹦鹉点头摇摆
 
 <img src="../gifs/parrot-head-bob.gif" alt="鹦鹉点头摇摆" width="360">
 
@@ -1975,7 +1991,7 @@ A green parrot on a perch bobs its head to a beat, eyes half closed, as small mu
 
 `parrot` `music` `sticker`
 
-### 122. 鼹鼠冒头打招呼
+### 123. 鼹鼠冒头打招呼
 
 <img src="../gifs/mole-pop-hello.gif" alt="鼹鼠冒头打招呼" width="360">
 
@@ -1989,7 +2005,7 @@ A little mole pops out of a dirt hole, waves a tiny pink paw, then ducks back do
 
 `mole` `hello` `sticker`
 
-### 123. 小鸭眨眼比心
+### 124. 小鸭眨眼比心
 
 <img src="../gifs/duck-wink-heart.gif" alt="小鸭眨眼比心" width="360">
 
@@ -2003,7 +2019,7 @@ A white duck with a pink bow winks and a small red heart pops out beside its che
 
 `duck` `love` `sticker`
 
-### 124. 面包猫打瞌睡
+### 125. 面包猫打瞌睡
 
 <img src="../gifs/loaf-cat-doze.gif" alt="面包猫打瞌睡" width="360">
 
@@ -2017,7 +2033,7 @@ An orange cat tucked into a perfect loaf shape slowly nods off, its head dipping
 
 `cat` `sleepy` `sticker`
 
-### 125. 水獭击掌
+### 126. 水獭击掌
 
 <img src="../gifs/otter-high-five.gif" alt="水獭击掌" width="360">
 
@@ -2031,7 +2047,7 @@ Two brown otters float on their backs, reach up and slap a high five with a smal
 
 `otter` `high-five` `sticker`
 
-### 126. 气鼓鼓的河豚
+### 127. 气鼓鼓的河豚
 
 <img src="../gifs/pufferfish-puff-angry.gif" alt="气鼓鼓的河豚" width="360">
 
@@ -2045,7 +2061,7 @@ A small pufferfish frowns, puffs up into a spiky round ball with red cheeks, the
 
 `pufferfish` `angry` `sticker`
 
-### 127. 柯基扭屁股拜拜
+### 128. 柯基扭屁股拜拜
 
 <img src="../gifs/corgi-butt-bye.gif" alt="柯基扭屁股拜拜" width="360">
 
@@ -2059,7 +2075,7 @@ A corgi walks away from the viewer wiggling its fluffy rear, then looks back ove
 
 `corgi` `bye` `sticker`
 
-### 128. 小鸡探头
+### 129. 小鸡探头
 
 <img src="../gifs/chick-egg-peek.gif" alt="小鸡探头" width="360">
 
@@ -2073,7 +2089,7 @@ A yellow chick lifts the cracked top of its eggshell like a lid, peeks out, wave
 
 `chick` `hello` `sticker`
 
-### 129. 海象托腮思考
+### 130. 海象托腮思考
 
 <img src="../gifs/walrus-thinking.gif" alt="海象托腮思考" width="360">
 
@@ -2087,7 +2103,7 @@ A round walrus strokes one tusk with its flipper, eyes rolling up in thought, an
 
 `walrus` `thinking` `sticker`
 
-### 130. 豆腐块翻牌反转
+### 131. 豆腐块翻牌反转
 
 <img src="../gifs/tofu-sign-plot-twist.gif" alt="豆腐块翻牌反转" width="360">
 
@@ -2101,7 +2117,7 @@ A square tofu character holds up a small sign with a big smiley face, then flips
 
 `tofu` `reversal` `sticker`
 
-### 131. 精神状态不稳定的猫
+### 132. 精神状态不稳定的猫
 
 <img src="../gifs/frazzled-cat-stare.gif" alt="精神状态不稳定的猫" width="360">
 
@@ -2115,7 +2131,7 @@ A white cat with messy fur and spiral eyes stares blankly ahead while a tiny gra
 
 `cat` `mood` `sticker`
 
-### 132. 功夫小猫踢腿
+### 133. 功夫小猫踢腿
 
 <img src="../gifs/kungfu-kitten-kick.gif" alt="功夫小猫踢腿" width="360">
 
@@ -2129,7 +2145,7 @@ A chubby gray kitten wearing a red cloth sash holds a martial arts stance, snaps
 
 `cat` `kung-fu` `sticker`
 
-### 133. 撑伞的小鸡
+### 134. 撑伞的小鸡
 
 <img src="../gifs/chick-umbrella-rain.gif" alt="撑伞的小鸡" width="360">
 
@@ -2143,7 +2159,7 @@ A tiny yellow chick holds a red umbrella and twirls it while raindrops bounce of
 
 `sticker` `rain` `chick`
 
-### 134. 带影子的兔子蹦跳
+### 135. 带影子的兔子蹦跳
 
 <img src="../gifs/bunny-hop-shadow.gif" alt="带影子的兔子蹦跳" width="360">
 
@@ -2157,7 +2173,7 @@ A white bunny hops in place, ears flopping on each landing while its oval shadow
 
 `sticker` `bunny` `hop`
 
-### 135. 不想上班的猫
+### 136. 不想上班的猫
 
 <img src="../gifs/cat-refuse-work-bed.gif" alt="不想上班的猫" width="360">
 
@@ -2171,7 +2187,7 @@ A tabby cat clings to a pillow with all four paws and shakes its head no as an a
 
 `sticker` `cat` `monday`
 
-### 136. 这得加钱的猫
+### 137. 这得加钱的猫
 
 <img src="../gifs/cat-pay-me-extra.gif" alt="这得加钱的猫" width="360">
 
@@ -2185,7 +2201,7 @@ A businesslike white cat in a tiny tie rubs its paw pads together, and small gol
 
 `sticker` `cat` `work`
 
-### 137. 戴圣诞帽的懒狮子
+### 138. 戴圣诞帽的懒狮子
 
 <img src="../gifs/lazy-lion-santa-hat.gif" alt="戴圣诞帽的懒狮子" width="360">
 
@@ -2199,7 +2215,7 @@ A droopy-eyed chubby lion wearing a Santa hat sighs heavily, its mane flopping, 
 
 `sticker` `christmas` `lion`
 
-### 138. 戴手套的小雪人挥手
+### 139. 戴手套的小雪人挥手
 
 <img src="../gifs/snowman-mitten-wave.gif" alt="戴手套的小雪人挥手" width="360">
 
@@ -2213,7 +2229,7 @@ A small round snowman with a red knitted scarf and blue mittens waves one arm wh
 
 `sticker` `winter` `snowman`
 
-### 139. 两只小老鼠跳舞
+### 140. 两只小老鼠跳舞
 
 <img src="../gifs/two-mice-dance.gif" alt="两只小老鼠跳舞" width="360">
 
@@ -2227,7 +2243,7 @@ Two little gray mice hold paws and do a happy hopping dance in a circle, tails s
 
 `sticker` `mouse` `dance`
 
-### 140. 满血复活的猫
+### 141. 满血复活的猫
 
 <img src="../gifs/cat-full-hp-revive.gif" alt="满血复活的猫" width="360">
 
@@ -2241,7 +2257,7 @@ A limp flattened orange cat lies on the floor, a green health bar above it fills
 
 `sticker` `cat` `energy`
 
-### 141. 熊猫叼竹子点赞
+### 142. 熊猫叼竹子点赞
 
 <img src="../gifs/panda-bamboo-thumbs.gif" alt="熊猫叼竹子点赞" width="360">
 
@@ -2255,7 +2271,7 @@ A chubby panda chewing a bamboo stalk gives a slow confident thumbs up and nods 
 
 `sticker` `panda` `ok`
 
-### 142. 害羞小幽灵吓人失败
+### 143. 害羞小幽灵吓人失败
 
 <img src="../gifs/ghost-boo-oops.gif" alt="害羞小幽灵吓人失败" width="360">
 
@@ -2269,7 +2285,7 @@ A tiny white ghost jumps out shouting boo with raised arms, then immediately hid
 
 `sticker` `ghost` `funny`
 
-### 143. 包子扭扭舞
+### 144. 包子扭扭舞
 
 <img src="../gifs/bao-bun-wiggle.gif" alt="包子扭扭舞" width="360">
 
@@ -2283,7 +2299,7 @@ A soft steamed bao bun with a tiny face wiggles side to side on a bamboo steamer
 
 `sticker` `food` `dance`
 
-### 144. 气到冒烟的番茄
+### 145. 气到冒烟的番茄
 
 <img src="../gifs/tomato-angry-steam.gif" alt="气到冒烟的番茄" width="360">
 
@@ -2297,7 +2313,7 @@ A cartoon tomato character turns from red to deep crimson, shakes with anger and
 
 `sticker` `food` `angry`
 
-### 145. 猫头鹰打大哈欠
+### 146. 猫头鹰打大哈欠
 
 <img src="../gifs/owl-big-yawn.gif" alt="猫头鹰打大哈欠" width="360">
 
@@ -2311,7 +2327,7 @@ A round brown owl on a branch stretches its wings and lets out a huge yawn, eyes
 
 `sticker` `owl` `sleepy`
 
-### 146. 小狗兴奋转圈
+### 147. 小狗兴奋转圈
 
 <img src="../gifs/puppy-zoomies-circle.gif" alt="小狗兴奋转圈" width="360">
 
@@ -2325,7 +2341,7 @@ A fluffy cream puppy spins in fast happy circles chasing its own tail, ears flap
 
 `sticker` `dog` `happy`
 
-### 147. 企鹅要续咖啡
+### 148. 企鹅要续咖啡
 
 <img src="../gifs/penguin-coffee-refill.gif" alt="企鹅要续咖啡" width="360">
 
@@ -2339,7 +2355,7 @@ A sleepy penguin holds up an empty mug, shakes it upside down, and droops with h
 
 `sticker` `penguin` `coffee`
 
-### 148. 暴躁猫猫狂敲键盘
+### 149. 暴躁猫猫狂敲键盘
 
 <img src="../gifs/cat-keyboard-rage.gif" alt="暴躁猫猫狂敲键盘" width="360">
 
@@ -2353,7 +2369,7 @@ An angry gray cat with a furrowed brow mashes a tiny keyboard with both paws, li
 
 `sticker` `cat` `work`
 
-### 149. 摸头融化的兔子
+### 150. 摸头融化的兔子
 
 <img src="../gifs/bunny-headpat-melt.gif" alt="摸头融化的兔子" width="360">
 
@@ -2367,7 +2383,7 @@ A small white bunny receives gentle pats from a hand entering the frame and slow
 
 `sticker` `bunny` `cute`
 
-### 150. 青蛙敬礼收到
+### 151. 青蛙敬礼收到
 
 <img src="../gifs/frog-noted-salute.gif" alt="青蛙敬礼收到" width="360">
 
@@ -2381,7 +2397,7 @@ A round green frog in a tiny yellow raincoat stands up straight and gives a cris
 
 `sticker` `frog` `ok`
 
-### 151. 刺猬害羞缩成球
+### 152. 刺猬害羞缩成球
 
 <img src="../gifs/hedgehog-blush-hide.gif" alt="刺猬害羞缩成球" width="360">
 
@@ -2395,7 +2411,7 @@ A tiny brown hedgehog with pink cheeks hears a compliment, blushes bright red an
 
 `sticker` `hedgehog` `shy`
 
-### 152. 卡通鲨鱼挥鳍打招呼
+### 153. 卡通鲨鱼挥鳍打招呼
 
 <img src="../gifs/shark-fin-wave.gif" alt="卡通鲨鱼挥鳍打招呼" width="360">
 
@@ -2409,7 +2425,7 @@ A chubby light-blue cartoon shark pops halfway out of a tiny wave, waves one fin
 
 `sticker` `shark` `hello`
 
-### 153. 鲸鱼喷水打招呼
+### 154. 鲸鱼喷水打招呼
 
 <img src="../gifs/whale-spout-hello.gif" alt="鲸鱼喷水打招呼" width="360">
 
@@ -2423,7 +2439,7 @@ a chubby baby blue whale bobs on small waves and puffs a water spout shaped like
 
 `sticker` `whale` `hello`
 
-### 154. 松鼠抛橡果
+### 155. 松鼠抛橡果
 
 <img src="../gifs/squirrel-acorn-juggle.gif" alt="松鼠抛橡果" width="360">
 
@@ -2437,7 +2453,7 @@ a red cartoon squirrel with a huge fluffy tail juggles three acorns in an arc, t
 
 `sticker` `squirrel` `fun`
 
-### 155. 小羊鞠躬道歉
+### 156. 小羊鞠躬道歉
 
 <img src="../gifs/lamb-sorry-bow.gif" alt="小羊鞠躬道歉" width="360">
 
@@ -2451,7 +2467,7 @@ a fluffy cartoon lamb with a cloud-like wool coat presses its hooves together an
 
 `sticker` `apology` `lamb`
 
-### 156. 兔子啃胡萝卜
+### 157. 兔子啃胡萝卜
 
 <img src="../gifs/bunny-carrot-crunch.gif" alt="兔子啃胡萝卜" width="360">
 
@@ -2465,7 +2481,7 @@ a white cartoon bunny with floppy ears holds a big carrot and munches quickly, c
 
 `sticker` `bunny` `food`
 
-### 157. 倒挂蝙蝠晚安
+### 158. 倒挂蝙蝠晚安
 
 <img src="../gifs/bat-upside-goodnight.gif" alt="倒挂蝙蝠晚安" width="360">
 
@@ -2479,7 +2495,7 @@ a fluffy little purple bat hangs upside down from a branch, wraps its wings arou
 
 `sticker` `goodnight` `bat`
 
-### 158. 慢吞吞点赞
+### 159. 慢吞吞点赞
 
 <img src="../gifs/turtle-slow-thumbs-up.gif" alt="慢吞吞点赞" width="360">
 
@@ -2493,7 +2509,7 @@ a sleepy green cartoon turtle in a tiny knit cap very slowly raises one flipper 
 
 `sticker` `turtle` `approval`
 
-### 159. 狐狸打翻咖啡
+### 160. 狐狸打翻咖啡
 
 <img src="../gifs/fox-coffee-oops.gif" alt="狐狸打翻咖啡" width="360">
 
@@ -2507,7 +2523,7 @@ a cartoon orange fox in a green hoodie bumps a coffee cup, the coffee splashes u
 
 `sticker` `fox` `oops`
 
-### 160. 企鹅肚皮滑
+### 161. 企鹅肚皮滑
 
 <img src="../gifs/penguin-belly-slide.gif" alt="企鹅肚皮滑" width="360">
 
@@ -2521,7 +2537,7 @@ a round cartoon penguin with a tiny red beanie slides on its belly across a patc
 
 `sticker` `penguin` `winter`
 
-### 161. 心情切换小方块
+### 162. 心情切换小方块
 
 <img src="../gifs/cube-mood-toggle.gif" alt="心情切换小方块" width="360">
 
@@ -2535,7 +2551,7 @@ a cute pastel yellow cube character with stubby legs stands still and switches e
 
 `sticker` `emotion` `reaction`
 
-### 162. 毛绒熊喝可可
+### 163. 毛绒熊喝可可
 
 <img src="../gifs/plush-bear-cocoa.gif" alt="毛绒熊喝可可" width="360">
 
@@ -2549,7 +2565,7 @@ a soft plush teddy bear with visible fabric texture and stitched seams holds a b
 
 `sticker` `plush` `cozy`
 
-### 163. 牛油果吓一跳
+### 164. 牛油果吓一跳
 
 <img src="../gifs/avocado-omg-jump.gif" alt="牛油果吓一跳" width="360">
 
@@ -2563,7 +2579,7 @@ a cartoon avocado half with a big seed belly and tiny arms leaps up in surprise,
 
 `sticker` `food` `text`
 
-### 164. 截止日火烧仓鼠
+### 165. 截止日火烧仓鼠
 
 <img src="../gifs/hamster-deadline-fire.gif" alt="截止日火烧仓鼠" width="360">
 
@@ -2577,7 +2593,7 @@ a tiny golden hamster in round glasses types furiously on a little keyboard whil
 
 `sticker` `deadline` `work`
 
-### 165. 工位伸懒腰
+### 166. 工位伸懒腰
 
 <img src="../gifs/desk-stretch-break.gif" alt="工位伸懒腰" width="360">
 
@@ -2591,7 +2607,7 @@ a chibi office worker with messy hair types fast on a laptop, then leans back an
 
 `sticker` `office` `work`
 
-### 166. 片尾挥手
+### 167. 片尾挥手
 
 <img src="../gifs/end-screen-wave.gif" alt="片尾挥手" width="360">
 
@@ -2605,7 +2621,7 @@ a friendly cartoon robot with a round screen face showing a smile stands on the 
 
 `creator` `video` `mascot`
 
-### 167. 嘴上不要手很诚实
+### 168. 嘴上不要手很诚实
 
 <img src="../gifs/red-envelope-pocket.gif" alt="嘴上不要手很诚实" width="360">
 
@@ -2619,7 +2635,7 @@ a round cartoon panda in a red padded jacket shakes its head and waves one paw i
 
 `sticker` `lunar-new-year` `holiday`
 
-### 168. 跨年倒数睡着了
+### 169. 跨年倒数睡着了
 
 <img src="../gifs/countdown-asleep.gif" alt="跨年倒数睡着了" width="360">
 
@@ -2633,7 +2649,7 @@ a chibi kid in pajamas and a party hat sits on a sofa holding a tiny noisemaker;
 
 `sticker` `new-year` `holiday`
 
-### 169. 平安果层层拆开
+### 170. 平安果层层拆开
 
 <img src="../gifs/christmas-apple-unwrap.gif" alt="平安果层层拆开" width="360">
 
@@ -2647,7 +2663,7 @@ a cute cartoon red apple wrapped in a shiny gift wrapper with a green ribbon, on
 
 `sticker` `christmas` `holiday`
 
-### 170. 打工熊：下班冲刺
+### 171. 打工熊：下班冲刺
 
 <img src="../gifs/bear-clock-out-dash.gif" alt="打工熊：下班冲刺" width="360">
 
@@ -2661,7 +2677,7 @@ a chubby cartoon brown bear office worker in a loose blue tie and a lanyard badg
 
 `sticker` `bear` `series` `office`
 
-### 171. 打工熊：发薪日大笑
+### 172. 打工熊：发薪日大笑
 
 <img src="../gifs/bear-payday-laugh.gif" alt="打工熊：发薪日大笑" width="360">
 
@@ -2675,7 +2691,7 @@ a chubby cartoon brown bear office worker in a loose blue tie and a lanyard badg
 
 `sticker` `bear` `series` `money`
 
-### 172. 打工熊：又加班大哭
+### 173. 打工熊：又加班大哭
 
 <img src="../gifs/bear-overtime-wail.gif" alt="打工熊：又加班大哭" width="360">
 
@@ -2689,7 +2705,7 @@ a chubby cartoon brown bear office worker in a loose blue tie and a lanyard badg
 
 `sticker` `bear` `series` `office`
 
-### 173. 打工熊：摸鱼偷吃
+### 174. 打工熊：摸鱼偷吃
 
 <img src="../gifs/bear-sneaky-snack.gif" alt="打工熊：摸鱼偷吃" width="360">
 
@@ -2703,7 +2719,7 @@ a chubby cartoon brown bear office worker in a loose blue tie and a lanyard badg
 
 `sticker` `bear` `series` `office`
 
-### 174. 打工熊：已读翻白眼
+### 175. 打工熊：已读翻白眼
 
 <img src="../gifs/bear-read-eye-roll.gif" alt="打工熊：已读翻白眼" width="360">
 
@@ -2717,7 +2733,7 @@ a chubby cartoon brown bear office worker in a loose blue tie and a lanyard badg
 
 `sticker` `bear` `series` `reaction`
 
-### 175. 打工熊：周一叹气
+### 176. 打工熊：周一叹气
 
 <img src="../gifs/bear-monday-sigh.gif" alt="打工熊：周一叹气" width="360">
 
@@ -2731,7 +2747,7 @@ a chubby cartoon brown bear office worker in a loose blue tie and a lanyard badg
 
 `sticker` `bear` `series` `office`
 
-### 176. 大鹅生气嘎嘎叫
+### 177. 大鹅生气嘎嘎叫
 
 <img src="../gifs/goose-honk-flap.gif" alt="大鹅生气嘎嘎叫" width="360">
 
@@ -2745,7 +2761,7 @@ A white goose stretches its neck forward, flaps its wings wide, and honks angril
 
 `sticker` `angry` `animal`
 
-### 177. 饺子害羞捂脸
+### 178. 饺子害羞捂脸
 
 <img src="../gifs/dumpling-blush-hide.gif" alt="饺子害羞捂脸" width="360">
 
@@ -2759,7 +2775,7 @@ A plump steamed dumpling character covers its face with tiny hands, peeks out be
 
 `sticker` `shy` `food`
 
-### 178. 豆腐冻得发抖
+### 179. 豆腐冻得发抖
 
 <img src="../gifs/tofu-shiver-cold.gif" alt="豆腐冻得发抖" width="360">
 
@@ -2773,7 +2789,7 @@ A soft white tofu block character wrapped in a tiny scarf shivers hard, teeth ch
 
 `sticker` `cold` `food`
 
-### 179. 蘑菇猛点头
+### 180. 蘑菇猛点头
 
 <img src="../gifs/mushroom-yes-nod.gif" alt="蘑菇猛点头" width="360">
 
@@ -2787,7 +2803,7 @@ A small red-capped mushroom character with white spots nods enthusiastically, it
 
 `sticker` `yes` `cute`
 
-### 180. 鸭子丢麦克风
+### 181. 鸭子丢麦克风
 
 <img src="../gifs/duck-mic-drop.gif" alt="鸭子丢麦克风" width="360">
 
@@ -2801,7 +2817,7 @@ A white duck in sunglasses holds a tiny microphone out at wing's length, drops i
 
 `sticker` `smug` `reaction`
 
-### 181. 章鱼同时敲四个键盘
+### 182. 章鱼同时敲四个键盘
 
 <img src="../gifs/octopus-four-keyboards.gif" alt="章鱼同时敲四个键盘" width="360">
 
@@ -2815,7 +2831,7 @@ A purple cartoon octopus wearing glasses types furiously on four keyboards at on
 
 `sticker` `work` `busy`
 
-### 182. 小羊蓬起来打瞌睡
+### 183. 小羊蓬起来打瞌睡
 
 <img src="../gifs/sheep-fluff-doze.gif" alt="小羊蓬起来打瞌睡" width="360">
 
@@ -2829,7 +2845,7 @@ A round fluffy sheep slowly puffs up its wool like a cloud, its eyes droop close
 
 `sticker` `sleepy` `animal`
 
-### 183. 小鸡弹跳登场
+### 184. 小鸡弹跳登场
 
 <img src="../gifs/chick-bounce-entrance.gif" alt="小鸡弹跳登场" width="360">
 
@@ -2843,7 +2859,7 @@ A fluffy yellow chick drops in from above, squashes flat on landing, springs bac
 
 `entrance` `sticker` `bounce`
 
-### 184. 小法师操控悬浮光球
+### 185. 小法师操控悬浮光球
 
 <img src="../gifs/mage-floating-orb.gif" alt="小法师操控悬浮光球" width="360">
 
@@ -2857,7 +2873,7 @@ A young mage in a hooded blue cloak holds both palms apart while a glowing turqu
 
 `magic` `character` `glow`
 
-### 185. 仙人掌看报纸
+### 186. 仙人掌看报纸
 
 <img src="../gifs/cactus-newspaper-read.gif" alt="仙人掌看报纸" width="360">
 
@@ -2871,7 +2887,7 @@ A green cactus character wearing a wide straw hat sits on a stool reading a news
 
 `sticker` `reading` `plant`
 
-### 186. 小角萌娃转圈跳舞
+### 187. 小角萌娃转圈跳舞
 
 <img src="../gifs/horned-chibi-twirl.gif" alt="小角萌娃转圈跳舞" width="360">
 
@@ -2885,7 +2901,7 @@ A chibi girl with small curled ivory horns, wearing a ruffled lavender gown, doe
 
 `dance` `chibi` `original-character`
 
-### 187. 霓虹餐厅里吹爆泡泡糖
+### 188. 霓虹餐厅里吹爆泡泡糖
 
 <img src="../gifs/bubblegum-diner-pop.gif" alt="霓虹餐厅里吹爆泡泡糖" width="360">
 
@@ -2899,7 +2915,7 @@ An illustrated girl in a retro neon diner booth at night slowly blows a big pink
 
 `reaction` `neon` `retro`
 
-### 188. 穿轮滑鞋的小猴子
+### 189. 穿轮滑鞋的小猴子
 
 <img src="../gifs/monkey-roller-skate.gif" alt="穿轮滑鞋的小猴子" width="360">
 
@@ -2913,7 +2929,7 @@ A cheerful cartoon monkey in red roller skates glides along a sidewalk, arms out
 
 `character` `skate` `animal`
 
-### 189. 圆滚滚机器人听到好消息
+### 190. 圆滚滚机器人听到好消息
 
 <img src="../gifs/robot-good-news.gif" alt="圆滚滚机器人听到好消息" width="360">
 
@@ -2927,7 +2943,7 @@ A small round white robot with a screen face: its pixel eyes grow wide and spark
 
 `sticker` `celebrate` `robot`
 
-### 190. 鸽子喷茶
+### 191. 鸽子喷茶
 
 <img src="../gifs/pigeon-spit-take.gif" alt="鸽子喷茶" width="360">
 
@@ -2941,7 +2957,7 @@ A gray city pigeon holding a tiny teacup takes a sip and sprays the tea out in a
 
 `sticker` `reaction` `shock`
 
-### 191. 兔子拿纸扇吐槽
+### 192. 兔子拿纸扇吐槽
 
 <img src="../gifs/rabbit-fan-smack.gif" alt="兔子拿纸扇吐槽" width="360">
 
@@ -2955,7 +2971,7 @@ A white rabbit in a tiny bow tie swings a folded paper fan sideways in a classic
 
 `sticker` `reaction` `comedy`
 
-### 192. 小熊踩香蕉皮滑倒
+### 193. 小熊踩香蕉皮滑倒
 
 <img src="../gifs/bear-banana-slip.gif" alt="小熊踩香蕉皮滑倒" width="360">
 
@@ -2969,7 +2985,7 @@ A round brown cartoon bear walks forward, steps on a banana peel, and flips onto
 
 `sticker` `slapstick` `fail`
 
-### 193. 猫耳卫衣女孩点头
+### 194. 猫耳卫衣女孩点头
 
 <img src="../gifs/cat-ear-hood-nod.gif" alt="猫耳卫衣女孩点头" width="360">
 
@@ -2983,7 +2999,7 @@ A chibi girl in an oversized mint hoodie with cat ears on the hood nods eagerly 
 
 `sticker` `yes` `chibi`
 
-### 194. 奶油泡芙伸懒腰打哈欠
+### 195. 奶油泡芙伸懒腰打哈欠
 
 <img src="../gifs/cream-puff-yawn.gif" alt="奶油泡芙伸懒腰打哈欠" width="360">
 
@@ -2997,7 +3013,7 @@ A chubby cream puff character with tiny arms stretches upward and lets out a big
 
 `sticker` `sleepy` `food`
 
-### 195. 樱桃蛋糕帽小家伙挥手
+### 196. 樱桃蛋糕帽小家伙挥手
 
 <img src="../gifs/cherry-cake-hat-sprite.gif" alt="樱桃蛋糕帽小家伙挥手" width="360">
 
@@ -3011,7 +3027,7 @@ A tiny round cream-colored creature wearing a little strawberry shortcake with a
 
 `sticker` `cute` `original-character`
 
-### 196. 甩刘海的羊驼
+### 197. 甩刘海的羊驼
 
 <img src="../gifs/alpaca-hair-flip.gif" alt="甩刘海的羊驼" width="360">
 
@@ -3025,7 +3041,7 @@ A fluffy white cartoon alpaca with a huge curly fringe tossing its head to flip 
 
 `sticker` `sassy` `alpaca`
 
-### 197. 吹蜡烛的巴哥犬
+### 198. 吹蜡烛的巴哥犬
 
 <img src="../gifs/pug-birthday-blow.gif" alt="吹蜡烛的巴哥犬" width="360">
 
@@ -3039,7 +3055,7 @@ A pug in a striped party hat puffing its cheeks and blowing out a single candle 
 
 `sticker` `birthday` `dog`
 
-### 198. 打喷嚏下雨的小云朵
+### 199. 打喷嚏下雨的小云朵
 
 <img src="../gifs/cloud-sneeze-rain.gif" alt="打喷嚏下雨的小云朵" width="360">
 
@@ -3053,7 +3069,7 @@ A small fluffy white cloud character with rosy cheeks scrunching up its face and
 
 `sticker` `weather` `cute`
 
-### 199. 斜眼看人的猫头鹰
+### 200. 斜眼看人的猫头鹰
 
 <img src="../gifs/owl-side-eye.gif" alt="斜眼看人的猫头鹰" width="360">
 
@@ -3067,7 +3083,7 @@ A round brown cartoon owl perched on a branch, slowly turning its eyes sideways 
 
 `sticker` `side-eye` `reaction`
 
-### 200. 小短手鼓掌的恐龙
+### 201. 小短手鼓掌的恐龙
 
 <img src="../gifs/dino-tiny-clap.gif" alt="小短手鼓掌的恐龙" width="360">
 
@@ -3081,7 +3097,7 @@ A chubby mint-green cartoon dinosaur trying hard to clap with its very short arm
 
 `sticker` `clap` `dinosaur`
 
-### 201. 从纸箱里探出头炫宝的浣熊
+### 202. 从纸箱里探出头炫宝的浣熊
 
 <img src="../gifs/raccoon-box-treasure.gif" alt="从纸箱里探出头炫宝的浣熊" width="360">
 
@@ -3095,7 +3111,7 @@ A grey cartoon raccoon popping up out of a cardboard box holding a shiny silver 
 
 `sticker` `proud` `raccoon`
 
-### 202. 乌龟：在路上了
+### 203. 乌龟：在路上了
 
 <img src="../gifs/tortoise-on-my-way.gif" alt="乌龟：在路上了" width="360">
 
@@ -3109,7 +3125,7 @@ A green cartoon tortoise with a tiny backpack running as fast as it can, legs sp
 
 `sticker` `late` `funny`
 
-### 203. 戴大耳机摇头晃脑的小鸭
+### 204. 戴大耳机摇头晃脑的小鸭
 
 <img src="../gifs/duckling-headphones-bop.gif" alt="戴大耳机摇头晃脑的小鸭" width="360">
 
@@ -3123,7 +3139,7 @@ A fluffy yellow duckling wearing oversized purple headphones, eyes closed, bobbi
 
 `sticker` `music` `duck`
 
-### 204. 被咖啡惊醒的考拉
+### 205. 被咖啡惊醒的考拉
 
 <img src="../gifs/koala-coffee-jolt.gif" alt="被咖啡惊醒的考拉" width="360">
 
@@ -3137,7 +3153,7 @@ A sleepy grey cartoon koala hugging a giant mug, nodding off until its nose dips
 
 `sticker` `coffee` `sleepy`
 
-### 205. 水豚：泡温泉
+### 206. 水豚：泡温泉
 
 <img src="../gifs/capybara-bath.gif" alt="水豚：泡温泉" width="360">
 
@@ -3151,7 +3167,7 @@ a round brown cartoon capybara with a small orange yuzu balanced on its head, sl
 
 `sticker` `capybara` `series`
 
-### 206. 水豚：加油
+### 207. 水豚：加油
 
 <img src="../gifs/capybara-cheer.gif" alt="水豚：加油" width="360">
 
@@ -3165,7 +3181,7 @@ a round brown cartoon capybara with a small orange yuzu balanced on its head, sl
 
 `sticker` `capybara` `series`
 
-### 207. 水豚：困到点头
+### 208. 水豚：困到点头
 
 <img src="../gifs/capybara-sleepy-nod.gif" alt="水豚：困到点头" width="360">
 
@@ -3179,7 +3195,7 @@ a round brown cartoon capybara with a small orange yuzu balanced on its head, sl
 
 `sticker` `capybara` `series`
 
-### 208. 水豚：好的
+### 209. 水豚：好的
 
 <img src="../gifs/capybara-ok.gif" alt="水豚：好的" width="360">
 
@@ -3195,7 +3211,7 @@ a round brown cartoon capybara with a small orange yuzu balanced on its head, sl
 
 `sticker` `capybara` `series`
 
-### 209. 虎斑猫猛地回头
+### 210. 虎斑猫猛地回头
 
 <img src="../gifs/tabby-double-take.gif" alt="虎斑猫猛地回头" width="360">
 
@@ -3209,7 +3225,7 @@ A calm orange tabby cat sitting sideways, then suddenly turning toward the viewe
 
 `sticker` `cat` `shocked`
 
-### 210. 舒芙蕾塌了哭着吃掉
+### 211. 舒芙蕾塌了哭着吃掉
 
 <img src="../gifs/souffle-collapse-cry.gif" alt="舒芙蕾塌了哭着吃掉" width="360">
 
@@ -3225,7 +3241,7 @@ A chibi baker girl in a white apron pulling a tall souffle out of the oven, the 
 
 `sticker` `baking` `chibi`
 
-### 211. 周一瘫在桌前的胖橘猫
+### 212. 周一瘫在桌前的胖橘猫
 
 <img src="../gifs/monday-cat-slump.gif" alt="周一瘫在桌前的胖橘猫" width="360">
 
@@ -3239,7 +3255,7 @@ A chubby orange cat wearing a navy necktie slumping over a laptop, sinking lower
 
 `sticker` `office` `monday` `text`
 
-### 212. 得意地摆手说不用了的浣熊
+### 213. 得意地摆手说不用了的浣熊
 
 <img src="../gifs/smug-raccoon-no-thanks.gif" alt="得意地摆手说不用了的浣熊" width="360">
 
@@ -3253,7 +3269,7 @@ A smug cartoon raccoon in pink heart-shaped sunglasses lounging in a beach chair
 
 `sticker` `smug` `reaction`
 
-### 213. 邮件太多，默默合上电脑
+### 214. 邮件太多，默默合上电脑
 
 <img src="../gifs/inbox-close-laptop.gif" alt="邮件太多，默默合上电脑" width="360">
 
@@ -3267,7 +3283,7 @@ A cartoon office worker with round glasses opening a laptop, the screen showing 
 
 `sticker` `office` `email`
 
-### 214. 耸肩的原始人
+### 215. 耸肩的原始人
 
 <img src="../gifs/caveman-shrug.gif" alt="耸肩的原始人" width="360">
 
@@ -3281,7 +3297,7 @@ A stocky cartoon caveman with a wild orange beard, a bone hair clip and a spotte
 
 `sticker` `shrug` `reaction`
 
-### 215. 抱着烤红薯的小刺猬
+### 216. 抱着烤红薯的小刺猬
 
 <img src="../gifs/hedgehog-sweet-potato.gif" alt="抱着烤红薯的小刺猬" width="360">
 
@@ -3295,7 +3311,7 @@ A tiny cartoon hedgehog hugging a roasted sweet potato almost as big as itself, 
 
 `sticker` `food` `doodle`
 
-### 216. 靠着靠垫休息的熊猫
+### 217. 靠着靠垫休息的熊猫
 
 <img src="../gifs/panda-cushion-rest.gif" alt="靠着靠垫休息的熊猫" width="360">
 
@@ -3309,7 +3325,7 @@ A chubby cartoon panda leaning back on a big round yellow cushion, slowly closin
 
 `sticker` `rest` `panda`
 
-### 217. 文件找回后喜极而泣的小虾
+### 218. 文件找回后喜极而泣的小虾
 
 <img src="../gifs/shrimp-file-rescued.gif" alt="文件找回后喜极而泣的小虾" width="360">
 
@@ -3323,7 +3339,7 @@ A small pink cartoon shrimp in a tiny office lanyard hugging a glowing blue fold
 
 `sticker` `office` `relief`
 
-### 218. 举牌道谢的水獭
+### 219. 举牌道谢的水獭
 
 <img src="../gifs/otter-thank-you.gif" alt="举牌道谢的水獭" width="360">
 
@@ -3339,7 +3355,7 @@ A small brown cartoon otter holding up a little wooden sign that reads "THANK YO
 
 `sticker` `thanks` `text`
 
-### 219. 90 年代动画风害羞脸红
+### 220. 90 年代动画风害羞脸红
 
 <img src="../gifs/anime-90s-blush.gif" alt="90 年代动画风害羞脸红" width="360">
 
@@ -3353,7 +3369,7 @@ A 1990s cel-animation style boy with messy brown hair and a red scarf blushing: 
 
 `anime` `retro` `reaction`
 
-### 220. 90 年代动画风倒吸一口气
+### 221. 90 年代动画风倒吸一口气
 
 <img src="../gifs/anime-90s-gasp.gif" alt="90 年代动画风倒吸一口气" width="360">
 
@@ -3369,7 +3385,7 @@ A 1990s cel-animation style girl with two long auburn braids, a band of freckles
 
 `anime` `retro` `reaction`
 
-### 221. 在地上打滚大哭的兔子
+### 222. 在地上打滚大哭的兔子
 
 <img src="../gifs/crying-roll-floor.gif" alt="在地上打滚大哭的兔子" width="360">
 
@@ -3383,7 +3399,7 @@ A chubby cream-colored cartoon bunny lying on its back on the floor, kicking its
 
 `sticker` `crying` `bunny`
 
-### 222. 青蛙跳水坑
+### 223. 青蛙跳水坑
 
 <img src="../gifs/frog-puddle-jump.gif" alt="青蛙跳水坑" width="360">
 
@@ -3397,7 +3413,7 @@ A small green frog in a red raincoat leaping into a puddle, water splashing up i
 
 `sticker` `rain` `frog`
 
-### 223. 树懒喝咖啡醒了
+### 224. 树懒喝咖啡醒了
 
 <img src="../gifs/sloth-coffee-wake.gif" alt="树懒喝咖啡醒了" width="360">
 
@@ -3411,7 +3427,7 @@ A sleepy sloth hanging from a branch slowly sipping coffee from a tiny cup, then
 
 `sticker` `coffee` `morning`
 
-### 224. 六角恐龙吹泡泡
+### 225. 六角恐龙吹泡泡
 
 <img src="../gifs/axolotl-bubble.gif" alt="六角恐龙吹泡泡" width="360">
 
@@ -3425,7 +3441,7 @@ A pink axolotl with frilly gills puffing its cheeks to blow a round bubble that 
 
 `sticker` `water` `cute`
 
-### 225. 想要抱抱的仙人掌
+### 226. 想要抱抱的仙人掌
 
 <img src="../gifs/cactus-hug-ouch.gif" alt="想要抱抱的仙人掌" width="360">
 
@@ -3439,7 +3455,7 @@ A small potted cactus character opening its spiky arms wide for a hug, then look
 
 `sticker` `hug` `sad`
 
-### 226. 吐司弹出吓一跳
+### 227. 吐司弹出吓一跳
 
 <img src="../gifs/toaster-pop-surprise.gif" alt="吐司弹出吓一跳" width="360">
 
@@ -3453,7 +3469,7 @@ Two slices of toast with cartoon faces popping out of a chrome toaster, flipping
 
 `sticker` `food` `surprise`
 
-### 227. 蜗牛送信
+### 228. 蜗牛送信
 
 <img src="../gifs/snail-mail-delivery.gif" alt="蜗牛送信" width="360">
 
@@ -3467,7 +3483,7 @@ A small snail with a tiny leather postbag slowly sliding forward and holding out
 
 `sticker` `mail` `slow`
 
-### 228. 麻薯团子说 OK
+### 229. 麻薯团子说 OK
 
 <img src="../gifs/mochi-ok-bow.gif" alt="麻薯团子说 OK" width="360">
 
@@ -3481,7 +3497,7 @@ A round white mochi character with tiny arms bowing politely and then popping up
 
 `sticker` `caption` `ok`
 
-### 229. 雨衣小孩起跳落地
+### 230. 雨衣小孩起跳落地
 
 <img src="../gifs/raincoat-kid-jump.gif" alt="雨衣小孩起跳落地" width="360">
 
@@ -3495,7 +3511,7 @@ A chibi kid in a yellow raincoat crouching down, springing into a high jump with
 
 `sticker` `jump` `character`
 
-### 230. 戴花环的猫跳舞
+### 231. 戴花环的猫跳舞
 
 <img src="../gifs/flower-crown-cat-dance.gif" alt="戴花环的猫跳舞" width="360">
 
@@ -3509,7 +3525,7 @@ A grey cat wearing a crown of small daisies doing a happy side-step dance on its
 
 `sticker` `cat` `dance`
 
-### 231. 白猫滚毛线球
+### 232. 白猫滚毛线球
 
 <img src="../gifs/white-cat-yarn.gif" alt="白猫滚毛线球" width="360">
 
@@ -3523,7 +3539,7 @@ A fluffy white kitten batting a red yarn ball, rolling onto its back with the ba
 
 `sticker` `cat` `play`
 
-### 232. 戏精贵宾犬晕倒
+### 233. 戏精贵宾犬晕倒
 
 <img src="../gifs/poodle-dramatic-faint.gif" alt="戏精贵宾犬晕倒" width="360">
 
@@ -3537,7 +3553,7 @@ A white poodle mascot striking a dramatic pose, pressing a paw to its forehead a
 
 `sticker` `drama` `dog`
 
-### 233. 柯基讨零食
+### 234. 柯基讨零食
 
 <img src="../gifs/corgi-snack-beg.gif" alt="柯基讨零食" width="360">
 
@@ -3551,7 +3567,7 @@ A fluffy corgi mascot staring up at a treat just above its head, drooling, wiggl
 
 `sticker` `dog` `food`
 
-### 234. 纸箱机器人霹雳舞
+### 235. 纸箱机器人霹雳舞
 
 <img src="../gifs/box-robot-breakdance.gif" alt="纸箱机器人霹雳舞" width="360">
 
@@ -3565,7 +3581,7 @@ A robot made from cardboard boxes with bottle-cap eyes doing a breakdance toproc
 
 `sticker` `dance` `robot`
 
-### 235. 戴礼帽的奶奶
+### 236. 戴礼帽的奶奶
 
 <img src="../gifs/sunday-hat-grandma.gif" alt="戴礼帽的奶奶" width="360">
 
@@ -3579,7 +3595,7 @@ A cheerful cartoon grandma in a big floral Sunday hat and a pearl necklace clapp
 
 `sticker` `joy` `character`
 
-### 236. 仓鼠快递员
+### 237. 仓鼠快递员
 
 <img src="../gifs/hamster-courier.gif" alt="仓鼠快递员" width="360">
 
@@ -3593,7 +3609,7 @@ A small golden hamster in a tiny brown courier cap pushing a cardboard parcel tw
 
 `sticker` `work` `hamster`
 
-### 237. 奶牛猫扑逗猫棒
+### 238. 奶牛猫扑逗猫棒
 
 <img src="../gifs/tuxedo-cat-foxtail.gif" alt="奶牛猫扑逗猫棒" width="360">
 
@@ -3607,7 +3623,7 @@ A simple black-and-white anime-style tuxedo cat sitting up and swatting at a fox
 
 `sticker` `cat` `monochrome`
 
-### 238. 柴犬被雪球砸脸
+### 239. 柴犬被雪球砸脸
 
 <img src="../gifs/shiba-snowball-face.gif" alt="柴犬被雪球砸脸" width="360">
 
@@ -3621,7 +3637,7 @@ A shiba inu in a red knitted winter hat standing in the snow gets hit in the fac
 
 `sticker` `winter` `funny`
 
-### 239. 柴犬：在改了在改了
+### 240. 柴犬：在改了在改了
 
 <img src="../gifs/shiba-fixing-caption.gif" alt="柴犬：在改了在改了" width="360">
 
@@ -3635,7 +3651,7 @@ A cream shiba inu at a desk typing furiously on a keyboard with both paws, sweat
 
 `sticker` `caption` `work`
 
-### 240. 小海豹：比心
+### 241. 小海豹：比心
 
 <img src="../gifs/seal-heart.gif" alt="小海豹：比心" width="360">
 
@@ -3651,7 +3667,7 @@ a chubby white baby harp seal with big glossy black eyes, pink cheeks and a tiny
 
 `sticker` `seal` `love`
 
-### 241. 小海豹：大哭
+### 242. 小海豹：大哭
 
 <img src="../gifs/seal-crying.gif" alt="小海豹：大哭" width="360">
 
@@ -3667,7 +3683,7 @@ a chubby white baby harp seal with big glossy black eyes, pink cheeks and a tiny
 
 `sticker` `seal` `cry`
 
-### 242. 小海豹：摆烂
+### 243. 小海豹：摆烂
 
 <img src="../gifs/seal-melt-slack.gif" alt="小海豹：摆烂" width="360">
 
@@ -3683,7 +3699,7 @@ a chubby white baby harp seal with big glossy black eyes, pink cheeks and a tiny
 
 `sticker` `seal` `lazy`
 
-### 243. 小海豹：偷笑
+### 244. 小海豹：偷笑
 
 <img src="../gifs/seal-giggle.gif" alt="小海豹：偷笑" width="360">
 
@@ -3699,7 +3715,7 @@ a chubby white baby harp seal with big glossy black eyes, pink cheeks and a tiny
 
 `sticker` `seal` `laugh`
 
-### 244. 小海豹：震惊
+### 245. 小海豹：震惊
 
 <img src="../gifs/seal-shocked.gif" alt="小海豹：震惊" width="360">
 
@@ -3715,7 +3731,7 @@ a chubby white baby harp seal with big glossy black eyes, pink cheeks and a tiny
 
 `sticker` `seal` `shock`
 
-### 245. 西瓜头小狗刷手机
+### 246. 西瓜头小狗刷手机
 
 <img src="../gifs/bowl-cut-dog-phone.gif" alt="西瓜头小狗刷手机" width="360">
 
@@ -3729,7 +3745,7 @@ A small dog with a perfectly round bowl-cut hairstyle lying on its belly, scroll
 
 `sticker` `phone` `dog`
 
-### 246. 领结大猩猩摇摆舞
+### 247. 领结大猩猩摇摆舞
 
 <img src="../gifs/gorilla-bowtie-shuffle.gif" alt="领结大猩猩摇摆舞" width="360">
 
@@ -3743,7 +3759,7 @@ A chunky cartoon gorilla wearing a tiny red bow tie doing a side-to-side shuffle
 
 `sticker` `dance` `animal`
 
-### 247. 螳螂虾戳布丁
+### 248. 螳螂虾戳布丁
 
 <img src="../gifs/mantis-shrimp-flan.gif" alt="螳螂虾戳布丁" width="360">
 
@@ -3757,7 +3773,7 @@ A rainbow-colored cartoon mantis shrimp poking a caramel flan on a plate with bo
 
 `sticker` `food` `funny`
 
-### 248. 感激涕零的小虾
+### 249. 感激涕零的小虾
 
 <img src="../gifs/grateful-shrimp-bow.gif" alt="感激涕零的小虾" width="360">
 
@@ -3771,7 +3787,7 @@ A small pink cartoon shrimp pressing its claws together, raising them high over 
 
 `sticker` `caption` `thanks`
 
-### 249. 戴 VR 眼镜打瞌睡的猫
+### 250. 戴 VR 眼镜打瞌睡的猫
 
 <img src="../gifs/vr-cat-nap.gif" alt="戴 VR 眼镜打瞌睡的猫" width="360">
 
@@ -3785,7 +3801,7 @@ A fluffy grey cat wearing a sleek white VR headset slowly nodding off, its head 
 
 `sticker` `cat` `tech`
 
-### 250. 健身熊推胸
+### 251. 健身熊推胸
 
 <img src="../gifs/gym-chest-press.gif" alt="健身熊推胸" width="360">
 
@@ -3799,7 +3815,7 @@ A muscular cartoon brown bear in a red tank top lying on a bench and pressing a 
 
 `sticker` `fitness` `bear`
 
-### 251. 撑伞小黄鸭
+### 252. 撑伞小黄鸭
 
 <img src="../gifs/duck-dance-umbrella.gif" alt="撑伞小黄鸭" width="360">
 
@@ -3813,7 +3829,7 @@ A yellow duckling holding a tiny red umbrella hopping in a small puddle, splashe
 
 `sticker` `duck` `rain`
 
-### 252. 仓鼠塞满腮帮子
+### 253. 仓鼠塞满腮帮子
 
 <img src="../gifs/hamster-cheek-stuff.gif" alt="仓鼠塞满腮帮子" width="360">
 
@@ -3827,7 +3843,7 @@ A golden hamster sitting up and stuffing sunflower seeds into its cheeks until t
 
 `sticker` `hamster` `food`
 
-### 253. 小机器人挥手蹦跳
+### 254. 小机器人挥手蹦跳
 
 <img src="../gifs/baby-robot-hop.gif" alt="小机器人挥手蹦跳" width="360">
 
@@ -3841,7 +3857,7 @@ A tiny round white baby robot with a glowing blue face screen and stubby legs wa
 
 `sticker` `robot` `hello`
 
-### 254. 骑扫把飞行的猫
+### 255. 骑扫把飞行的猫
 
 <img src="../gifs/cat-on-broom.gif" alt="骑扫把飞行的猫" width="360">
 
@@ -3855,7 +3871,7 @@ A black cat with a tiny red scarf riding a wooden broomstick across a night sky,
 
 `sticker` `cat` `magic`
 
-### 255. 打工人：收到
+### 256. 打工人：收到
 
 <img src="../gifs/office-worker-received.gif" alt="打工人：收到" width="360">
 
@@ -3869,7 +3885,7 @@ A chibi office worker with a tidy bob and a lanyard snapping to attention and gi
 
 `sticker` `office` `reply`
 
-### 256. 围巾小水獭挥手
+### 257. 围巾小水獭挥手
 
 <img src="../gifs/otter-scarf-wave.gif" alt="围巾小水獭挥手" width="360">
 
@@ -3883,7 +3899,7 @@ A small brown sea otter with a cream muzzle and a teal knitted scarf turning tow
 
 `sticker` `otter` `hello`
 
-### 257. 按下发送后慌了的企鹅
+### 258. 按下发送后慌了的企鹅
 
 <img src="../gifs/penguin-send-panic.gif" alt="按下发送后慌了的企鹅" width="360">
 
@@ -3897,7 +3913,7 @@ A small cartoon penguin slapping a big round red button labeled "SEND", then fre
 
 `sticker` `penguin` `reaction`
 
-### 258. 深夜加班的龙虾
+### 259. 深夜加班的龙虾
 
 <img src="../gifs/lobster-overtime.gif" alt="深夜加班的龙虾" width="360">
 
@@ -3911,7 +3927,7 @@ A red cartoon lobster wearing round glasses typing furiously on a keyboard with 
 
 `sticker` `work` `funny`
 
-### 259. 橘猫揉面打喷嚏
+### 260. 橘猫揉面打喷嚏
 
 <img src="../gifs/cat-baker-sneeze.gif" alt="橘猫揉面打喷嚏" width="360">
 
@@ -3925,7 +3941,7 @@ An anthropomorphic orange cat in an apron kneading dough on a wooden counter, th
 
 `sticker` `cat` `cooking`
 
-### 260. 魔法学徒咒语失控
+### 261. 魔法学徒咒语失控
 
 <img src="../gifs/wizard-spell-backfire.gif" alt="魔法学徒咒语失控" width="360">
 
@@ -3939,7 +3955,7 @@ A chibi wizard apprentice in an oversized purple hat waves a wand, a small puff 
 
 `sticker` `magic` `fail`
 
-### 261. 笑出眼泪的小团子
+### 262. 笑出眼泪的小团子
 
 <img src="../gifs/laughing-tears-blob.gif" alt="笑出眼泪的小团子" width="360">
 
@@ -3953,7 +3969,7 @@ A round pink mochi blob character throwing its head back and laughing hysterical
 
 `sticker` `laugh` `reaction`
 
-### 262. 橘猫扑向镜头
+### 263. 橘猫扑向镜头
 
 <img src="../gifs/orange-cat-pounce-lens.gif" alt="橘猫扑向镜头" width="360">
 
@@ -3967,7 +3983,7 @@ A chubby orange cat crouching, wiggling its rear, then leaping straight toward t
 
 `sticker` `cat` `funny`
 
-### 263. 晚安喵
+### 264. 晚安喵
 
 <img src="../gifs/goodnight-cat.gif" alt="晚安喵" width="360">
 
@@ -3981,7 +3997,7 @@ A sleepy white kitten in a blue nightcap hugging a small pillow, slowly yawning 
 
 `sticker` `cat` `goodnight`
 
-### 264. 小狗摇摆冒爱心
+### 265. 小狗摇摆冒爱心
 
 <img src="../gifs/puppy-heart-sway.gif" alt="小狗摇摆冒爱心" width="360">
 
@@ -3995,7 +4011,7 @@ A fluffy cream-colored puppy sitting and swaying its head left and right with it
 
 `sticker` `dog` `love`
 
-### 265. 勤劳小蜜蜂打卡上班
+### 266. 勤劳小蜜蜂打卡上班
 
 <img src="../gifs/busy-bee-clock-in.gif" alt="勤劳小蜜蜂打卡上班" width="360">
 
@@ -4009,7 +4025,7 @@ A round fuzzy cartoon bee with a tiny lanyard badge buzzing in place, wings flut
 
 `sticker` `bee` `work`
 
-### 266. 高礼帽青蛙驱散霉运
+### 267. 高礼帽青蛙驱散霉运
 
 <img src="../gifs/top-hat-frog-shoo.gif" alt="高礼帽青蛙驱散霉运" width="360">
 
@@ -4023,7 +4039,7 @@ A small green frog in a tall black top hat and a monocle waving a tiny cane in c
 
 `sticker` `frog` `reaction`
 
-### 267. 戴墨镜的猫跳舞
+### 268. 戴墨镜的猫跳舞
 
 <img src="../gifs/sunglasses-cat-dance.gif" alt="戴墨镜的猫跳舞" width="360">
 
@@ -4037,7 +4053,7 @@ A cool grey cat wearing tiny black sunglasses doing a side-to-side groove dance,
 
 `sticker` `cat` `dance`
 
-### 268. Q 版上班族看股价暴涨
+### 269. Q 版上班族看股价暴涨
 
 <img src="../gifs/chibi-trader-moon.gif" alt="Q 版上班族看股价暴涨" width="360">
 
@@ -4051,7 +4067,7 @@ A chibi office worker in a white shirt and loose tie jumping up from his chair a
 
 `sticker` `office` `finance`
 
-### 269. Q 版上班族看股价暴跌
+### 270. Q 版上班族看股价暴跌
 
 <img src="../gifs/chibi-trader-crash.gif" alt="Q 版上班族看股价暴跌" width="360">
 
@@ -4065,7 +4081,7 @@ A chibi office worker in a white shirt and loose tie staring at a laptop where a
 
 `sticker` `office` `finance`
 
-### 270. 咆哮的小黄鸭
+### 271. 咆哮的小黄鸭
 
 <img src="../gifs/roaring-duck.gif" alt="咆哮的小黄鸭" width="360">
 
@@ -4079,7 +4095,7 @@ A small round yellow duck suddenly opening its beak wide and roaring like a lion
 
 `sticker` `reaction` `funny`
 
-### 271. 打工猫：下班啦
+### 272. 打工猫：下班啦
 
 <img src="../gifs/office-cat-clock-out.gif" alt="打工猫：下班啦" width="360">
 
@@ -4093,7 +4109,7 @@ A chubby orange tabby cat office worker with a tiny blue tie and an employee bad
 
 `sticker` `work` `sticker-pack`
 
-### 272. 打工猫：累瘫
+### 273. 打工猫：累瘫
 
 <img src="../gifs/office-cat-exhausted.gif" alt="打工猫：累瘫" width="360">
 
@@ -4109,7 +4125,7 @@ A chubby orange tabby cat office worker with a tiny blue tie and an employee bad
 
 `sticker` `work` `sticker-pack`
 
-### 273. 黑猫出拳
+### 274. 黑猫出拳
 
 <img src="../gifs/black-cat-punch.gif" alt="黑猫出拳" width="360">
 
@@ -4123,7 +4139,7 @@ A round black cat with big yellow eyes throwing a quick one-two punch toward the
 
 `sticker` `reaction` `cat`
 
-### 274. 猫厨师颠勺炒饭
+### 275. 猫厨师颠勺炒饭
 
 <img src="../gifs/cat-chef-fried-rice.gif" alt="猫厨师颠勺炒饭" width="360">
 
@@ -4137,7 +4153,7 @@ A white cat chef in a tall chef hat tossing fried rice in a wok, the rice flies 
 
 `sticker` `food` `cat`
 
-### 275. 投篮命中庆祝
+### 276. 投篮命中庆祝
 
 <img src="../gifs/basketball-shot-sticker.gif" alt="投篮命中庆祝" width="360">
 
@@ -4153,7 +4169,7 @@ A chibi kid in a red jersey jumps and shoots a basketball, the ball swishes thro
 
 `sticker` `sports` `celebration`
 
-### 276. 企鹅捂脸
+### 277. 企鹅捂脸
 
 <img src="../gifs/penguin-facepalm.gif" alt="企鹅捂脸" width="360">
 
@@ -4167,7 +4183,7 @@ A chubby cartoon penguin slowly raising one flipper and slapping it onto its for
 
 `sticker` `reaction` `facepalm`
 
-### 277. 青蛙吹出爱心
+### 278. 青蛙吹出爱心
 
 <img src="../gifs/frog-heart-bubble.gif" alt="青蛙吹出爱心" width="360">
 
@@ -4181,7 +4197,7 @@ A round green cartoon frog puffing its cheeks and blowing a pink heart-shaped bu
 
 `sticker` `love` `cute`
 
-### 278. 猫猫疯狂打字
+### 279. 猫猫疯狂打字
 
 <img src="../gifs/cat-typing-laptop.gif" alt="猫猫疯狂打字" width="360">
 
@@ -4197,7 +4213,7 @@ A grey tabby cat sitting at a tiny laptop and typing furiously with both front p
 
 `sticker` `work` `cat`
 
-### 279. 柴犬歪头疑惑
+### 280. 柴犬歪头疑惑
 
 <img src="../gifs/shiba-head-tilt.gif" alt="柴犬歪头疑惑" width="360">
 
@@ -4211,7 +4227,7 @@ A fluffy orange shiba inu puppy tilting its head to one side and back again, ear
 
 `sticker` `reaction` `dog`
 
-### 280. 卡通猫挥手打招呼
+### 281. 卡通猫挥手打招呼
 
 <img src="../gifs/cat-waving-hello.gif" alt="卡通猫挥手打招呼" width="360">
 
@@ -4227,7 +4243,7 @@ A cheerful cartoon cat waving hello.
 
 `sticker` `greeting` `minimal-prompt`
 
-### 281. 兔兔犯困
+### 282. 兔兔犯困
 
 <img src="../gifs/bunny-sleepy.gif" alt="兔兔犯困" width="360">
 
@@ -4241,7 +4257,7 @@ A small white cartoon bunny with long floppy ears and a pink nose, sitting and n
 
 `sticker` `reaction` `sticker-pack`
 
-### 282. 兔兔笑出眼泪
+### 283. 兔兔笑出眼泪
 
 <img src="../gifs/bunny-laughing.gif" alt="兔兔笑出眼泪" width="360">
 
@@ -4255,7 +4271,7 @@ A small white cartoon bunny with long floppy ears and a pink nose, laughing so h
 
 `sticker` `reaction` `sticker-pack`
 
-### 283. 兔兔点赞
+### 284. 兔兔点赞
 
 <img src="../gifs/bunny-thumbs-up.gif" alt="兔兔点赞" width="360">
 
@@ -4271,7 +4287,7 @@ A small white cartoon bunny with long floppy ears and a pink nose, giving an ent
 
 `sticker` `reaction` `sticker-pack`
 
-### 284. Q 弹果冻熊摇晃
+### 285. Q 弹果冻熊摇晃
 
 <img src="../gifs/jelly-bear-wobble.gif" alt="Q 弹果冻熊摇晃" width="360">
 

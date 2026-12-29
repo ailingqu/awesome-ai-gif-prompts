@@ -9535,5 +9535,193 @@
     "generatedAt": "2026-12-28",
     "via": "source",
     "bytes": 672706
+  },
+  "comb-jelly-rainbow-combs": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 532720,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-29",
+    "seconds": 55,
+    "via": "Google Flow"
+  },
+  "fortune-cookie-crack": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 586470,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-29",
+    "seconds": 46,
+    "via": "Google Flow"
+  },
+  "mint-stapler-click": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 455404,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-29",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "new-year-mochi-balance": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 359425,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-29",
+    "seconds": null,
+    "via": "Google Flow"
+  },
+  "sliding-compression-wave": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 621635,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-29",
+    "seconds": 45,
+    "via": "Google Flow"
+  },
+  "tiny-sailboat-bottle": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 489005,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-29",
+    "seconds": 55,
+    "via": "Google Flow"
+  },
+  "toucan-beak-clack": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 590695,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-29",
+    "seconds": 46,
+    "via": "Google Flow"
+  },
+  "vinano-luggage-tag-flip": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 363271,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2026-12-29",
+    "seconds": 64,
+    "via": "Google Flow"
+  },
+  "sale-badge-pulse": {
+    "width": 480,
+    "height": 362,
+    "frames": 9,
+    "durationMs": 2000,
+    "model": "GPT Image 2.6 Flare",
+    "generatedAt": "2026-12-29",
+    "via": "source",
+    "bytes": 256503
+  },
+  "watercolor-flowers-open-window": {
+    "width": 427,
+    "height": 402,
+    "frames": 9,
+    "durationMs": 2330,
+    "model": "ChatGPT Images 2.6",
+    "generatedAt": "2026-12-29",
+    "via": "source",
+    "bytes": 1199775
+  },
+  "blue-robot-hello-placard": {
+    "width": 480,
+    "height": 270,
+    "frames": 30,
+    "durationMs": 3000,
+    "model": "Gemini",
+    "generatedAt": "2026-12-29",
+    "via": "source",
+    "bytes": 2261720
+  },
+  "rubber-duck-sunset-swell": {
+    "width": 480,
+    "height": 300,
+    "frames": 16,
+    "durationMs": 1580,
+    "model": "VideoCrafter",
+    "generatedAt": "2026-12-29",
+    "via": "source",
+    "bytes": 1648387
+  },
+  "white-goat-rocky-perch": {
+    "width": 480,
+    "height": 480,
+    "frames": 16,
+    "durationMs": 2080,
+    "model": "AnimateDiff (RCNZcartoon)",
+    "generatedAt": "2026-12-29",
+    "via": "source",
+    "bytes": 2217603
+  },
+  "airplane-window-river-bend": {
+    "width": 480,
+    "height": 480,
+    "frames": 16,
+    "durationMs": 2080,
+    "model": "AnimateDiff (RCNZcartoon)",
+    "generatedAt": "2026-12-29",
+    "via": "source",
+    "bytes": 1449315
+  },
+  "smoky-steak-grill-pan": {
+    "width": 480,
+    "height": 480,
+    "frames": 16,
+    "durationMs": 2080,
+    "model": "AnimateDiff (FilmVelvia)",
+    "generatedAt": "2026-12-29",
+    "via": "source",
+    "bytes": 2030098
+  },
+  "cloud-bank-crosses-moon": {
+    "width": 480,
+    "height": 480,
+    "frames": 16,
+    "durationMs": 2080,
+    "model": "AnimateDiff (FilmVelvia)",
+    "generatedAt": "2026-12-29",
+    "via": "source",
+    "bytes": 1024229
+  },
+  "koala-forest-pianist": {
+    "width": 480,
+    "height": 480,
+    "frames": 16,
+    "durationMs": 2080,
+    "model": "AnimateDiff (RealisticVision)",
+    "generatedAt": "2026-12-29",
+    "via": "source",
+    "bytes": 2480950
+  },
+  "mountainside-freight-cars": {
+    "width": 480,
+    "height": 300,
+    "frames": 16,
+    "durationMs": 1580,
+    "model": "LaVie",
+    "generatedAt": "2026-12-29",
+    "via": "source",
+    "bytes": 1938244
   }
 }
