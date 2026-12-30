@@ -12887,6 +12887,202 @@
       },
       "tips": "This is the second GIF in the original LaVie pair. The project page lists [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This copy was resized and compressed.",
       "tips_zh": "此处选用原页 LaVie 这组示例中的第二张动图。项目页标注 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，本版做了缩放和压缩。"
+    },
+    {
+      "id": "snowman-cabin-keyboard",
+      "category": "loops",
+      "title": "Snowman Typing by the Fireplace",
+      "title_zh": "壁炉旁敲键盘的雪人",
+      "prompt": "ぱそこん打ってる雪だるまのgif画像作って",
+      "tags": [
+        "snowman",
+        "typing",
+        "cabin",
+        "winter"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/keep_move_lab/n/n36aeea61c764",
+        "author": "やまと｜エンジニア・診断士挑戦中",
+        "profile_url": "https://note.com/keep_move_lab"
+      }
+    },
+    {
+      "id": "website-relaunch-checklist",
+      "category": "pixel-ui",
+      "title": "Website Relaunch Progress Card",
+      "title_zh": "网站改版进度卡",
+      "prompt": "Create a single animation sprite sheet for a looping GIF I can paste into a team status email. A clean, flat, modern status card on a solid white background. Title at the top in dark navy: \"Website Relaunch\". Below it a wide rounded progress bar in green that fills from 60% in the first frame to 85% in the last frame, with the percentage written in bold to the right of the bar and counting up: 60%, 65%, 70%, 75%, 80%, 85%. Under the bar a short checklist: \"Design\" with a green check, \"Copy\" with a green check, \"Testing\" with a small blue spinner that rotates a little each frame. Fixed camera, identical layout and text in every frame except the bar, the percentage and the spinner. Exactly 6 sequential frames arranged in a precise 3-column by 2-row grid, read left-to-right then top-to-bottom. Every panel has identical dimensions and framing. No borders, no gutters, no panel numbers. Spell every word exactly. No other text.",
+      "tags": [
+        "checklist",
+        "progress",
+        "spinner",
+        "dashboard"
+      ],
+      "source": {
+        "platform": "AI for Mortals",
+        "url": "https://www.aiformortals.co/blog/ai-gif-maker-chatgpt-work-gifs",
+        "author": "AI for Mortals Staff",
+        "profile_url": "https://www.aiformortals.co/about"
+      },
+      "tips": "The authors generated a sheet of six frames with Codex. To make the GIF, split the sheet into three columns and two rows, then play the top row from left to right followed by the bottom row.",
+      "tips_zh": "作者用 Codex 生成了六格分镜图。按三列两行切成六帧，先上排后下排，每排从左到右播放即可得到动图。"
+    },
+    {
+      "id": "overtime-snowman-puddle",
+      "category": "stickers",
+      "title": "Snowman Melts on the Night Shift",
+      "title_zh": "加班到融化的雪人",
+      "prompt": "残業で溶けていく雪だるまのgif画像作って",
+      "tags": [
+        "snowman",
+        "overtime",
+        "melting",
+        "office"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/keep_move_lab/n/n36aeea61c764",
+        "author": "やまと｜エンジニア・診断士挑戦中",
+        "profile_url": "https://note.com/keep_move_lab"
+      }
+    },
+    {
+      "id": "snowman-rubber-stamp",
+      "category": "stickers",
+      "title": "Snowman Stamps a Tiny Self-Portrait",
+      "title_zh": "雪人盖出自己的小头像",
+      "prompt": "雪だるまがはんこを押してるgif画像作って",
+      "tags": [
+        "snowman",
+        "stamp",
+        "ink",
+        "portrait"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/keep_move_lab/n/n36aeea61c764",
+        "author": "やまと｜エンジニア・診断士挑戦中",
+        "profile_url": "https://note.com/keep_move_lab"
+      }
+    },
+    {
+      "id": "panda-bamboo-bowtie-dance",
+      "category": "avatars",
+      "title": "Bow-Tie Panda Dances in the Bamboo",
+      "title_zh": "竹林里跳舞的领结熊猫",
+      "prompt": "A cartoon panda in a sparkly bowtie performs a cheerful dance in a bamboo forest.",
+      "tags": [
+        "panda",
+        "dance",
+        "bamboo",
+        "bowtie"
+      ],
+      "source": {
+        "platform": "Omegance",
+        "url": "https://itsmag11.github.io/Omegance/",
+        "author": "Xinyu Hou, Zongsheng Yue, Xiaoming Li, Chen Change Loy",
+        "profile_url": "https://github.com/itsmag11/Omegance"
+      },
+      "tips": "The project page shows two versions of this dance. This is the Latte example with Omegance enabled.",
+      "tips_zh": "项目页并列展示了两个版本。这里选用的是启用 Omegance 的 Latte 动图。"
+    },
+    {
+      "id": "snowman-thanks-for-the-like",
+      "category": "holidays",
+      "title": "Snowman Bows to Thank You for a Like",
+      "title_zh": "雪人鞠躬感谢点赞",
+      "prompt": "雪だるまが「スキありがとう」っておじぎするgif画像作って",
+      "tags": [
+        "snowman",
+        "bow",
+        "thanks",
+        "snow"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/keep_move_lab/n/n36aeea61c764",
+        "author": "やまと｜エンジニア・診断士挑戦中",
+        "profile_url": "https://note.com/keep_move_lab"
+      }
+    },
+    {
+      "id": "cat-japanese-greeting-bubble",
+      "category": "stickers",
+      "title": "A Sleepy Cat Says Otsukaresama",
+      "title_zh": "小猫逐字说辛苦了",
+      "prompt": "「お疲れさまです」の文字が1文字ずつ増えていくgif画像作って",
+      "tags": [
+        "cat",
+        "greeting",
+        "lettering",
+        "coffee"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/keep_move_lab/n/n36aeea61c764",
+        "author": "やまと｜エンジニア・診断士挑戦中",
+        "profile_url": "https://note.com/keep_move_lab"
+      }
+    },
+    {
+      "id": "snowman-on-packing-duty",
+      "category": "loops",
+      "title": "Snowman Watches the Packing Line",
+      "title_zh": "雪人看守纸箱传送带",
+      "prompt": "工場のベルトコンベアで段ボール箱が流れていて、雪だるまが見守ってるgif画像作って",
+      "tags": [
+        "snowman",
+        "factory",
+        "conveyor",
+        "boxes"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/keep_move_lab/n/n36aeea61c764",
+        "author": "やまと｜エンジニア・診断士挑戦中",
+        "profile_url": "https://note.com/keep_move_lab"
+      }
+    },
+    {
+      "id": "shipped-laptop-confetti-hop",
+      "category": "stickers",
+      "title": "Shipped! A Laptop Jumps for Joy",
+      "title_zh": "上线啦！笔记本电脑跃起庆祝",
+      "prompt": "Create a single animation sprite sheet for a looping Slack reaction GIF. A cute cartoon laptop with a happy face and tiny arms on a solid light yellow background celebrates: it throws its arms up, colorful confetti bursts, it does a little hop, then lands back in the starting pose. Big bold rounded word above it: \"SHIPPED!\" in dark purple, the same in every frame. Flat friendly cartoon style with clean outlines. Same character, same background, fixed camera in every frame. The sixth frame flows smoothly back into the first. Exactly 6 sequential frames arranged in a precise 3-column by 2-row grid, read left-to-right then top-to-bottom. Every panel has identical dimensions and framing. No borders, no gutters, no panel numbers. Spell the word exactly. No other text.",
+      "tags": [
+        "laptop",
+        "launch",
+        "confetti",
+        "celebration"
+      ],
+      "source": {
+        "platform": "AI for Mortals",
+        "url": "https://www.aiformortals.co/blog/ai-gif-maker-chatgpt-work-gifs",
+        "author": "AI for Mortals Staff",
+        "profile_url": "https://www.aiformortals.co/about"
+      },
+      "tips": "The authors generated a sheet of six frames with Codex. To make the GIF, split the sheet into three columns and two rows, then play the top row from left to right followed by the bottom row.",
+      "tips_zh": "作者用 Codex 生成了六格分镜图。按三列两行切成六帧，先上排后下排，每排从左到右播放即可得到动图。"
+    },
+    {
+      "id": "taiwan-scooter-rush-hour",
+      "category": "stickers",
+      "title": "Morning Scooter Rush in Taiwan",
+      "title_zh": "上班中！台湾早高峰机车潮",
+      "prompt": "建立 GIF，內容為 2D 卡通畫風，早上上班時段台灣機車瀑布的可愛擬人化視角，騎車的人戴著各式顏色的安全帽，畫面平滑向前滑動，頭頂帶有幽默的「上班中」浮動文字。",
+      "tags": [
+        "scooter",
+        "commute",
+        "traffic",
+        "taiwan"
+      ],
+      "source": {
+        "platform": "方格子 vocus",
+        "url": "https://vocus.cc/article/6aedbda7fd89780001bf9291",
+        "author": "Edimakor Taiwan",
+        "profile_url": "https://vocus.cc/user/@edimakortaiwan"
+      }
     }
   ]
 }

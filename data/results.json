@@ -9723,5 +9723,105 @@
     "generatedAt": "2026-12-29",
     "via": "source",
     "bytes": 1938244
+  },
+  "snowman-cabin-keyboard": {
+    "width": 478,
+    "height": 358,
+    "frames": 9,
+    "durationMs": 1250,
+    "model": "ChatGPT Images 2.6",
+    "generatedAt": "2026-12-30",
+    "via": "source",
+    "bytes": 756904
+  },
+  "website-relaunch-checklist": {
+    "width": 480,
+    "height": 348,
+    "frames": 6,
+    "durationMs": 3830,
+    "model": "ChatGPT Images 2.6 (sprite sheet to GIF)",
+    "generatedAt": "2026-12-30",
+    "via": "source",
+    "bytes": 153337
+  },
+  "overtime-snowman-puddle": {
+    "width": 477,
+    "height": 356,
+    "frames": 9,
+    "durationMs": 2330,
+    "model": "ChatGPT Images 2.6",
+    "generatedAt": "2026-12-30",
+    "via": "source",
+    "bytes": 535810
+  },
+  "snowman-rubber-stamp": {
+    "width": 478,
+    "height": 356,
+    "frames": 9,
+    "durationMs": 1410,
+    "model": "ChatGPT Images 2.6",
+    "generatedAt": "2026-12-30",
+    "via": "source",
+    "bytes": 775217
+  },
+  "panda-bamboo-bowtie-dance": {
+    "width": 480,
+    "height": 480,
+    "frames": 16,
+    "durationMs": 1580,
+    "model": "Latte + Omegance",
+    "generatedAt": "2026-12-30",
+    "via": "source",
+    "bytes": 1613290
+  },
+  "snowman-thanks-for-the-like": {
+    "width": 414,
+    "height": 414,
+    "frames": 9,
+    "durationMs": 2000,
+    "model": "ChatGPT Images 2.6",
+    "generatedAt": "2026-12-30",
+    "via": "source",
+    "bytes": 720489
+  },
+  "cat-japanese-greeting-bubble": {
+    "width": 439,
+    "height": 438,
+    "frames": 8,
+    "durationMs": 2750,
+    "model": "ChatGPT Images 2.6",
+    "generatedAt": "2026-12-30",
+    "via": "source",
+    "bytes": 468585
+  },
+  "snowman-on-packing-duty": {
+    "width": 478,
+    "height": 358,
+    "frames": 9,
+    "durationMs": 1330,
+    "model": "ChatGPT Images 2.6",
+    "generatedAt": "2026-12-30",
+    "via": "source",
+    "bytes": 814434
+  },
+  "shipped-laptop-confetti-hop": {
+    "width": 480,
+    "height": 304,
+    "frames": 6,
+    "durationMs": 1000,
+    "model": "ChatGPT Images 2.6 (sprite sheet to GIF)",
+    "generatedAt": "2026-12-30",
+    "via": "source",
+    "bytes": 241223
+  },
+  "taiwan-scooter-rush-hour": {
+    "width": 480,
+    "height": 320,
+    "frames": 9,
+    "durationMs": 1580,
+    "model": "ChatGPT Images 2.6",
+    "generatedAt": "2026-12-30",
+    "via": "source",
+    "bytes": 788750
   }
 }
