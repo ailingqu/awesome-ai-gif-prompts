@@ -13083,6 +13083,198 @@
         "author": "Edimakor Taiwan",
         "profile_url": "https://vocus.cc/user/@edimakortaiwan"
       }
+    },
+    {
+      "id": "aerial-snow-ridges",
+      "category": "loops",
+      "title": "Above the Snowy Ridgeline",
+      "title_zh": "俯瞰积雪山脊",
+      "prompt": "Aerial view over snow covered mountains.",
+      "tags": [
+        "aerial",
+        "mountain",
+        "snow",
+        "ridge"
+      ],
+      "source": {
+        "platform": "SimDA",
+        "url": "https://chenhsing.github.io/SimDA/",
+        "author": "Zhen Xing, Qi Dai, Han Hu, Zuxuan Wu, Yu-Gang Jiang",
+        "profile_url": "https://github.com/ChenHsing/SimDA"
+      }
+    },
+    {
+      "id": "low-angle-beer-pour",
+      "category": "food",
+      "title": "Beer Foams Up in the Glass",
+      "title_zh": "啤酒入杯泛起泡沫",
+      "prompt": "Beer pouring into glass, low angle video shot.",
+      "tags": [
+        "beer",
+        "glass",
+        "foam",
+        "pouring"
+      ],
+      "source": {
+        "platform": "SimDA",
+        "url": "https://chenhsing.github.io/SimDA/",
+        "author": "Zhen Xing, Qi Dai, Han Hu, Zuxuan Wu, Yu-Gang Jiang",
+        "profile_url": "https://github.com/ChenHsing/SimDA"
+      }
+    },
+    {
+      "id": "pink-balloon-over-meadow",
+      "category": "loops",
+      "title": "A Pink Balloon Rises over a Meadow",
+      "title_zh": "粉色气球飞过草甸",
+      "prompt": "A balloon floats up into the sky",
+      "tags": [
+        "balloon",
+        "meadow",
+        "flight",
+        "pink"
+      ],
+      "source": {
+        "platform": "FlowZero",
+        "url": "https://flowzero-video.github.io/",
+        "author": "Yu Lu, Linchao Zhu, Hehe Fan, Yi Yang",
+        "profile_url": "https://github.com/aniki-ly/FlowZero"
+      }
+    },
+    {
+      "id": "shorebreak-foam-closeup",
+      "category": "loops",
+      "title": "A Foamy Wave Breaks on the Sand",
+      "title_zh": "浪花漫过沙滩",
+      "prompt": "Sea waves with foam on white tropical sandy beach.",
+      "tags": [
+        "surf",
+        "foam",
+        "beach",
+        "waves"
+      ],
+      "source": {
+        "platform": "SimDA",
+        "url": "https://chenhsing.github.io/SimDA/",
+        "author": "Zhen Xing, Qi Dai, Han Hu, Zuxuan Wu, Yu-Gang Jiang",
+        "profile_url": "https://github.com/ChenHsing/SimDA"
+      }
+    },
+    {
+      "id": "butterfly-lifts-off-bloom",
+      "category": "loops",
+      "title": "A Butterfly Lifts Off a Pink Flower",
+      "title_zh": "蝴蝶飞离粉色小花",
+      "prompt": "A butterfly leaving a flower",
+      "tags": [
+        "butterfly",
+        "flower",
+        "wings",
+        "flight"
+      ],
+      "source": {
+        "platform": "FlowZero",
+        "url": "https://flowzero-video.github.io/",
+        "author": "Yu Lu, Linchao Zhu, Hehe Fan, Yi Yang",
+        "profile_url": "https://github.com/aniki-ly/FlowZero"
+      }
+    },
+    {
+      "id": "fantasy-lake-time-lapse",
+      "category": "loops",
+      "title": "Night Falls over a Mountain Lake",
+      "title_zh": "山湖暮色延时",
+      "prompt": "Time lapse at a fantasy landscape, 4k, high resolution.",
+      "tags": [
+        "lake",
+        "sky",
+        "timelapse",
+        "fantasy"
+      ],
+      "source": {
+        "platform": "SimDA",
+        "url": "https://chenhsing.github.io/SimDA/",
+        "author": "Zhen Xing, Qi Dai, Han Hu, Zuxuan Wu, Yu-Gang Jiang",
+        "profile_url": "https://github.com/ChenHsing/SimDA"
+      }
+    },
+    {
+      "id": "sun-clears-ocean-horizon",
+      "category": "loops",
+      "title": "Sunrise across the Open Sea",
+      "title_zh": "旭日跃出海平线",
+      "prompt": "sun rises from the sea",
+      "tags": [
+        "ocean",
+        "sunrise",
+        "horizon",
+        "reflection"
+      ],
+      "source": {
+        "platform": "FlowZero",
+        "url": "https://flowzero-video.github.io/",
+        "author": "Yu Lu, Linchao Zhu, Hehe Fan, Yi Yang",
+        "profile_url": "https://github.com/aniki-ly/FlowZero"
+      }
+    },
+    {
+      "id": "snowfall-through-lamplit-window",
+      "category": "holidays",
+      "title": "Streetlights and Snow beyond the Window",
+      "title_zh": "窗外的街灯与夜雪",
+      "prompt": "夜の窓辺から見た、雪がしんしんと降る街並みのループするGIFアニメ。窓枠と部屋の中は動かさず、雪だけがゆっくり落ちる。街灯のオレンジ色の灯り、深いネイビーの空。絵本風イラスト。16コマ、縦長4:5。",
+      "tags": [
+        "snow",
+        "window",
+        "streetlight",
+        "winter"
+      ],
+      "source": {
+        "platform": "EdgeStudio 168",
+        "url": "https://engineering.webstudio168.jp/blog/ai-media/chatgpt-gif-anime-prompt/",
+        "author": "喜多川 賢一",
+        "profile_url": "https://engineering.webstudio168.jp/blog/ai-media/about/"
+      },
+      "tips": "The author also gives this English prompt. “A looping GIF of snow quietly falling over a town, seen from a window at night. The window frame and room stay still; only the snow drifts down slowly. Warm orange streetlights, deep navy sky. Picture-book illustration style. 16 frames, vertical 4:5.”",
+      "tips_zh": "作者同时给出的英文提示词为 “A looping GIF of snow quietly falling over a town, seen from a window at night. The window frame and room stay still; only the snow drifts down slowly. Warm orange streetlights, deep navy sky. Picture-book illustration style. 16 frames, vertical 4:5.”"
+    },
+    {
+      "id": "storybook-bear-woodcutter",
+      "category": "stickers",
+      "title": "A Little Bear Swings an Axe",
+      "title_zh": "绘本小熊挥斧砍树",
+      "prompt": "絵本風のイラスト。森の中でクマが斧を持ち、木を切り倒そうとしている。\nカメラは固定し、斧を振り上げて木に振り下ろす動きを繰り返す。\nChatGPT Images 2.6で上の要件のGIFを作ってください。",
+      "tags": [
+        "bear",
+        "woodcutter",
+        "forest",
+        "picture-book"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/hana_to_dragon/n/n6bbb79b70692",
+        "author": "花龍",
+        "profile_url": "https://note.com/hana_to_dragon"
+      }
+    },
+    {
+      "id": "kitten-chest-ribbon-gift",
+      "category": "stickers",
+      "title": "A Kitten Opens a Treasure Chest for You",
+      "title_zh": "小猫打开宝箱送礼物",
+      "prompt": "製作 GIF。一隻圓滾滾的小貓咪打開寶箱，從裡面拿出一份禮物送給觀眾。畫面色彩柔和。",
+      "tags": [
+        "kitten",
+        "gift",
+        "treasure",
+        "bow"
+      ],
+      "source": {
+        "platform": "方格子 vocus",
+        "url": "https://vocus.cc/article/6aec140efd8978000174e6e3",
+        "author": "Rin 梨子",
+        "profile_url": "https://vocus.cc/user/@rinday"
+      }
     }
   ]
 }

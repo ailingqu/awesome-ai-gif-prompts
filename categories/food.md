@@ -1,8 +1,24 @@
-# Food & Drinks · 42 prompts
+# Food & Drinks · 43 prompts
 
 [← README](../README.md)
 
-### 1. Smoke Rises from a Grilled Steak
+### 1. Beer Foams Up in the Glass
+
+<img src="../gifs/low-angle-beer-pour.gif" alt="Beer Foams Up in the Glass" width="360">
+
+<sub>16 frames · 400×400 · 1.9s · SimDA</sub>
+
+📌 **Source:** [Zhen Xing, Qi Dai, Han Hu, Zuxuan Wu, Yu-Gang Jiang on SimDA](https://chenhsing.github.io/SimDA/)
+
+**Prompt**
+
+```text
+Beer pouring into glass, low angle video shot.
+```
+
+`beer` `glass` `foam` `pouring`
+
+### 2. Smoke Rises from a Grilled Steak
 
 <img src="../gifs/smoky-steak-grill-pan.gif" alt="Smoke Rises from a Grilled Steak" width="360">
 
@@ -20,7 +36,7 @@ Grilling a steak on a pan grill.
 
 `steak` `smoke` `grill` `cooking`
 
-### 2. Fortune Cookie Opens
+### 3. Fortune Cookie Opens
 
 <img src="../gifs/fortune-cookie-crack.gif" alt="Fortune Cookie Opens" width="360">
 
@@ -34,7 +50,7 @@ A single golden fortune cookie rests in the center of a cobalt blue plate. A fin
 
 `cookie` `fortune` `paper` `crack`
 
-### 3. A Dumpling Works Out
+### 4. A Dumpling Works Out
 
 <img src="../gifs/gym-dumpling-squash.gif" alt="A Dumpling Works Out" width="360">
 
@@ -57,7 +73,7 @@ A single golden fortune cookie rests in the center of a cobalt blue plate. A fin
 
 `dumpling` `headband` `exercise` `mat`
 
-### 4. Lychee Peels Open
+### 5. Lychee Peels Open
 
 <img src="../gifs/lychee-shell-split.gif" alt="Lychee Peels Open" width="360">
 
@@ -71,7 +87,7 @@ One ripe pink lychee sits in a shallow mint saucer. Its pebbly shell splits down
 
 `lychee` `fruit` `peel` `macro`
 
-### 5. Grapefruit on a Glass Juicer
+### 6. Grapefruit on a Glass Juicer
 
 <img src="../gifs/pink-grapefruit-juicer.gif" alt="Grapefruit on a Glass Juicer" width="360">
 
@@ -85,7 +101,7 @@ A single pink grapefruit half rests cut side down on the ribbed cone of a clear 
 
 `grapefruit` `juicer` `citrus` `breakfast`
 
-### 6. Tiramisu Cocoa Powder Dusting
+### 7. Tiramisu Cocoa Powder Dusting
 
 <img src="../gifs/tiramisu-cocoa-dusting-food.gif" alt="Tiramisu Cocoa Powder Dusting" width="360">
 
@@ -99,7 +115,7 @@ Warm close-up studio food shot of a neat square slice of creamy mascarpone tiram
 
 `food` `tiramisu` `dessert` `cocoa` `cafe`
 
-### 7. Claymation Otter Pancake Flip
+### 8. Claymation Otter Pancake Flip
 
 <img src="../gifs/otter-skillet-pancake-flip.gif" alt="Claymation Otter Pancake Flip" width="360">
 
@@ -115,7 +131,7 @@ A claymation river otter in a blue gingham apron flips a miniature pancake from 
 
 `otter` `claymation` `pancake` `breakfast` `food`
 
-### 8. Flaky Egg Tart Custard Wobble
+### 9. Flaky Egg Tart Custard Wobble
 
 <img src="../gifs/egg-tart-custard-wobble-food.gif" alt="Flaky Egg Tart Custard Wobble" width="360">
 
@@ -129,7 +145,7 @@ Appetizing studio macro food shot on a warm terracotta ceramic plate over a pale
 
 `egg tart` `pastry` `custard` `wobble` `food`
 
-### 9. Taiyaki Iron Mold Steam
+### 10. Taiyaki Iron Mold Steam
 
 <img src="../gifs/taiyaki-iron-mold-steam-food.gif" alt="Taiyaki Iron Mold Steam" width="360">
 
@@ -143,7 +159,7 @@ Cozy close-up studio food shot on a dark wood counter: a black cast-iron fish-sh
 
 `taiyaki` `street food` `steam` `cast iron` `food`
 
-### 10. Ginger Tea Steam Cinemagraph
+### 11. Ginger Tea Steam Cinemagraph
 
 <img src="../gifs/ginger-tea-lacquer-steam.gif" alt="Ginger Tea Steam Cinemagraph" width="360">
 
@@ -159,7 +175,7 @@ A low glass cup of ginger tea on a deep-red lacquer tray, seen from the side in 
 
 `ginger tea` `steam` `cinemagraph` `drink` `cozy`
 
-### 11. Warm Pretzel Sea Salt Sprinkle
+### 12. Warm Pretzel Sea Salt Sprinkle
 
 <img src="../gifs/pretzel-salt-sprinkle-bake-food.gif" alt="Warm Pretzel Sea Salt Sprinkle" width="360">
 
@@ -173,7 +189,7 @@ Close-up of a freshly baked glossy golden-brown soft pretzel resting on a rustic
 
 `pretzel` `bakery` `food` `salt` `steam`
 
-### 12. Crepe Batter Swirl on Griddle
+### 13. Crepe Batter Swirl on Griddle
 
 <img src="../gifs/crepe-pan-batter-swirl-food.gif" alt="Crepe Batter Swirl on Griddle" width="360">
 
@@ -187,7 +203,7 @@ Close-up angled view of a dark cast-iron griddle where a wooden T-shaped spreade
 
 `crepe` `cooking` `food` `steam` `breakfast`
 
-### 13. Chocolate Lava Cake
+### 14. Chocolate Lava Cake
 
 <img src="../gifs/chocolate-lava-cake-spoon-ooze.gif" alt="Chocolate Lava Cake" width="360">
 
@@ -201,7 +217,7 @@ Close-up of a chocolate lava cake on a white plate dusted with powdered sugar, a
 
 `chocolate` `dessert` `food` `lava cake`
 
-### 14. Tea Leaves Unfurling
+### 15. Tea Leaves Unfurling
 
 <img src="../gifs/tea-leaves-unfurl-glass-pot.gif" alt="Tea Leaves Unfurling" width="360">
 
@@ -215,7 +231,7 @@ Close-up of a clear glass teapot on a wooden table, hot water swirls inside as r
 
 `tea` `glass` `food` `macro`
 
-### 15. Takoyaki Flip
+### 16. Takoyaki Flip
 
 <img src="../gifs/takoyaki-pan-pick-flip.gif" alt="Takoyaki Flip" width="360">
 
@@ -229,7 +245,7 @@ Close-up of a round cast iron takoyaki pan where two thin picks flip the golden 
 
 `takoyaki` `street food` `sizzle` `cooking`
 
-### 16. Ramen Noodles Lifted With Chopsticks
+### 17. Ramen Noodles Lifted With Chopsticks
 
 <img src="../gifs/ramen-bowl-steam-noodle-lift.gif" alt="Ramen Noodles Lifted With Chopsticks" width="360">
 
@@ -243,7 +259,7 @@ A close-up of a steaming bowl of ramen with a soft egg and green onions, chopsti
 
 `ramen` `noodles` `steam` `food`
 
-### 17. Crème Brûlée Spoon Crack
+### 18. Crème Brûlée Spoon Crack
 
 <img src="../gifs/creme-brulee-spoon-crack.gif" alt="Crème Brûlée Spoon Crack" width="360">
 
@@ -257,7 +273,7 @@ A close-up of a crème brûlée in a white ramekin on a wooden table, a silver s
 
 `dessert` `creme brulee` `food` `close-up` `crack`
 
-### 18. Roasted Sweet Potato Split Open
+### 19. Roasted Sweet Potato Split Open
 
 <img src="../gifs/roasted-sweet-potato-split-steam.gif" alt="Roasted Sweet Potato Split Open" width="360">
 
@@ -271,7 +287,7 @@ Close view of a roasted sweet potato with dark caramelized skin resting on brown
 
 `sweet potato` `street food` `winter` `steam` `food`
 
-### 19. Mulled Wine Stir
+### 20. Mulled Wine Stir
 
 <img src="../gifs/mulled-wine-orange-star-anise-stir.gif" alt="Mulled Wine Stir" width="360">
 
@@ -285,7 +301,7 @@ Glass mug of deep red mulled wine on a wooden table with an orange slice, a star
 
 `food` `drink` `winter` `mulled-wine`
 
-### 20. Churros Sugar Dusting
+### 21. Churros Sugar Dusting
 
 <img src="../gifs/churros-cinnamon-sugar-dust.gif" alt="Churros Sugar Dusting" width="360">
 
@@ -299,7 +315,7 @@ Three golden ridged churros on brown paper next to a small cup of chocolate sauc
 
 `food` `churros` `dessert` `sugar`
 
-### 21. Strawberry Daifuku Cut
+### 22. Strawberry Daifuku Cut
 
 <img src="../gifs/strawberry-daifuku-knife-cut.gif" alt="Strawberry Daifuku Cut" width="360">
 
@@ -313,7 +329,7 @@ Close-up of a round white strawberry daifuku on a small black slate plate, a kni
 
 `food` `mochi` `japanese-dessert` `strawberry`
 
-### 22. Cheese Fondue Dip
+### 23. Cheese Fondue Dip
 
 <img src="../gifs/cheese-fondue-bread-dip.gif" alt="Cheese Fondue Dip" width="360">
 
@@ -327,7 +343,7 @@ Small cast iron fondue pot of bubbling melted cheese, a cube of bread on a long 
 
 `fondue` `cheese` `winter` `food`
 
-### 23. Cinnamon Roll Icing Drizzle
+### 24. Cinnamon Roll Icing Drizzle
 
 <img src="../gifs/cinnamon-roll-icing-drizzle.gif" alt="Cinnamon Roll Icing Drizzle" width="360">
 
@@ -341,7 +357,7 @@ Fresh cinnamon roll on a small ceramic plate, thick white icing drizzling from a
 
 `cinnamon-roll` `pastry` `icing` `food`
 
-### 24. Hot Pot Broth Bubbles
+### 25. Hot Pot Broth Bubbles
 
 <img src="../gifs/hotpot-broth-bubble.gif" alt="Hot Pot Broth Bubbles" width="360">
 
@@ -355,7 +371,7 @@ Overhead view of a split hot pot, one side red chili broth and the other clear m
 
 `hotpot` `soup` `chinese food` `steam`
 
-### 25. Waffle Butter Melt
+### 26. Waffle Butter Melt
 
 <img src="../gifs/waffle-butter-melt.gif" alt="Waffle Butter Melt" width="360">
 
@@ -369,7 +385,7 @@ Close-up of a golden square waffle on a white plate, a cube of butter on top slo
 
 `waffle` `breakfast` `butter` `food`
 
-### 26. Strawberry Chocolate Dip
+### 27. Strawberry Chocolate Dip
 
 <img src="../gifs/strawberry-chocolate-dip.gif" alt="Strawberry Chocolate Dip" width="360">
 
@@ -383,7 +399,7 @@ A fresh strawberry held by its stem dipping into a bowl of glossy melted dark ch
 
 `strawberry` `chocolate` `dessert` `close-up`
 
-### 27. Ramen Bowl Chopstick Lift
+### 28. Ramen Bowl Chopstick Lift
 
 <img src="../gifs/ramen-bowl-chopstick-lift.gif" alt="Ramen Bowl Chopstick Lift" width="360">
 
@@ -397,7 +413,7 @@ A steaming bowl of ramen with a soft-boiled egg and green onions on a wooden cou
 
 `ramen` `noodles` `steam` `japanese food`
 
-### 28. Mulled Wine with Cinnamon Steam
+### 29. Mulled Wine with Cinnamon Steam
 
 <img src="../gifs/mulled-wine-cinnamon-steam.gif" alt="Mulled Wine with Cinnamon Steam" width="360">
 
@@ -411,7 +427,7 @@ A clear glass mug of mulled wine with an orange slice and a cinnamon stick, stea
 
 `mulled wine` `winter` `drink` `steam`
 
-### 29. Pancake Stack Syrup Drip
+### 30. Pancake Stack Syrup Drip
 
 <img src="../gifs/pancake-stack-syrup-drip.gif" alt="Pancake Stack Syrup Drip" width="360">
 
@@ -425,7 +441,7 @@ A tall stack of fluffy golden pancakes topped with a melting pat of butter on a 
 
 `pancake` `syrup` `breakfast` `food`
 
-### 30. Steamer Lid Lifting on Dumplings
+### 31. Steamer Lid Lifting on Dumplings
 
 <img src="../gifs/dumplings-steamer-lid-lift.gif" alt="Steamer Lid Lifting on Dumplings" width="360">
 
@@ -439,7 +455,7 @@ A bamboo steamer on a dark wooden table; the lid lifts up and a big puff of stea
 
 `dumplings` `steam` `asian food` `food`
 
-### 31. Marshmallows Melting in Cocoa
+### 32. Marshmallows Melting in Cocoa
 
 <img src="../gifs/hot-chocolate-marshmallow-melt.gif" alt="Marshmallows Melting in Cocoa" width="360">
 
@@ -453,7 +469,7 @@ A ceramic mug of hot chocolate on a knitted placemat; three marshmallows bob on 
 
 `hot chocolate` `marshmallow` `winter` `drink`
 
-### 32. Cream Swirling into Iced Coffee
+### 33. Cream Swirling into Iced Coffee
 
 <img src="../gifs/iced-coffee-cream-swirl.gif" alt="Cream Swirling into Iced Coffee" width="360">
 
@@ -467,7 +483,7 @@ Fresh cream is poured into a tall glass of iced coffee, blooming into soft white
 
 `coffee` `drink` `pour` `cafe`
 
-### 33. Croissant Pulled Apart
+### 34. Croissant Pulled Apart
 
 <img src="../gifs/croissant-flaky-pull-apart.gif" alt="Croissant Pulled Apart" width="360">
 
@@ -481,7 +497,7 @@ Two hands slowly pull apart a golden butter croissant above a wooden board, flak
 
 `croissant` `bakery` `close-up` `breakfast`
 
-### 34. Clay Cat at a Neon Ramen Stall
+### 35. Clay Cat at a Neon Ramen Stall
 
 <img src="../gifs/clay-cat-sunglasses-ramen.gif" alt="Clay Cat at a Neon Ramen Stall" width="360">
 
@@ -497,7 +513,7 @@ Two hands slowly pull apart a golden butter croissant above a wooden board, flak
 
 `cat` `ramen` `claymation`
 
-### 35. Heart Latte by the Window
+### 36. Heart Latte by the Window
 
 <img src="../gifs/heart-latte-window-steam.gif" alt="Heart Latte by the Window" width="360">
 
@@ -513,7 +529,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `coffee` `steam` `cafe`
 
-### 36. Clay Cat Barista Coffee Sip
+### 37. Clay Cat Barista Coffee Sip
 
 <img src="../gifs/clay-cat-barista-sip.gif" alt="Clay Cat Barista Coffee Sip" width="360">
 
@@ -529,7 +545,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `cat` `coffee` `clay` `sprite-sheet`
 
-### 37. Coffee Steam by a Night Window
+### 38. Coffee Steam by a Night Window
 
 <img src="../gifs/coffee-cup-steam-night-window.gif" alt="Coffee Steam by a Night Window" width="360">
 
@@ -546,7 +562,7 @@ A steaming ceramic coffee cup with heart latte art on a wooden cafe table, soft 
 
 `coffee` `steam` `night` `cozy`
 
-### 38. Espresso Steam Cinemagraph
+### 39. Espresso Steam Cinemagraph
 
 <img src="../gifs/espresso-steam-cinemagraph.gif" alt="Espresso Steam Cinemagraph" width="360">
 
@@ -562,7 +578,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `cinemagraph` `steam` `product`
 
-### 39. Hand-drawn coffee cup with rising steam
+### 40. Hand-drawn coffee cup with rising steam
 
 <img src="../gifs/handdrawn-coffee-steam.gif" alt="Hand-drawn coffee cup with rising steam" width="360">
 
@@ -578,7 +594,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `hand-drawn` `cozy`
 
-### 40. Latte art with rising steam in a sunny cafe
+### 41. Latte art with rising steam in a sunny cafe
 
 <img src="../gifs/latte-art-steam-cafe.gif" alt="Latte art with rising steam in a sunny cafe" width="360">
 
@@ -594,7 +610,7 @@ A seamless looping animated GIF, a cinemagraph of one espresso cup on a marble c
 
 `coffee` `cafe` `steam`
 
-### 41. Pizza slice cheese pull
+### 42. Pizza slice cheese pull
 
 <img src="../gifs/pizza-cheese-pull.gif" alt="Pizza slice cheese pull" width="360">
 
@@ -608,7 +624,7 @@ A hand lifts one slice of pepperoni pizza away from the whole pie, long strings 
 
 `pizza` `cheese` `food`
 
-### 42. Milk tea pearls pour
+### 43. Milk tea pearls pour
 
 <img src="../gifs/boba-pearls-pour.gif" alt="Milk tea pearls pour" width="360">
 

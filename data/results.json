@@ -9823,5 +9823,105 @@
     "generatedAt": "2026-12-30",
     "via": "source",
     "bytes": 788750
+  },
+  "aerial-snow-ridges": {
+    "width": 400,
+    "height": 400,
+    "frames": 16,
+    "durationMs": 1910,
+    "model": "SimDA",
+    "generatedAt": "2026-12-31",
+    "via": "source",
+    "bytes": 1733960
+  },
+  "low-angle-beer-pour": {
+    "width": 400,
+    "height": 400,
+    "frames": 16,
+    "durationMs": 1910,
+    "model": "SimDA",
+    "generatedAt": "2026-12-31",
+    "via": "source",
+    "bytes": 1653720
+  },
+  "pink-balloon-over-meadow": {
+    "width": 480,
+    "height": 480,
+    "frames": 8,
+    "durationMs": 2000,
+    "model": "FlowZero",
+    "generatedAt": "2026-12-31",
+    "via": "source",
+    "bytes": 1208638
+  },
+  "shorebreak-foam-closeup": {
+    "width": 400,
+    "height": 400,
+    "frames": 16,
+    "durationMs": 1910,
+    "model": "SimDA",
+    "generatedAt": "2026-12-31",
+    "via": "source",
+    "bytes": 1346689
+  },
+  "butterfly-lifts-off-bloom": {
+    "width": 480,
+    "height": 480,
+    "frames": 8,
+    "durationMs": 2000,
+    "model": "FlowZero",
+    "generatedAt": "2026-12-31",
+    "via": "source",
+    "bytes": 1346694
+  },
+  "fantasy-lake-time-lapse": {
+    "width": 400,
+    "height": 400,
+    "frames": 16,
+    "durationMs": 1910,
+    "model": "SimDA",
+    "generatedAt": "2026-12-31",
+    "via": "source",
+    "bytes": 1220914
+  },
+  "sun-clears-ocean-horizon": {
+    "width": 480,
+    "height": 480,
+    "frames": 8,
+    "durationMs": 2000,
+    "model": "FlowZero",
+    "generatedAt": "2026-12-31",
+    "via": "source",
+    "bytes": 1455468
+  },
+  "snowfall-through-lamplit-window": {
+    "width": 270,
+    "height": 344,
+    "frames": 16,
+    "durationMs": 4000,
+    "model": "ChatGPT Images 2.6",
+    "generatedAt": "2026-12-31",
+    "via": "source",
+    "bytes": 705329
+  },
+  "storybook-bear-woodcutter": {
+    "width": 358,
+    "height": 358,
+    "frames": 12,
+    "durationMs": 1410,
+    "model": "ChatGPT Images 2.6",
+    "generatedAt": "2026-12-31",
+    "via": "source",
+    "bytes": 1163858
+  },
+  "kitten-chest-ribbon-gift": {
+    "width": 439,
+    "height": 390,
+    "frames": 9,
+    "durationMs": 2000,
+    "model": "ChatGPT Images 2.6",
+    "generatedAt": "2026-12-31",
+    "via": "source",
+    "bytes": 624465
   }
 }
