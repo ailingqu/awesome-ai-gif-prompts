@@ -1,8 +1,22 @@
-# 科普讲解动图 · 36 条提示词
+# 科普讲解动图 · 37 条提示词
 
 [← README](../README_zh.md)
 
-### 1. 弹簧中的压缩波
+### 1. 带电气球吸起碎纸
+
+<img src="../gifs/static-balloon-paper-lift.gif" alt="带电气球吸起碎纸" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2027-01-01</sub>
+
+**提示词**
+
+```text
+Side-on science demonstration in a clean flat illustration. A large rubbed blue balloon lowers slightly over a row of tiny cream tissue-paper scraps on a dark desk. As it comes close, the scraps jump up and cling to its underside. Keep a visible gap between balloon and desk. Solid warm grey wall, no hands, no labels. Fixed camera, no cuts or zoom.
+```
+
+`static` `electricity` `paper` `balloon`
+
+### 2. 弹簧中的压缩波
 
 <img src="../gifs/sliding-compression-wave.gif" alt="弹簧中的压缩波" width="360">
 
@@ -16,7 +30,7 @@ A long horizontal silver coil spring stretches between two fixed posts on a midn
 
 `spring` `compression` `wave` `physics`
 
-### 2. 手机扫码三步图
+### 3. 手机扫码三步图
 
 <img src="../gifs/phone-qr-scan-steps.gif" alt="手机扫码三步图" width="360">
 
@@ -32,7 +46,7 @@ A long horizontal silver coil spring stretches between two fixed posts on a midn
 
 `phone` `qr` `tutorial` `diagram`
 
-### 3. 报销单流转四步图
+### 4. 报销单流转四步图
 
 <img src="../gifs/expense-claim-paper-trail.gif" alt="报销单流转四步图" width="360">
 
@@ -48,7 +62,7 @@ A long horizontal silver coil spring stretches between two fixed posts on a midn
 
 `expenses` `document` `workflow` `japanese`
 
-### 4. 定滑轮提重物原理图解
+### 5. 定滑轮提重物原理图解
 
 <img src="../gifs/fixed-pulley-weight-lift-explainer.gif" alt="定滑轮提重物原理图解" width="360">
 
@@ -62,7 +76,7 @@ Clean flat-vector science diagram on a warm off-white paper background showing a
 
 `physics` `pulley` `diagram` `explainer` `mechanics`
 
-### 5. 牛顿摆动量传递科普图解
+### 6. 牛顿摆动量传递科普图解
 
 <img src="../gifs/newton-cradle-momentum-explainer.gif" alt="牛顿摆动量传递科普图解" width="360">
 
@@ -76,7 +90,7 @@ Clean flat-vector physics diagram on a solid off-white background: a sleek dark-
 
 `physics` `newton cradle` `momentum` `explainer` `diagram`
 
-### 6. 音叉振动与声波扩散
+### 7. 音叉振动与声波扩散
 
 <img src="../gifs/tuning-fork-sound-wave-explainer.gif" alt="音叉振动与声波扩散" width="360">
 
@@ -90,7 +104,7 @@ Clean flat vector science diagram on a soft off-white background showing a silve
 
 `sound waves` `physics` `explainer` `diagram` `vector`
 
-### 7. 月球引力与潮汐
+### 8. 月球引力与潮汐
 
 <img src="../gifs/moon-tides-pull-explainer.gif" alt="月球引力与潮汐" width="360">
 
@@ -104,7 +118,7 @@ Simple flat science diagram, the Moon slowly circles a blue Earth and a light bl
 
 `tides` `moon` `science` `diagram`
 
-### 8. 温室效应示意
+### 9. 温室效应示意
 
 <img src="../gifs/greenhouse-effect-heat-trap-explainer.gif" alt="温室效应示意" width="360">
 
@@ -118,7 +132,7 @@ A clean flat science diagram of the Earth's surface under a thin atmosphere laye
 
 `science` `climate` `diagram` `explainer`
 
-### 9. 地球昼夜交替科普
+### 10. 地球昼夜交替科普
 
 <img src="../gifs/earth-day-night-terminator-explainer.gif" alt="地球昼夜交替科普" width="360">
 
@@ -132,7 +146,7 @@ A clean flat educational animation of the Earth rotating slowly in space with th
 
 `earth` `rotation` `day night` `science`
 
-### 10. 火山剖面：岩浆上升
+### 11. 火山剖面：岩浆上升
 
 <img src="../gifs/volcano-magma-chamber-explainer.gif" alt="火山剖面：岩浆上升" width="360">
 
@@ -148,7 +162,7 @@ A clean flat cutaway diagram of a volcano on a light background: an orange magma
 
 `volcano` `diagram` `science` `cutaway` `education`
 
-### 11. 锅中水的热对流
+### 12. 锅中水的热对流
 
 <img src="../gifs/heat-convection-pot-explainer.gif" alt="锅中水的热对流" width="360">
 
@@ -162,7 +176,7 @@ Clean flat science explainer illustration of a cutaway glass pot of water on a s
 
 `convection` `heat` `physics` `science` `explainer`
 
-### 12. 柠檬电池点亮小灯
+### 13. 柠檬电池点亮小灯
 
 <img src="../gifs/lemon-battery-led-explainer.gif" alt="柠檬电池点亮小灯" width="360">
 
@@ -176,7 +190,7 @@ Clean science explainer illustration of a halved lemon on a white desk with a co
 
 `explainer` `science` `electricity` `lemon`
 
-### 13. 蜜蜂传粉
+### 14. 蜜蜂传粉
 
 <img src="../gifs/bee-pollination-flower-explainer.gif" alt="蜜蜂传粉" width="360">
 
@@ -190,7 +204,7 @@ Flat educational illustration of a honeybee landing on a large yellow flower in 
 
 `science` `bee` `pollination` `explainer`
 
-### 14. 雪花的六角生长
+### 15. 雪花的六角生长
 
 <img src="../gifs/snowflake-hexagon-growth-explainer.gif" alt="雪花的六角生长" width="360">
 
@@ -204,7 +218,7 @@ Flat vector science illustration on a dark navy background: a tiny ice dot in th
 
 `science` `snowflake` `crystal` `explainer`
 
-### 15. 地轴倾斜与四季
+### 16. 地轴倾斜与四季
 
 <img src="../gifs/earth-axial-tilt-seasons.gif" alt="地轴倾斜与四季" width="360">
 
@@ -218,7 +232,7 @@ Simple flat diagram on a dark navy background: a glowing yellow Sun in the cente
 
 `earth` `seasons` `astronomy` `diagram`
 
-### 16. 月相变化科普
+### 17. 月相变化科普
 
 <img src="../gifs/moon-phases-orbit-explainer.gif" alt="月相变化科普" width="360">
 
@@ -232,7 +246,7 @@ Simple flat diagram on a navy background with the Earth in the center and the Mo
 
 `moon` `astronomy` `diagram` `science`
 
-### 17. 磁感线形成过程
+### 18. 磁感线形成过程
 
 <img src="../gifs/magnet-field-lines.gif" alt="磁感线形成过程" width="360">
 
@@ -246,7 +260,7 @@ Simple science diagram of a red and blue bar magnet on white paper: scattered ir
 
 `physics` `magnet` `science` `diagram`
 
-### 18. 潜水艇上浮与下沉原理动画
+### 19. 潜水艇上浮与下沉原理动画
 
 <img src="../gifs/submarine-dive-surface-explainer.gif" alt="潜水艇上浮与下沉原理动画" width="360">
 
@@ -262,7 +276,7 @@ Simple science diagram of a red and blue bar magnet on white paper: scattered ir
 
 `science` `submarine` `buoyancy` `diagram` `chinese`
 
-### 19. 灯泡光晕明暗呼吸
+### 20. 灯泡光晕明暗呼吸
 
 <img src="../gifs/light-bulb-halo-pulse.gif" alt="灯泡光晕明暗呼吸" width="360">
 
@@ -278,7 +292,7 @@ A single centered minimalist light bulb, its soft golden halo gently pulsing bri
 
 `explainer` `light-bulb` `minimal`
 
-### 20. 烧杯漩涡鲁米诺化学发光
+### 21. 烧杯漩涡鲁米诺化学发光
 
 <img src="../gifs/luminol-beaker-vortex.gif" alt="烧杯漩涡鲁米诺化学发光" width="360">
 
@@ -298,7 +312,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `chemistry` `luminol` `experiment` `science`
 
-### 21. 大阪城建造过程
+### 22. 大阪城建造过程
 
 <img src="../gifs/osaka-castle-construction.gif" alt="大阪城建造过程" width="360">
 
@@ -314,7 +328,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `castle` `construction` `history` `process`
 
-### 22. 水循环科普示意动图
+### 23. 水循环科普示意动图
 
 <img src="../gifs/water-cycle-classroom-diagram.gif" alt="水循环科普示意动图" width="360">
 
@@ -332,7 +346,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `water-cycle` `education` `flat-design` `diagram` `chinese-labels`
 
-### 23. 纸质发票经 AI 识别入表（四格流程）
+### 24. 纸质发票经 AI 识别入表（四格流程）
 
 <img src="../gifs/invoice-ai-scan-flow.gif" alt="纸质发票经 AI 识别入表（四格流程）" width="360">
 
@@ -348,7 +362,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `workflow` `business` `japanese`
 
-### 24. 土壤剖面里种子发芽
+### 25. 土壤剖面里种子发芽
 
 <img src="../gifs/seed-sprout-soil-cutaway.gif" alt="土壤剖面里种子发芽" width="360">
 
@@ -364,7 +378,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `science` `plant` `education`
 
-### 25. 年度营收柱状图逐年增长
+### 26. 年度营收柱状图逐年增长
 
 <img src="../gifs/revenue-bar-chart-grow.gif" alt="年度营收柱状图逐年增长" width="360">
 
@@ -380,7 +394,7 @@ C8H7N3O2+H202+NaOH-Na2C8H5N204+N2 1+H20+luminol CL
 
 `chart` `business` `data`
 
-### 26. 西西里防御开局动画
+### 27. 西西里防御开局动画
 
 <img src="../gifs/sicilian-defense-chess.gif" alt="西西里防御开局动画" width="360">
 
@@ -396,7 +410,7 @@ A simple animation of the Sicilian Defense opening on a chess board, flat vector
 
 `chess` `opening` `diagram`
 
-### 27. 扬声器声波传播
+### 28. 扬声器声波传播
 
 <img src="../gifs/sound-wave-speaker.gif" alt="扬声器声波传播" width="360">
 
@@ -410,7 +424,7 @@ Side view diagram of a loudspeaker whose cone pushes in and out, sending evenly 
 
 `sound` `physics` `waves`
 
-### 28. 叶片光合作用示意
+### 29. 叶片光合作用示意
 
 <img src="../gifs/photosynthesis-leaf-flow.gif" alt="叶片光合作用示意" width="360">
 
@@ -424,7 +438,7 @@ Simple science diagram of a green leaf: yellow sun rays enter from the top, blue
 
 `photosynthesis` `biology` `diagram`
 
-### 29. 跷跷板杠杆平衡
+### 30. 跷跷板杠杆平衡
 
 <img src="../gifs/seesaw-lever-balance.gif" alt="跷跷板杠杆平衡" width="360">
 
@@ -438,7 +452,7 @@ A simple wooden seesaw on a triangle pivot tips one way as a heavy block drops o
 
 `lever` `physics` `simple-machines`
 
-### 30. 三棱镜分光
+### 31. 三棱镜分光
 
 <img src="../gifs/prism-rainbow-split.gif" alt="三棱镜分光" width="360">
 
@@ -452,7 +466,7 @@ A white beam of light enters a glass triangular prism and fans out into a rainbo
 
 `light` `prism` `physics`
 
-### 31. 行星绕日运行
+### 32. 行星绕日运行
 
 <img src="../gifs/solar-system-orbit.gif" alt="行星绕日运行" width="360">
 
@@ -466,7 +480,7 @@ A flat top-down diagram of a glowing sun with four colorful planets moving along
 
 `solar-system` `astronomy` `diagram`
 
-### 32. 心脏跳动示意
+### 33. 心脏跳动示意
 
 <img src="../gifs/heart-pump-diagram.gif" alt="心脏跳动示意" width="360">
 
@@ -480,7 +494,7 @@ A friendly simplified anatomical heart in red and blue squeezes and relaxes in a
 
 `heart` `biology` `infographic`
 
-### 33. 豆子发芽地下剖面
+### 34. 豆子发芽地下剖面
 
 <img src="../gifs/bean-roots-cutaway.gif" alt="豆子发芽地下剖面" width="360">
 
@@ -494,7 +508,7 @@ A cutaway of a soil pot shows a bean seed splitting open, a root reaching down a
 
 `plant` `germination` `biology`
 
-### 34. 月相变化
+### 35. 月相变化
 
 <img src="../gifs/moon-phases-cycle.gif" alt="月相变化" width="360">
 
@@ -508,7 +522,7 @@ A single moon centered in a square frame of dark starry sky goes through its pha
 
 `moon` `astronomy` `science`
 
-### 35. 水循环示意
+### 36. 水循环示意
 
 <img src="../gifs/water-cycle-loop.gif" alt="水循环示意" width="360">
 
@@ -522,7 +536,7 @@ A friendly cutaway landscape showing the water cycle: vapor rises from a lake, g
 
 `water-cycle` `science` `diagram`
 
-### 36. 单摆来回摆动
+### 37. 单摆来回摆动
 
 <img src="../gifs/pendulum-swing-trace.gif" alt="单摆来回摆动" width="360">
 

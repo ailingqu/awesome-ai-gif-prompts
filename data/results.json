@@ -9923,5 +9923,194 @@
     "generatedAt": "2026-12-31",
     "via": "source",
     "bytes": 624465
+  },
+  "crab-sand-hide": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 477365,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2027-01-01",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "jam-thumbprint-cookie": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 444688,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2027-01-01",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "leather-satchel-clasp": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 920879,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2027-01-01",
+    "seconds": 55,
+    "via": "Google Flow"
+  },
+  "new-year-daruma-rock": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 574914,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2027-01-01",
+    "seconds": 47,
+    "via": "Google Flow"
+  },
+  "pika-cheek-grin": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 948179,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2027-01-01",
+    "seconds": 57,
+    "via": "Google Flow"
+  },
+  "pixel-lock-gate": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 561368,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2027-01-01",
+    "seconds": 45,
+    "via": "Google Flow"
+  },
+  "snow-camellia-release": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 778781,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2027-01-01",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "static-balloon-paper-lift": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 349949,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2027-01-01",
+    "seconds": 43,
+    "via": "Google Flow"
+  },
+  "vinano-embroidered-patch": {
+    "width": 360,
+    "height": 202,
+    "frames": 40,
+    "durationMs": 4000,
+    "bytes": 324750,
+    "model": "Omni 1.2 Flash (Google Flow, video to GIF)",
+    "generatedAt": "2027-01-01",
+    "seconds": 44,
+    "via": "Google Flow"
+  },
+  "teddy-bears-underwater-poker": {
+    "width": 480,
+    "height": 300,
+    "frames": 16,
+    "durationMs": 2000,
+    "model": "LaVie",
+    "generatedAt": "2027-01-01",
+    "via": "source",
+    "bytes": 1431002
+  },
+  "painted-cat-open-book": {
+    "width": 480,
+    "height": 300,
+    "frames": 16,
+    "durationMs": 2000,
+    "model": "LaVie",
+    "generatedAt": "2027-01-01",
+    "via": "source",
+    "bytes": 1326160
+  },
+  "teddy-black-tie-dinner": {
+    "width": 480,
+    "height": 300,
+    "frames": 16,
+    "durationMs": 2000,
+    "model": "LaVie",
+    "generatedAt": "2027-01-01",
+    "via": "source",
+    "bytes": 1316662
+  },
+  "jungle-river-golden-reflection": {
+    "width": 480,
+    "height": 300,
+    "frames": 16,
+    "durationMs": 2000,
+    "model": "LaVie",
+    "generatedAt": "2027-01-01",
+    "via": "source",
+    "bytes": 872856
+  },
+  "underwater-skateboard-teddy": {
+    "width": 480,
+    "height": 300,
+    "frames": 16,
+    "durationMs": 2000,
+    "model": "LaVie",
+    "generatedAt": "2027-01-01",
+    "via": "source",
+    "bytes": 1420135
+  },
+  "sunrise-corgi-trot": {
+    "width": 480,
+    "height": 300,
+    "frames": 16,
+    "durationMs": 2000,
+    "model": "LaVie",
+    "generatedAt": "2027-01-01",
+    "via": "source",
+    "bytes": 1329971
+  },
+  "raccoon-guitar-at-sunrise": {
+    "width": 480,
+    "height": 300,
+    "frames": 16,
+    "durationMs": 2000,
+    "model": "LaVie",
+    "generatedAt": "2027-01-01",
+    "via": "source",
+    "bytes": 1278133
+  },
+  "pencil-kitten-tail-swish": {
+    "width": 418,
+    "height": 410,
+    "frames": 9,
+    "durationMs": 2250,
+    "model": "ChatGPT Images 2.6",
+    "generatedAt": "2027-01-01",
+    "via": "source",
+    "bytes": 775378
+  },
+  "tulip-ballerina-oil-painting": {
+    "width": 309,
+    "height": 554,
+    "frames": 9,
+    "durationMs": 6000,
+    "model": "ChatGPT Images 2.6",
+    "generatedAt": "2027-01-01",
+    "via": "source",
+    "bytes": 537411
   }
 }

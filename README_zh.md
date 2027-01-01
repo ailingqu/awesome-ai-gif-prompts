@@ -1,12 +1,12 @@
-# Awesome AI GIF Prompts · 927+ 个案例
+# Awesome AI GIF Prompts · 945+ 个案例
 
 [English](README.md) · **简体中文**
 
-![prompts](https://img.shields.io/badge/prompts-927-ff713a) ![model](https://img.shields.io/badge/model-GPT%20Image%202.6-8a63d2) ![updated](https://img.shields.io/badge/updated-2026--12--31-2ea44f) ![license](https://img.shields.io/badge/license-CC%20BY%204.0-2bb3a3) [![awesome](https://awesome.re/badge.svg)](https://awesome.re)
+![prompts](https://img.shields.io/badge/prompts-945-ff713a) ![model](https://img.shields.io/badge/model-GPT%20Image%202.6-8a63d2) ![updated](https://img.shields.io/badge/updated-2027--01--01-2ea44f) ![license](https://img.shields.io/badge/license-CC%20BY%204.0-2bb3a3) [![awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 精选 **AI 直出 GIF 动图** 提示词合集：表情包、反应图、快闪、品牌动效、氛围循环、像素风。自有示例都是用所列提示词原样生成的，未做任何后期修改；社区精选标注了来源并署名作者。
 
-> 🔄 **每日更新**：几乎每天新增 10 条我们实测的提示词，外加最多 10 条标注来源的 X 与网络社区精选，最近更新：**2026-12-31**。点 ⭐ Star 或 👀 Watch 第一时间看到新案例。
+> 🔄 **每日更新**：几乎每天新增 10 条我们实测的提示词，外加最多 10 条标注来源的 X 与网络社区精选，最近更新：**2027-01-01**。点 ⭐ Star 或 👀 Watch 第一时间看到新案例。
 >
 > 🎞️ **在线试用：** 把任意提示词粘贴到 [ViNano AI GIF Generator](https://vinano.ai/gif-generator)，输入文字或上传照片即可得到循环 GIF（由 GPT Image 2.6 驱动）。
 
@@ -25,15 +25,15 @@
 ## 目录
 
 - [这些 GIF 是怎么生成的](#这些-gif-是怎么生成的)
-- [表情包与贴纸](#表情包与贴纸) · 292 条提示词
-- [快闪与品牌动效](#快闪与品牌动效) · 108 条提示词
-- [氛围循环动画](#氛围循环动画) · 211 条提示词
-- [像素风与界面动效](#像素风与界面动效) · 123 条提示词
-- [科普讲解动图](#科普讲解动图) · 36 条提示词
-- [节日与祝福](#节日与祝福) · 38 条提示词
-- [电商与产品展示](#电商与产品展示) · 40 条提示词
-- [美食饮品](#美食饮品) · 43 条提示词
-- [动态头像](#动态头像) · 36 条提示词
+- [表情包与贴纸](#表情包与贴纸) · 294 条提示词
+- [快闪与品牌动效](#快闪与品牌动效) · 109 条提示词
+- [氛围循环动画](#氛围循环动画) · 219 条提示词
+- [像素风与界面动效](#像素风与界面动效) · 124 条提示词
+- [科普讲解动图](#科普讲解动图) · 37 条提示词
+- [节日与祝福](#节日与祝福) · 39 条提示词
+- [电商与产品展示](#电商与产品展示) · 41 条提示词
+- [美食饮品](#美食饮品) · 45 条提示词
+- [动态头像](#动态头像) · 37 条提示词
 - [自己动手生成](#自己动手生成)
 
 ## 这些 GIF 是怎么生成的
@@ -64,9 +64,39 @@ Animate it as a short, smooth, seamlessly looping GIF with clear motion between 
 
 ## 表情包与贴纸
 
-这里展示本分类最新的 12 条（共 292 条）。[查看全部 292 条 →](categories/stickers_zh.md)
+这里展示本分类最新的 12 条（共 294 条）。[查看全部 294 条 →](categories/stickers_zh.md)
 
-### 1. 小猫打开宝箱送礼物
+### 1. 彩铅白猫眨眼摇尾
+
+<img src="gifs/pencil-kitten-tail-swish.gif" alt="彩铅白猫眨眼摇尾" width="360">
+
+<sub>9 帧 · 418×410 · 2.3s · ChatGPT Images 2.6</sub>
+
+📌 **来源：** [Trellis（トレリス） on note](https://note.com/trellis_grow/n/n211b9b1e3f11)
+
+**提示词**
+
+```text
+色鉛筆で描いたような、かわいい白い猫のキャラクターを作成してください。猫がゆっくり瞬きをして、しっぽを左右に振る短いループGIFにしてください。背景はシンプルなクリーム色で、カメラは固定してください。
+```
+
+`cat` `blink` `tail` `colored-pencil`
+
+### 2. 小螃蟹害羞钻沙
+
+<img src="gifs/crab-sand-hide.gif" alt="小螃蟹害羞钻沙" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2027-01-01</sub>
+
+**提示词**
+
+```text
+A tiny red cartoon sand crab with long stalk eyes sits front and center on a flat strip of yellow beach. It wriggles down into the sand until only its two eyes stick out, then blinks once. Thick dark outlines, simple turquoise sky, a small mound of sand hiding the shell, no letters or border. Still camera, no cuts or zoom.
+```
+
+`crab` `shy` `hide` `beach`
+
+### 3. 小猫打开宝箱送礼物
 
 <img src="gifs/kitten-chest-ribbon-gift.gif" alt="小猫打开宝箱送礼物" width="360">
 
@@ -82,7 +112,7 @@ Animate it as a short, smooth, seamlessly looping GIF with clear motion between 
 
 `kitten` `gift` `treasure` `bow`
 
-### 2. 绘本小熊挥斧砍树
+### 4. 绘本小熊挥斧砍树
 
 <img src="gifs/storybook-bear-woodcutter.gif" alt="绘本小熊挥斧砍树" width="360">
 
@@ -100,7 +130,7 @@ ChatGPT Images 2.6で上の要件のGIFを作ってください。
 
 `bear` `woodcutter` `forest` `picture-book`
 
-### 3. 上班中！台湾早高峰机车潮
+### 5. 上班中！台湾早高峰机车潮
 
 <img src="gifs/taiwan-scooter-rush-hour.gif" alt="上班中！台湾早高峰机车潮" width="360">
 
@@ -116,7 +146,7 @@ ChatGPT Images 2.6で上の要件のGIFを作ってください。
 
 `scooter` `commute` `traffic` `taiwan`
 
-### 4. 上线啦！笔记本电脑跃起庆祝
+### 6. 上线啦！笔记本电脑跃起庆祝
 
 <img src="gifs/shipped-laptop-confetti-hop.gif" alt="上线啦！笔记本电脑跃起庆祝" width="360">
 
@@ -134,7 +164,7 @@ Create a single animation sprite sheet for a looping Slack reaction GIF. A cute 
 
 `laptop` `launch` `confetti` `celebration`
 
-### 5. 小猫逐字说辛苦了
+### 7. 小猫逐字说辛苦了
 
 <img src="gifs/cat-japanese-greeting-bubble.gif" alt="小猫逐字说辛苦了" width="360">
 
@@ -150,7 +180,7 @@ Create a single animation sprite sheet for a looping Slack reaction GIF. A cute 
 
 `cat` `greeting` `lettering` `coffee`
 
-### 6. 雪人盖出自己的小头像
+### 8. 雪人盖出自己的小头像
 
 <img src="gifs/snowman-rubber-stamp.gif" alt="雪人盖出自己的小头像" width="360">
 
@@ -166,7 +196,7 @@ Create a single animation sprite sheet for a looping Slack reaction GIF. A cute 
 
 `snowman` `stamp` `ink` `portrait`
 
-### 7. 加班到融化的雪人
+### 9. 加班到融化的雪人
 
 <img src="gifs/overtime-snowman-puddle.gif" alt="加班到融化的雪人" width="360">
 
@@ -182,7 +212,7 @@ Create a single animation sprite sheet for a looping Slack reaction GIF. A cute 
 
 `snowman` `overtime` `melting` `office`
 
-### 8. 蓝色机器人举牌问好
+### 10. 蓝色机器人举牌问好
 
 <img src="gifs/blue-robot-hello-placard.gif" alt="蓝色机器人举牌问好" width="360">
 
@@ -198,7 +228,7 @@ Create a single animation sprite sheet for a looping Slack reaction GIF. A cute 
 
 `robot` `hello` `sign` `greeting`
 
-### 9. 星星蝴蝶结小团子挥手
+### 11. 星星蝴蝶结小团子挥手
 
 <img src="gifs/star-bow-fluffy-wave.gif" alt="星星蝴蝶结小团子挥手" width="360">
 
@@ -218,7 +248,7 @@ Create a single animation sprite sheet for a looping Slack reaction GIF. A cute 
 
 `fluffy` `wave` `bow` `star`
 
-### 10. 系领带的仙人掌开会点头
+### 12. 系领带的仙人掌开会点头
 
 <img src="gifs/office-cactus-tie-nod.gif" alt="系领带的仙人掌开会点头" width="360">
 
@@ -241,56 +271,27 @@ Create a single animation sprite sheet for a looping Slack reaction GIF. A cute 
 
 `cactus` `tie` `meeting` `nod`
 
-### 11. 小纸箱里的胖猫动了动耳朵
-
-<img src="gifs/snug-box-ear-twitch.gif" alt="小纸箱里的胖猫动了动耳朵" width="360">
-
-<sub>8 帧 · 439×440 · 2.0s · GPT Image 2.6</sub>
-
-📌 **来源：** [StudyAI on Habr](https://habr.com/ru/companies/study_ai/articles/1106702/)
-
-**提示词**
-
-```text
-Создай зацикленный GIF: очень упитанный полосатый кот с абсолютно серьёзной мордой сидит в явно маленькой картонной коробке. 
-Бока нависают над краями, но кот выглядит довольным своим выбором. Реалистичная шерсть, простой светлый фон, мягкий дневной свет, квадратная композиция. 
-Всё неподвижно, кроме одного уха: оно слегка отклоняется назад и возвращается в исходное положение. Один небольшой жест за цикл около двух секунд. 
-Коробка не деформируется, кот не меняет позу и размер, камера неподвижна. 
-Переход к следующему повтору без скачка. Верни анимированный файл GIF, без текста.
-```
-
-`tabby` `box` `ear` `twitch`
-
-### 12. 橘猫戴上墨镜进入周五模式
-
-<img src="gifs/friday-mode-office-shades.gif" alt="橘猫戴上墨镜进入周五模式" width="360">
-
-<sub>9 帧 · 480×480 · 1.8s · GPT Image 2.6 Flare</sub>
-
-📌 **来源：** [RouteMux on RouteMux Docs](https://routemux.com/docs/images/gpt-image-2-6)
-
-**提示词**
-
-```text
-Create a square looping reaction GIF meme. An original chubby orange office cat in a
-tiny loose blue necktie sits at a desk. The cat lowers black sunglasses over its
-eyes, makes a tiny satisfied head nod, then lifts the glasses and returns to its
-initial pose. Bold sticker-like 2D illustration with thick clean outlines, warm
-peach background, centered composition, fixed camera. The large dark caption FRIDAY
-MODE is fixed across the top, exactly those words, crisp and motionless in every
-frame. Only the glasses, one paw and head move. Seamless loop. No other text, logos
-or watermarks.
-```
-
-`office` `friday` `sunglasses` `tabby`
-
-**[查看本分类全部 292 条 →](categories/stickers_zh.md)**
+**[查看本分类全部 294 条 →](categories/stickers_zh.md)**
 
 ## 快闪与品牌动效
 
-这里展示本分类最新的 12 条（共 108 条）。[查看全部 108 条 →](categories/flash_zh.md)
+这里展示本分类最新的 12 条（共 109 条）。[查看全部 109 条 →](categories/flash_zh.md)
 
-### 1. 红色促销徽章放大回弹
+### 1. ViNano 绣章翻面
+
+<img src="gifs/vinano-embroidered-patch.gif" alt="ViNano 绣章翻面" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2027-01-01</sub>
+
+**提示词**
+
+```text
+A single oval embroidered patch sits centered on deep navy felt. It turns over once about its horizontal axis, from a blank cream backing to a forest green face bearing the word “ViNano” in bold ivory stitching. It settles flat and the word stays clearly readable for the final two seconds. Tactile stop-motion photography, ample space on all sides. No other lettering, fixed overhead camera, no cuts or zoom.
+```
+
+`vinano` `embroidery` `patch` `flip`
+
+### 2. 红色促销徽章放大回弹
 
 <img src="gifs/sale-badge-pulse.gif" alt="红色促销徽章放大回弹" width="360">
 
@@ -306,7 +307,7 @@ A round red badge with the white word SALE gently pulses once. Plain white backg
 
 `sale` `badge` `promo` `typography`
 
-### 2. ViNano 行李牌翻面
+### 3. ViNano 行李牌翻面
 
 <img src="gifs/vinano-luggage-tag-flip.gif" alt="ViNano 行李牌翻面" width="360">
 
@@ -320,7 +321,7 @@ A large rectangular yellow luggage tag hangs by a short leather strap against a 
 
 `vinano` `travel` `tag` `flip`
 
-### 3. ViNano 灯牌跑马灯
+### 4. ViNano 灯牌跑马灯
 
 <img src="gifs/vinano-marquee-chase.gif" alt="ViNano 灯牌跑马灯" width="360">
 
@@ -334,7 +335,7 @@ A horizontal red theater marquee hangs in the middle of a midnight blue wall. Th
 
 `vinano` `theater` `marquee` `bulbs`
 
-### 4. ViNano 场记板合拍
+### 5. ViNano 场记板合拍
 
 <img src="gifs/vinano-clapperboard-snap.gif" alt="ViNano 场记板合拍" width="360">
 
@@ -348,7 +349,7 @@ A matte black film clapperboard stands centered against a solid butter-yellow st
 
 `vinano` `cinema` `clapperboard` `snap`
 
-### 5. 彩绘玻璃微光 ViNano
+### 6. 彩绘玻璃微光 ViNano
 
 <img src="gifs/vinano-stained-glass-glow-reveal.gif" alt="彩绘玻璃微光 ViNano" width="360">
 
@@ -362,7 +363,7 @@ Ornate geometric stained-glass panel made of cobalt blue, emerald green, and war
 
 `brand` `vinano` `stained glass` `reveal` `glow`
 
-### 6. 孔版印刷唱片绿叶节拍器拼贴
+### 7. 孔版印刷唱片绿叶节拍器拼贴
 
 <img src="gifs/sound-garden-risograph-collage.gif" alt="孔版印刷唱片绿叶节拍器拼贴" width="360">
 
@@ -378,7 +379,7 @@ A screen-printed collage of a lime record, a cobalt ficus leaf and a vermilion m
 
 `risograph` `collage` `editorial` `flash` `loop`
 
-### 7. 微距柑橘果肉快闪剪辑
+### 8. 微距柑橘果肉快闪剪辑
 
 <img src="gifs/citrus-macro-editorial-cuts.gif" alt="微距柑橘果肉快闪剪辑" width="360">
 
@@ -394,7 +395,7 @@ An editorial rapid-cut GIF of blood-orange pulp, grapefruit membranes and yuzu p
 
 `citrus` `macro` `flash cut` `editorial` `food`
 
-### 8. 火漆印章压出 ViNano 徽章
+### 9. 火漆印章压出 ViNano 徽章
 
 <img src="gifs/vinano-wax-seal-stamp-reveal.gif" alt="火漆印章压出 ViNano 徽章" width="360">
 
@@ -408,7 +409,7 @@ Clean studio macro motion graphic on warm cream cotton paper: a glossy crimson r
 
 `vinano` `wax seal` `brand` `reveal` `flash`
 
-### 9. 雪花球微光显现 ViNano
+### 10. 雪花球微光显现 ViNano
 
 <img src="gifs/vinano-snowglobe-shimmer-reveal.gif" alt="雪花球微光显现 ViNano" width="360">
 
@@ -422,7 +423,7 @@ A clear glass snow globe resting on a polished walnut base against a dark cozy b
 
 `vinano` `snow globe` `text reveal` `winter` `brand`
 
-### 10. 可可奶泡 ViNano
+### 11. 可可奶泡 ViNano
 
 <img src="gifs/vinano-cocoa-foam-letters.gif" alt="可可奶泡 ViNano" width="360">
 
@@ -436,7 +437,7 @@ Top-down view of a mug of hot cocoa, marshmallows drift aside and the word "ViNa
 
 `vinano` `text reveal` `cocoa` `winter`
 
-### 11. ViNano 擦霜显字
+### 12. ViNano 擦霜显字
 
 <img src="gifs/vinano-frost-wipe-window-reveal.gif" alt="ViNano 擦霜显字" width="360">
 
@@ -450,27 +451,141 @@ A frosted window glass fills the frame, a mittened hand wipes across it once, re
 
 `vinano` `text reveal` `frost` `winter`
 
-### 12. 扫雪露出 ViNano
+**[查看本分类全部 109 条 →](categories/flash_zh.md)**
 
-<img src="gifs/vinano-snow-brush-reveal.gif" alt="扫雪露出 ViNano" width="360">
+## 氛围循环动画
 
-<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-11</sub>
+这里展示本分类最新的 12 条（共 219 条）。[查看全部 219 条 →](categories/loops_zh.md)
+
+### 1. 郁金香里的芭蕾舞者
+
+<img src="gifs/tulip-ballerina-oil-painting.gif" alt="郁金香里的芭蕾舞者" width="360">
+
+<sub>9 帧 · 309×554 · 6.0s · ChatGPT Images 2.6</sub>
+
+📌 **来源：** [허마일 on MyGaze](https://mygaze.kr/notes/chatgpt-gif-tulip-ballerina)
 
 **提示词**
 
 ```text
-A top-down view of a smooth layer of fresh white snow covering a dark wooden board, a gloved hand sweeps across from left to right and brushes the snow away, revealing the word "ViNano" carved in clean bold letters underneath. Crisp winter daylight, fixed camera, no cuts, no zoom.
+어두운 스튜디오에서 닫힌 튤립 봉오리가 천천히 열리고, 그 안에 있던 아주 작은 발레리나가 꽃 정중앙에서 우아하게 춤추는 GIF를 만들어줘.
+
+거칠고 투박한 유화 스타일, 몽환적이고 우아한 분위기. 카메라는 고정하고, 세로 9:16으로 만들어줘.
 ```
 
-`brand` `logo reveal` `snow` `text` `winter`
+`tulip` `ballerina` `oil-painting` `bloom`
 
-**[查看本分类全部 108 条 →](categories/flash_zh.md)**
+### 2. 浣熊晨光下弹吉他
 
-## 氛围循环动画
+<img src="gifs/raccoon-guitar-at-sunrise.gif" alt="浣熊晨光下弹吉他" width="360">
 
-这里展示本分类最新的 12 条（共 211 条）。[查看全部 211 条 →](categories/loops_zh.md)
+<sub>16 帧 · 480×300 · 2.0s · LaVie</sub>
 
-### 1. 旭日跃出海平线
+📌 **来源：** [Vchitect on GitHub](https://github.com/Vchitect/LaVie)
+
+**提示词**
+
+```text
+a cute raccoon playing guitar in the park at sunrise, oil painting style
+```
+
+`raccoon` `guitar` `dawn` `park`
+
+### 3. 柯基踏着晨光走来
+
+<img src="gifs/sunrise-corgi-trot.gif" alt="柯基踏着晨光走来" width="360">
+
+<sub>16 帧 · 480×300 · 2.0s · LaVie</sub>
+
+📌 **来源：** [Vchitect on GitHub](https://github.com/Vchitect/LaVie)
+
+**提示词**
+
+```text
+a Corgi walking in the park at sunrise, oil painting style
+```
+
+`corgi` `park` `sunrise` `dog`
+
+### 4. 泰迪熊水下踩滑板
+
+<img src="gifs/underwater-skateboard-teddy.gif" alt="泰迪熊水下踩滑板" width="360">
+
+<sub>16 帧 · 480×300 · 2.0s · LaVie</sub>
+
+📌 **来源：** [Vchitect on GitHub](https://github.com/Vchitect/LaVie)
+
+**提示词**
+
+```text
+a teddy bear skateboarding under water, highly detailed
+```
+
+`teddy-bear` `skateboard` `bubbles` `underwater`
+
+### 5. 丛林河道映落日
+
+<img src="gifs/jungle-river-golden-reflection.gif" alt="丛林河道映落日" width="360">
+
+<sub>16 帧 · 480×300 · 2.0s · LaVie</sub>
+
+📌 **来源：** [Vchitect on GitHub](https://github.com/Vchitect/LaVie)
+
+**提示词**
+
+```text
+jungle, river, at sunset, ultra quality
+```
+
+`jungle` `river` `sunset` `reflection`
+
+### 6. 油画小猫伏案读书
+
+<img src="gifs/painted-cat-open-book.gif" alt="油画小猫伏案读书" width="360">
+
+<sub>16 帧 · 480×300 · 2.0s · LaVie</sub>
+
+📌 **来源：** [Vchitect on GitHub](https://github.com/Vchitect/LaVie)
+
+**提示词**
+
+```text
+a cat reading a book on the table, Van Gogh style
+```
+
+`cat` `book` `painting` `reading`
+
+### 7. 水下打牌的两只泰迪熊
+
+<img src="gifs/teddy-bears-underwater-poker.gif" alt="水下打牌的两只泰迪熊" width="360">
+
+<sub>16 帧 · 480×300 · 2.0s · LaVie</sub>
+
+📌 **来源：** [Vchitect on GitHub](https://github.com/Vchitect/LaVie)
+
+**提示词**
+
+```text
+two teddy bears playing poker under water, highly detailed, oil painting style
+```
+
+`teddy-bears` `poker` `bubbles` `underwater`
+
+### 8. 红山茶抖落积雪
+
+<img src="gifs/snow-camellia-release.gif" alt="红山茶抖落积雪" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2027-01-01</sub>
+
+**提示词**
+
+```text
+A single scarlet camellia on a dark branch droops under a soft cap of fresh snow. The snow slips off in one little clump, and the flower springs up slightly on its stem. Delicate gouache illustration, indigo garden softly blurred behind, generous space above and below the bloom. Fixed camera, no cuts or zoom.
+```
+
+`camellia` `snow` `winter` `gouache`
+
+### 9. 旭日跃出海平线
 
 <img src="gifs/sun-clears-ocean-horizon.gif" alt="旭日跃出海平线" width="360">
 
@@ -486,7 +601,7 @@ sun rises from the sea
 
 `ocean` `sunrise` `horizon` `reflection`
 
-### 2. 山湖暮色延时
+### 10. 山湖暮色延时
 
 <img src="gifs/fantasy-lake-time-lapse.gif" alt="山湖暮色延时" width="360">
 
@@ -502,7 +617,7 @@ Time lapse at a fantasy landscape, 4k, high resolution.
 
 `lake` `sky` `timelapse` `fantasy`
 
-### 3. 蝴蝶飞离粉色小花
+### 11. 蝴蝶飞离粉色小花
 
 <img src="gifs/butterfly-lifts-off-bloom.gif" alt="蝴蝶飞离粉色小花" width="360">
 
@@ -518,7 +633,7 @@ A butterfly leaving a flower
 
 `butterfly` `flower` `wings` `flight`
 
-### 4. 浪花漫过沙滩
+### 12. 浪花漫过沙滩
 
 <img src="gifs/shorebreak-foam-closeup.gif" alt="浪花漫过沙滩" width="360">
 
@@ -534,147 +649,27 @@ Sea waves with foam on white tropical sandy beach.
 
 `surf` `foam` `beach` `waves`
 
-### 5. 粉色气球飞过草甸
-
-<img src="gifs/pink-balloon-over-meadow.gif" alt="粉色气球飞过草甸" width="360">
-
-<sub>8 帧 · 480×480 · 2.0s · FlowZero</sub>
-
-📌 **来源：** [Yu Lu, Linchao Zhu, Hehe Fan, Yi Yang on FlowZero](https://flowzero-video.github.io/)
-
-**提示词**
-
-```text
-A balloon floats up into the sky
-```
-
-`balloon` `meadow` `flight` `pink`
-
-### 6. 俯瞰积雪山脊
-
-<img src="gifs/aerial-snow-ridges.gif" alt="俯瞰积雪山脊" width="360">
-
-<sub>16 帧 · 400×400 · 1.9s · SimDA</sub>
-
-📌 **来源：** [Zhen Xing, Qi Dai, Han Hu, Zuxuan Wu, Yu-Gang Jiang on SimDA](https://chenhsing.github.io/SimDA/)
-
-**提示词**
-
-```text
-Aerial view over snow covered mountains.
-```
-
-`aerial` `mountain` `snow` `ridge`
-
-### 7. 雪人看守纸箱传送带
-
-<img src="gifs/snowman-on-packing-duty.gif" alt="雪人看守纸箱传送带" width="360">
-
-<sub>9 帧 · 478×358 · 1.3s · ChatGPT Images 2.6</sub>
-
-📌 **来源：** [やまと｜エンジニア・診断士挑戦中 on note](https://note.com/keep_move_lab/n/n36aeea61c764)
-
-**提示词**
-
-```text
-工場のベルトコンベアで段ボール箱が流れていて、雪だるまが見守ってるgif画像作って
-```
-
-`snowman` `factory` `conveyor` `boxes`
-
-### 8. 壁炉旁敲键盘的雪人
-
-<img src="gifs/snowman-cabin-keyboard.gif" alt="壁炉旁敲键盘的雪人" width="360">
-
-<sub>9 帧 · 478×358 · 1.3s · ChatGPT Images 2.6</sub>
-
-📌 **来源：** [やまと｜エンジニア・診断士挑戦中 on note](https://note.com/keep_move_lab/n/n36aeea61c764)
-
-**提示词**
-
-```text
-ぱそこん打ってる雪だるまのgif画像作って
-```
-
-`snowman` `typing` `cabin` `winter`
-
-### 9. 货运列车绕过山坡
-
-<img src="gifs/mountainside-freight-cars.gif" alt="货运列车绕过山坡" width="360">
-
-<sub>16 帧 · 480×300 · 1.6s · LaVie</sub>
-
-📌 **来源：** [Hyelin Nam, Jaemin Kim, Dohun Lee, Jong Chul Ye on MotionPrompt](https://motionprompt.github.io/)
-
-**提示词**
-
-```text
-Cargo train traveling on the mountainside.
-```
-
-> 💡 **技巧：** 此处选用原页 LaVie 这组示例中的第二张动图。项目页标注 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，本版做了缩放和压缩。
-
-`freight` `train` `mountain` `rail`
-
-### 10. 云层掠过满月
-
-<img src="gifs/cloud-bank-crosses-moon.gif" alt="云层掠过满月" width="360">
-
-<sub>16 帧 · 480×480 · 2.1s · AnimateDiff (FilmVelvia)</sub>
-
-📌 **来源：** [Dohun Lee, Bryan S Kim, Geon Yeong Park, Jong Chul Ye on VideoGuide](https://videoguide2025.github.io/)
-
-**提示词**
-
-```text
-Dark clouds overshadowing the full moon.
-```
-
-> 💡 **技巧：** 此处选用原页 AnimateDiff (FilmVelvia) 这组示例中的第二张动图。项目页标注 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，本版做了缩放和压缩。
-
-`clouds` `night` `moon` `sky`
-
-### 11. 透过舷窗看河湾
-
-<img src="gifs/airplane-window-river-bend.gif" alt="透过舷窗看河湾" width="360">
-
-<sub>16 帧 · 480×480 · 2.1s · AnimateDiff (RCNZcartoon)</sub>
-
-📌 **来源：** [Dohun Lee, Bryan S Kim, Geon Yeong Park, Jong Chul Ye on VideoGuide](https://videoguide2025.github.io/)
-
-**提示词**
-
-```text
-View through window in airplane.
-```
-
-> 💡 **技巧：** 此处选用原页 AnimateDiff (RCNZcartoon) 这组示例中的第二张动图。项目页标注 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)，本版做了缩放和压缩。
-
-`airplane` `window` `river` `landscape`
-
-### 12. 夕阳浪尖的小黄鸭
-
-<img src="gifs/rubber-duck-sunset-swell.gif" alt="夕阳浪尖的小黄鸭" width="360">
-
-<sub>16 帧 · 480×300 · 1.6s · VideoCrafter</sub>
-
-📌 **来源：** [AILab-CVC on GitHub](https://github.com/AILab-CVC/VideoCrafter)
-
-**提示词**
-
-```text
-Impressionist style, a yellow rubber duck floating on the wave on the sunset
-```
-
-`duck` `sunset` `waves` `impressionism`
-
-**[查看本分类全部 211 条 →](categories/loops_zh.md)**
+**[查看本分类全部 219 条 →](categories/loops_zh.md)**
 
 ## 像素风与界面动效
 
-这里展示本分类最新的 12 条（共 123 条）。[查看全部 123 条 →](categories/pixel-ui_zh.md)
+这里展示本分类最新的 12 条（共 124 条）。[查看全部 124 条 →](categories/pixel-ui_zh.md)
 
-### 1. 网站改版进度卡
+### 1. 像素船闸抬升驳船
+
+<img src="gifs/pixel-lock-gate.gif" alt="像素船闸抬升驳船" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2027-01-01</sub>
+
+**提示词**
+
+```text
+Side view of a tiny yellow cargo barge floating in a narrow lock chamber between two fixed stone walls. As the blue water level steadily rises, the entire barge rises with it, staying level and centered. Crisp chunky 16-bit pixel art, distant brick warehouses and a pale peach sky, no text. Locked wide camera, no cuts, no zoom.
+```
+
+`pixel-art` `lock` `barge` `water`
+
+### 2. 网站改版进度卡
 
 <img src="gifs/website-relaunch-checklist.gif" alt="网站改版进度卡" width="360">
 
@@ -692,7 +687,7 @@ Create a single animation sprite sheet for a looping GIF I can paste into a team
 
 `checklist` `progress` `spinner` `dashboard`
 
-### 2. 像素夜归单轨列车
+### 3. 像素夜归单轨列车
 
 <img src="gifs/pixel-midnight-monorail.gif" alt="像素夜归单轨列车" width="360">
 
@@ -706,7 +701,7 @@ A short silver monorail with glowing amber windows glides from left to right alo
 
 `monorail` `pixel` `night` `canal`
 
-### 3. 像素花园里的草莓帽跳跃
+### 4. 像素花园里的草莓帽跳跃
 
 <img src="gifs/pixel-strawberry-hat-hop.gif" alt="像素花园里的草莓帽跳跃" width="360">
 
@@ -755,7 +750,7 @@ Deliver an actual animated GIF.
 
 `pixel` `strawberry` `jump` `garden`
 
-### 4. 像素滚球入环
+### 5. 像素滚球入环
 
 <img src="gifs/pixel-arcade-skeeball.gif" alt="像素滚球入环" width="360">
 
@@ -769,7 +764,7 @@ A straight-on 16-bit arcade ball ramp fills a dark violet cabinet. One lime ball
 
 `pixel` `arcade` `ball` `ramp`
 
-### 5. 像素留声机音符图标
+### 6. 像素留声机音符图标
 
 <img src="gifs/pixel-gramophone-notes-icon.gif" alt="像素留声机音符图标" width="360">
 
@@ -783,7 +778,7 @@ Crisp 16-bit retro pixel art vintage wooden gramophone with a curved brass horn 
 
 `pixel art` `gramophone` `music` `ui` `icon`
 
-### 6. 像素橡果盔蘑菇守卫释放孢子
+### 7. 像素橡果盔蘑菇守卫释放孢子
 
 <img src="gifs/pixel-acorn-mushroom-guardian.gif" alt="像素橡果盔蘑菇守卫释放孢子" width="360">
 
@@ -799,7 +794,7 @@ A side-on pixel sprite of a squat mushroom guardian wearing an acorn-shell helme
 
 `pixel art` `sprite` `mushroom` `game` `loop`
 
-### 7. 像素单车信使蹬车循环
+### 8. 像素单车信使蹬车循环
 
 <img src="gifs/pixel-bicycle-courier-cycle.gif" alt="像素单车信使蹬车循环" width="360">
 
@@ -815,7 +810,7 @@ A side-view pixel sprite of a teal-clad courier on a small orange bicycle, pedal
 
 `pixel art` `sprite` `bicycle` `courier` `loop`
 
-### 8. 像素软盘保存进度图标
+### 9. 像素软盘保存进度图标
 
 <img src="gifs/pixel-floppy-disk-save-icon.gif" alt="像素软盘保存进度图标" width="360">
 
@@ -829,7 +824,7 @@ Crisp 16-bit pixel art UI icon centered on a solid dark-navy background: a retro
 
 `pixel art` `floppy disk` `save` `ui` `icon`
 
-### 9. 16 位像素星光菱晶护盾特效
+### 10. 16 位像素星光菱晶护盾特效
 
 <img src="gifs/starlight-crystal-shield-sprite.gif" alt="16 位像素星光菱晶护盾特效" width="360">
 
@@ -845,7 +840,7 @@ A small cyan diamond crystal hovers at the center of a dark plum field. Four pix
 
 `pixel art` `crystal` `shield` `vfx` `sprite`
 
-### 10. 勾选按钮按压撒彩纸微交互
+### 11. 勾选按钮按压撒彩纸微交互
 
 <img src="gifs/confetti-checkmark-button-ui.gif" alt="勾选按钮按压撒彩纸微交互" width="360">
 
@@ -861,7 +856,7 @@ A round apricot button with a simple cream checkmark presses inward, rebounds, a
 
 `ui` `microinteraction` `button` `checkmark` `confetti`
 
-### 11. 16 位像素赛车起跑红绿灯
+### 12. 16 位像素赛车起跑红绿灯
 
 <img src="gifs/arcade-start-light-racers.gif" alt="16 位像素赛车起跑红绿灯" width="360">
 
@@ -877,27 +872,27 @@ A low-resolution arcade starting-light animation: three bright red bulbs above a
 
 `pixel art` `arcade` `racing` `countdown` `16-bit`
 
-### 12. 像素雷达扫描 UI 图标
+**[查看本分类全部 124 条 →](categories/pixel-ui_zh.md)**
 
-<img src="gifs/pixel-radar-sweep-blip-icon.gif" alt="像素雷达扫描 UI 图标" width="360">
+## 科普讲解动图
 
-<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-19</sub>
+这里展示本分类最新的 12 条（共 37 条）。[查看全部 37 条 →](categories/explainers_zh.md)
+
+### 1. 带电气球吸起碎纸
+
+<img src="gifs/static-balloon-paper-lift.gif" alt="带电气球吸起碎纸" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2027-01-01</sub>
 
 **提示词**
 
 ```text
-Retro 16-bit pixel art UI icon of a round dark-green radar screen centered on a deep navy background; a bright neon-green sweep line rotates steadily clockwise over the grid, lighting up two tiny glowing target blips that softly fade, crisp square pixels, no text, fixed camera, no cuts, no zoom.
+Side-on science demonstration in a clean flat illustration. A large rubbed blue balloon lowers slightly over a row of tiny cream tissue-paper scraps on a dark desk. As it comes close, the scraps jump up and cling to its underside. Keep a visible gap between balloon and desk. Solid warm grey wall, no hands, no labels. Fixed camera, no cuts or zoom.
 ```
 
-`pixel art` `radar` `ui` `icon` `retro`
+`static` `electricity` `paper` `balloon`
 
-**[查看本分类全部 123 条 →](categories/pixel-ui_zh.md)**
-
-## 科普讲解动图
-
-这里展示本分类最新的 12 条（共 36 条）。[查看全部 36 条 →](categories/explainers_zh.md)
-
-### 1. 弹簧中的压缩波
+### 2. 弹簧中的压缩波
 
 <img src="gifs/sliding-compression-wave.gif" alt="弹簧中的压缩波" width="360">
 
@@ -911,7 +906,7 @@ A long horizontal silver coil spring stretches between two fixed posts on a midn
 
 `spring` `compression` `wave` `physics`
 
-### 2. 手机扫码三步图
+### 3. 手机扫码三步图
 
 <img src="gifs/phone-qr-scan-steps.gif" alt="手机扫码三步图" width="360">
 
@@ -927,7 +922,7 @@ A long horizontal silver coil spring stretches between two fixed posts on a midn
 
 `phone` `qr` `tutorial` `diagram`
 
-### 3. 报销单流转四步图
+### 4. 报销单流转四步图
 
 <img src="gifs/expense-claim-paper-trail.gif" alt="报销单流转四步图" width="360">
 
@@ -943,7 +938,7 @@ A long horizontal silver coil spring stretches between two fixed posts on a midn
 
 `expenses` `document` `workflow` `japanese`
 
-### 4. 定滑轮提重物原理图解
+### 5. 定滑轮提重物原理图解
 
 <img src="gifs/fixed-pulley-weight-lift-explainer.gif" alt="定滑轮提重物原理图解" width="360">
 
@@ -957,7 +952,7 @@ Clean flat-vector science diagram on a warm off-white paper background showing a
 
 `physics` `pulley` `diagram` `explainer` `mechanics`
 
-### 5. 牛顿摆动量传递科普图解
+### 6. 牛顿摆动量传递科普图解
 
 <img src="gifs/newton-cradle-momentum-explainer.gif" alt="牛顿摆动量传递科普图解" width="360">
 
@@ -971,7 +966,7 @@ Clean flat-vector physics diagram on a solid off-white background: a sleek dark-
 
 `physics` `newton cradle` `momentum` `explainer` `diagram`
 
-### 6. 音叉振动与声波扩散
+### 7. 音叉振动与声波扩散
 
 <img src="gifs/tuning-fork-sound-wave-explainer.gif" alt="音叉振动与声波扩散" width="360">
 
@@ -985,7 +980,7 @@ Clean flat vector science diagram on a soft off-white background showing a silve
 
 `sound waves` `physics` `explainer` `diagram` `vector`
 
-### 7. 月球引力与潮汐
+### 8. 月球引力与潮汐
 
 <img src="gifs/moon-tides-pull-explainer.gif" alt="月球引力与潮汐" width="360">
 
@@ -999,7 +994,7 @@ Simple flat science diagram, the Moon slowly circles a blue Earth and a light bl
 
 `tides` `moon` `science` `diagram`
 
-### 8. 温室效应示意
+### 9. 温室效应示意
 
 <img src="gifs/greenhouse-effect-heat-trap-explainer.gif" alt="温室效应示意" width="360">
 
@@ -1013,7 +1008,7 @@ A clean flat science diagram of the Earth's surface under a thin atmosphere laye
 
 `science` `climate` `diagram` `explainer`
 
-### 9. 地球昼夜交替科普
+### 10. 地球昼夜交替科普
 
 <img src="gifs/earth-day-night-terminator-explainer.gif" alt="地球昼夜交替科普" width="360">
 
@@ -1027,7 +1022,7 @@ A clean flat educational animation of the Earth rotating slowly in space with th
 
 `earth` `rotation` `day night` `science`
 
-### 10. 火山剖面：岩浆上升
+### 11. 火山剖面：岩浆上升
 
 <img src="gifs/volcano-magma-chamber-explainer.gif" alt="火山剖面：岩浆上升" width="360">
 
@@ -1043,7 +1038,7 @@ A clean flat cutaway diagram of a volcano on a light background: an orange magma
 
 `volcano` `diagram` `science` `cutaway` `education`
 
-### 11. 锅中水的热对流
+### 12. 锅中水的热对流
 
 <img src="gifs/heat-convection-pot-explainer.gif" alt="锅中水的热对流" width="360">
 
@@ -1057,27 +1052,27 @@ Clean flat science explainer illustration of a cutaway glass pot of water on a s
 
 `convection` `heat` `physics` `science` `explainer`
 
-### 12. 柠檬电池点亮小灯
+**[查看本分类全部 37 条 →](categories/explainers_zh.md)**
 
-<img src="gifs/lemon-battery-led-explainer.gif" alt="柠檬电池点亮小灯" width="360">
+## 节日与祝福
 
-<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-08</sub>
+这里展示本分类最新的 12 条（共 39 条）。[查看全部 39 条 →](categories/holidays_zh.md)
+
+### 1. 元旦达摩摇摆回正
+
+<img src="gifs/new-year-daruma-rock.gif" alt="元旦达摩摇摆回正" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2027-01-01</sub>
 
 **提示词**
 
 ```text
-Clean science explainer illustration of a halved lemon on a white desk with a copper strip and a zinc strip pushed into it, two wires leading to a small red LED. Little yellow dots flow along the wires in a loop and the LED glows brighter. Flat vector style with soft shadows, plain light grey background, fixed camera, no cuts, no zoom.
+A round red papier-mâché daruma doll with two painted black eyes rocks gently to one side on its weighted curved base and rights itself with a smaller counter-swing. Keep the whole doll in view on a pale maple shelf against a softly lit gold folding screen. Small white plum blossoms painted on its belly, no writing. Wide still life, fixed camera, no cuts, no zoom.
 ```
 
-`explainer` `science` `electricity` `lemon`
+`daruma` `new-year` `balance` `folk-art`
 
-**[查看本分类全部 36 条 →](categories/explainers_zh.md)**
-
-## 节日与祝福
-
-这里展示本分类最新的 12 条（共 38 条）。[查看全部 38 条 →](categories/holidays_zh.md)
-
-### 1. 窗外的街灯与夜雪
+### 2. 窗外的街灯与夜雪
 
 <img src="gifs/snowfall-through-lamplit-window.gif" alt="窗外的街灯与夜雪" width="360">
 
@@ -1095,7 +1090,7 @@ Clean science explainer illustration of a halved lemon on a white desk with a co
 
 `snow` `window` `streetlight` `winter`
 
-### 2. 雪人鞠躬感谢点赞
+### 3. 雪人鞠躬感谢点赞
 
 <img src="gifs/snowman-thanks-for-the-like.gif" alt="雪人鞠躬感谢点赞" width="360">
 
@@ -1111,7 +1106,7 @@ Clean science explainer illustration of a halved lemon on a white desk with a co
 
 `snowman` `bow` `thanks` `snow`
 
-### 3. 新年镜饼上的小橘子
+### 4. 新年镜饼上的小橘子
 
 <img src="gifs/new-year-mochi-balance.gif" alt="新年镜饼上的小橘子" width="360">
 
@@ -1125,7 +1120,7 @@ Two round white rice cakes are stacked on a red lacquer stand, with one small ma
 
 `new-year` `kagami-mochi` `mandarin` `balance`
 
-### 4. 新年漆绘陀螺
+### 5. 新年漆绘陀螺
 
 <img src="gifs/lacquer-top-new-year.gif" alt="新年漆绘陀螺" width="360">
 
@@ -1139,7 +1134,7 @@ A red lacquer spinning top with a cream spiral on its broad shoulder spins on a 
 
 `top` `new-year` `lacquer` `spiral`
 
-### 5. 午夜派对纸吹龙
+### 6. 午夜派对纸吹龙
 
 <img src="gifs/midnight-paper-party-blower.gif" alt="午夜派对纸吹龙" width="360">
 
@@ -1153,7 +1148,7 @@ A striped gold and coral paper party blower lies sideways on a midnight-blue New
 
 `new-year` `party` `paper` `stars`
 
-### 6. 红丝带黄铜节日摇铃
+### 7. 红丝带黄铜节日摇铃
 
 <img src="gifs/festive-brass-handbell-ribbon-holiday.gif" alt="红丝带黄铜节日摇铃" width="360">
 
@@ -1167,7 +1162,7 @@ Gleaming small polished brass holiday handbell tied with a crimson velvet ribbon
 
 `holiday` `bell` `ribbon` `winter` `festive`
 
-### 7. 圣诞树干蛋糕仙女棒星火
+### 8. 圣诞树干蛋糕仙女棒星火
 
 <img src="gifs/yule-log-cake-sparkler-holiday.gif" alt="圣诞树干蛋糕仙女棒星火" width="360">
 
@@ -1181,7 +1176,7 @@ Warm storybook illustration on a deep pine-green backdrop: a chocolate frosted y
 
 `yule log` `holiday` `sparkler` `christmas` `cake`
 
-### 8. 月蛾信封展翅吐金色弯月
+### 9. 月蛾信封展翅吐金色弯月
 
 <img src="gifs/moth-moon-envelope-postcard.gif" alt="月蛾信封展翅吐金色弯月" width="360">
 
@@ -1197,7 +1192,7 @@ A small lavender luna moth in a navy envelope opens its wings, releases one tiny
 
 `luna moth` `envelope` `crescent` `paper-cut` `greeting`
 
-### 9. 红丝带雪松果节日挂件
+### 10. 红丝带雪松果节日挂件
 
 <img src="gifs/pinecone-ribbon-snow-holiday.gif" alt="红丝带雪松果节日挂件" width="360">
 
@@ -1211,7 +1206,7 @@ A frosted golden-brown pinecone ornament tied with a red velvet bow hangs from a
 
 `pinecone` `ornament` `winter` `holiday` `snow`
 
-### 10. 迷你 3D 圣诞树彩灯飘雪
+### 11. 迷你 3D 圣诞树彩灯飘雪
 
 <img src="gifs/miniature-christmas-tree-twinkle.gif" alt="迷你 3D 圣诞树彩灯飘雪" width="360">
 
@@ -1227,7 +1222,7 @@ Create a seamlessly looping Christmas greeting GIF of a miniature Christmas tree
 
 `christmas` `tree` `twinkle` `snow` `3d`
 
-### 11. 立体圣诞贺卡展开
+### 12. 立体圣诞贺卡展开
 
 <img src="gifs/holiday-popup-card-tree-open.gif" alt="立体圣诞贺卡展开" width="360">
 
@@ -1241,27 +1236,27 @@ A red paper greeting card on a wooden table opens by itself and a paper pine tre
 
 `holiday card` `pop-up` `christmas` `papercraft`
 
-### 12. 圣诞拉炮拉开
+**[查看本分类全部 39 条 →](categories/holidays_zh.md)**
 
-<img src="gifs/christmas-cracker-pull-pop.gif" alt="圣诞拉炮拉开" width="360">
+## 电商与产品展示
 
-<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-13</sub>
+这里展示本分类最新的 12 条（共 41 条）。[查看全部 41 条 →](categories/product_zh.md)
+
+### 1. 皮包黄铜搭扣合拢
+
+<img src="gifs/leather-satchel-clasp.gif" alt="皮包黄铜搭扣合拢" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2027-01-01</sub>
 
 **提示词**
 
 ```text
-Two mittened hands pull a striped red and gold Christmas cracker from both ends until it pops open, sending out a paper crown, tiny stars and confetti over a wooden table, warm flat illustration, fixed camera, no cuts, no zoom.
+Front-on close-up of one polished brass flip clasp on a chestnut leather satchel. Its hinged upper plate swings downward into the matching catch and snaps flush against the leather. A narrow highlight slides across the metal as it moves. Saddle stitches, visible grain, warm studio lighting, whole clasp centered. No hands, no logos, fixed camera, no cuts or zoom.
 ```
 
-`christmas` `cracker` `confetti` `holiday`
+`satchel` `clasp` `leather` `brass`
 
-**[查看本分类全部 38 条 →](categories/holidays_zh.md)**
-
-## 电商与产品展示
-
-这里展示本分类最新的 12 条（共 40 条）。[查看全部 40 条 →](categories/product_zh.md)
-
-### 1. 薄荷绿订书机按合
+### 2. 薄荷绿订书机按合
 
 <img src="gifs/mint-stapler-click.gif" alt="薄荷绿订书机按合" width="360">
 
@@ -1275,7 +1270,7 @@ A mint enamel stapler sits sideways on a peach studio table. Its long hinged top
 
 `stapler` `spring` `stationery` `studio`
 
-### 2. 袖珍六角手风琴开合
+### 3. 袖珍六角手风琴开合
 
 <img src="gifs/green-concertina-bellows.gif" alt="袖珍六角手风琴开合" width="360">
 
@@ -1289,7 +1284,7 @@ A small hexagonal concertina with green wooden ends and bright cream pleated bel
 
 `concertina` `bellows` `instrument` `studio`
 
-### 3. 黑色礼盒金蝴蝶结轻弹
+### 4. 黑色礼盒金蝴蝶结轻弹
 
 <img src="gifs/gold-bow-lid-bounce.gif" alt="黑色礼盒金蝴蝶结轻弹" width="360">
 
@@ -1313,7 +1308,7 @@ CONSTRAINTS: One gift box only. The lid stays closed enough to hide what is insi
 
 `gift` `box` `bow` `ribbon`
 
-### 4. 双镜头反光相机转台展示
+### 5. 双镜头反光相机转台展示
 
 <img src="gifs/twin-lens-camera-turntable.gif" alt="双镜头反光相机转台展示" width="360">
 
@@ -1329,7 +1324,7 @@ A vintage twin-lens reflex camera stands on a seamless light-grey backdrop and r
 
 `camera` `turntable` `product` `photography`
 
-### 5. 鼠尾草绿摩卡壶咖啡展示
+### 6. 鼠尾草绿摩卡壶咖啡展示
 
 <img src="gifs/moka-pot-espresso-brew-product.gif" alt="鼠尾草绿摩卡壶咖啡展示" width="360">
 
@@ -1343,7 +1338,7 @@ Minimalist studio product shot of a matte sage-green octagonal aluminum moka cof
 
 `product` `moka pot` `coffee` `espresso` `studio`
 
-### 6. 薄荷绿复古打字机字锤敲击
+### 7. 薄荷绿复古打字机字锤敲击
 
 <img src="gifs/vintage-typewriter-carriage-product.gif" alt="薄荷绿复古打字机字锤敲击" width="360">
 
@@ -1357,7 +1352,7 @@ Minimalist studio product shot on a soft warm-gray seamless backdrop: a compact 
 
 `typewriter` `vintage` `product` `mechanical` `studio`
 
-### 7. 红铜珐琅发条螃蟹横行
+### 8. 红铜珐琅发条螃蟹横行
 
 <img src="gifs/clockwork-crab-tin-walk.gif" alt="红铜珐琅发条螃蟹横行" width="360">
 
@@ -1373,7 +1368,7 @@ A toy clockwork crab assembled from copper tin and turquoise enamel takes four s
 
 `clockwork` `tin toy` `crab` `mechanical` `loop`
 
-### 8. 手摇咖啡磨豆机旋转
+### 9. 手摇咖啡磨豆机旋转
 
 <img src="gifs/manual-coffee-grinder-crank-product.gif" alt="手摇咖啡磨豆机旋转" width="360">
 
@@ -1387,7 +1382,7 @@ Minimalist product shot of a matte black and walnut manual coffee grinder center
 
 `coffee grinder` `product` `minimal` `studio` `walnut`
 
-### 9. 户外水壶四配色快闪展示
+### 10. 户外水壶四配色快闪展示
 
 <img src="gifs/trail-bottle-colorway-flash.gif" alt="户外水壶四配色快闪展示" width="360">
 
@@ -1403,7 +1398,7 @@ A compact ribbed aluminum trail bottle centered on a stationary plinth. Flash fr
 
 `product` `bottle` `colorways` `flash` `editorial`
 
-### 10. 海盐手工皂三场景旋转切镜
+### 11. 海盐手工皂三场景旋转切镜
 
 <img src="gifs/sea-salt-soap-plinth-cuts.gif" alt="海盐手工皂三场景旋转切镜" width="360">
 
@@ -1419,7 +1414,7 @@ A pale blue rectangular bar of unbranded sea-salt soap turns slowly on a sand-co
 
 `product` `soap` `turntable` `match cut` `minimal`
 
-### 11. 木质八音盒开盖
+### 12. 木质八音盒开盖
 
 <img src="gifs/music-box-lid-open-gears-product.gif" alt="木质八音盒开盖" width="360">
 
@@ -1433,27 +1428,43 @@ Product shot of a polished walnut music box on a cream backdrop, its lid slowly 
 
 `music box` `product` `wood` `gift`
 
-### 12. 滑雪镜镜面流光
+**[查看本分类全部 41 条 →](categories/product_zh.md)**
 
-<img src="gifs/ski-goggles-lens-reflection-product.gif" alt="滑雪镜镜面流光" width="360">
+## 美食饮品
 
-<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-14</sub>
+这里展示本分类最新的 12 条（共 45 条）。[查看全部 45 条 →](categories/food_zh.md)
+
+### 1. 小熊的领结晚餐
+
+<img src="gifs/teddy-black-tie-dinner.gif" alt="小熊的领结晚餐" width="360">
+
+<sub>16 帧 · 480×300 · 2.0s · LaVie</sub>
+
+📌 **来源：** [Vchitect on GitHub](https://github.com/Vchitect/LaVie)
 
 **提示词**
 
 ```text
-A pair of unbranded ski goggles with a mirrored orange lens rests on fresh snow, the reflection of a blue mountain ridge slides across the lens while a few snowflakes drift down, crisp studio product shot, fixed camera, no cuts, no zoom.
+a teddy bear in a suit having dinner in a well-decorated house
 ```
 
-`product` `ski goggles` `winter` `reflection`
+`teddy-bear` `dinner` `bow-tie` `table`
 
-**[查看本分类全部 40 条 →](categories/product_zh.md)**
+### 2. 拇指饼干注入莓果酱
 
-## 美食饮品
+<img src="gifs/jam-thumbprint-cookie.gif" alt="拇指饼干注入莓果酱" width="360">
 
-这里展示本分类最新的 12 条（共 43 条）。[查看全部 43 条 →](categories/food_zh.md)
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2027-01-01</sub>
 
-### 1. 啤酒入杯泛起泡沫
+**提示词**
+
+```text
+One golden thumbprint cookie rests on a matte ivory plate. A thin ribbon of glossy red raspberry jam flows down from above the frame and pools neatly in the shallow hollow at the center. The stream breaks and the jam settles into a shiny dome. Warm macro food photography with crisp buttery crumbs, whole cookie in frame, no hands. Fixed camera, no cuts or zoom.
+```
+
+`cookie` `jam` `raspberry` `baking`
+
+### 3. 啤酒入杯泛起泡沫
 
 <img src="gifs/low-angle-beer-pour.gif" alt="啤酒入杯泛起泡沫" width="360">
 
@@ -1469,7 +1480,7 @@ Beer pouring into glass, low angle video shot.
 
 `beer` `glass` `foam` `pouring`
 
-### 2. 煎牛排冒起轻烟
+### 4. 煎牛排冒起轻烟
 
 <img src="gifs/smoky-steak-grill-pan.gif" alt="煎牛排冒起轻烟" width="360">
 
@@ -1487,7 +1498,7 @@ Grilling a steak on a pan grill.
 
 `steak` `smoke` `grill` `cooking`
 
-### 3. 幸运饼干裂开
+### 5. 幸运饼干裂开
 
 <img src="gifs/fortune-cookie-crack.gif" alt="幸运饼干裂开" width="360">
 
@@ -1501,7 +1512,7 @@ A single golden fortune cookie rests in the center of a cobalt blue plate. A fin
 
 `cookie` `fortune` `paper` `crack`
 
-### 4. 戴发带的饺子做深蹲
+### 6. 戴发带的饺子做深蹲
 
 <img src="gifs/gym-dumpling-squash.gif" alt="戴发带的饺子做深蹲" width="360">
 
@@ -1524,7 +1535,7 @@ A single golden fortune cookie rests in the center of a cobalt blue plate. A fin
 
 `dumpling` `headband` `exercise` `mat`
 
-### 5. 荔枝裂壳露白
+### 7. 荔枝裂壳露白
 
 <img src="gifs/lychee-shell-split.gif" alt="荔枝裂壳露白" width="360">
 
@@ -1538,7 +1549,7 @@ One ripe pink lychee sits in a shallow mint saucer. Its pebbly shell splits down
 
 `lychee` `fruit` `peel` `macro`
 
-### 6. 粉红西柚榨汁
+### 8. 粉红西柚榨汁
 
 <img src="gifs/pink-grapefruit-juicer.gif" alt="粉红西柚榨汁" width="360">
 
@@ -1552,7 +1563,7 @@ A single pink grapefruit half rests cut side down on the ribbed cone of a clear 
 
 `grapefruit` `juicer` `citrus` `breakfast`
 
-### 7. 提拉米苏撒可可粉特写
+### 9. 提拉米苏撒可可粉特写
 
 <img src="gifs/tiramisu-cocoa-dusting-food.gif" alt="提拉米苏撒可可粉特写" width="360">
 
@@ -1566,7 +1577,7 @@ Warm close-up studio food shot of a neat square slice of creamy mascarpone tiram
 
 `food` `tiramisu` `dessert` `cocoa` `cafe`
 
-### 8. 黏土小水獭铁锅抛煎饼
+### 10. 黏土小水獭铁锅抛煎饼
 
 <img src="gifs/otter-skillet-pancake-flip.gif" alt="黏土小水獭铁锅抛煎饼" width="360">
 
@@ -1582,7 +1593,7 @@ A claymation river otter in a blue gingham apron flips a miniature pancake from 
 
 `otter` `claymation` `pancake` `breakfast` `food`
 
-### 9. 酥皮蛋挞焦糖布丁心轻晃
+### 11. 酥皮蛋挞焦糖布丁心轻晃
 
 <img src="gifs/egg-tart-custard-wobble-food.gif" alt="酥皮蛋挞焦糖布丁心轻晃" width="360">
 
@@ -1596,7 +1607,7 @@ Appetizing studio macro food shot on a warm terracotta ceramic plate over a pale
 
 `egg tart` `pastry` `custard` `wobble` `food`
 
-### 10. 鲷鱼烧烤模微开冒热气
+### 12. 鲷鱼烧烤模微开冒热气
 
 <img src="gifs/taiyaki-iron-mold-steam-food.gif" alt="鲷鱼烧烤模微开冒热气" width="360">
 
@@ -1610,43 +1621,27 @@ Cozy close-up studio food shot on a dark wood counter: a black cast-iron fish-sh
 
 `taiyaki` `street food` `steam` `cast iron` `food`
 
-### 11. 深红漆盘热姜茶袅袅升烟
-
-<img src="gifs/ginger-tea-lacquer-steam.gif" alt="深红漆盘热姜茶袅袅升烟" width="360">
-
-<sub>9 帧 · 480×480 · 1.4s · GPT Image 2.6</sub>
-
-📌 **来源：** [RaphaelAI-OpenLab on GitHub](https://github.com/RaphaelAI-OpenLab/awesome-gpt-image-2.6-prompts/blob/main/cases/raphael-ginger-tea-steam/README.md)
-
-**提示词**
-
-```text
-A low glass cup of ginger tea on a deep-red lacquer tray, seen from the side in a close studio shot. Two translucent strands of steam slowly uncurl and fade while the cup, sliced ginger and reflected daylight remain still. Cozy shallow depth of field, no text, quiet repeating cinemagraph GIF.
-```
-
-`ginger tea` `steam` `cinemagraph` `drink` `cozy`
-
-### 12. 热扭结面包撒海盐
-
-<img src="gifs/pretzel-salt-sprinkle-bake-food.gif" alt="热扭结面包撒海盐" width="360">
-
-<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-19</sub>
-
-**提示词**
-
-```text
-Close-up of a freshly baked glossy golden-brown soft pretzel resting on a rustic wooden board, coarse white sea salt flakes gently sprinkle down onto its crust while thin wisps of warm steam drift upward, cozy bakery light, fixed camera, no cuts, no zoom.
-```
-
-`pretzel` `bakery` `food` `salt` `steam`
-
-**[查看本分类全部 43 条 →](categories/food_zh.md)**
+**[查看本分类全部 45 条 →](categories/food_zh.md)**
 
 ## 动态头像
 
-这里展示本分类最新的 12 条（共 36 条）。[查看全部 36 条 →](categories/avatars_zh.md)
+这里展示本分类最新的 12 条（共 37 条）。[查看全部 37 条 →](categories/avatars_zh.md)
 
-### 1. 竹林里跳舞的领结熊猫
+### 1. 鼠兔咧嘴笑
+
+<img src="gifs/pika-cheek-grin.gif" alt="鼠兔咧嘴笑" width="360">
+
+<sub>40 帧 · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2027-01-01</sub>
+
+**提示词**
+
+```text
+A small round pika faces us with a solemn expression. Its cheeks lift into a wide closed-mouth smile and its chocolate-brown eyes squeeze into happy crescents. Soft needle-felt animation, visible wool texture, two little rounded ears entirely in frame. Centered head and shoulders against solid apricot, generous margins, no lettering. Fixed camera, no cuts or zoom.
+```
+
+`pika` `smile` `felt` `portrait`
+
+### 2. 竹林里跳舞的领结熊猫
 
 <img src="gifs/panda-bamboo-bowtie-dance.gif" alt="竹林里跳舞的领结熊猫" width="360">
 
@@ -1664,7 +1659,7 @@ A cartoon panda in a sparkly bowtie performs a cheerful dance in a bamboo forest
 
 `panda` `dance` `bamboo` `bowtie`
 
-### 2. 树袋熊林间弹琴
+### 3. 树袋熊林间弹琴
 
 <img src="gifs/koala-forest-pianist.gif" alt="树袋熊林间弹琴" width="360">
 
@@ -1682,7 +1677,7 @@ A koala bear playing piano in the forest.
 
 `koala` `piano` `forest` `music`
 
-### 3. 岩石上的白山羊转头张望
+### 4. 岩石上的白山羊转头张望
 
 <img src="gifs/white-goat-rocky-perch.gif" alt="岩石上的白山羊转头张望" width="360">
 
@@ -1700,7 +1695,7 @@ Goat standing over a rock
 
 `goat` `mountain` `rock` `portrait`
 
-### 4. 巨嘴鸟合喙眨眼
+### 5. 巨嘴鸟合喙眨眼
 
 <img src="gifs/toucan-beak-clack.gif" alt="巨嘴鸟合喙眨眼" width="360">
 
@@ -1714,7 +1709,7 @@ A black toucan with a tangerine bill and a sky-blue eye ring faces left in profi
 
 `toucan` `beak` `blink` `portrait`
 
-### 5. 灰猫眯眼表示怀疑
+### 6. 灰猫眯眼表示怀疑
 
 <img src="gifs/gray-cat-sure-side-eye.gif" alt="灰猫眯眼表示怀疑" width="360">
 
@@ -1737,7 +1732,7 @@ watermarks.
 
 `cat` `skeptical` `side-eye` `portrait`
 
-### 6. 酒红贝雷帽马来貘头像
+### 7. 酒红贝雷帽马来貘头像
 
 <img src="gifs/tapir-beret-ear-wiggle-avatar.gif" alt="酒红贝雷帽马来貘头像" width="360">
 
@@ -1751,7 +1746,7 @@ Charming centered illustrated avatar portrait of a cute black-and-white Malayan 
 
 `avatar` `tapir` `beret` `ear wiggle` `illustration`
 
-### 7. 姜黄围巾鸭嘴兽头像
+### 8. 姜黄围巾鸭嘴兽头像
 
 <img src="gifs/platypus-knit-scarf-blink-avatar.gif" alt="姜黄围巾鸭嘴兽头像" width="360">
 
@@ -1765,7 +1760,7 @@ Cozy centered illustrated avatar portrait of a friendly brown platypus wearing a
 
 `avatar` `platypus` `scarf` `glasses` `cute`
 
-### 8. 戴贝雷帽龙猫抖耳头像
+### 9. 戴贝雷帽龙猫抖耳头像
 
 <img src="gifs/chinchilla-knit-beret-ear-wiggle-avatar.gif" alt="戴贝雷帽龙猫抖耳头像" width="360">
 
@@ -1779,7 +1774,7 @@ Cute animated avatar portrait framed neatly inside a soft lavender circular badg
 
 `chinchilla` `beret` `avatar` `cute` `animal`
 
-### 9. 耳罩雪貂动态头像
+### 10. 耳罩雪貂动态头像
 
 <img src="gifs/ferret-earmuffs-nose-twitch-avatar.gif" alt="耳罩雪貂动态头像" width="360">
 
@@ -1793,7 +1788,7 @@ A round avatar portrait of a fluffy white ferret wearing burgundy plush earmuffs
 
 `ferret` `avatar` `earmuffs` `blink` `cute`
 
-### 10. 围巾羊驼头像
+### 11. 围巾羊驼头像
 
 <img src="gifs/alpaca-scarf-chew-blink-avatar.gif" alt="围巾羊驼头像" width="360">
 
@@ -1807,7 +1802,7 @@ A round avatar portrait of a fluffy cream alpaca wearing a striped red scarf, fa
 
 `alpaca` `avatar` `blink` `cute`
 
-### 11. 毛球帽海鹦头像
+### 12. 毛球帽海鹦头像
 
 <img src="gifs/puffin-bobble-hat-blink-avatar.gif" alt="毛球帽海鹦头像" width="360">
 
@@ -1821,21 +1816,7 @@ A round avatar portrait of a cheerful puffin wearing a teal knitted bobble hat f
 
 `puffin` `avatar` `blink` `cute`
 
-### 12. 小熊猫歪头眨眼头像
-
-<img src="gifs/red-panda-blink-head-tilt-avatar.gif" alt="小熊猫歪头眨眼头像" width="360">
-
-<sub>40 帧 · 270×480 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · 生成于 2026-12-12</sub>
-
-**提示词**
-
-```text
-A round avatar portrait of a fluffy red panda facing the viewer, it blinks slowly and tilts its head gently from side to side with ears twitching, soft pastel flat illustration, centered on a plain mint background, fixed camera, no cuts, no zoom.
-```
-
-`red panda` `avatar` `blink` `cute`
-
-**[查看本分类全部 36 条 →](categories/avatars_zh.md)**
+**[查看本分类全部 37 条 →](categories/avatars_zh.md)**
 
 ## 自己动手生成
 

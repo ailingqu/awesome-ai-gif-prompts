@@ -13275,6 +13275,294 @@
         "author": "Rin 梨子",
         "profile_url": "https://vocus.cc/user/@rinday"
       }
+    },
+    {
+      "id": "new-year-daruma-rock",
+      "category": "holidays",
+      "title": "New Year Daruma Rocks Upright",
+      "title_zh": "元旦达摩摇摆回正",
+      "prompt": "A round red papier-mâché daruma doll with two painted black eyes rocks gently to one side on its weighted curved base and rights itself with a smaller counter-swing. Keep the whole doll in view on a pale maple shelf against a softly lit gold folding screen. Small white plum blossoms painted on its belly, no writing. Wide still life, fixed camera, no cuts, no zoom.",
+      "tags": [
+        "daruma",
+        "new-year",
+        "balance",
+        "folk-art"
+      ]
+    },
+    {
+      "id": "snow-camellia-release",
+      "category": "loops",
+      "title": "Snow Slips off a Camellia",
+      "title_zh": "红山茶抖落积雪",
+      "prompt": "A single scarlet camellia on a dark branch droops under a soft cap of fresh snow. The snow slips off in one little clump, and the flower springs up slightly on its stem. Delicate gouache illustration, indigo garden softly blurred behind, generous space above and below the bloom. Fixed camera, no cuts or zoom.",
+      "tags": [
+        "camellia",
+        "snow",
+        "winter",
+        "gouache"
+      ]
+    },
+    {
+      "id": "pika-cheek-grin",
+      "category": "avatars",
+      "title": "A Pika Breaks into a Grin",
+      "title_zh": "鼠兔咧嘴笑",
+      "prompt": "A small round pika faces us with a solemn expression. Its cheeks lift into a wide closed-mouth smile and its chocolate-brown eyes squeeze into happy crescents. Soft needle-felt animation, visible wool texture, two little rounded ears entirely in frame. Centered head and shoulders against solid apricot, generous margins, no lettering. Fixed camera, no cuts or zoom.",
+      "tags": [
+        "pika",
+        "smile",
+        "felt",
+        "portrait"
+      ]
+    },
+    {
+      "id": "jam-thumbprint-cookie",
+      "category": "food",
+      "title": "Filling a Thumbprint Cookie",
+      "title_zh": "拇指饼干注入莓果酱",
+      "prompt": "One golden thumbprint cookie rests on a matte ivory plate. A thin ribbon of glossy red raspberry jam flows down from above the frame and pools neatly in the shallow hollow at the center. The stream breaks and the jam settles into a shiny dome. Warm macro food photography with crisp buttery crumbs, whole cookie in frame, no hands. Fixed camera, no cuts or zoom.",
+      "tags": [
+        "cookie",
+        "jam",
+        "raspberry",
+        "baking"
+      ]
+    },
+    {
+      "id": "pixel-lock-gate",
+      "category": "pixel-ui",
+      "title": "A Canal Lock Lifts a Barge",
+      "title_zh": "像素船闸抬升驳船",
+      "prompt": "Side view of a tiny yellow cargo barge floating in a narrow lock chamber between two fixed stone walls. As the blue water level steadily rises, the entire barge rises with it, staying level and centered. Crisp chunky 16-bit pixel art, distant brick warehouses and a pale peach sky, no text. Locked wide camera, no cuts, no zoom.",
+      "tags": [
+        "pixel-art",
+        "lock",
+        "barge",
+        "water"
+      ]
+    },
+    {
+      "id": "leather-satchel-clasp",
+      "category": "product",
+      "title": "A Brass Satchel Clasp Snaps Shut",
+      "title_zh": "皮包黄铜搭扣合拢",
+      "prompt": "Front-on close-up of one polished brass flip clasp on a chestnut leather satchel. Its hinged upper plate swings downward into the matching catch and snaps flush against the leather. A narrow highlight slides across the metal as it moves. Saddle stitches, visible grain, warm studio lighting, whole clasp centered. No hands, no logos, fixed camera, no cuts or zoom.",
+      "tags": [
+        "satchel",
+        "clasp",
+        "leather",
+        "brass"
+      ]
+    },
+    {
+      "id": "static-balloon-paper-lift",
+      "category": "explainers",
+      "title": "Static Electricity Lifts Paper",
+      "title_zh": "带电气球吸起碎纸",
+      "prompt": "Side-on science demonstration in a clean flat illustration. A large rubbed blue balloon lowers slightly over a row of tiny cream tissue-paper scraps on a dark desk. As it comes close, the scraps jump up and cling to its underside. Keep a visible gap between balloon and desk. Solid warm grey wall, no hands, no labels. Fixed camera, no cuts or zoom.",
+      "tags": [
+        "static",
+        "electricity",
+        "paper",
+        "balloon"
+      ]
+    },
+    {
+      "id": "crab-sand-hide",
+      "category": "stickers",
+      "title": "A Shy Crab Ducks into the Sand",
+      "title_zh": "小螃蟹害羞钻沙",
+      "prompt": "A tiny red cartoon sand crab with long stalk eyes sits front and center on a flat strip of yellow beach. It wriggles down into the sand until only its two eyes stick out, then blinks once. Thick dark outlines, simple turquoise sky, a small mound of sand hiding the shell, no letters or border. Still camera, no cuts or zoom.",
+      "tags": [
+        "crab",
+        "shy",
+        "hide",
+        "beach"
+      ]
+    },
+    {
+      "id": "vinano-embroidered-patch",
+      "category": "flash",
+      "title": "ViNano Embroidered Patch",
+      "title_zh": "ViNano 绣章翻面",
+      "prompt": "A single oval embroidered patch sits centered on deep navy felt. It turns over once about its horizontal axis, from a blank cream backing to a forest green face bearing the word “ViNano” in bold ivory stitching. It settles flat and the word stays clearly readable for the final two seconds. Tactile stop-motion photography, ample space on all sides. No other lettering, fixed overhead camera, no cuts or zoom.",
+      "tags": [
+        "vinano",
+        "embroidery",
+        "patch",
+        "flip"
+      ]
+    },
+    {
+      "id": "teddy-bears-underwater-poker",
+      "category": "loops",
+      "title": "Two Teddies Play Poker Underwater",
+      "title_zh": "水下打牌的两只泰迪熊",
+      "prompt": "two teddy bears playing poker under water, highly detailed, oil painting style",
+      "tags": [
+        "teddy-bears",
+        "poker",
+        "bubbles",
+        "underwater"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/Vchitect/LaVie",
+        "author": "Vchitect",
+        "profile_url": "https://github.com/Vchitect"
+      }
+    },
+    {
+      "id": "painted-cat-open-book",
+      "category": "loops",
+      "title": "Cat Reading at the Table",
+      "title_zh": "油画小猫伏案读书",
+      "prompt": "a cat reading a book on the table, Van Gogh style",
+      "tags": [
+        "cat",
+        "book",
+        "painting",
+        "reading"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/Vchitect/LaVie",
+        "author": "Vchitect",
+        "profile_url": "https://github.com/Vchitect"
+      }
+    },
+    {
+      "id": "teddy-black-tie-dinner",
+      "category": "food",
+      "title": "Black-Tie Dinner for a Teddy Bear",
+      "title_zh": "小熊的领结晚餐",
+      "prompt": "a teddy bear in a suit having dinner in a well-decorated house",
+      "tags": [
+        "teddy-bear",
+        "dinner",
+        "bow-tie",
+        "table"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/Vchitect/LaVie",
+        "author": "Vchitect",
+        "profile_url": "https://github.com/Vchitect"
+      }
+    },
+    {
+      "id": "jungle-river-golden-reflection",
+      "category": "loops",
+      "title": "Sunset Reflected in a Jungle River",
+      "title_zh": "丛林河道映落日",
+      "prompt": "jungle, river, at sunset, ultra quality",
+      "tags": [
+        "jungle",
+        "river",
+        "sunset",
+        "reflection"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/Vchitect/LaVie",
+        "author": "Vchitect",
+        "profile_url": "https://github.com/Vchitect"
+      }
+    },
+    {
+      "id": "underwater-skateboard-teddy",
+      "category": "loops",
+      "title": "Underwater Skateboard Ride",
+      "title_zh": "泰迪熊水下踩滑板",
+      "prompt": "a teddy bear skateboarding under water, highly detailed",
+      "tags": [
+        "teddy-bear",
+        "skateboard",
+        "bubbles",
+        "underwater"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/Vchitect/LaVie",
+        "author": "Vchitect",
+        "profile_url": "https://github.com/Vchitect"
+      }
+    },
+    {
+      "id": "sunrise-corgi-trot",
+      "category": "loops",
+      "title": "Corgi in a Sunlit Park",
+      "title_zh": "柯基踏着晨光走来",
+      "prompt": "a Corgi walking in the park at sunrise, oil painting style",
+      "tags": [
+        "corgi",
+        "park",
+        "sunrise",
+        "dog"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/Vchitect/LaVie",
+        "author": "Vchitect",
+        "profile_url": "https://github.com/Vchitect"
+      }
+    },
+    {
+      "id": "raccoon-guitar-at-sunrise",
+      "category": "loops",
+      "title": "Raccoon Plays Guitar at Dawn",
+      "title_zh": "浣熊晨光下弹吉他",
+      "prompt": "a cute raccoon playing guitar in the park at sunrise, oil painting style",
+      "tags": [
+        "raccoon",
+        "guitar",
+        "dawn",
+        "park"
+      ],
+      "source": {
+        "platform": "GitHub",
+        "url": "https://github.com/Vchitect/LaVie",
+        "author": "Vchitect",
+        "profile_url": "https://github.com/Vchitect"
+      }
+    },
+    {
+      "id": "pencil-kitten-tail-swish",
+      "category": "stickers",
+      "title": "White Cat Blinks and Swishes Its Tail",
+      "title_zh": "彩铅白猫眨眼摇尾",
+      "prompt": "色鉛筆で描いたような、かわいい白い猫のキャラクターを作成してください。猫がゆっくり瞬きをして、しっぽを左右に振る短いループGIFにしてください。背景はシンプルなクリーム色で、カメラは固定してください。",
+      "tags": [
+        "cat",
+        "blink",
+        "tail",
+        "colored-pencil"
+      ],
+      "source": {
+        "platform": "note",
+        "url": "https://note.com/trellis_grow/n/n211b9b1e3f11",
+        "author": "Trellis（トレリス）",
+        "profile_url": "https://note.com/trellis_grow"
+      }
+    },
+    {
+      "id": "tulip-ballerina-oil-painting",
+      "category": "loops",
+      "title": "A Tiny Ballerina Inside a Tulip",
+      "title_zh": "郁金香里的芭蕾舞者",
+      "prompt": "어두운 스튜디오에서 닫힌 튤립 봉오리가 천천히 열리고, 그 안에 있던 아주 작은 발레리나가 꽃 정중앙에서 우아하게 춤추는 GIF를 만들어줘.\n\n거칠고 투박한 유화 스타일, 몽환적이고 우아한 분위기. 카메라는 고정하고, 세로 9:16으로 만들어줘.",
+      "tags": [
+        "tulip",
+        "ballerina",
+        "oil-painting",
+        "bloom"
+      ],
+      "source": {
+        "platform": "MyGaze",
+        "url": "https://mygaze.kr/notes/chatgpt-gif-tulip-ballerina",
+        "author": "허마일",
+        "profile_url": "https://mygaze.kr/about"
+      }
     }
   ]
 }

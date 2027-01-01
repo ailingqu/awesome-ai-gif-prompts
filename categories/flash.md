@@ -1,8 +1,22 @@
-# Flash Cuts & Brand Reels · 108 prompts
+# Flash Cuts & Brand Reels · 109 prompts
 
 [← README](../README.md)
 
-### 1. Pulsing SALE Badge
+### 1. ViNano Embroidered Patch
+
+<img src="../gifs/vinano-embroidered-patch.gif" alt="ViNano Embroidered Patch" width="360">
+
+<sub>40 frames · 360×202 · 4.0s · Omni 1.2 Flash (Google Flow, video to GIF) · generated 2027-01-01</sub>
+
+**Prompt**
+
+```text
+A single oval embroidered patch sits centered on deep navy felt. It turns over once about its horizontal axis, from a blank cream backing to a forest green face bearing the word “ViNano” in bold ivory stitching. It settles flat and the word stays clearly readable for the final two seconds. Tactile stop-motion photography, ample space on all sides. No other lettering, fixed overhead camera, no cuts or zoom.
+```
+
+`vinano` `embroidery` `patch` `flip`
+
+### 2. Pulsing SALE Badge
 
 <img src="../gifs/sale-badge-pulse.gif" alt="Pulsing SALE Badge" width="360">
 
@@ -18,7 +32,7 @@ A round red badge with the white word SALE gently pulses once. Plain white backg
 
 `sale` `badge` `promo` `typography`
 
-### 2. ViNano Luggage Tag Flip
+### 3. ViNano Luggage Tag Flip
 
 <img src="../gifs/vinano-luggage-tag-flip.gif" alt="ViNano Luggage Tag Flip" width="360">
 
@@ -32,7 +46,7 @@ A large rectangular yellow luggage tag hangs by a short leather strap against a 
 
 `vinano` `travel` `tag` `flip`
 
-### 3. ViNano Marquee Lights
+### 4. ViNano Marquee Lights
 
 <img src="../gifs/vinano-marquee-chase.gif" alt="ViNano Marquee Lights" width="360">
 
@@ -46,7 +60,7 @@ A horizontal red theater marquee hangs in the middle of a midnight blue wall. Th
 
 `vinano` `theater` `marquee` `bulbs`
 
-### 4. ViNano Clapperboard Snap
+### 5. ViNano Clapperboard Snap
 
 <img src="../gifs/vinano-clapperboard-snap.gif" alt="ViNano Clapperboard Snap" width="360">
 
@@ -60,7 +74,7 @@ A matte black film clapperboard stands centered against a solid butter-yellow st
 
 `vinano` `cinema` `clapperboard` `snap`
 
-### 5. ViNano Stained Glass Glow Reveal
+### 6. ViNano Stained Glass Glow Reveal
 
 <img src="../gifs/vinano-stained-glass-glow-reveal.gif" alt="ViNano Stained Glass Glow Reveal" width="360">
 
@@ -74,7 +88,7 @@ Ornate geometric stained-glass panel made of cobalt blue, emerald green, and war
 
 `brand` `vinano` `stained glass` `reveal` `glow`
 
-### 6. Risograph Sound Garden Collage
+### 7. Risograph Sound Garden Collage
 
 <img src="../gifs/sound-garden-risograph-collage.gif" alt="Risograph Sound Garden Collage" width="360">
 
@@ -90,7 +104,7 @@ A screen-printed collage of a lime record, a cobalt ficus leaf and a vermilion m
 
 `risograph` `collage` `editorial` `flash` `loop`
 
-### 7. Citrus Macro Editorial Flash Cuts
+### 8. Citrus Macro Editorial Flash Cuts
 
 <img src="../gifs/citrus-macro-editorial-cuts.gif" alt="Citrus Macro Editorial Flash Cuts" width="360">
 
@@ -106,7 +120,7 @@ An editorial rapid-cut GIF of blood-orange pulp, grapefruit membranes and yuzu p
 
 `citrus` `macro` `flash cut` `editorial` `food`
 
-### 8. ViNano Wax Seal Stamp Reveal
+### 9. ViNano Wax Seal Stamp Reveal
 
 <img src="../gifs/vinano-wax-seal-stamp-reveal.gif" alt="ViNano Wax Seal Stamp Reveal" width="360">
 
@@ -120,7 +134,7 @@ Clean studio macro motion graphic on warm cream cotton paper: a glossy crimson r
 
 `vinano` `wax seal` `brand` `reveal` `flash`
 
-### 9. ViNano Snow Globe Reveal
+### 10. ViNano Snow Globe Reveal
 
 <img src="../gifs/vinano-snowglobe-shimmer-reveal.gif" alt="ViNano Snow Globe Reveal" width="360">
 
@@ -134,7 +148,7 @@ A clear glass snow globe resting on a polished walnut base against a dark cozy b
 
 `vinano` `snow globe` `text reveal` `winter` `brand`
 
-### 10. ViNano in Cocoa Foam
+### 11. ViNano in Cocoa Foam
 
 <img src="../gifs/vinano-cocoa-foam-letters.gif" alt="ViNano in Cocoa Foam" width="360">
 
@@ -148,7 +162,7 @@ Top-down view of a mug of hot cocoa, marshmallows drift aside and the word "ViNa
 
 `vinano` `text reveal` `cocoa` `winter`
 
-### 11. ViNano Frost Wipe Reveal
+### 12. ViNano Frost Wipe Reveal
 
 <img src="../gifs/vinano-frost-wipe-window-reveal.gif" alt="ViNano Frost Wipe Reveal" width="360">
 
@@ -162,7 +176,7 @@ A frosted window glass fills the frame, a mittened hand wipes across it once, re
 
 `vinano` `text reveal` `frost` `winter`
 
-### 12. ViNano Revealed Under Snow
+### 13. ViNano Revealed Under Snow
 
 <img src="../gifs/vinano-snow-brush-reveal.gif" alt="ViNano Revealed Under Snow" width="360">
 
@@ -176,7 +190,7 @@ A top-down view of a smooth layer of fresh white snow covering a dark wooden boa
 
 `brand` `logo reveal` `snow` `text` `winter`
 
-### 13. ViNano Neon Sign Flickers On
+### 14. ViNano Neon Sign Flickers On
 
 <img src="../gifs/vinano-neon-sign-flicker-on.gif" alt="ViNano Neon Sign Flickers On" width="360">
 
@@ -190,7 +204,7 @@ A dark red brick wall at night with an unlit neon sign spelling the word "ViNano
 
 `neon` `sign` `brand` `logo reveal` `night`
 
-### 14. ViNano Paper Fold Reveal
+### 15. ViNano Paper Fold Reveal
 
 <img src="../gifs/vinano-paper-fold-reveal.gif" alt="ViNano Paper Fold Reveal" width="360">
 
@@ -204,7 +218,7 @@ A square sheet of coral paper on a soft cream background folds open in two quick
 
 `brand` `logo-reveal` `paper` `motion-graphics`
 
-### 15. Silver Balloon Thank You
+### 16. Silver Balloon Thank You
 
 <img src="../gifs/silver-balloon-thank-you.gif" alt="Silver Balloon Thank You" width="360">
 
@@ -221,7 +235,7 @@ A square sheet of coral paper on a soft cream background folds open in two quick
 
 `thank-you` `balloon` `bubbles`
 
-### 16. Flickering Hebrew Neon Bakery Sign
+### 17. Flickering Hebrew Neon Bakery Sign
 
 <img src="../gifs/hebrew-neon-bakery-sign.gif" alt="Flickering Hebrew Neon Bakery Sign" width="360">
 
@@ -237,7 +251,7 @@ A seamless looping animated GIF of a glowing neon sign on a dark brick wall of a
 
 `neon` `sign` `text-in-gif` `hebrew` `night`
 
-### 17. Heisei Era SNS GIF
+### 18. Heisei Era SNS GIF
 
 <img src="../gifs/heisei-era-sns-gif.gif" alt="Heisei Era SNS GIF" width="360">
 
@@ -253,7 +267,7 @@ A seamless looping animated GIF of a glowing neon sign on a dark brick wall of a
 
 `heisei` `retro` `nostalgia` `social`
 
-### 18. Orange bear mascot with scarf waves
+### 19. Orange bear mascot with scarf waves
 
 <img src="../gifs/orange-bear-scarf-mascot.gif" alt="Orange bear mascot with scarf waves" width="360">
 
@@ -269,7 +283,7 @@ A seamless looping animated GIF of a glowing neon sign on a dark brick wall of a
 
 `mascot` `bear` `brand`
 
-### 19. Round robot mascot welcome wave
+### 20. Round robot mascot welcome wave
 
 <img src="../gifs/robot-mascot-welcome-wave.gif" alt="Round robot mascot welcome wave" width="360">
 
@@ -285,7 +299,7 @@ A seamless looping animated GIF of a glowing neon sign on a dark brick wall of a
 
 `mascot` `brand` `3d`
 
-### 20. "ON AIR" neon sign with level meter
+### 21. "ON AIR" neon sign with level meter
 
 <img src="../gifs/on-air-neon-meter-pulse.gif" alt=""ON AIR" neon sign with level meter" width="360">
 
@@ -301,7 +315,7 @@ Locked tripod close-up shot through a dark midnight recording studio glass booth
 
 `neon` `studio` `text`
 
-### 21. EMBER logo with flickering flame
+### 22. EMBER logo with flickering flame
 
 <img src="../gifs/ember-logo-flame-flicker.gif" alt="EMBER logo with flickering flame" width="360">
 
@@ -317,7 +331,7 @@ Minimalist flat vector brand logo lockup on a solid charcoal-black square backgr
 
 `logo` `brand` `flat`
 
-### 22. 360 kickflip on a skateboard
+### 23. 360 kickflip on a skateboard
 
 <img src="../gifs/skateboard-kickflip-360.gif" alt="360 kickflip on a skateboard" width="360">
 
@@ -333,7 +347,7 @@ Create a GIF of a 360 kickflip on a skateboard
 
 `skateboard` `sport` `trick`
 
-### 23. Idiom riddle: four ceramic props bounce in turn
+### 24. Idiom riddle: four ceramic props bounce in turn
 
 <img src="../gifs/idiom-riddle-ceramic-props.gif" alt="Idiom riddle: four ceramic props bounce in turn" width="360">
 
@@ -458,7 +472,7 @@ Create a GIF of a 360 kickflip on a skateboard
 
 `riddle` `chinese idiom` `3d`
 
-### 24. Psychedelic dancing cat
+### 25. Psychedelic dancing cat
 
 <img src="../gifs/psychedelic-cat-dance.gif" alt="Psychedelic dancing cat" width="360">
 
@@ -474,7 +488,7 @@ psychedelic gif of cat dancing
 
 `cat` `psychedelic` `dance`
 
-### 25. Roast dinner reveal
+### 26. Roast dinner reveal
 
 <img src="../gifs/turkey-dinner-steam.gif" alt="Roast dinner reveal" width="360">
 
@@ -488,7 +502,7 @@ A silver dome lid lifts off a golden roast chicken on a platter, a burst of stea
 
 `dinner` `holiday` `food`
 
-### 26. Popcorn popping
+### 27. Popcorn popping
 
 <img src="../gifs/popcorn-bowl-pop.gif" alt="Popcorn popping" width="360">
 
@@ -502,7 +516,7 @@ Kernels in a red and white striped bowl burst into fluffy popcorn one by one, so
 
 `popcorn` `snack` `movie`
 
-### 27. Pancake flip
+### 28. Pancake flip
 
 <img src="../gifs/pancake-pan-flip.gif" alt="Pancake flip" width="360">
 
@@ -516,7 +530,7 @@ A golden pancake is tossed up from a cast iron pan, flips once in the air and la
 
 `pancake` `food` `kitchen`
 
-### 28. Travel journal stickers
+### 29. Travel journal stickers
 
 <img src="../gifs/travel-journal-stickers.gif" alt="Travel journal stickers" width="360">
 
@@ -530,7 +544,7 @@ An open travel journal on an ivory desk; little stickers of a plane, a ticket st
 
 `scrapbook` `travel` `journal`
 
-### 29. Wooden game piece flips
+### 30. Wooden game piece flips
 
 <img src="../gifs/wood-game-piece-flip.gif" alt="Wooden game piece flips" width="360">
 
@@ -544,7 +558,7 @@ A pale wooden pentagon-shaped board game piece flips over in the air and lands w
 
 `board-game` `wood` `flip`
 
-### 30. Bauhaus shapes shuffle
+### 31. Bauhaus shapes shuffle
 
 <img src="../gifs/bauhaus-shapes-shuffle.gif" alt="Bauhaus shapes shuffle" width="360">
 
@@ -558,7 +572,7 @@ A grid of Bauhaus shapes in red, yellow, blue and black, circles, half circles, 
 
 `bauhaus` `geometric` `motion-design`
 
-### 31. Shopping bag hops
+### 32. Shopping bag hops
 
 <img src="../gifs/shopping-bag-hop.gif" alt="Shopping bag hops" width="360">
 
@@ -572,7 +586,7 @@ A glossy orange shopping bag with rope handles hops up, squashes on landing, and
 
 `shopping` `bag` `promo`
 
-### 32. SALE tag swings
+### 33. SALE tag swings
 
 <img src="../gifs/sale-tag-swing.gif" alt="SALE tag swings" width="360">
 
@@ -588,7 +602,7 @@ A red paper price tag that says SALE hangs from a string and swings left and rig
 
 `sale` `black-friday` `ad`
 
-### 33. Compact mirror opens
+### 34. Compact mirror opens
 
 <img src="../gifs/compact-mirror-open.gif" alt="Compact mirror opens" width="360">
 
@@ -602,7 +616,7 @@ A rose-gold makeup compact clicks open, the mirror catches a flash of light and 
 
 `beauty` `product` `compact`
 
-### 34. Keycaps press in a wave
+### 35. Keycaps press in a wave
 
 <img src="../gifs/keycap-ripple-press.gif" alt="Keycaps press in a wave" width="360">
 
@@ -616,7 +630,7 @@ Mechanical keyboard keycaps press down one after another in a wave from left to 
 
 `keyboard` `product` `tech`
 
-### 35. Ice drops into lemonade
+### 36. Ice drops into lemonade
 
 <img src="../gifs/lemonade-ice-drop.gif" alt="Ice drops into lemonade" width="360">
 
@@ -630,7 +644,7 @@ Ice cubes and a lemon slice drop into a tall glass of lemonade, splashing drople
 
 `drink` `summer` `ad`
 
-### 36. Spellbook game menu
+### 37. Spellbook game menu
 
 <img src="../gifs/spellbook-menu-pop.gif" alt="Spellbook game menu" width="360">
 
@@ -644,7 +658,7 @@ A worn leather spellbook drops onto a wooden table, flips open, and three glowin
 
 `book` `game` `menu`
 
-### 37. Sunglasses reflection sweep
+### 38. Sunglasses reflection sweep
 
 <img src="../gifs/sunglasses-sky-sweep.gif" alt="Sunglasses reflection sweep" width="360">
 
@@ -658,7 +672,7 @@ A pair of tortoiseshell sunglasses rotates gently on a stand while a reflection 
 
 `sunglasses` `product` `summer`
 
-### 38. Chocolate snap
+### 39. Chocolate snap
 
 <img src="../gifs/chocolate-bar-snap.gif" alt="Chocolate snap" width="360">
 
@@ -672,7 +686,7 @@ A dark chocolate bar snaps cleanly in half and small crumbs pop into the air. Cl
 
 `chocolate` `food` `product`
 
-### 39. Donut sprinkle spin
+### 40. Donut sprinkle spin
 
 <img src="../gifs/donut-sprinkle-spin.gif" alt="Donut sprinkle spin" width="360">
 
@@ -686,7 +700,7 @@ A glazed pink donut turns slowly on a small pedestal as rainbow sprinkles rain d
 
 `donut` `food` `ad`
 
-### 40. Book releases paper birds
+### 41. Book releases paper birds
 
 <img src="../gifs/book-paper-birds.gif" alt="Book releases paper birds" width="360">
 
@@ -700,7 +714,7 @@ A hardcover book opens on a table, warm light spills out and a few small paper b
 
 `book` `magic` `promo`
 
-### 41. Umbrella pops open
+### 42. Umbrella pops open
 
 <img src="../gifs/umbrella-pop-open.gif" alt="Umbrella pops open" width="360">
 
@@ -714,7 +728,7 @@ A navy folding umbrella pops open and spins once while raindrops bead and roll o
 
 `umbrella` `product` `rain`
 
-### 42. Burger stacks itself
+### 43. Burger stacks itself
 
 <img src="../gifs/burger-stack-drop.gif" alt="Burger stacks itself" width="360">
 
@@ -728,7 +742,7 @@ Burger layers drop from above one by one, bun, patty, cheese, lettuce, tomato, t
 
 `burger` `food` `ad`
 
-### 43. Tea bag dunk
+### 44. Tea bag dunk
 
 <img src="../gifs/tea-bag-dunk.gif" alt="Tea bag dunk" width="360">
 
@@ -742,7 +756,7 @@ A tea bag is dipped into a clear glass mug of hot water and amber color blooms o
 
 `tea` `product` `drink`
 
-### 44. Sneaker drop bounce
+### 45. Sneaker drop bounce
 
 <img src="../gifs/sneaker-drop-bounce.gif" alt="Sneaker drop bounce" width="360">
 
@@ -756,7 +770,7 @@ A white running sneaker drops onto a round platform, the sole squashes and sprin
 
 `sneaker` `product` `bounce`
 
-### 45. Cream jar opens
+### 46. Cream jar opens
 
 <img src="../gifs/skincare-jar-lid.gif" alt="Cream jar opens" width="360">
 
@@ -770,7 +784,7 @@ A frosted glass skincare jar's lid twists off and lifts, revealing smooth white 
 
 `skincare` `product` `beauty`
 
-### 46. Birthday cake with confetti
+### 47. Birthday cake with confetti
 
 <img src="../gifs/birthday-cake-confetti.gif" alt="Birthday cake with confetti" width="360">
 
@@ -784,7 +798,7 @@ A pink frosted birthday cake with three lit candles sits on a table; the flames 
 
 `birthday` `cake` `celebration`
 
-### 47. Espresso shot pour
+### 48. Espresso shot pour
 
 <img src="../gifs/espresso-shot-pour.gif" alt="Espresso shot pour" width="360">
 
@@ -798,7 +812,7 @@ Close-up of a chrome espresso machine pulling a shot into a small glass cup; the
 
 `coffee` `product` `espresso`
 
-### 48. Article header with paper plane
+### 49. Article header with paper plane
 
 <img src="../gifs/blog-header-plane.gif" alt="Article header with paper plane" width="360">
 
@@ -814,7 +828,7 @@ A wide article header banner in soft pastel colors with the short title 'WEEKLY 
 
 `banner` `header` `text`
 
-### 49. Acrylic charm spins
+### 50. Acrylic charm spins
 
 <img src="../gifs/acrylic-charm-spin.gif" alt="Acrylic charm spins" width="360">
 
@@ -828,7 +842,7 @@ A clear acrylic keychain charm shaped like a bunny in a strawberry hat spins slo
 
 `acrylic` `keychain` `merch`
 
-### 50. Editorial jump in a yellow coat
+### 51. Editorial jump in a yellow coat
 
 <img src="../gifs/yellow-coat-jump.gif" alt="Editorial jump in a yellow coat" width="360">
 
@@ -842,7 +856,7 @@ A fashion model in an oversized mustard-yellow coat leaps mid-air in a clean stu
 
 `fashion` `editorial` `jump`
 
-### 51. Make the logo bigger
+### 52. Make the logo bigger
 
 <img src="../gifs/logo-gets-bigger.gif" alt="Make the logo bigger" width="360">
 
@@ -856,7 +870,7 @@ A plain kraft shipping box on a white table; the simple round star emblem printe
 
 `product` `meme` `logo`
 
-### 52. Same plate, new dish
+### 53. Same plate, new dish
 
 <img src="../gifs/same-plate-dish-swap.gif" alt="Same plate, new dish" width="360">
 
@@ -870,7 +884,7 @@ Top-down shot of one white plate on a fixed wooden table; the dish on it changes
 
 `food` `menu` `restaurant`
 
-### 53. Signature with music notes
+### 54. Signature with music notes
 
 <img src="../gifs/violin-signature-notes.gif" alt="Signature with music notes" width="360">
 
@@ -884,7 +898,7 @@ A flowing gold handwritten signature draws itself across a dark navy card while 
 
 `signature` `music` `particles`
 
-### 54. Bold title over mountains
+### 55. Bold title over mountains
 
 <img src="../gifs/mountain-title-reveal.gif" alt="Bold title over mountains" width="360">
 
@@ -898,7 +912,7 @@ The single bold word WILD rises letter by letter over a misty snow-capped mounta
 
 `typography` `title` `landscape`
 
-### 55. Coffee bean burst
+### 56. Coffee bean burst
 
 <img src="../gifs/coffee-bean-burst.gif" alt="Coffee bean burst" width="360">
 
@@ -912,7 +926,7 @@ A matte black coffee bag with a blank label, roasted beans burst up from behind 
 
 `product` `coffee` `ad`
 
-### 56. Phone box reveal
+### 57. Phone box reveal
 
 <img src="../gifs/phone-unbox-reveal.gif" alt="Phone box reveal" width="360">
 
@@ -926,7 +940,7 @@ A plain white box lid lifts off to reveal a generic slim smartphone that rises s
 
 `product` `tech` `unboxing`
 
-### 57. Candle jar lights up
+### 58. Candle jar lights up
 
 <img src="../gifs/candle-jar-light.gif" alt="Candle jar lights up" width="360">
 
@@ -940,7 +954,7 @@ A frosted glass candle jar with a blank label, the wick sparks and lights, warm 
 
 `product` `candle` `ad`
 
-### 58. Sneaker lace tie
+### 59. Sneaker lace tie
 
 <img src="../gifs/sneaker-lace-tie.gif" alt="Sneaker lace tie" width="360">
 
@@ -954,7 +968,7 @@ A white sneaker on a pedestal ties its own laces into a neat bow, then gives a t
 
 `product` `fashion` `3d`
 
-### 59. Ice cream drip promo
+### 60. Ice cream drip promo
 
 <img src="../gifs/ice-cream-drip-promo.gif" alt="Ice cream drip promo" width="360">
 
@@ -968,7 +982,7 @@ A pink strawberry ice cream cone slowly drips one drop of melted cream while spr
 
 `product` `food` `ad`
 
-### 60. Honey drizzle
+### 61. Honey drizzle
 
 <img src="../gifs/honey-dipper-drizzle.gif" alt="Honey drizzle" width="360">
 
@@ -982,7 +996,7 @@ A wooden honey dipper lifts above a jar, a thick ribbon of golden honey drizzles
 
 `food` `product` `macro`
 
-### 61. Serum dropper drip
+### 62. Serum dropper drip
 
 <img src="../gifs/serum-dropper-drip.gif" alt="Serum dropper drip" width="360">
 
@@ -996,7 +1010,7 @@ A glass skincare dropper squeezes out one clear golden drop that falls into an o
 
 `product` `beauty` `skincare`
 
-### 62. Chilled soda can
+### 63. Chilled soda can
 
 <img src="../gifs/soda-can-fizz.gif" alt="Chilled soda can" width="360">
 
@@ -1010,7 +1024,7 @@ An unbranded mint-green soda can covered in cold condensation stands on crushed 
 
 `product` `drink` `ecommerce`
 
-### 63. Cereal and milk pour
+### 64. Cereal and milk pour
 
 <img src="../gifs/cereal-milk-pour.gif" alt="Cereal and milk pour" width="360">
 
@@ -1024,7 +1038,7 @@ Milk pours into a white bowl of colorful ring cereal, the rings bob up and swirl
 
 `food` `product` `breakfast`
 
-### 64. Photo cards shuffle
+### 65. Photo cards shuffle
 
 <img src="../gifs/photo-cards-shuffle.gif" alt="Photo cards shuffle" width="360">
 
@@ -1038,7 +1052,7 @@ Three overlapping instant photo cards showing a beach, a mountain and a city at 
 
 `photo` `layout` `social`
 
-### 65. Ceramic vase on a turntable
+### 66. Ceramic vase on a turntable
 
 <img src="../gifs/vase-turntable-spin.gif" alt="Ceramic vase on a turntable" width="360">
 
@@ -1052,7 +1066,7 @@ A speckled sage-green ceramic vase holding one dried branch rotates a full turn 
 
 `product` `ceramic` `turntable`
 
-### 66. Showtime curtain
+### 67. Showtime curtain
 
 <img src="../gifs/stage-curtain-confetti.gif" alt="Showtime curtain" width="360">
 
@@ -1066,7 +1080,7 @@ Red velvet theater curtains part on a small stage; a spotlight sweeps across and
 
 `event` `announcement` `celebration`
 
-### 67. Earbud case reveal
+### 68. Earbud case reveal
 
 <img src="../gifs/earbud-case-open.gif" alt="Earbud case reveal" width="360">
 
@@ -1080,7 +1094,7 @@ A matte terracotta-orange egg-shaped charging case with a wooden lid sits on a b
 
 `product` `tech` `ecommerce`
 
-### 68. Chinese brush signature
+### 69. Chinese brush signature
 
 <img src="../gifs/chinese-brush-signature.gif" alt="Chinese brush signature" width="360">
 
@@ -1096,7 +1110,7 @@ On textured rice paper, a black ink brush writes two Chinese characters in flowi
 
 `signature` `calligraphy` `text`
 
-### 69. Watercolor street flipbook
+### 70. Watercolor street flipbook
 
 <img src="../gifs/watercolor-street-flipbook.gif" alt="Watercolor street flipbook" width="360">
 
@@ -1110,7 +1124,7 @@ A sketchbook lies open and its pages turn by themselves, each showing a loose wa
 
 `watercolor` `sketchbook` `city`
 
-### 70. Island in a glass jar
+### 71. Island in a glass jar
 
 <img src="../gifs/jar-island-lighthouse.gif" alt="Island in a glass jar" width="360">
 
@@ -1124,7 +1138,7 @@ A tiny island with a white lighthouse sealed inside a glass jar on a table; smal
 
 `miniature` `glass` `diorama`
 
-### 71. Travel postcards flip through
+### 72. Travel postcards flip through
 
 <img src="../gifs/travel-postcard-stack.gif" alt="Travel postcards flip through" width="360">
 
@@ -1138,7 +1152,7 @@ A stack of illustrated travel postcards flips one after another: a mountain lake
 
 `travel` `illustration` `flip`
 
-### 72. Comic BOOM poster
+### 73. Comic BOOM poster
 
 <img src="../gifs/comic-boom-poster.gif" alt="Comic BOOM poster" width="360">
 
@@ -1152,7 +1166,7 @@ A halftone comic-print poster: a small cartoon rocket blasts upward and a big ja
 
 `poster` `comic` `text`
 
-### 73. 3D gold token spins
+### 74. 3D gold token spins
 
 <img src="../gifs/gold-token-spin.gif" alt="3D gold token spins" width="360">
 
@@ -1166,7 +1180,7 @@ A thick 3D gold coin embossed with a simple star emblem spins smoothly on its ve
 
 `3d` `coin` `spin`
 
-### 74. Headphones switch off the street
+### 75. Headphones switch off the street
 
 <img src="../gifs/headphones-silence-cut.gif" alt="Headphones switch off the street" width="360">
 
@@ -1180,7 +1194,7 @@ Stylized illustration: a person on a crowded noisy street with honking cars puts
 
 `product` `ad` `before-after`
 
-### 75. Nebula shimmer nail tips
+### 76. Nebula shimmer nail tips
 
 <img src="../gifs/nail-tips-nebula.gif" alt="Nebula shimmer nail tips" width="360">
 
@@ -1194,7 +1208,7 @@ Five glossy almond-shaped nail tips on a white display stand, each painted deep 
 
 `beauty` `product` `sparkle`
 
-### 76. One bottle, three worlds
+### 77. One bottle, three worlds
 
 <img src="../gifs/bottle-three-worlds.gif" alt="One bottle, three worlds" width="360">
 
@@ -1208,7 +1222,7 @@ A frosted glass serum bottle stays fixed in the center while the world behind it
 
 `product` `ad` `background`
 
-### 77. Gold ink signature writes itself
+### 78. Gold ink signature writes itself
 
 <img src="../gifs/signature-ink-write.gif" alt="Gold ink signature writes itself" width="360">
 
@@ -1222,7 +1236,7 @@ An elegant cursive signature reading Mira writes itself stroke by stroke in shim
 
 `signature` `text` `brand`
 
-### 78. Minimal watch close-up
+### 79. Minimal watch close-up
 
 <img src="../gifs/watch-hands-sweep.gif" alt="Minimal watch close-up" width="360">
 
@@ -1236,7 +1250,7 @@ A minimalist wristwatch with a white dial lying on a linen surface, the second h
 
 `product` `watch` `minimal`
 
-### 79. Lipstick twisting up
+### 80. Lipstick twisting up
 
 <img src="../gifs/lipstick-twist-up.gif" alt="Lipstick twisting up" width="360">
 
@@ -1252,7 +1266,7 @@ A lipstick in a plain smooth rose-gold cylindrical case with no logo, letters or
 
 `product` `beauty` `luxury`
 
-### 80. Citrus bottle splash
+### 81. Citrus bottle splash
 
 <img src="../gifs/citrus-bottle-splash.gif" alt="Citrus bottle splash" width="360">
 
@@ -1266,7 +1280,7 @@ A glass bottle of orange juice with a plain unbranded label standing in the cent
 
 `product` `drink` `splash`
 
-### 81. Floating headphones product shot
+### 82. Floating headphones product shot
 
 <img src="../gifs/headphones-float-spin.gif" alt="Floating headphones product shot" width="360">
 
@@ -1280,7 +1294,7 @@ A pair of matte white over-ear headphones floating above a round pedestal, slowl
 
 `product` `tech` `studio`
 
-### 82. Fictional logo reveal
+### 83. Fictional logo reveal
 
 <img src="../gifs/leaf-logo-reveal.gif" alt="Fictional logo reveal" width="360">
 
@@ -1294,7 +1308,7 @@ A minimal logo reveal on a deep green background for a fictional tea brand calle
 
 `logo` `brand` `reveal`
 
-### 83. Paper collage night scene assembles
+### 84. Paper collage night scene assembles
 
 <img src="../gifs/collage-moon-cut.gif" alt="Paper collage night scene assembles" width="360">
 
@@ -1310,7 +1324,7 @@ A paper collage on a blank cream page: torn paper pieces slide in one by one to 
 
 `collage` `b-roll` `reveal`
 
-### 84. Tote bag feature callouts
+### 85. Tote bag feature callouts
 
 <img src="../gifs/tote-feature-callouts.gif" alt="Tote bag feature callouts" width="360">
 
@@ -1324,7 +1338,7 @@ A product shot of a natural canvas tote bag; small glowing circle markers with p
 
 `product` `ecommerce` `callout`
 
-### 85. Mug colorway cycle
+### 86. Mug colorway cycle
 
 <img src="../gifs/mug-color-cycle.gif" alt="Mug colorway cycle" width="360">
 
@@ -1340,7 +1354,7 @@ A single ceramic coffee mug shown whole and centered in a square frame, handle t
 
 `product` `colorway` `ecommerce`
 
-### 86. Neon star with light trail
+### 87. Neon star with light trail
 
 <img src="../gifs/neon-star-orbit.gif" alt="Neon star with light trail" width="360">
 
@@ -1354,7 +1368,7 @@ A neon sign shaped like a five-pointed star, outlined in orange-pink LED dots, g
 
 `neon` `glow` `sign`
 
-### 87. House cutaway reveal
+### 88. House cutaway reveal
 
 <img src="../gifs/house-cutaway.gif" alt="House cutaway reveal" width="360">
 
@@ -1368,7 +1382,7 @@ An isometric 3D cutaway of a small two-story house: the front wall slides away t
 
 `3d` `isometric` `reveal`
 
-### 88. Comic halftone action poster
+### 89. Comic halftone action poster
 
 <img src="../gifs/halftone-fox-poster.gif" alt="Comic halftone action poster" width="360">
 
@@ -1382,7 +1396,7 @@ A bold comic-style action poster: a masked fox thief in a long red coat leaps ac
 
 `poster` `comic` `bold`
 
-### 89. Ice crystal bloom
+### 90. Ice crystal bloom
 
 <img src="../gifs/ice-crystal-bloom.gif" alt="Ice crystal bloom" width="360">
 
@@ -1396,7 +1410,7 @@ A pale blue ice crystal growing from the center of the frame, frost branches spr
 
 `vfx` `ice` `game`
 
-### 90. Water spiral orb
+### 91. Water spiral orb
 
 <img src="../gifs/water-spiral-orb.gif" alt="Water spiral orb" width="360">
 
@@ -1410,7 +1424,7 @@ A floating sphere of clear water with a spiral current turning inside it, small 
 
 `vfx` `water` `game`
 
-### 91. Lightning in a jar
+### 92. Lightning in a jar
 
 <img src="../gifs/lightning-jar.gif" alt="Lightning in a jar" width="360">
 
@@ -1424,7 +1438,7 @@ A corked glass jar on a wooden table with a tiny bolt of blue-white lightning cr
 
 `vfx` `lightning` `fantasy`
 
-### 92. Ring of fire spell
+### 93. Ring of fire spell
 
 <img src="../gifs/fire-ring-spell.gif" alt="Ring of fire spell" width="360">
 
@@ -1438,7 +1452,7 @@ A glowing circular magic sigil on dark stone floor ignites into a ring of orange
 
 `vfx` `fire` `game`
 
-### 93. Gift box with a pop-up ghost
+### 94. Gift box with a pop-up ghost
 
 <img src="../gifs/gift-box-ghost-pop.gif" alt="Gift box with a pop-up ghost" width="360">
 
@@ -1452,7 +1466,7 @@ A glossy red cartoon gift box with a gold ribbon: the lid pops open and a tiny r
 
 `3d` `surprise` `bouncy`
 
-### 94. Same fox in six materials
+### 95. Same fox in six materials
 
 <img src="../gifs/material-style-flip.gif" alt="Same fox in six materials" width="360">
 
@@ -1466,7 +1480,7 @@ The same sitting fox in the same pose, each frame rendered in a different materi
 
 `style` `material` `comparison`
 
-### 95. Castle rising stone by stone
+### 96. Castle rising stone by stone
 
 <img src="../gifs/castle-builds-up.gif" alt="Castle rising stone by stone" width="360">
 
@@ -1480,7 +1494,7 @@ A medieval stone castle on a green hill building itself up from the foundation: 
 
 `build` `castle` `timelapse`
 
-### 96. Tiny people building a sandwich
+### 97. Tiny people building a sandwich
 
 <img src="../gifs/tiny-chefs-sandwich.gif" alt="Tiny people building a sandwich" width="360">
 
@@ -1494,7 +1508,7 @@ A team of miniature people in aprons on a full-size kitchen table hauling a lett
 
 `miniature` `food` `funny`
 
-### 97. City jumps a thousand years
+### 98. City jumps a thousand years
 
 <img src="../gifs/city-future-timelapse.gif" alt="City jumps a thousand years" width="360">
 
@@ -1508,7 +1522,7 @@ The same riverside city skyline from a fixed viewpoint changing era by era: low 
 
 `timelapse` `city` `sci-fi`
 
-### 98. Chat bubbles popping in
+### 99. Chat bubbles popping in
 
 <img src="../gifs/chat-bubbles-pop.gif" alt="Chat bubbles popping in" width="360">
 
@@ -1522,7 +1536,7 @@ A phone chat screen where three message bubbles pop in one by one: grey "Are you
 
 `ui` `chat` `text`
 
-### 99. Two-line event title reveal
+### 100. Two-line event title reveal
 
 <img src="../gifs/event-title-reveal.gif" alt="Two-line event title reveal" width="360">
 
@@ -1536,7 +1550,7 @@ A bold two-line title "SUMMER" and "MARKET 2026" sliding in from the left one li
 
 `text` `title` `motion-graphics`
 
-### 100. Perfume bottle spinning on water
+### 101. Perfume bottle spinning on water
 
 <img src="../gifs/perfume-water-spin.gif" alt="Perfume bottle spinning on water" width="360">
 
@@ -1550,7 +1564,7 @@ A square amber perfume bottle labeled "SOL" slowly rotating on the surface of st
 
 `product` `perfume` `water`
 
-### 101. Light sweep over a product
+### 102. Light sweep over a product
 
 <img src="../gifs/product-light-sweep.gif" alt="Light sweep over a product" width="360">
 
@@ -1564,7 +1578,7 @@ A frosted glass skincare bottle standing still on a beige stone plinth while a s
 
 `product` `ad` `light`
 
-### 102. Neon OPEN sign flicker
+### 103. Neon OPEN sign flicker
 
 <img src="../gifs/neon-open-sign.gif" alt="Neon OPEN sign flicker" width="360">
 
@@ -1578,7 +1592,7 @@ A pink and blue neon "OPEN" sign in a dark shop window at night, buzzing and fli
 
 `neon` `sign` `text`
 
-### 103. Paper airplane desk to notebook
+### 104. Paper airplane desk to notebook
 
 <img src="../gifs/paper-airplane-glide.gif" alt="Paper airplane desk to notebook" width="360">
 
@@ -1592,7 +1606,7 @@ An orange paper airplane with one navy stripe lifting off a wooden desk, gliding
 
 `storyboard` `object` `desk`
 
-### 104. Magazine collage panels pop in
+### 105. Magazine collage panels pop in
 
 <img src="../gifs/magazine-panels-pop.gif" alt="Magazine collage panels pop in" width="360">
 
@@ -1608,7 +1622,7 @@ A fashion-magazine collage layout where photo panels pop in one by one — a flo
 
 `flash-cut` `editorial` `layout`
 
-### 105. One tree, four seasons
+### 106. One tree, four seasons
 
 <img src="../gifs/four-seasons-tree.gif" alt="One tree, four seasons" width="360">
 
@@ -1622,7 +1636,7 @@ The same lone round tree on a small hill, framed identically in every frame, cyc
 
 `flash-cut` `nature` `seasons`
 
-### 106. Sneaker colorway flash
+### 107. Sneaker colorway flash
 
 <img src="../gifs/sneaker-colorway-flash.gif" alt="Sneaker colorway flash" width="360">
 
@@ -1638,7 +1652,7 @@ A fast flash-cut in a square frame: the same chunky sneaker seen from the side, 
 
 `flash-cut` `product` `fashion`
 
-### 107. Cat-head logo brand reel
+### 108. Cat-head logo brand reel
 
 <img src="../gifs/cat-brand-reel.gif" alt="Cat-head logo brand reel" width="360">
 
@@ -1654,7 +1668,7 @@ A quick-cut brand reel for a fictional cat food brand called "MEOWBITE". The sam
 
 `flash-cut` `branding` `logo`
 
-### 108. Flower macro flash cut
+### 109. Flower macro flash cut
 
 <img src="../gifs/flower-macro-flash.gif" alt="Flower macro flash cut" width="360">
 
